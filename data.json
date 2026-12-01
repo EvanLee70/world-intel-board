@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01 14:02",
+  "generated_at": "2026-12-01 14:21",
   "items": [
     {
       "id": "3m-pfas-735bn-personal-injury-settlement",
@@ -880,6 +880,17 @@
       "fresh": "volatile",
       "date": "2026-11-16",
       "url": "https://www.helpnetsecurity.com/2026/11/12/anthropic-self-hosted-claude-managed-agents/"
+    },
+    {
+      "id": "anthropic-pace-frontier-part2-louisiana-datacenter",
+      "t": "앤트로픽, 차세대 모델 6주 지연·입법 5원칙 제안(오픈AI 호응) + 루이지애나 70억달러 데이터센터",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 85,
+      "d": "다리오 아모데이 앤트로픽 CEO가 11월 30일 차세대 모델 사전학습을 6주 지연하고 AI 입법 5원칙을 제안했으며 오픈AI도 유사한 취지의 글을 올렸고, 같은 주 허트8·플루이드스택이 앤트로픽 전용 루이지애나 데이터센터에 15년 70억달러 리스 계약을 맺었다.",
+      "fresh": "volatile",
+      "date": "2026-12-01",
+      "url": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
     },
     {
       "id": "anthropic-personal-finance-plaid-beta",
@@ -2030,7 +2041,7 @@
       "t": "한국은행 11월 26일 25bp 인상 전망 — 로이터 설문 34명 중 32명, 기준금리 3.25% 예상",
       "c": "경제",
       "ci": "📉",
-      "s": 91,
+      "s": 84,
       "d": "로이터가 2026년 11월 24일 공개한 설문에서 이코노미스트 34명 중 32명이 한국은행의 11월 26일 25bp 인상(3.25%)을 예상했다.",
       "fresh": "volatile",
       "date": "2026-11-24",
@@ -4787,6 +4798,17 @@
       "url": "https://www.bloomberg.com/news/articles/2026-11-17/dutch-coalition-announces-new-deal-to-avoid-government-collapse"
     },
     {
+      "id": "duterte-icc-trial-not-guilty-plea",
+      "t": "두테르테 전 필리핀 대통령, ICC 재판 개시 '무죄' 답변 — 대마약전쟁 반인도범죄 3건",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 62,
+      "d": "로드리고 두테르테 전 필리핀 대통령이 국제형사재판소 재판 개시일에 재임 중 대마약전쟁 관련 반인도범죄 3건에 대해 무죄로 답변했다.",
+      "fresh": "volatile",
+      "date": "2026-12-01",
+      "url": "https://havanatimes.org/news/international-news-briefs-for-monday-november-30-2026/"
+    },
+    {
       "id": "dymer-kyiv-apartment-drone-6-dead-14-missing",
       "t": "키이우주 디메르 5층 아파트 드론 피격 — 사망 11명 확정·수색 종료, 주말 키이우주 전체 사망 15명",
       "c": "국제",
@@ -4829,6 +4851,17 @@
       "fresh": "volatile",
       "date": "2026-11-15",
       "url": "https://www.cdc.gov/ebola/situation-summary/index.html"
+    },
+    {
+      "id": "ebola-bundibugyo-vaccine-drc-trial",
+      "t": "분디부기오 에볼라 전용 백신 ChAdOx1 BDBV, DRC서 임상효능시험 개시 — 사망 6,000명 발병 한가운데",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 69,
+      "d": "옥스퍼드대와 인도 세럼연구소가 공동 개발한 세계 최초 분디부기오 에볼라바이러스 전용 백신 후보 ChAdOx1 BDBV가 11월 30일 콩고민주공화국에서 임상효능시험(2/3상)에 들어갔으며, 첫 결과는 2027년 1월로 예상된다.",
+      "fresh": "volatile",
+      "date": "2026-12-01",
+      "url": "https://cepi.net/first-vaccine-designed-bundibugyo-ebolavirus-begins-efficacy-testing-drc"
     },
     {
       "id": "ec-cyberattack-artex-payroll-10days",
@@ -6160,6 +6193,17 @@
       "fresh": "volatile",
       "date": "2026-11-22",
       "url": "https://asia.nikkei.com/business/energy/global-crude-exports-hit-record-high-despite-hormuz-closure"
+    },
+    {
+      "id": "global-defense-bank-dsrb-launch",
+      "t": "9개국, 세계 최초 방위전문은행 DSRB 출범 서명 — 인가자본 1,000억 유로, 선납자본은 목표의 20%뿐",
+      "c": "경제",
+      "ci": "📉",
+      "s": 80,
+      "d": "알바니아·벨기에·캐나다·그리스·라트비아·룩셈부르크·루마니아·튀르키예·우크라이나 9개국이 12월 1일 방위·안보·복원력은행(DSRB) 설립협정에 서명했으며, 인가자본 1,000억 유로를 목표로 하지만 선납자본은 목표액 200억 유로 중 40억 유로 수준에 그친다.",
+      "fresh": "volatile",
+      "date": "2026-12-01",
+      "url": "https://news.cgtn.com/news/2026-12-01/9-countries-sign-agreement-to-launch-defense-bank-1SvPemLUdqg/p.html"
     },
     {
       "id": "global-solar-additions-first-decline-since-2018",
@@ -9594,6 +9638,17 @@
       "url": "https://news.bizwatch.co.kr/article/market/2026/11/23/0026"
     },
     {
+      "id": "korea-fy2027-budget-deadline-dec2-future-fund",
+      "t": "한국 2027년 예산안 820조9천억원, 법정시한 하루 전까지 미합의 — 쟁점은 162조 '미래대응기금'",
+      "c": "정치",
+      "ci": "🏛️",
+      "s": 81,
+      "d": "여야가 12월 1일까지도 820조9000억원 규모의 2027년도 예산안에 합의하지 못했으며, 법정 처리시한인 12월 2일 오후 2시 본회의 처리를 목표로 162조3000억원 규모 미래대응기금을 둘러싼 쟁점을 다루고 있다.",
+      "fresh": "volatile",
+      "date": "2026-12-01",
+      "url": "https://www.hankyung.com/article/2026120127411"
+    },
+    {
       "id": "korea-greenbook-growth-upgrade",
       "t": "정부 경기 판단 '회복 흐름'→'견조한 성장세' 상향, 9년 4개월 만의 '성장세'",
       "c": "경제",
@@ -12872,6 +12927,17 @@
       "url": "https://techcrunch.com/2026/11/17/nvidia-is-abandoning-china-after-jensen-huangs-ouster/"
     },
     {
+      "id": "nvidia-huang-dec1-closed-door-testimony",
+      "t": "젠슨 황, 12월 1일 하원 비공개 증언 — \\\"앨리스 황이 스파이라고 믿지 않았다\\\"·수출통제 준수 주장",
+      "c": "정치",
+      "ci": "🏛️",
+      "s": 85,
+      "d": "젠슨 황 엔비디아 CEO가 12월 1일 하원 외교위·미중전략경쟁특위 합동 비공개 증언에서 앨리스 황을 중국 정보기관 자산으로 믿지 않았다고 밝히고 엔비디아가 모든 수출통제법을 준수했다고 주장할 예정이며, 증언록은 하루 뒤 공개된다.",
+      "fresh": "volatile",
+      "date": "2026-12-01",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"
+    },
+    {
       "id": "nvidia-huang-house-briefing-nov18-megaspeed",
       "t": "하원 중국특위·외교위·정보위 위원장 3인, 젠슨 황에게 11월 18일 비공개 브리핑 출석 요청…회신 기한은 11월 11일, 질의 대상은 '메가스피드 임원 앨리스 황과의 접촉'",
       "c": "기술",
@@ -15780,7 +15846,7 @@
       "t": "스페인 11월 29일 조기총선 D-6 — 4개 여론조사 모두 국민당 1위, PP+Vox 190~210석으로 과반(176석) 초과 전망",
       "c": "정치",
       "ci": "🏛️",
-      "s": 74,
+      "s": 85,
       "d": "11월 29일 스페인 조기총선 1주일 전 공개된 4개 여론조사가 모두 페이호 대표의 국민당(PP)을 1위에 놓았다. PP 128석·PSOE 116석·Vox 63석 전망이며 PP+Vox 합계는 190~210석으로 과반 176석을 넘지만, 산체스 측이 이틀 사이 격차를 27석에서 17석으로 좁혔다.",
       "fresh": "volatile",
       "date": "2026-11-23",
@@ -18123,7 +18189,7 @@
       "t": "그리어 USTR 대표, 한국 등 16개 경제권 301조 과잉생산 조사 연내 종결 방침…추가 관세·투자 압박 우려",
       "c": "경제",
       "ci": "📉",
-      "s": 91,
+      "s": 90,
       "d": "그리어 USTR 대표, 한국 등 16개 경제권 301조 과잉생산 조사 연내 종결 방침…추가 관세·투자 압박 우려",
       "fresh": "volatile",
       "date": "2026-11-25",
