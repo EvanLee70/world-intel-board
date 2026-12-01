@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01 18:49",
+  "generated_at": "2026-12-01 20:01",
   "items": [
     {
       "id": "3m-pfas-735bn-personal-injury-settlement",
@@ -330,6 +330,17 @@
       "fresh": "volatile",
       "date": "2026-11-08",
       "url": "https://www.theinformation.com/briefings/google-buys-548-million-qualcomm-shares"
+    },
+    {
+      "id": "alphabet-spacex-compute-expansion-musk",
+      "t": "알파벳, 스페이스X 컴퓨팅 용량 추가 확보 추진…주가 7%대 급등",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 87,
+      "d": "머스크가 구글이 스페이스X 컴퓨팅 용량을 추가로 임차하길 원한다고 밝히며 알파벳 주가가 7%대 급등, 기존 월 9억2000만 달러 규모 계약의 확장 여부가 쟁점이다.",
+      "fresh": "volatile",
+      "date": "2026-12-01",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stocks-climb-2-57-174746959.html"
     },
     {
       "id": "alphaproof-code-signal-libsignal-lean-proofs",
@@ -10573,6 +10584,17 @@
       "url": "https://www.sciencedaily.com/releases/2026/11/261104005226.htm"
     },
     {
+      "id": "la-earthquake-catastrophic-storm-emergency",
+      "t": "LA 맨해튼비치 지진 이후 '치명적' 폭풍 비상사태…500채 대피령",
+      "c": "사회",
+      "ci": "✊",
+      "s": 70,
+      "d": "로스앤젤레스 인근 규모 5.0~5.2 지진에 이어 캘리포니아가 11월 30일 폭풍 비상사태를 선포, 500채 대피령과 2만 6천여 가구 정전이 발생했다.",
+      "fresh": "volatile",
+      "date": "2026-12-01",
+      "url": "https://www.nbcnews.com/weather/storms/live-blog/live-updates-los-angeles-storm-flooding-weather-california-rcna612109"
+    },
+    {
       "id": "lablup-kosdaq-debut-plunge",
       "t": "래블업, 코스닥 상장 첫날 공모가 대비 25% 하락…AI 인프라 투자심리 냉각",
       "c": "경제",
@@ -10703,6 +10725,17 @@
       "fresh": "volatile",
       "date": "2026-11-25",
       "url": "https://news1.kr/politics/president/6365392"
+    },
+    {
+      "id": "lee-jaemyung-life-without-parole-sejong-attack",
+      "t": "이재명 대통령, 세종 교직원 피습 사망 계기로 '가석방 없는 무기형' 신속 추진",
+      "c": "사회",
+      "ci": "✊",
+      "s": 61,
+      "d": "세종시 중학교 흉기 피습 피해자가 12월 1일 사망하자 이재명 대통령이 가석방 없는 무기형 도입과 가정폭력 반의사불벌죄 폐지를 신속 추진하라고 지시했다.",
+      "fresh": "volatile",
+      "date": "2026-12-01",
+      "url": "https://www.segye.com/newsView/20261201506863"
     },
     {
       "id": "lee-jaemyung-passport-data-leak",
@@ -18667,6 +18700,17 @@
       "fresh": "volatile",
       "date": "2026-11-10",
       "url": "https://www.aljazeera.com/news/2026/11/9/two-security-breaches-near-white-house-prompt-brief-lockdown"
+    },
+    {
+      "id": "white-house-nvidia-equity-stake-consideration",
+      "t": "트럼프, 엔비디아 지분 보유 검토…백악관 '심각하게 검토 중'",
+      "c": "정치",
+      "ci": "🏛️",
+      "s": 85,
+      "d": "트럼프 대통령이 인텔 방식(9.9% 지분)과 유사한 미 정부의 엔비디아 지분 보유를 거론했고, 백악관은 12월 1일 이 구상이 심각하게 검토되고 있다고 밝혔다.",
+      "fresh": "volatile",
+      "date": "2026-12-01",
+      "url": "https://www.semafor.com/article/12/01/2026/trump-serious-about-nvidia-stake-as-white-house-monitors-huang"
     },
     {
       "id": "white-house-oversight-criminalization-plan",
