@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01 20:01",
+  "generated_at": "2026-12-01 21:16",
   "items": [
     {
       "id": "3m-pfas-735bn-personal-injury-settlement",
@@ -891,6 +891,17 @@
       "fresh": "volatile",
       "date": "2026-11-16",
       "url": "https://www.helpnetsecurity.com/2026/11/12/anthropic-self-hosted-claude-managed-agents/"
+    },
+    {
+      "id": "anthropic-msci-inclusion-reclaims-ipo-open",
+      "t": "앤트로픽, MSCI 대형주 지수 편입 후 5.3%↑…나스닥 데뷔 시가(111.50달러) 재탈환",
+      "c": "경제",
+      "ci": "📉",
+      "s": 88,
+      "d": "앤트로픽(ANT)이 MSCI 글로벌 스탠다드 대형주 지수 편입 효과로 12월 1일 5.3% 급등해 112달러를 기록, 11월 저점 대비 약 50% 반등했고 베어드는 목표가 125달러로 매수 의견을 냈다.",
+      "fresh": "volatile",
+      "date": "2026-12-01",
+      "url": "https://www.investing.com/news/stock-market-news/anthropic-shakes-off-postipo-slump-to-briefly-reclaim-debut-opening-price-5059329"
     },
     {
       "id": "anthropic-pace-frontier-part2-louisiana-datacenter",
@@ -19554,7 +19565,7 @@
       "t": "수퍼 엘니뇨 정점 구간 첫 달에 미국 동·서 양안의 기록 수위가 최대 이동 주간과 겹쳤다 — 재해 비용이 보험 손해율보다 '이동·소매 수요 지표'에서 먼저 나타날 전망",
       "d": "NOAA가 2026년 11월~2027년 1월을 수퍼 엘니뇨 정점 구간으로 제시한 첫 달에 샌프란시스코 관측사상 최고 만조(약 9피트)와 플로리다 세인트존스강 1953년 기록 경신이 동시에 진행되고, 11월 21일 예보가 다음 주 초 양쪽 해안 동시 폭풍을 전망해 추수감사절 이동 주간과 겹치면서, 이번 분기 재해 비용이 보험 손해율보다 항공 결항률·명절 소매 트래픽에서 먼저 관측될 가능성을 전망한다.",
       "conf": "낮음~중간",
-      "strength": 0.8
+      "strength": 0.9
     },
     {
       "t": "2주 반 사이 몽골·파라과이·인도네시아·남아공에서 정상급 인사가 부패·자격·선거참패로 물러난 국면, 다음 충격은 선거가 아니라 자원·인프라 계약 재협상으로 나타날 전망",
