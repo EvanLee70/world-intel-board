@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01 15:02",
+  "generated_at": "2026-12-01 16:21",
   "items": [
     {
       "id": "3m-pfas-735bn-personal-injury-settlement",
@@ -2310,6 +2310,17 @@
       "fresh": "volatile",
       "date": "2026-11-19",
       "url": "https://dictionaryblog.cambridge.org/2026/11/18/word-of-the-year-2026/"
+    },
+    {
+      "id": "canada-ai-enabled-cyberattack-government-networks",
+      "t": "캐나다 정부, AI 기반 사이버공격 포착…일부 공공 웹사이트 일시 오프라인 가능",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 74,
+      "d": "캐나다 연방정부가 AI 기반 도구를 쓴 것으로 보이는 비인가 네트워크 활동을 포착해 보안 패치를 위해 일부 공공 웹사이트를 일시 오프라인 처리할 수 있다고 밝혔으며, 외교부는 11월 25일 수출허가 포털 침해를 이미 확인했다.",
+      "fresh": "volatile",
+      "date": "2026-12-01",
+      "url": "https://www.cbc.ca/news/canada/federal-government-suspected-ai-cyberattack-9.7442795"
     },
     {
       "id": "canada-bans-russia-belarus-world-juniors",
@@ -11002,6 +11013,17 @@
       "url": "https://www.csiro.au/en/news/all/news/2026/november/confirm-black-hole"
     },
     {
+      "id": "machado-venezuela-tierra-de-gracia-plan",
+      "t": "마차도, '베네수엘라 은혜의 땅' 재건계획 발표…디아스포라 800만 명 귀국 호소",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 65,
+      "d": "마리아 코리나 마차도가 12월 1일 카라카스에서 제도·경제·공공서비스·디아스포라 4개 축의 재건계획을 발표하며 해외 거주 베네수엘라인 약 800만 명에게 귀국을 호소했다.",
+      "fresh": "volatile",
+      "date": "2026-12-01",
+      "url": "https://www.latintimes.com/machado-urges-venezuelan-diaspora-return-rebuilding-plan-602039"
+    },
+    {
       "id": "macron-jetten-tech-creators-paris-dec2",
       "t": "마크롱·네덜란드 총리 예턴, 12월 2일 파리에서 유럽 기술기업 경영진 'Tech Creators' 소집…AI·양자·전자 생산망 유럽 내 결집",
       "c": "기술",
@@ -13345,6 +13367,17 @@
       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-thursday-november-19-2026/"
     },
     {
+      "id": "openai-apple-countersuit-trade-secrets",
+      "t": "오픈AI, 애플에 반소 — 영업비밀 탈취·공급업체 압박 12개 청구…애플은 피탈취 비밀 481건으로 확대",
+      "c": "경제",
+      "ci": "📉",
+      "s": 73,
+      "d": "오픈AI가 애플의 7월 영업비밀 소송에 11월 27일 12개 반소 청구로 맞대응하며 애플의 하드웨어 기밀 탈취·공급업체 압박을 주장했고, 애플은 11월 30일 수정 소장에서 피탈취 영업비밀을 최소 481건으로 늘렸다.",
+      "fresh": "volatile",
+      "date": "2026-12-01",
+      "url": "https://finance.yahoo.com/technology/ai/articles/openai-just-fired-back-apple-010300479.html"
+    },
+    {
       "id": "openai-chatgpt-search-20-percent-google",
       "t": "오픈AI \\\"챗GPT 검색량이 구글의 20%\\\"…주간 활성 사용자 12억 명 돌파",
       "c": "기술",
@@ -13596,6 +13629,17 @@
       "fresh": "volatile",
       "date": "2026-11-16",
       "url": "https://aiweekly.co/alerts/openai-says-gpt-6-astra-led-proof-for-lattice-standard-model"
+    },
+    {
+      "id": "openai-superintelligence-capability-cap-proposal",
+      "t": "오픈AI, 초지능 능력 상한 제안 — 올트먼·브록먼 \\\"통제권 내줄 바엔 영원히 안 만든다\\",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 70,
+      "d": "샘 올트먼과 그렉 브록먼이 초지능이 인간 능력을 얼마나 넘어설 수 있는지에 업계 전체가 따를 진화형 상한을 두자고 제안했으나 구체적 수치·시행일·집행기구는 제시하지 않았다.",
+      "fresh": "volatile",
+      "date": "2026-12-01",
+      "url": "https://www.therundown.ai/news/openai-altman-brockman-ai-intelligence-caps"
     },
     {
       "id": "openai-washington-speedlimits-driscoll-security",
@@ -19499,6 +19543,12 @@
       "d": "덴마크의 솅겐 전역 러시아인 관광비자 중단·비생체 여권 불인정 제안이 11월 23일 EU 대사회의에 상정되고, 에스토니아의 12월 1일 국경 전면 폐쇄·스웨덴의 6개월 역내 국경통제·핀란드·노르웨이의 선수 비자 금지가 같은 달에 겹쳐, 회원국별로 흩어진 인적 이동 제한이 EU 공동 외교수단으로 단일화되는 경로를 전망한다.",
       "conf": "낮음~중간",
       "strength": 1.0
+    },
+    {
+      "t": "EU 공급망 규제와 브라질 사법부 명령이 같은 주에 겹쳤다 — 산림파괴 원자재 공급망 추적 비용이 민관 양쪽에서 동시에 오를 전망",
+      "d": "EU 산림파괴방지규정(EUDR)이 12월 30일 시행 확정되고 같은 주 브라질 연방최고법원이 아마존 화재대응을 5일 시한으로 명령해, 산림파괴 원자재 공급망에 대한 추적·증빙 압력이 EU 규제와 브라질 사법부 양쪽에서 동시에 커질 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.6
     },
     {
       "t": "유럽 재정위기와 청년층 불만 확산, 안보 재원 부담 이전과 충돌 전망",
