@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01 21:16",
+  "generated_at": "2026-12-01 22:32",
   "items": [
     {
       "id": "3m-pfas-735bn-personal-injury-settlement",
@@ -880,6 +880,17 @@
       "fresh": "volatile",
       "date": "2026-11-22",
       "url": "https://www.freemalaysiatoday.com/category/business/2026/11/22/like-spacex-anthropic-ran-an-unusual-ipo-process-chafing-some-bankers"
+    },
+    {
+      "id": "anthropic-lattice-crypto-ml-kem-ml-dsa-flaw",
+      "t": "앤트로픽 미공개 모델, NIST 양자내성암호 표준 ML-KEM·ML-DSA 수학적 약점 발견…암호학자 21인 패널 '현실적 위협 아님' 확인",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 81,
+      "d": "앤트로픽의 미공개 Claude 계열 모델이 미국 NIST 양자내성암호 표준 ML-KEM·ML-DSA의 기반 수학에 새로운 양자 공격 알고리즘을 찾아냈다고 발표했고, 스탠퍼드·MIT·IBM 등 암호학자 21인으로 구성된 독립 패널은 비용이 '은하적' 수준이라 현재 표준을 무너뜨리기에는 한참 못 미친다고 확인했다.",
+      "fresh": "volatile",
+      "date": "2026-12-01",
+      "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html"
     },
     {
       "id": "anthropic-managed-agents-self-hosted-beta",
