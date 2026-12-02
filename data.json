@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 19:38",
+  "generated_at": "2026-12-02 20:47",
   "items": [
     {
       "id": "3m-pfas-735bn-personal-injury-settlement",
@@ -2651,6 +2651,17 @@
       "fresh": "volatile",
       "date": "2026-11-14",
       "url": "https://predictionnews.com/story/cftc-sues-louisiana-over-order-blocking-event-contracts"
+    },
+    {
+      "id": "cg-oncology-cretostimogene-suo26-phase3",
+      "t": "CG Oncology, SUO26서 크레토스티모진 방광암 3상 데이터 발표",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 76,
+      "d": "CG Oncology가 비근침윤성 방광암 치료제 크레토스티모진의 PIVOT-006 임상 3상 데이터를 SUO26 학회에서 공개했다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://www.biopharmawatch.com/news/BTMD/biotech-novel-drug-approvals-december-2026"
     },
     {
       "id": "chainalysis-breach-all-customers-live-tokens",
@@ -7051,6 +7062,17 @@
       "fresh": "volatile",
       "date": "2026-11-24",
       "url": "https://www.ddaily.co.kr/page/view/2026112417192064149"
+    },
+    {
+      "id": "hanwha-ocean-hyosung-joint-strike-dec9",
+      "t": "한화오션·효성중공업, 하청·기술직 12월9일 공동파업 예고",
+      "c": "사회",
+      "ci": "✊",
+      "s": 68,
+      "d": "한화오션 하청·웰리브 노조와 효성중공업 노조가 원청교섭 확대·전면파업을 요구하며 12월9일 공동파업 수순을 예고했다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://www.newspim.com/news/view/20261130000804"
     },
     {
       "id": "hanyang-securities-hacking",
@@ -14808,6 +14830,17 @@
       "url": "https://www.aitimes.com/news/articleView.html?idxno=217058"
     },
     {
+      "id": "quandela-130m-photonic-quantum-funding",
+      "t": "Quandela, 광자 양자컴퓨터로 1억3,000만 유로 투자 유치",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 62,
+      "d": "프랑스 광자 양자컴퓨터 스타트업 Quandela가 1억3,000만 유로 투자를 유치했다고 발표했다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://techstartups.com/2026/12/01/startup-funding-news-today-december-1-2026-kepler-quandela-new-lantern-vuon-more/"
+    },
+    {
       "id": "quantum-superposition-of-times-trapped-ion-prl",
       "t": "규슈대 연구진, '시간의 양자 중첩' 검출 실험 제안(PRL)…이온 트랩 시계의 운동-내부에너지 얽힘 측정, 현 원자시계보다 감도 100~1,000배 필요",
       "c": "과학",
@@ -17633,6 +17666,17 @@
       "fresh": "volatile",
       "date": "2026-11-21",
       "url": "https://finance.yahoo.com/technology/ai/articles/tsmc-halts-advanced-chip-orders-000631441.html"
+    },
+    {
+      "id": "turkey-f35-s400-removal-trump-dec1",
+      "t": "트럼프, 튀르키예 S-400 제거 합의 발표…F-35 판매 재개 길 열려",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 77,
+      "d": "트럼프 대통령이 튀르키예가 러시아산 S-400을 포기해 F-35 판매가 가능해졌다고 밝혔으나, 튀르키예 공식 확인과 미 법률상 검증 절차는 아직 남아 있다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://thedefensepost.com/2026/12/02/trump-turkey-give-up-s-400/"
     },
     {
       "id": "turkey-qatar-mutual-defense-pact-istanbul",
