@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 13:26",
+  "generated_at": "2026-12-02 14:46",
   "items": [
     {
       "id": "3m-pfas-735bn-personal-injury-settlement",
@@ -5183,6 +5183,17 @@
       "url": "https://kyivindependent.com/estonia-to-close-russia-border-after-moscow-linked-sabotage-attempt-on-drone-maker/"
     },
     {
+      "id": "eu-2028-2034-budget-deadlock-dec17",
+      "t": "EU 2028~2034년 예산(1.58조 유로) 협상 결렬…12월 17일로 연기",
+      "c": "경제",
+      "ci": "📉",
+      "s": 75,
+      "d": "EU 지도자들이 12시간 넘는 정상회의에도 2028~2034년 다년도예산(1조5,800억 유로) 규모·배분·재원조달 3대 요소 중 어느 것에도 합의하지 못해 협상이 12월 17일 정상회의로 넘어갔다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://www.cnbc.com/2026/11/27/eu-budget-2028-2034-deadlock.html"
+    },
+    {
       "id": "eu-22nd-russia-sanctions-60-banks-swift",
       "t": "EU 22차 대러 제재 패키지 — 러시아 은행 60곳 SWIFT 배제·그림자함대 70척·암호화폐 태스크포스 신설",
       "c": "국제",
@@ -8758,6 +8769,17 @@
       "url": "https://www.tipranks.com/news/company-announcements/jd-com-completes-ceconomy-takeover-acquiring-59-8-stake"
     },
     {
+      "id": "jeju-seogwipo-record-december-heat",
+      "t": "제주 서귀포 성산 25.4도…1971년 이래 12월 기온 역대 최고",
+      "c": "환경",
+      "ci": "🌍",
+      "s": 49,
+      "d": "제주 서귀포시 성산 지역 낮 최고기온이 25.4도까지 올라 1971년 관측 이래 12월 기온으로는 가장 높은 기록을 세웠고, 97개 종관기상관측지점 중 12월 기온이 25도를 넘은 곳이 처음 확인됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://www.hankyung.com/article/2026120255237"
+    },
+    {
       "id": "jensen-huang-honored-return-board-not-interested",
       "t": "젠슨 황 \"이사회가 요청하면 CEO 복귀는 영광\" — 사임 후 첫 공개 발언, 실적 발표 당일에 나왔고 이사회는 \"복귀 검토 안 한다",
       "c": "기술",
@@ -10032,6 +10054,17 @@
       "fresh": "volatile",
       "date": "2026-11-05",
       "url": "https://www.newspim.com/news/view/20261105001474"
+    },
+    {
+      "id": "korea-minsaeng-daejeonhwan-committee-woo-wonsik",
+      "t": "이재명 대통령, 대통령 직속 '민생대전환위원회' 구성 지시…위원장 우원식 지명",
+      "c": "정치",
+      "ci": "🏛️",
+      "s": 57,
+      "d": "이재명 대통령이 12월 1일 양극화·불평등 극복을 위한 대통령 직속 민생대전환위원회 구성을 지시하고 위원장에 우원식 전 국회의장을 지명했다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://www.fnnews.com/news/202612011446019987"
     },
     {
       "id": "korea-naesin-smart-device-all-subject-zero",
@@ -14346,6 +14379,17 @@
       "url": "https://eurointegration.com.ua/eng/news/2026/11/20/7250476"
     },
     {
+      "id": "poland-nato-shootdown-request-dec2",
+      "t": "폴란드, 나토에 '러시아 미사일·드론 영공 진입 전 격추' 검토 요청",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 79,
+      "d": "폴란드가 지난달 러시아 미사일 3발의 영토 피격 이후 브뤼셀 나토 외교장관 회의에서 러시아 미사일·드론을 영공 진입 전에 격추하는 방안을 검토해 달라고 요청했으나, 뤼터 사무총장은 32개 회원국 간 합의가 없다고 밝혔다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://www.nbcnews.com/world/europe/poland-urges-nato-destroy-russian-missiles-drones-land-europe-rcna612328"
+    },
+    {
       "id": "poland-under15-social-media-ban-6pct-fines",
       "t": "폴란드, 15세 미만 소셜미디어 가입 금지 법안 초안 — 전 이용자 연령확인 의무, 위반 시 전 세계 매출 6% 과징금",
       "c": "국제",
@@ -15138,6 +15182,17 @@
       "url": "https://www.khan.co.kr/article/202611242133025/"
     },
     {
+      "id": "russia-iran-icbm-engine-wsj-dec2",
+      "t": "WSJ: 러시아 미사일 전문가들, 이란 ICBM 로켓엔진 개발 지원",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 74,
+      "d": "월스트리트저널이 서구 당국자들을 인용해 러시아 로스코스모스 소속 엔지니어들이 이란의 ICBM용 RD-250 계열 로켓엔진 기술 개발을 돕고 있다고 보도했다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://english.nv.ua/nation/russian-missile-experts-are-helping-iran-build-intercontinental-ballistic-missiles-wsj-50664472.html"
+    },
+    {
       "id": "russia-jti-nationalization-cocacola-hbc",
       "t": "푸틴, 일본담배(JTI) 러시아 4개 법인 전부 '임시관리' 포고령…시장점유율 40%·직원 4,000명, 같은 날 코카콜라HBC가 아테네에서 -12.5%",
       "c": "국제",
@@ -15488,6 +15543,17 @@
       "fresh": "volatile",
       "date": "2026-11-22",
       "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepted-houthi-ballistic-missile-targeting-western-saudi-arabia/4133276"
+    },
+    {
+      "id": "saudi-qatar-defense-cooperation-dec2",
+      "t": "사우디아라비아-카타르, 국방협력협정 서명",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 60,
+      "d": "사우디아라비아와 카타르가 12월 2일 리야드에서 국방장관 회담 후 국방협력협정에 서명해, 양국 관계 정상화가 국방 분야까지 확장됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://www.aljazeera.com/news/2026/12/2/saudi-arabia-qatar-sign-defence-cooperation-agreement"
     },
     {
       "id": "saudi-sanaa-airstrikes-all-necessary-measures",
@@ -20546,6 +20612,12 @@
       "d": "크라우드스트라이크의 320억 달러 Z스케일러 인수 협상과 팰로알토네트웍스의 45억 달러 애플라이드컴퓨트 전액주식 인수가 2~3일 간격으로 나오고 같은 주 JPMorgan·비자·마스터카드의 벤더 경유 침해가 공개돼, 보안 플랫폼 통합의 가격과 거래구조가 재산정될 전망을 제시한다.",
       "conf": "중간",
       "strength": 1.0
+    },
+    {
+      "t": "세네갈→카나리아 이주 항로 보트 사고가 한 달 안에 세 번 반복되며 사망자 규모가 커졌다 — 다음은 EU·스페인의 정책 반응 여부가 판정 지점",
+      "d": "세네갈 해안에서 스페인 카나리아 제도로 향하는 이주민 보트 전복 사고가 2026년 11월 7일(39명 사망)·11월 17일(1명 사망·수십 명 실종)·12월 1일(224명 사망)로 한 달 사이 세 번 보고되며 사망 규모가 커졌으나, EU·스페인의 공식 정책 대응은 세 건 모두에서 아직 확인되지 않는다.",
+      "conf": "낮음~중간(0.55)",
+      "strength": 0.7
     },
     {
       "t": "선전 3자 선언은 우크라이나를 의제에서 뺐고, 그 직후 크림대교 붕괴와 푸틴의 협상 철회가 나왔다 — 대국 합의와 전장 격화가 분리될 전망",
