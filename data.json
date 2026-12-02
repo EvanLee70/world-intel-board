@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 08:17",
+  "generated_at": "2026-12-02 09:37",
   "items": [
     {
       "id": "3m-pfas-735bn-personal-injury-settlement",
@@ -3894,6 +3894,17 @@
       "fresh": "volatile",
       "date": "2026-11-20",
       "url": "https://www.securities.io/corpay-commits-1-1-billion-to-bill-take-private-deal-with-tpg/"
+    },
+    {
+      "id": "cortical-labs-cl1-biocomputer-singapore-datacenter",
+      "t": "Cortical Labs CL1 생물학적 컴퓨터 상용화 — 40개 기관 도입, 싱가포르 신경세포 데이터센터 가동",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 66,
+      "d": "호주 Cortical Labs가 인간 뇌세포 20만 개 이상을 실리콘 칩에 배양한 상용 생물학적 컴퓨터 CL1(대당 약 3만8000달러)을 40개 기관에 보급했고, 싱가포르에서는 CL1 20대·약 1600만 개 신경세포로 가동되는 생물학적 데이터센터가 운영 중이다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://theintelligent.co.uk/science/2026/living-human-neurons-enter-commercial-biocomputing-hardware"
     },
     {
       "id": "cortis-spotify-15bn-streams-5year-boygroup-record",
@@ -7876,6 +7887,17 @@
       "fresh": "volatile",
       "date": "2026-11-18",
       "url": "https://en.protothema.gr/2026/11/18/india-signs-220million-deal-with-israel-to-upgrade-naval-barak-missile-defence-systems/"
+    },
+    {
+      "id": "india-lok-sabha-850-seats-delimitation-bill",
+      "t": "인도 하원, 의석 543→850석 확대·여성 33% 할당 법안 통과(363대166)",
+      "c": "정치",
+      "ci": "🏛️",
+      "s": 72,
+      "d": "인도 로크 사바가 12월 1일 Delimitation (Second) Bill과 Constitution (132nd Amendment) Bill을 363대166으로 통과시켜 하원 의석을 850석(주 815·연방직할지 35)으로 약 50% 확대하고 여성 33% 할당 경로를 열었다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://en.wikipedia.org/wiki/The_Delimitation_(Second)_Bill,_2026"
     },
     {
       "id": "india-nepal-240bn-rupee-reconstruction-package",
@@ -16690,13 +16712,13 @@
     },
     {
       "id": "tesla-spacex-35tn-all-stock-merger-committees",
-      "t": "테슬라-스페이스X 3.5조 달러 전액주식 합병 협상 — 특별위원회 5인(테슬라 3·스페이스X 2), 테슬라 39.5억 주의 과반 동의 필요·칼시 연내 타결 확률 34%",
+      "t": "테슬라-스페이스X 3.8~4조 달러 전액주식 합병 — 스페이스X가 인수주체, 테슬라 주주 20% 프리미엄 필요·발표는 \"다음 달",
       "c": "경제",
       "ci": "📉",
-      "s": 89,
-      "d": "파이낸셜타임스가 2026년 11월 24일 테슬라와 스페이스X가 3.5조 달러 규모 전액주식 합병을 협상 중이라고 보도하고, 양사가 각각 3인·2인의 특별위원회를 구성했으며 테슬라 39.5억 주의 과반 동의가 필요해 기권이 사실상 반대로 계산되는 구조라고 전했다.",
+      "s": 92,
+      "d": "포춘이 2026년 12월 1일 테슬라-스페이스X 전액주식 합병의 결합가치가 3.8~4조 달러로 상향됐고 스페이스X가 인수주체가 될 전망이라고 보도했으며, 테슬라 주주는 머스크 거부권을 내놓는 대가로 약 20% 프리미엄이 필요하고 발표는 다음 달에라도 나올 수 있다고 전했다.",
       "fresh": "volatile",
-      "date": "2026-11-25",
+      "date": "2026-12-02",
       "url": "https://www.pymnts.com/cpi-posts/tesla-spacex-directors-negotiate-potential-3-5-trillion-merger-ft-reports/"
     },
     {
@@ -19531,6 +19553,12 @@
       "strength": 0.8
     },
     {
+      "t": "애플-오픈AI 영업비밀 소송, 104개→481개로 4.6배 확대…12월 7일 기한이 다음 공개 분기점",
+      "d": "애플이 오픈AI 상대 영업비밀 소송에서 주장 개수를 104개에서 481개로 늘리고 오픈AI는 12개 반소로 맞대응한 양상이 반복 확대되고 있어, 12월 7일 기한을 다음 공개·증거개시 분기점으로 전망한다.",
+      "conf": "낮음~중간",
+      "strength": 0.6
+    },
+    {
       "t": "같은 AI 조정 충격에 한국·대만이 48시간 안에 매매정지·공적자금·공매도 제한까지 꺼낸 국면, 아시아 개입 수단이 '가격 지지'에서 '레버리지 유지'로 이동할 전망",
       "d": "11월 5~6일 코스피 서킷브레이커와 F4 담보비율 면제, 대만 국가금융안정기금 10번째 개입과 11월 9일 공매도 제한, 닛케이 베어마켓 진입이 48시간 안에 겹치고 홍콩만 반대로 움직여, 아시아 당국의 개입이 다음 단계로 넘어갈 가능성을 전망한다.",
       "conf": "높음",
@@ -20273,6 +20301,12 @@
       "d": "엔비디아가 분기 매출 1,158억 달러와 4분기 가이던스 1,300억 달러로 컨센서스를 넘긴 같은 주에 SEC 민사조사·캘리포니아 소환장·와치텔 내부조사·무디스 전망 하향이 겹치고, 동일한 중국 연계 의혹 프레임이 AMD 공매도 보고서로 확산돼 반도체 밸류에이션의 할인 요인이 실적에서 지배구조로 옮겨갈 가능성을 전망한다.",
       "conf": "중간",
       "strength": 1.0
+    },
+    {
+      "t": "스페이스X-엔비디아 궤도 AI 컴퓨팅, 머스크의 단독 발표에서 양사 공동 브랜드 '카이버 갤럭시'로 격상",
+      "d": "스페이스X의 궤도 AI 슈퍼컴퓨터 '스타마인드' 계획이 머스크 단독 발표(11월) 단계에서 엔비디아와의 공동 브랜드 '카이버 갤럭시' 공식 공개(12월 1일)로 넘어가, 2027년 첫 발사를 향한 신뢰도가 한 단계 올라갔을 가능성을 전망한다.",
+      "conf": "낮음~중간",
+      "strength": 0.6
     },
     {
       "t": "11월에 해양 흡수원을 아래쪽으로 고치는 1차 연구가 두 건 쌓였다 — 다음 수정은 배출 전망이 아니라 탄소예측의 분모(흡수 강도)에서 나올 전망",
