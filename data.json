@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 01:07",
+  "generated_at": "2026-12-02 02:27",
   "items": [
     {
       "id": "3m-pfas-735bn-personal-injury-settlement",
@@ -5161,6 +5161,17 @@
       "url": "https://www.cryptopolitan.com/eu-court-adviser-google-gemini-copyright/"
     },
     {
+      "id": "eu-ai-act-deepfake-csam-ban-dec2",
+      "t": "EU AI Act, 12월 2일부터 비동의 친밀 딥페이크·CSAM 생성 AI 금지 시행",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 85,
+      "d": "EU AI Act의 Digital Omnibus(규정 2026/1744)가 12월 2일부터 비동의 친밀 딥페이크·아동성착취물 생성 AI 시스템 금지와 기존 배포 시스템까지 포함하는 AI 생성물 표식 의무를 발효시켰으나, 회원국 집행기구 지정이 8곳뿐이라 집행 공백이 지적된다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://ai-ei.org/ai-act-2-december-2026-deepfake-ban-marking-deadline/"
+    },
+    {
       "id": "eu-capr2026-esr-gap-385-vs-40",
       "t": "EU 기후행동 진전보고서 2026 '야망에서 이행으로' — 2025년 온실가스 -1.6%, 풍력·태양광 611GW, 그러나 노력분담규제 부문은 2030년 -38.5%로 목표 -40% 미달",
       "c": "환경",
@@ -9946,6 +9957,17 @@
       "url": "https://www.aitimes.com/news/articleView.html?idxno=217616"
     },
     {
+      "id": "korea-nov-semiconductor-exports-record-6298",
+      "t": "한국 11월 반도체 수출 629억8000만달러로 역대 최대…D램 505%↑, HBM4 수요 예상의 2배",
+      "c": "경제",
+      "ci": "📉",
+      "s": 85,
+      "d": "한국 11월 반도체 수출이 629억8000만달러(전년대비 265%↑)로 역대 최대를 기록했고 D램이 505% 늘었으며, HBM4·HBM4E 수요가 당초 예상의 2배로 2027년 D램 공급부족 지속이 전망된다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://www.fnnews.com/news/202612020755004807"
+    },
+    {
       "id": "korea-nov25-flexible-tariff-plan-2027",
       "t": "11월 25일 비상경제장관회의에 '2027년 정기 탄력관세 운용계획' 상정 — 원자재·생활물가 할당관세, 12월엔 2027년 경제성장전략",
       "c": "경제",
@@ -10241,6 +10263,17 @@
       "fresh": "volatile",
       "date": "2026-11-24",
       "url": "https://www.seoul.co.kr/news/economy/2026/11/25/20261125031006"
+    },
+    {
+      "id": "korea-winter-wildfire-surge-gangneung-gyeongju",
+      "t": "강릉·경주 산불 연쇄 발생…최근 5년 겨울철 산불 피해면적, 직전 5년의 3.8배",
+      "c": "환경",
+      "ci": "🌍",
+      "s": 65,
+      "d": "12월 1일 강릉·경주에서 산불이 잇따라 발생했고 인명피해는 없었으나, 최근 5년간 겨울철 산불 피해면적이 직전 5년의 3.8배로 늘어 이상고온·건조 추세가 겨울철 산림 리스크를 키우고 있다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://www.hankyung.com/article/2026120127241"
     },
     {
       "id": "kospi-5115-nvidia-rebound-nikkei-nov18",
@@ -20356,7 +20389,7 @@
       "t": "트레이니움 7GW 약정으로 아마존 자체칩의 '앵커 수요'가 먼저 확정됐다 — 가속기 점유 재배분이 엔비디아 단가가 아니라 외판 계약의 존재 여부로 먼저 드러날 전망",
       "d": "AWS가 2029년 에이전트 10억 개를 전제로 추론 인프라 강화를 내세운 같은 날 앤트로픽 최대 5GW·오픈AI 약 2GW 트레이니움 약정(총 1,380억 달러)과 데카르트 75억 달러 인수 공식화가 겹쳐, 아마존이 트레이니움 외판에 필요한 앵커 수요와 최적화 소프트웨어를 동시에 확보했다. 점유 재배분이 엔비디아 가격 인하보다 '아마존 외부 고객과의 첫 트레이니움 계약' 쪽에서 먼저 관측될 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.8
+      "strength": 0.9
     },
     {
       "t": "미 BAAJA·EU 인허가 지침·한국 AIDC 시행령이 11월 같은 주에 전력 인허가 단축으로 수렴한 국면, 병목이 서류에서 기자재·시공으로 옮겨갈 전망",
