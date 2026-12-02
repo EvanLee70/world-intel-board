@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 15:57",
+  "generated_at": "2026-12-02 17:18",
   "items": [
     {
       "id": "3m-pfas-735bn-personal-injury-settlement",
@@ -5929,6 +5929,17 @@
       "fresh": "volatile",
       "date": "2026-11-19",
       "url": "https://www.sciencedaily.com/releases/2026/11/261118073749.htm"
+    },
+    {
+      "id": "ford-bronco-escape-704k-recall-co-leak-dec2",
+      "t": "포드, 브롱코 스포트·이스케이프 70만4천대 리콜…촉매변환기 균열로 일산화탄소 누출 위험",
+      "c": "경제",
+      "ci": "📉",
+      "s": 71,
+      "d": "포드가 촉매변환기 유입 콘 균열로 실내 일산화탄소 누출 위험이 있는 브롱코 스포트·이스케이프 약 70만4천대를 리콜했다. 결함은 사망자 2명과 연관된 것으로 알려졌다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://www.clickondetroit.com/news/local/2026/12/02/ford-recalls-over-700000-vehicles-over-lethal-carbon-monoxide-risk/"
     },
     {
       "id": "forgotten-particle-matter-antimatter-asymmetry",
@@ -15303,6 +15314,17 @@
       "url": "https://www.sciencedaily.com/releases/2026/11/261102075903.htm"
     },
     {
+      "id": "safran-theon-night-vision-37bn-acquisition",
+      "t": "사프란, 그리스 나이트비전 업체 테온 70.1% 지분 인수 협상…기업가치 37억 유로",
+      "c": "경제",
+      "ci": "📉",
+      "s": 80,
+      "d": "프랑스 사프란이 그리스 방산 전자광학 업체 테온 인터내셔널 창업자 지분 70.1%를 주당 47유로에 인수하는 독점 협상에 들어가 기업가치 37억 유로로 평가됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://www.newgreektv.com/news-in-english-for-greeks/economy/item/39447-france-s-safran-acquires-greece-s-theon-the-largest-private-investment-made-in-greece-the-company-is-valued-at-3-7-billion"
+    },
+    {
       "id": "salesforce-cresta-27bn-voice-ai-acquisition",
       "t": "세일즈포스, 음성AI 컨택센터 크레스타를 약 27억 달러에 인수…2주 만의 세 번째 CX AI 인수(핀 36억·룬 3.75억), 나스닥 2.5조 달러 급락 주간에 체결",
       "c": "경제",
@@ -20716,7 +20738,7 @@
       "t": "미 BAAJA·EU 인허가 지침·한국 AIDC 시행령이 11월 같은 주에 전력 인허가 단축으로 수렴한 국면, 병목이 서류에서 기자재·시공으로 옮겨갈 전망",
       "d": "미 상원의 BAAJA 인허가 개편 가결, EU 이사회·의회의 재생에너지·전력망 인허가 단축 잠정합의, 한국 비수도권 AI 데이터센터 계통영향평가 면제가 11월 18~20일 사흘 사이에 모두 나와, 전력 공급 병목이 허가 서류에서 기자재·시공 쪽으로 이동할 전망을 제시한다.",
       "conf": "중간",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "튀르키예의 야권 매체 통제가 '폐쇄'에서 '강제 관리인 선임'으로 정착하면서, 다음 비용은 언론자유 지표가 아니라 현지 사업·국채의 제도 리스크 프리미엄에서 나타날 전망",
