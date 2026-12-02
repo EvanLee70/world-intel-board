@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 12:14",
+  "generated_at": "2026-12-02 13:26",
   "items": [
     {
       "id": "3m-pfas-735bn-personal-injury-settlement",
@@ -363,6 +363,17 @@
       "fresh": "volatile",
       "date": "2026-11-15",
       "url": "https://www.sec.gov/Archives/edgar/data/0000006951/000162828026073360/amat-20261112.htm"
+    },
+    {
+      "id": "amazon-1000-layoffs-books-kindle-hr-dec1",
+      "t": "아마존, 12월 1일 도서·킨들·비즈니스·인사 부문 1,000명 미만 추가 감원…연내 누적 약 3만명",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 75,
+      "d": "아마존이 12월 1일 도서·킨들·아마존 비즈니스·인사 부문에서 화이트칼라 인력 1,000명 미만을 감원했다고 확인했으며, 2026년 두 차례 대규모 감원(10월 1.4만·1월 1.6만)에 이은 세 번째 조치다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://www.businesstoday.in/technology/news/story/amazon-job-cuts-hit-kindle-books-and-hr-teams-in-parallel-with-major-aws-tech-event-in-las-vegas-570635-2026-12-02"
     },
     {
       "id": "amazon-alexa-text-shopping-invite-black-friday",
@@ -15697,6 +15708,17 @@
       "fresh": "volatile",
       "date": "2026-11-09",
       "url": "https://www.aljazeera.com/news/2026/11/8/at-least-21-dead-as-small-boat-sinks-off-senegal"
+    },
+    {
+      "id": "senegal-mauritania-boat-224-dead-dec1",
+      "t": "세네갈→스페인行 이주민 보트, 모리타니 해상서 전복…224명 사망·171명 생존",
+      "c": "사회",
+      "ci": "✊",
+      "s": 53,
+      "d": "세네갈 바르니에서 스페인 카나리아 제도로 향하던 이주민 보트가 12월 1일 모리타니 누아디부 인근에서 전복돼 탑승자 395명 중 224명이 사망했다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://thursdaytimes.com/2026/12/01/news/international/senegalese-official-says-224-die-as-migrant-boat-capsizes-off-mauritania/"
     },
     {
       "id": "senegal-yenne-migrant-boat-100-capsize",
