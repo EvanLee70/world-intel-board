@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 10:56",
+  "generated_at": "2026-12-02 12:14",
   "items": [
     {
       "id": "3m-pfas-735bn-personal-injury-settlement",
@@ -6732,6 +6732,17 @@
       "fresh": "volatile",
       "date": "2026-11-24",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=217741"
+    },
+    {
+      "id": "google-search-personal-ai-agent-2027-roadmap",
+      "t": "구글, 2027년부터 검색을 '개인 AI 에이전트'로 전환하는 내부 전략문서 유출",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 75,
+      "d": "구글 검색 총괄 리즈 리드의 내부 전략문서가 유출돼, 구글이 2027년부터 검색·제미나이·크롬·워크스페이스를 묶어 이메일·쇼핑·전화까지 대행하는 개인 AI 에이전트로 전환할 계획임이 보도됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/"
     },
     {
       "id": "google-smartwatch-hypertension-nature",
@@ -16634,6 +16645,17 @@
       "url": "https://fortune.com/2026/11/12/tariff-refund-class-action-lawsuit-universal-tariff-refunds-trump-administration/"
     },
     {
+      "id": "tata-sons-listing-plan-rbi-dec11-834m",
+      "t": "타타선즈 이사회, 노엘 타타 반대 속 상장 계획 5대1 승인…RBI 12월11일 시한, 타타그룹 시총 8.3억달러 증가",
+      "c": "경제",
+      "ci": "📉",
+      "s": 85,
+      "d": "타타선즈 이사회가 노엘 타타의 반대에도 상장 이행계획을 RBI에 제출하는 안을 5대1로 승인했고, 이 소식으로 타타그룹 상장 계열사 시가총액이 8억3,410만 달러 늘었다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://www.businesstoday.in/markets/ipo-corner/story/a-rs30250-crore-ipo-tata-sons-begins-talks-with-banks-ahead-of-december-11-rbi-deadline-570568-2026-12-01"
+    },
+    {
       "id": "tata-steel-apl-apollo-264-tubes-swap",
       "t": "타타스틸, APL Apollo 지분 26.4% 1,551억 루피 인수 + 강관사업 2,800억 루피 역매각 — 양쪽 주가 -9%·-19%",
       "c": "경제",
@@ -20147,7 +20169,7 @@
       "t": "한국 극장의 11월 반토막은 수요 붕괴가 아니라 신작 공급 가뭄의 결과로 보이고, 12월 16일 '어벤져스: 둠스데이'·'듄: 파트3' 동시 개봉이 둘을 가르는 첫 시험",
       "d": "11월 1~13일 국내 극장 일평균 관객이 13만 2,000명으로 2022년 4월 이후 최저를 기록하고 1위 영화의 6일 누적이 46만 명대에 머문 가운데 상위권이 재개봉·콘서트 필름으로 채워져, 수요 자체의 붕괴와 신작 공급 부족을 가릴 판정 시점이 12월 16일 텐트폴 2편 동시 개봉으로 좁혀진다.",
       "conf": "낮음~중간",
-      "strength": 0.8
+      "strength": 0.9
     },
     {
       "t": "12월 한 달에 한국 전력 공급 결정 세 건이 겹친다 — 석탄 18기 정지·원전 권고안·AIDC 평가면제가 같은 분기 예비력 논쟁으로 수렴할 전망",
