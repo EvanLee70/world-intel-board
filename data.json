@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 07:03",
+  "generated_at": "2026-12-02 08:17",
   "items": [
     {
       "id": "3m-pfas-735bn-personal-injury-settlement",
@@ -1133,6 +1133,17 @@
       "fresh": "volatile",
       "date": "2026-11-21",
       "url": "https://www.macrumors.com/2026/11/19/apple-ai-agent-development/"
+    },
+    {
+      "id": "apple-openai-trade-secret-481-items",
+      "t": "애플, 오픈AI 영업비밀 소송 확대…주장 개수 104개→481개, 주가 하락",
+      "c": "경제",
+      "ci": "📉",
+      "s": 85,
+      "d": "애플이 12월 1일 오픈AI 상대 영업비밀 소송을 수정해 주장하는 영업비밀 개수를 104개에서 481개로 늘렸고, 오픈AI는 애플의 공급업체 방해·고용계약 제한을 주장하며 맞소송했다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://www.gurufocus.com/news/9232895/apple-stocks-move-lower-as-openai-lawsuit-expands-to-481-trade-secrets"
     },
     {
       "id": "apple-q4-fy2026-record-earnings",
@@ -8120,6 +8131,17 @@
       "url": "https://www.iranintl.com/en/202611089372"
     },
     {
+      "id": "iran-hormuz-dec1-tankers-mines-oman",
+      "t": "이란, 12월 1일 유조선 3척 기뢰 피격 발표…오만 인근 2척 포함, 브렌트 4%↑",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 78,
+      "d": "이란 혁명수비대가 12월 1일 호르무즈 해협·오만 인근에서 유조선 3척이 기뢰에 맞았다고 발표했고, CENTCOM은 확인하지 않았으며 브렌트유는 약 4% 상승했다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://www.insurancejournal.com/news/international/2026/12/01/894064.htm"
+    },
+    {
       "id": "iran-hormuz-four-country-exemptions-tiered",
       "t": "이란, 호르무즈 통항 제한에서 중국·인도·카타르·이라크를 차등 면제…중국·인도는 통항료 납부, 카타르는 무료, 10월에도 걸프산 원유 1,023만 배럴/일이 통과",
       "c": "국제",
@@ -13365,6 +13387,17 @@
       "fresh": "volatile",
       "date": "2026-11-10",
       "url": "https://www.investing.com/news/stock-market-news/nvidia-ceo-huang-sued-over-disclosures-related-to-suspected-chinese-spy-5013619"
+    },
+    {
+      "id": "nvidia-spacex-kyber-galaxy-orbital-platform",
+      "t": "엔비디아·스페이스X, 궤도 AI 컴퓨팅 플랫폼 '카이버 갤럭시' 공개…2027년 첫 발사 목표",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 77,
+      "d": "엔비디아와 스페이스X가 베라 루빈 NVL72를 축소 재설계한 궤도 컴퓨팅 플랫폼 '카이버 갤럭시'를 12월 1일 공개했고, 스타마인드 궤도 데이터센터망에 투입해 2027년 첫 발사를 목표로 한다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
     },
     {
       "id": "ny-ai-chatbot-toy-five-year-ban-hochul",
