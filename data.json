@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 09:37",
+  "generated_at": "2026-12-02 10:56",
   "items": [
     {
       "id": "3m-pfas-735bn-personal-injury-settlement",
@@ -948,6 +948,17 @@
       "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude"
     },
     {
+      "id": "anthropic-pq-crypto-vulnerability-ml-kem-ml-dsa",
+      "t": "앤트로픽, 양자내성암호 ML-KEM·ML-DSA의 수학적 약점 발견…당장 위협은 아님",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 82,
+      "d": "앤트로픽이 비공개 클로드 모델이 발견한 새 양자 알고리즘으로 NIST 양자내성암호 표준 ML-KEM·ML-DSA의 기반 수학 문제를 더 빠르게 풀 수 있음을 공개했으나, 실제 해독에는 은하 규모 컴퓨터가 필요해 당장의 위협은 아니라고 밝혔다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html"
+    },
+    {
       "id": "anthropic-rsi-sec-filing-90-percent-claude-code",
       "t": "앤트로픽, SEC 신고서에 재귀적 자기개선(RSI) 경고 기재…'9월 내부 코드의 90% 이상을 클로드가 작성', 책임있는 확장 정책 개정 검토",
       "c": "기술",
@@ -1496,6 +1507,17 @@
       "fresh": "volatile",
       "date": "2026-11-24",
       "url": "https://www.abc.net.au/news/2026-11-24/federal-politics-labor-makes-deal-greens-on-digital-duty-of-care/107420982"
+    },
+    {
+      "id": "avengers-dune-december-record-box-office",
+      "t": "'어벤져스: 둠스데이'·'듄: 파트3' 12월 18일 동시 개봉…AMC CEO, 역대급 12월 흥행 전망",
+      "c": "문화",
+      "ci": "🎬",
+      "s": 66,
+      "d": "마블 '어벤져스: 둠스데이'와 '듄: 파트3'가 12월 18일 같은 날 개봉하며 AMC CEO가 수년 내 최고 흥행 12월이 될 것으로 전망했고, 분석가들은 역대 최대 개봉 주말 기록 경신 가능성을 제시했다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://www.forbes.com/sites/conormurray/2026/12/01/amc-ceo-projects-highest-grossing-december-in-years-as-new-avengers-dune-movies-release-this-month/"
     },
     {
       "id": "aws-agentic-cloud-trainium-anthropic-openai",
@@ -13574,6 +13596,17 @@
       "fresh": "volatile",
       "date": "2026-11-07",
       "url": "https://www.investing.com/news/stock-market-news/openai-secures-11-billion-funding-at-125-trillion-valuation-bloomberg-news-reports-5009182"
+    },
+    {
+      "id": "openai-20bn-round-stall-ipo-h1-2027",
+      "t": "오픈AI, 200억 달러 조달 목표 못 채우고 110억 달러만 확보…IPO 2027년 상반기로 연기",
+      "c": "경제",
+      "ci": "📉",
+      "s": 88,
+      "d": "오픈AI가 300억→200억 달러로 낮춘 신규 조달 목표의 절반 수준인 110억 달러만 확약받았고, 올해 추진하려던 상장을 2027년 상반기로 연기했다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation"
     },
     {
       "id": "openai-948-linux-kernel-lpe-exploits",
