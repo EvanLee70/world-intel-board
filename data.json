@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01 23:48",
+  "generated_at": "2026-12-02 01:07",
   "items": [
     {
       "id": "3m-pfas-735bn-personal-injury-settlement",
@@ -407,6 +407,17 @@
       "fresh": "volatile",
       "date": "2026-11-17",
       "url": "https://www.aboutamazon.com/news/sustainability/amazon-carbon-intensity-goal-electricity-emissions"
+    },
+    {
+      "id": "amazon-ergo-trainium3sr-reinvent",
+      "t": "아마존, re:Invent서 오픈웨이트 모델 'Ergo'·추론칩 'Trainium3SR' 공개…엔비디아·중국 오픈웨이트 동시 견제",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 87,
+      "d": "아마존이 12월 1일 re:Invent 2026에서 1.1조 파라미터 오픈웨이트 모델 Ergo와 추론 전용 칩 Trainium3SR을 공개해, 코딩 벤치마크 7개에서 미국 오픈웨이트 1위를 기록하고 토큰당 단가를 엔비디아·중국 모델 대비 낮췄다고 밝혔다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
     },
     {
       "id": "amazon-global-product-catalog-ai-shopping",
@@ -4103,6 +4114,17 @@
       "fresh": "volatile",
       "date": "2026-11-16",
       "url": "https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/"
+    },
+    {
+      "id": "cursor-grok-build-spacex-relaunch",
+      "t": "SpaceX, AI 코딩 도구 Cursor를 'Grok Build'로 리브랜딩 재출시…3~10배 성능 개선 주장",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 84,
+      "d": "SpaceX가 지난 8월 600억 달러에 인수한 AI 코딩 도구 Cursor를 12월 1일 'Grok Build'로 리브랜딩해 처음부터 재작성된 제품으로 재출시했고, 기존 요금제·세션·서드파티 모델 접근은 유지된다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://americanbazaaronline.com/2026/12/01/spacex-rebrands-cursor-grok-build-ai-coding-493530/"
     },
     {
       "id": "cvc-gbl-recordati-919-percent-squeezeout",
@@ -9727,13 +9749,13 @@
     },
     {
       "id": "korea-fy2027-budget-deadline-dec2-future-fund",
-      "t": "한국 2027년 예산안 820조9천억원, 법정시한 하루 전까지 미합의 — 쟁점은 162조 '미래대응기금'",
+      "t": "한국 2027년 예산안 825조원 최종 합의·법정시한 당일 본회의 처리 — '미래대응기금' 규모 유지, 국고채 발행 17.5조 축소",
       "c": "정치",
       "ci": "🏛️",
-      "s": 81,
-      "d": "여야가 12월 1일까지도 820조9000억원 규모의 2027년도 예산안에 합의하지 못했으며, 법정 처리시한인 12월 2일 오후 2시 본회의 처리를 목표로 162조3000억원 규모 미래대응기금을 둘러싼 쟁점을 다루고 있다.",
+      "s": 73,
+      "d": "여야가 법정시한 당일인 12월 2일 2027년도 예산안(825조원, +4.1조 순증)에 최종 합의해 오후 6시 본회의에서 처리했고, 미래대응기금은 규모를 유지하되 국고채 발행을 17조5000억원 줄이는 절충안으로 2년 연속 법정기한을 지켰다.",
       "fresh": "volatile",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "url": "https://www.hankyung.com/article/2026120127411"
     },
     {
@@ -10087,6 +10109,17 @@
       "fresh": "volatile",
       "date": "2026-11-08",
       "url": "https://www.newspim.com/news/view/20261108000082"
+    },
+    {
+      "id": "korea-railway-union-general-strike-dec10",
+      "t": "전국철도노조, 12월 10일 무기한 총파업 예고…안전인력 3인 체계·승진차별 개선 요구",
+      "c": "사회",
+      "ci": "✊",
+      "s": 66,
+      "d": "전국철도노조가 11월 26일부터 안전운행 투쟁(준법투쟁)에 들어갔고, 코레일·정부가 안전인력 충원·승진제도 개선안을 내놓지 않으면 12월 10일부터 무기한 총파업에 들어간다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://www.ppss.kr/news/articleView.html?idxno=320979"
     },
     {
       "id": "korea-rare-disease-copay-cut-7percent",
@@ -15950,6 +15983,17 @@
       "fresh": "volatile",
       "date": "2026-11-13",
       "url": "https://www.tokenpost.com/news/technology/55841"
+    },
+    {
+      "id": "spacex-bloom-energy-starbase-fuel-cell-permit",
+      "t": "스페이스X, 텍사스 스타베이스 AI 데이터센터에 블룸에너지 연료전지 4.3GW 투입 계획…블룸에너지 주가 이틀간 최대 39%↑",
+      "c": "경제",
+      "ci": "📉",
+      "s": 83,
+      "d": "스페이스X가 텍사스 스타베이스의 최대 240억 달러 AI 데이터센터에 블룸에너지 고체산화물 연료전지 최대 4.3GW를 투입하는 TCEQ 허가 신청이 알려지며 블룸에너지 주가가 이틀간 최대 39% 급등했다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://finance.biggo.com/news/f899f639-8fce-4311-9d4d-98676be3971c"
     },
     {
       "id": "spacex-boost-mobile-acquisition-talks",
