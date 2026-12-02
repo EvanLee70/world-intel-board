@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 14:46",
+  "generated_at": "2026-12-02 15:56",
   "items": [
     {
       "id": "3m-pfas-735bn-personal-injury-settlement",
@@ -10221,6 +10221,17 @@
       "url": "https://www.fnnews.com/news/202611061357408350"
     },
     {
+      "id": "korea-power-equipment-us-aidc-order-rally",
+      "t": "K-전력기기, 미국 AI 데이터센터 수주 랠리…케이블·부품까지 확대",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 81,
+      "d": "효성중공업·LS일렉트릭·HD현대일렉트릭 등 국내 전력기기 3사가 미국 AI 데이터센터향 변압기·배전설비 수주를 연말까지 이어가며 수주잔고가 계속 확대되고 있다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218026"
+    },
+    {
       "id": "korea-ppp-ethics-rigged-discipline-scandal",
       "t": "국민의힘, 윤리위 '조작 징계' 폭로로 내홍 — 당권파 vs 친한계 충돌",
       "c": "정치",
@@ -14146,6 +14157,17 @@
       "fresh": "volatile",
       "date": "2026-11-07",
       "url": "https://www.cbc.ca/news/world/paraguay-ueno-bank-crisis-pena-resignation-9.7410656"
+    },
+    {
+      "id": "paris-airport-strike-dec17-20-cgt-fo",
+      "t": "파리 CGT·FO 노조, 크리스마스 전 샤를드골·오를리 4일 파업 예고(12월17~20일)",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 61,
+      "d": "프랑스 CGT·FO 노조가 임금·통근수당 인상을 요구하며 파리 샤를드골·오를리 공항에서 12월 17일부터 20일까지 나흘간 파업을 예고하는 신고서를 접수했다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-28/paris-airport-unions-call-for-strike-before-christmas-over-pay"
     },
     {
       "id": "pattinson-james-bond-villeneuve-2028",
@@ -19338,6 +19360,17 @@
       "fresh": "volatile",
       "date": "2026-11-04",
       "url": "https://www.sisajournal.com/news/articleView.html?idxno=392652"
+    },
+    {
+      "id": "yeosu-coal-silo-collapse-dec2",
+      "t": "여수산단 석탄 저장시설 붕괴…작업자 1명 사망·1명 중상",
+      "c": "사회",
+      "ci": "✊",
+      "s": 47,
+      "d": "전남 여수국가산업단지 금호티앤엘 공장 석탄 저장시설(사일로)에서 12월 2일 석탄 더미가 무너져 물청소 작업자 1명이 사망하고 1명이 중상을 입었다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://www.seoul.co.kr/news/society/accident/2026/12/02/20261202500298"
     },
     {
       "id": "ymtc-star-market-ipo-postponed",
