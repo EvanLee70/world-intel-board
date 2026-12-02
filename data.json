@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 18:22",
+  "generated_at": "2026-12-02 19:38",
   "items": [
     {
       "id": "3m-pfas-735bn-personal-injury-settlement",
@@ -968,6 +968,17 @@
       "fresh": "volatile",
       "date": "2026-12-02",
       "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html"
+    },
+    {
+      "id": "anthropic-pretraining-delay-six-weeks-jan2027",
+      "t": "앤트로픽, 차세대 프런티어 모델 사전훈련 6주 연기…2027년 1월로",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 87,
+      "d": "앤트로픽이 차세대 프런티어 모델 사전훈련을 최소 6주 연기해 2027년 1월로 미루고 역량 엔지니어 100명 이상을 안전·보안으로 재배치했다.",
+      "fresh": "volatile",
+      "date": "2026-12-03",
+      "url": "https://thecurrencyanalytics.com/finance/anthropic-delays-pretraining-run-to-january-2027-311829"
     },
     {
       "id": "anthropic-rsi-sec-filing-90-percent-claude-code",
@@ -8164,6 +8175,17 @@
       "url": "https://www.arabnews.pk/middle-east/protesters-rally-in-a-town-in-southwestern-iran-after-a-road-crash-killed-13-refinery-workers-3007426"
     },
     {
+      "id": "iran-anzali-caspian-ship-sinking-dec2",
+      "t": "이란 안잘리항서 러시아산 옥수수 운반선 침몰…선원 실종",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 60,
+      "d": "러시아산 옥수수를 싣고 이란 카스피해 안잘리항에 정박 중이던 화물선이 전복돼 선원 다수가 실종됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-03",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-02/cargo-ship-carrying-russian-corn-sinks-off-irans-caspian-port-of-anzali-15-crew-missing"
+    },
+    {
       "id": "iran-bahrain-four-bases-fourth-attack-nov21",
       "t": "이란, 11월 21일 밤 바레인 미군기지 4곳에 2차례 파상공격…9일 만에 네 번째, IRGC \\\"패트리엇 2개 포대·레이더 타격\\\" 주장은 미확인",
       "c": "국제",
@@ -8470,6 +8492,17 @@
       "fresh": "volatile",
       "date": "2026-11-18",
       "url": "https://techcrunch.com/2026/11/17/isomorphic-labs-raises-5b-as-it-looks-to-take-drug-candidates-to-clinical-trials/"
+    },
+    {
+      "id": "israel-eisenkot-bennett-minority-government-dec6",
+      "t": "이스라엘 에센코트, 베넷과 연합 합의…12월6일 시한 앞두고 소수정부 구성 추진",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 79,
+      "d": "이스라엘 정부 구성권자 에센코트가 베넷의 비야하드당과 연합 합의를 맺고 48석 소수정부로 12월6일 시한 내 신임투표를 추진한다.",
+      "fresh": "volatile",
+      "date": "2026-12-03",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/02/israeli-government-eisenkot-lines-up-key-cabinet-posts-amid-speculation-he-will-stake-claim-without-majority/"
     },
     {
       "id": "israel-eisenkot-mandate-67-mks-netanyahu-rejected",
@@ -15785,6 +15818,17 @@
       "fresh": "volatile",
       "date": "2026-11-18",
       "url": "https://thehill.com/homenews/senate/6223468-senate-advances-baja-permitting-reform/"
+    },
+    {
+      "id": "senate-epstein-files-transparency-act-ii-dec2",
+      "t": "미 상원, 엡스타인 파일 투명법 II 만장일치 통과…트럼프 서명 대기",
+      "c": "정치",
+      "ci": "🏛️",
+      "s": 70,
+      "d": "미 상원이 하원 통과 다음날 엡스타인 파일 투명법 II를 만장일치로 통과시켜 트럼프 대통령 서명을 기다린다.",
+      "fresh": "volatile",
+      "date": "2026-12-03",
+      "url": "https://www.nbcnews.com/politics/congress/senate-passes-bill-epstein-files-trump-rcna612390"
     },
     {
       "id": "senate-passes-baaja-permitting-65-31-house-final",
