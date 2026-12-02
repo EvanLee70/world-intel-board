@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 20:47",
+  "generated_at": "2026-12-02 22:06",
   "items": [
     {
       "id": "3m-pfas-735bn-personal-injury-settlement",
@@ -1551,6 +1551,17 @@
       "fresh": "volatile",
       "date": "2026-11-24",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=217735"
+    },
+    {
+      "id": "aws-claude-onprem-ai-factories-nitro-v7",
+      "t": "AWS·앤트로픽, re:Invent서 '온프레미스 Claude' 발표…Nitro v7 격리로 데이터 유출 차단",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 83,
+      "d": "AWS와 앤트로픽이 re:Invent 2026에서 AI Factories를 통해 기업이 자사 데이터센터에서 Claude를 처음으로 구동할 수 있게 됐다고 발표했다. 새 하드웨어 Nitro v7이 AWS·앤트로픽 모두의 고객 데이터 접근을 차단한다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://daily.dev/posts/aws-brings-anthropic-s-claude-to-customers-own-data-centers-through-ai-factories-wvjcn2lx5"
     },
     {
       "id": "aws-sagemaker-gpu-partitioning-mig",
@@ -6842,6 +6853,17 @@
       "fresh": "volatile",
       "date": "2026-11-06",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=217061"
+    },
+    {
+      "id": "google-white-oak-georgia-17bn-datacenter",
+      "t": "구글, 조지아주 170억 달러 'White Oak' 데이터센터 캠퍼스 투자 발표",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 84,
+      "d": "구글이 미국 조지아주 컬럼비아 카운티에 1,900에이커 규모 23개 건물의 'White Oak' 데이터센터 캠퍼스를 170억 달러에 짓겠다고 12월 2일 발표했다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://www.cnbc.com/2026/12/02/google-to-invest-17-billion-in-new-georgia-data-center-campus.html"
     },
     {
       "id": "google-willow-magic-state-cultivation-science",
@@ -20346,7 +20368,7 @@
       "t": "대이란 봉쇄의 집행이 바다에서 제3국 육상 국경으로 내려갔다 — 다음 압박은 함정 배치가 아니라 인접국 통관·환적업체 제재 지정에서 나타날 전망",
       "d": "11월 7일 창설된 태스크포스 아이언 게이트가 육상·카스피 경로 차단을 임무로 받고 11월 18일 CENTCOM 자문이 해상 환적 수령 선박까지 범위를 넓힌 뒤, 11월 24일 이란행 육상 통행로에 42km·트럭 1,200대 정체가 관측됐다. 봉쇄 효과의 측정 지표가 유조선 통항에서 내륙 통관 속도로 옮겨갈 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.8
+      "strength": 0.9
     },
     {
       "t": "봉쇄가 세계 공급량을 줄이지 못한 채 이란 내부 배급으로만 나타난 국면 — 재개방 타결의 선행지표가 유가가 아니라 이란의 전력·빵 배급 지표가 될 전망",
@@ -20364,7 +20386,7 @@
       "t": "아이젠코트의 12월 6일 조각 시한에 서안 정착민 방화가 겹쳐, 연정의 단층선이 '정책 합의'가 아니라 '유대 테러를 어떻게 부를지'에서 먼저 벌어질 전망",
       "d": "추천 의원 67명으로 조각 위임을 받은 아이젠코트가 11월 21~22일 라말라 인근 정착민 방화를 '유대 테러'로 규정하자 벤그비르가 아랍계 정당에 대한 '선금'이라고 반박했고, 12월 6일(최대 14일 연장) 시한과 아랍계 공동명부 의존이라는 연정 산술이 맞물려 표결 가능한 다수와 서안 정책 언어가 서로를 제약할 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "같은 선전에서 미·중·러 3자 선언은 나왔는데 중일 정상회담은 성립하지 않았다 — 강대국 완화와 무관하게 중일 '선별적 디커플링'이 한 단계 더 고착될 전망",
