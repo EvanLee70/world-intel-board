@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 22:07",
+  "generated_at": "2026-12-02 23:25",
   "items": [
     {
       "id": "3m-pfas-735bn-personal-injury-settlement",
@@ -374,6 +374,17 @@
       "fresh": "volatile",
       "date": "2026-12-02",
       "url": "https://www.businesstoday.in/technology/news/story/amazon-job-cuts-hit-kindle-books-and-hr-teams-in-parallel-with-major-aws-tech-event-in-las-vegas-570635-2026-12-02"
+    },
+    {
+      "id": "amazon-13bn-convertible-notes-discovery-labs",
+      "t": "아마존, 닷컴버블 이후 첫 전환채 130억 달러 발행…Discovery Labs 1억 달러 연구프로그램 동시 출범",
+      "c": "경제",
+      "ci": "📉",
+      "s": 84,
+      "d": "아마존이 2030년 만기 130억 달러 규모 전환선순위채를 발행해 AI 캐펙스 자금을 보강하는 동시에 1억 달러 규모 사내 연구 프로그램 Discovery Labs를 출범시켰다.",
+      "fresh": "volatile",
+      "date": "2026-12-01",
+      "url": "https://www.gurufocus.com/news/9234052/amazon-amzn-prices-13-billion-convertible-notes-offering-and-launches-discovery-labs"
     },
     {
       "id": "amazon-alexa-text-shopping-invite-black-friday",
@@ -7042,6 +7053,17 @@
       "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008848853"
     },
     {
+      "id": "hanji-unesco-intangible-heritage-dec2",
+      "t": "한지 제작 기술, 유네스코 인류무형문화유산 등재…한국 24번째",
+      "c": "문화",
+      "ci": "🎬",
+      "s": 66,
+      "d": "한지 제작의 전통 지식·기술·문화적 실천이 2026년 12월 2일 유네스코 인류무형문화유산 대표목록에 등재돼 한국의 등재 건수가 24건으로 늘었다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://www.khan.co.kr/article/202612021237001/"
+    },
+    {
       "id": "hanjinkal-control-battle-limit-up",
       "t": "한진칼 경영권 분쟁 재점화…이틀 연속 급등 끝에 상한가",
       "c": "경제",
@@ -8855,6 +8877,17 @@
       "fresh": "volatile",
       "date": "2026-11-14",
       "url": "https://www.tipranks.com/news/company-announcements/jd-com-completes-ceconomy-takeover-acquiring-59-8-stake"
+    },
+    {
+      "id": "jeff-dean-discovery-loop-12bn-seed",
+      "t": "전 구글 수석과학자 제프 딘, 재귀적 자기개선 AI 스타트업 Discovery Loop로 12억 달러 시드 유치",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 85,
+      "d": "제프 딘이 구글 출신 동료들과 창업한 Discovery Loop가 힌턴·르쿤 등 AI 선구자 200명 이상이 참여한 12억 달러 시드 투자를 유치했다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
     },
     {
       "id": "jeju-seogwipo-record-december-heat",
@@ -15743,6 +15776,17 @@
       "url": "https://www.france24.com/en/live-news/20261116-us-judge-tosses-new-visa-rules-for-foreign-students-journalists"
     },
     {
+      "id": "sb-energy-jalapeno-texas-high-teen-financing",
+      "t": "SB Energy, 오픈AI 'Jalapeño' 칩 데이터센터 건설자금에 10%대 후반 고금리 대출 협상",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 84,
+      "d": "오픈AI가 자체 추론칩 Jalapeño 300MW를 SB Energy 텍사스 부지에 배치하는 협상 중인데, 그 건설자금 대출에 대출기관이 10%대 후반 금리를 제시했다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://magica.com/news/sb-energy-openai-data-center-debt-high-teen-rates"
+    },
+    {
       "id": "sbc-medical-16m-breach-japan",
       "t": "나스닥 상장 SBC메디컬, 일본 사업 침해 2건으로 160만 명 정보 유출…직원 2만 명·459명 급여계좌까지, 증권사기 조사 착수",
       "c": "기술",
@@ -20711,6 +20755,12 @@
       "d": "구글이 윌로우에서 매직 스테이트 큘티베이션으로 오류를 약 40배 줄인 결과를 Science에 게재했고, IBM은 엔비디아·페르미랩과 양자-GPU 공동설계 플랫폼에 Nighthawk(120큐비트, 2큐비트 연산 7,500회)를 투입한다. 물리 큐비트 총량 추정치가 내려가면 양자 관련주 모멘텀보다 공개키 암호 전환(PQC) 일정 재검토가 먼저 수치로 나타날 가능성을 전망한다.",
       "conf": "낮음~중간",
       "strength": 0.9
+    },
+    {
+      "t": "구글 조지아 170억 달러 데이터센터·AWS-앤트로픽 온프레미스 Claude가 같은 주에 나왔다 — re:Invent 2026 전후 하이퍼스케일러 캐펙스가 '전력 완화책+보안 격리'를 패키지로 묶는 양상",
+      "d": "2026년 12월 1~2일 구글의 조지아주 170억 달러 데이터센터 투자(전력기금·전기기사 견습 포함)와 AWS·앤트로픽의 re:Invent 온프레미스 Claude(Nitro v7 격리)가 아마존 Ergo·Trainium3SR과 같은 주에 발표되며 서로 본문에서 교차 인용됐다.",
+      "conf": "중간(0.6)",
+      "strength": 0.7
     },
     {
       "t": "한국 독감 입원이 한 주에 1.5배, 미국은 홍역 사망 8명·퇴치국 지위 상실 — 12월 호흡기 감염병 수요가 병상·백신·진단 쪽에서 먼저 측정될 전망",
