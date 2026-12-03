@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 04:08",
+  "generated_at": "2026-12-03 05:20",
   "items": [
     {
       "id": "3m-pfas-735bn-personal-injury-settlement",
@@ -5480,6 +5480,17 @@
       "url": "https://euclid.caltech.edu/news/euclid-lays-the-foundation-for-its-best-ever-3d-map-of-the-universe"
     },
     {
+      "id": "eugene-daol-investment-securities-acquisition",
+      "t": "유진투자증권, 다올투자증권 지분 50% 3,002억원에 인수…2년 내 합병 추진",
+      "c": "경제",
+      "ci": "📉",
+      "s": 74,
+      "d": "유진투자증권이 다올투자증권 대주주 지분 50%를 3,002억원에 취득하는 주식매매계약을 체결했으며, 자체 재무여력으로 대금을 조달하고 금융당국 승인 후 약 2년 내 합병을 추진한다.",
+      "fresh": "volatile",
+      "date": "2026-12-03",
+      "url": "https://www.ftoday.co.kr/news/articleView.html?idxno=371026; https://www.dt.co.kr/article/12098295; https://ebn.co.kr/news/articleView.html?idxno=1733686; https://view.asiae.co.kr/article/2026120116094305149"
+    },
+    {
       "id": "europe-27-flights-bomb-threats-escalation",
       "t": "유럽 허위 폭탄위협 27편으로 확대…이탈리아·프랑스·불가리아 공군 전투기 발진, 16개국 노선 영향, 이번 주 두 번째",
       "c": "사회",
@@ -6556,6 +6567,17 @@
       "fresh": "volatile",
       "date": "2026-11-18",
       "url": "https://www.fxstreet.com/news/breaking-gold-slides-below-3-800-lowest-since-september-2025-on-hawkish-fed-strong-usd-202611180212"
+    },
+    {
+      "id": "gold-fields-northern-star-sweetened-bid",
+      "t": "골드필즈, 노던스타 리소시스 인수 제안 재상향…현금 A$3.6bn 추가, 세계 2위 금생산업체 노려",
+      "c": "경제",
+      "ci": "📉",
+      "s": 78,
+      "d": "남아공 골드필즈가 호주 노던스타 리소시스에 대한 인수 제안을 거부당한 뒤 현금 지급분을 A$3.6bn 늘려 12월 2일 재제출했으며, 완전희석 기준 380억~385억 달러로 평가되지만 노던스타 이사회는 아직 입장을 밝히지 않았다.",
+      "fresh": "volatile",
+      "date": "2026-12-03",
+      "url": "http://www.miningmx.com/2026-12-02-gold-fields-sweetens-northern-star-bid-by-a-3-6bn/; https://www.australianresourcesandinvestment.com.au/more-cash-same-ambition-gold-fields-revives-northern-star-bid; https://mining.com.au/northern-star-may-reject-sweetened-gold-fields-bid; https://www.indexbox.io/blog/gold-fields-raises-northern-star-takeover-offer-by-a36-billion/"
     },
     {
       "id": "gold-nov6-margin-call-haven-breakdown",
@@ -10571,6 +10593,17 @@
       "fresh": "volatile",
       "date": "2026-12-02",
       "url": "https://www.hankyung.com/article/2026120127241"
+    },
+    {
+      "id": "korean-air-jin-air-merger-board-approval-dec2",
+      "t": "대한항공, 진에어의 에어서울·에어부산 흡수합병 이사회 최종 승인…통합 진에어 내년 3월17일 출범",
+      "c": "경제",
+      "ci": "📉",
+      "s": 79,
+      "d": "대한항공이 12월 2일 이사회에서 진에어의 에어서울·에어부산 흡수합병을 최종 승인했고, 주주영향평가 결과 영향은 제한적이며 합병 후 대한항공의 통합 진에어 지분율은 58.1%로 유지될 전망이다.",
+      "fresh": "volatile",
+      "date": "2026-12-03",
+      "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=402936; https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=720153; https://www.chickstockfi.com/news/wire/filing-kr-20261202800686; https://www.hankyung.com/article/2026082154401"
     },
     {
       "id": "kospi-5115-nvidia-rebound-nikkei-nov18",
@@ -14707,6 +14740,17 @@
       "fresh": "volatile",
       "date": "2026-11-20",
       "url": "https://www.postgresql.org/about/news/postgresql-19-released-3449/"
+    },
+    {
+      "id": "pqc-joint-statement-8-tech-giants-dec2",
+      "t": "아마존·앤트로픽·애플·클라우드플레어·구글·MS·오픈AI·오라클 8개사, 양자내성암호 전환 가속 공동성명",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 82,
+      "d": "8개 주요 기술기업이 앤트로픽의 격자암호 이론적 공격 발견을 계기로 NSA·CISA·ONCD와 함께 NIST PQC 표준(ML-KEM·ML-DSA)으로의 전환을 가속화할 것을 촉구하는 공동성명을 12월 2일 발표했다.",
+      "fresh": "volatile",
+      "date": "2026-12-03",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/; https://9to5mac.com/2026/12/02/apple-and-other-tech-giants-back-us-governments-new-encryption-guidance/; https://mlq.ai/news/8-tech-giants-back-us-push-to-accelerate-post-quantum-encryption/; https://www.tokenpost.com/news/technology/67453"
     },
     {
       "id": "prague-350k-public-media-funding-protest",
