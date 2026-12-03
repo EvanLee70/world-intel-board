@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 16:38",
+  "generated_at": "2026-12-03 17:55",
   "items": [
     {
       "id": "3m-pfas-735bn-personal-injury-settlement",
@@ -2541,6 +2541,17 @@
       "fresh": "volatile",
       "date": "2026-11-16",
       "url": "https://www.wsls.com/news/2026/11/15/cape-verde-votes-in-an-election-that-could-see-its-first-woman-president-since-independence-in-1975/"
+    },
+    {
+      "id": "capital-power-apollo-cpp-14bn-takeprivate",
+      "t": "아폴로·CPP Investments, 캐나다 발전사 Capital Power 140억 캐나다달러 전액현금 비상장화",
+      "c": "경제",
+      "ci": "📉",
+      "s": 83,
+      "d": "아폴로 펀드와 캐나다연금투자위원회(CPP Investments)가 에드먼턴 소재 발전사 Capital Power를 주당 85달러·지분가치 약 140억 캐나다달러에 전액현금으로 인수해 비상장화하기로 합의했다.",
+      "fresh": "volatile",
+      "date": "2026-12-03",
+      "url": "https://www.bnnbloomberg.ca/press-releases/2026/12/03/capital-power-announces-agreement-to-be-acquired-by-apollo-funds-and-cpp-investments-in-14-billion-all-cash-transaction/"
     },
     {
       "id": "capricor-deramiocel-crl-bimo-hope3",
@@ -13671,7 +13682,7 @@
       "s": 88,
       "d": "젠슨 황이 하원 비공개 증언에서 기존 부인을 뒤집고 中 칩 밀반출을 인정했고, 법무부는 엔비디아에 수사 소환장을 발부했다.",
       "fresh": "volatile",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "url": "https://finance.yahoo.com/markets/article/huang-acknowledges-ai-chips-have-been-diverted-to-china-in-congressional-hearing-135351716.html"
     },
     {
@@ -20214,7 +20225,7 @@
       "t": "앤트로픽은 평가 공개 거부권을 스스로 버렸고, 독일 성우는 데이터 접근권 한 건으로 넷플릭스의 무동의 학습을 확인받았다 — '무엇을 학습·평가했는가'의 공개가 발행사 재량에서 벗어날 전망",
       "d": "앤트로픽이 METR에 직원급 접근을 주고 리스크 평가 공개에 대한 거부권을 포기한 같은 주에, 독일 성우 마티 클렘이 EU 데이터 접근권 청구로 넷플릭스의 무동의 AI 음성학습을 회사 회신으로 확인했다. 한쪽은 자율 양보, 다른 쪽은 법적 청구권이지만 공개 여부가 사업자 재량 밖으로 나가는 방향은 같아, 학습·평가 내역 공개가 사후 리스크가 아니라 사전 비용 항목으로 올라갈 가능성을 전망한다.",
       "conf": "낮음~중간",
-      "strength": 0.6
+      "strength": 0.7
     },
     {
       "t": "민항기 발주가 통상 협상의 결제 수단으로 재개되는 동시에 301조 관세가 준비되는 국면, 다음 확인점은 보잉의 월간 수주 집계에 중국 50대가 확정 주문으로 계상되는지 여부일 전망",
