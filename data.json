@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 05:20",
+  "generated_at": "2026-12-03 06:33",
   "items": [
     {
       "id": "3m-pfas-735bn-personal-injury-settlement",
@@ -5649,10 +5649,10 @@
       "t": "FAA, 통신 라우터 과부하로 전국 그라운드스톱…4시간 만에 해제, 1만 건 이상 항공편 여파",
       "c": "사회",
       "ci": "✊",
-      "s": 79,
+      "s": 83,
       "d": "2026년 11월 13일 FAA가 모든 항로교통관제센터에 영향을 준 통신 라우터 과부하로 전국 단위 그라운드스톱을 발령했고 약 4시간 뒤 해제했으나, 1만 건 이상의 항공편이 지연·결항되며 주말까지 여파가 이어졌다. 사이버공격 연관성은 없는 것으로 확인됐다.",
       "fresh": "volatile",
-      "date": "2026-11-14",
+      "date": "2026-12-03",
       "url": "https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-nov-13-2026 ; https://www.news9.com/oklahoma-city-news/faa-reportedly-issues-nationwide-ground-stop ; https://clashreport.com/world/articles/faa-orders-nationwide-ground-stop-citing-extraordinary-circumstances-rj94ktbb7uf"
     },
     {
@@ -15204,6 +15204,17 @@
       "url": "https://www.riotplatforms.com/riot-platforms-reports-third-quarter-2026-financial-results-and-strategic-highlights/"
     },
     {
+      "id": "riverlane-140m-series-d-quantum-error-correction",
+      "t": "양자오류정정(QEC) 스타트업 리버레인, 엔비디아·AMD 참여 1억4,000만 달러 시리즈D…밸류 12억 달러",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 83,
+      "d": "영국 양자오류정정(QEC) 스타트업 리버레인이 엔비디아·AMD 등이 참여한 1억4,000만 달러 시리즈D를 유치해 12억 달러 밸류의 유니콘이 됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-03",
+      "url": "https://www.crowdfundinsider.com/2026/12/326857-quantum-startup-riverlane-raises-140-million-at-1-2-billion-valuation/"
+    },
+    {
       "id": "riyadh-houthi-missiles-eastern-province",
       "t": "후티 탄도미사일 리야드로 2발·동부주 드론 3기 요격…미 대사관 전국 보안경보, 아람코 본사는 10월 피격 상태",
       "c": "국제",
@@ -18777,6 +18788,17 @@
       "fresh": "volatile",
       "date": "2026-11-06",
       "url": "https://www.aljazeera.com/news/2026/11/5/us-sanctions-indian-and-turkish-firms-accused-of-helping-iran"
+    },
+    {
+      "id": "us-section301b-tariff-14-partners",
+      "t": "미국, 무역법 301(b)조로 14개국에 20~40% 관세 제안…EU 15%, 인도는 협상 타결 시 17%",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 77,
+      "d": "미국이 무역법 301(b)조를 근거로 중국·EU·한국·일본·대만·인도 등 14개 교역상대국에 품목별 20~40% 관세를 제안했고, EU는 15%로 예외 처리됐으며 인도는 미-인도 1단계 무역협정 타결 여부에 따라 17%(미타결 시 25%)로 갈린다.",
+      "fresh": "volatile",
+      "date": "2026-12-03",
+      "url": "https://www.vinetur.com/en/20261202112412/us-proposes-tariffs-on-imports-from-14-trading-partners.html; https://www.bozokmedia.com/en/national/2026/12/02/india-us-wrap-up-three-day-trade-talks-amid-fresh-25-tariff-threat-from-trump-456490/"
     },
     {
       "id": "us-state-legislatures-12-chambers-6-trifectas",
