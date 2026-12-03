@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 15:29",
+  "generated_at": "2026-12-03 16:38",
   "items": [
     {
       "id": "3m-pfas-735bn-personal-injury-settlement",
@@ -825,6 +825,17 @@
       "fresh": "volatile",
       "date": "2026-11-09",
       "url": "https://www.anthropic.com/research/how-researchers-use-claude"
+    },
+    {
+      "id": "anthropic-india-ai-lab-public-sector",
+      "t": "앤트로픽, 인도에 정부·연구기관 협력용 응용 AI 연구소 설립 계획",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 75,
+      "d": "앤트로픽이 2027년 초 가동을 목표로 인도에 정부·비영리단체와 협력하는 응용 AI 연구소를 설립한다고 12월 3일 발표했다.",
+      "fresh": "volatile",
+      "date": "2026-12-04",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/anthropic-to-open-ai-lab-in-india-to-work-with-government"
     },
     {
       "id": "anthropic-ipo-anchor-nvidia-alphabet-10bn-each",
@@ -10285,6 +10296,17 @@
       "fresh": "volatile",
       "date": "2026-12-03",
       "url": "https://biz.heraldcorp.com/article/10936175"
+    },
+    {
+      "id": "korea-kospi-5500-bok-growth-forecast-upgrade",
+      "t": "코스피 5500 돌파·한국은행 2027년 성장률 전망 2.9%→4.1% 상향",
+      "c": "경제",
+      "ci": "📉",
+      "s": 90,
+      "d": "코스피가 반도체·전력·방산주 급등으로 종가 5500을 넘겼고, 한국은행은 2027년 성장률 전망을 2008년 12월 이후 최대폭인 1.2%p 상향했다.",
+      "fresh": "volatile",
+      "date": "2026-12-04",
+      "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/03/20261203500191"
     },
     {
       "id": "korea-local-gift-certificate-145tn-budget-deferred",
