@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 14:13",
+  "generated_at": "2026-12-03 15:29",
   "items": [
     {
       "id": "3m-pfas-735bn-personal-injury-settlement",
@@ -4521,6 +4521,17 @@
       "fresh": "volatile",
       "date": "2026-11-19",
       "url": "https://www.aljazeera.com/news/2026/11/19/denmark-parliament-approves-security-deal-with-greenland-and-us"
+    },
+    {
+      "id": "denmark-france-nuclear-deterrence-declaration",
+      "t": "덴마크, 美와 균열 속 프랑스 핵 억지 협력에 서명…유럽 전략적 자율 축 확대",
+      "c": "정치",
+      "ci": "🏛️",
+      "s": 77,
+      "d": "덴마크 총리 프레데릭센이 12월 3일 파리에서 마크롱과 전략적 핵 억지 협력 의도선언에 서명했다. 러시아 사보타주·사이버공격 증가를 근거로 들며, 프랑스의 3월 '전진 억지' 원칙에 따른 유럽 동맹국 확대 사례다.",
+      "fresh": "volatile",
+      "date": "2026-12-04",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-03/denmark-says-it-will-sign-nuclear-deterrence-plan-with-france"
     },
     {
       "id": "denmark-schengen-russian-visa-suspension-nov23",
@@ -14300,6 +14311,17 @@
       "fresh": "volatile",
       "date": "2026-12-01",
       "url": "https://www.therundown.ai/news/openai-altman-brockman-ai-intelligence-caps"
+    },
+    {
+      "id": "openai-un-climate-human-rights-complaint",
+      "t": "클라이언트어스·레이트모티프, UN 인권이사회에 오픈AI 기후영향 진정서 제출…AI기업 대상 최초",
+      "c": "환경",
+      "ci": "🌍",
+      "s": 75,
+      "d": "환경법 단체 클라이언트어스와 레이트모티프가 12월 3일 UN 인권이사회에 오픈AI의 기후 책임·공시 부족을 문제삼은 진정서를 제출했다. 2030년까지 배출량 1억2,700만 톤 CO2e 추정을 근거로 들었다.",
+      "fresh": "volatile",
+      "date": "2026-12-04",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/openai-faces-human-rights-complaint-over-climate-emissions"
     },
     {
       "id": "openai-washington-speedlimits-driscoll-security",
