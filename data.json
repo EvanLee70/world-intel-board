@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 07:59",
+  "generated_at": "2026-12-03 09:11",
   "items": [
     {
       "id": "3m-pfas-735bn-personal-injury-settlement",
@@ -4216,13 +4216,13 @@
     },
     {
       "id": "cursor-grok-build-spacex-relaunch",
-      "t": "SpaceX, AI 코딩 도구 Cursor를 'Grok Build'로 리브랜딩 재출시…3~10배 성능 개선 주장",
+      "t": "SpaceX, AI 코딩 도구 Cursor를 'Grok Build'로 리브랜딩 재출시…오픈AI, 모델공급 중단 철회·새 계약으로 GPT-6 전면 제공",
       "c": "기술",
       "ci": "🤖",
-      "s": 84,
-      "d": "SpaceX가 지난 8월 600억 달러에 인수한 AI 코딩 도구 Cursor를 12월 1일 'Grok Build'로 리브랜딩해 처음부터 재작성된 제품으로 재출시했고, 기존 요금제·세션·서드파티 모델 접근은 유지된다.",
+      "s": 86,
+      "d": "SpaceX가 지난 8월 600억 달러에 인수한 AI 코딩 도구 Cursor를 12월 1일 'Grok Build'로 리브랜딩해 처음부터 재작성된 제품으로 재출시했다. 오픈AI는 서비스약관 위반 우려로 예고했던 모델 공급 중단을 철회하고 보호조항을 강화한 새 계약을 맺어 GPT-6.2 아스트라·솔을 포함한 GPT-6 전체를 그록 빌드에 계속 제공한다.",
       "fresh": "volatile",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "url": "https://americanbazaaronline.com/2026/12/01/spacex-rebrands-cursor-grok-build-ai-coding-493530/"
     },
     {
@@ -9825,6 +9825,17 @@
       "url": "https://en.sedaily.com/culture/2026/11/16/korean-cinemas-draw-fewest-daily-moviegoers-of-2026-in"
     },
     {
+      "id": "korea-climate-ministry-2027-budget-25tn-energy-double",
+      "t": "기후에너지환경부 2027년 예산 25조1986억원 확정…에너지 분야 2배 확대",
+      "c": "환경",
+      "ci": "🌍",
+      "s": 83,
+      "d": "기후에너지환경부의 2027년도 예산이 25조1986억원으로 확정돼 올해보다 15.8% 늘었다. 에너지 분야 예산이 올해의 약 2배인 5조636억원으로 편성돼 ESS·전기차·재생에너지 금융지원에 집중 투입된다.",
+      "fresh": "volatile",
+      "date": "2026-12-03",
+      "url": "https://www.fnnews.com/news/202612030926228497"
+    },
+    {
       "id": "korea-coldwave-safety-period-30k-worksites",
       "t": "정부, 11월 15일~2027년 3월 15일 범정부 한파 안전 대책기간…고용부 한파 취약사업장 3만 개소 집중관리, 환경미화·건설·물류 새벽 작업시간 조정 지도",
       "c": "사회",
@@ -9867,6 +9878,17 @@
       "fresh": "volatile",
       "date": "2026-12-03",
       "url": "https://nocutnews.co.kr/news/6601857"
+    },
+    {
+      "id": "korea-crypto-transfer-cross-border-registration",
+      "t": "한국, 가상자산 해외이전·개인지갑 송금 등록·보고 의무화 시행(개정 외국환거래법 시행령, 12월3일)",
+      "c": "경제",
+      "ci": "📉",
+      "s": 86,
+      "d": "개정 외국환거래법 시행령이 12월 3일 시행되며 국내-해외 거래소·개인지갑 간 가상자산 이전 업무를 하는 사업자는 사전 등록하고 이전 내역을 한국은행에 통보해야 한다. 환치기·보이스피싱 연루 시 즉시 등록 취소되고 과징금 상한이 위반 이익의 100%까지 오른다.",
+      "fresh": "volatile",
+      "date": "2026-12-03",
+      "url": "https://www.blockmedia.co.kr/archives/1148511"
     },
     {
       "id": "korea-csat-2027-ai-glasses-proctoring",
