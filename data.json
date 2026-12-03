@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 23:26",
+  "generated_at": "2026-12-03 00:38",
   "items": [
     {
       "id": "3m-pfas-735bn-personal-injury-settlement",
@@ -6162,6 +6162,17 @@
       "url": "https://thenextweb.com/news/alice-huang-chip-network-ft-nyt-prince-group-pla-suppliers"
     },
     {
+      "id": "ftc-blocks-cintas-unifirst-55bn-antitrust",
+      "t": "FTC, 신타스의 유니퍼스트 55억 달러 인수 저지 소송 제기",
+      "c": "경제",
+      "ci": "📉",
+      "s": 86,
+      "d": "미 FTC와 7개 주가 신타스-유니퍼스트 55억 달러 작업복 임대업체 결합을 막기 위한 반독점 소송을 제기했다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/cintas-unifirst-5-5-billion-deal-to-face-ftc-antitrust-suit"
+    },
+    {
       "id": "ftc-sues-covetrus-mwi-35bn",
       "t": "FTC, 코베트러스-MWI 35억달러 동물병원 유통 합병 저지 소송",
       "c": "경제",
@@ -11816,6 +11827,17 @@
       "url": "https://www.axios.com/2026/11/04/meta-acquires-ai-coding-startup-conductor"
     },
     {
+      "id": "meta-crux-ai-google-cloud-tpu-lease",
+      "t": "메타, Crux AI·구글 클라우드와 TPU 수백억 달러 임차 협상",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 87,
+      "d": "메타플랫폼스가 Crux AI TPU 용량 75%(375MW)와 구글 클라우드 TPU 5년 임차를 각각 수백억 달러 규모로 협상 중이다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture"
+    },
+    {
       "id": "meta-datacenter-expansion-warning-governors",
       "t": "메타 사장 디나 파월 맥코믹 \\\"중간선거 뒤 미국 신규 데이터센터 착수는 더 어려워진다\\\"…오하이오·조지아·미시간·뉴멕시코·텍사스 당선 주지사가 중단 공약, 계획 용량의 41%",
       "c": "경제",
@@ -13442,6 +13464,17 @@
       "fresh": "volatile",
       "date": "2026-11-18",
       "url": "https://techcrunch.com/2026/11/17/nvidia-is-abandoning-china-after-jensen-huangs-ouster/"
+    },
+    {
+      "id": "nvidia-huang-admits-china-chip-diversion-doj-subpoena",
+      "t": "젠슨 황, 하원 증언서 中 칩 밀반출 인정…법무부, 엔비디아에 소환장",
+      "c": "정치",
+      "ci": "🏛️",
+      "s": 88,
+      "d": "젠슨 황이 하원 비공개 증언에서 기존 부인을 뒤집고 中 칩 밀반출을 인정했고, 법무부는 엔비디아에 수사 소환장을 발부했다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://finance.yahoo.com/markets/article/huang-acknowledges-ai-chips-have-been-diverted-to-china-in-congressional-hearing-135351716.html"
     },
     {
       "id": "nvidia-huang-dec1-closed-door-testimony",
@@ -15490,6 +15523,17 @@
       "url": "https://www.mydaily.co.kr/page/view/2026110317094809354"
     },
     {
+      "id": "samsung-biologics-strike-production-expansion",
+      "t": "삼성바이오로직스 노사 교섭 또 결렬…노조, 12월 생산공정까지 파업 확대 예고",
+      "c": "사회",
+      "ci": "✊",
+      "s": 84,
+      "d": "삼성바이오로직스 노사 교섭이 12월 3일 또 무산되며 2차 파업이 시작됐고, 노조는 12월 중 생산공정까지 파업을 확대하겠다고 예고했다.",
+      "fresh": "volatile",
+      "date": "2026-12-02",
+      "url": "https://www.fnnews.com/news/202612021819173564"
+    },
+    {
       "id": "samsung-foundry-us-cloud-2nm-second-quarter-wins",
       "t": "삼성 파운드리, 미 클라우드 AI 칩 수주 2개 분기 연속…2028년 상업 출하, 패러데이 2nm GAA 설계가 연결고리",
       "c": "기술",
@@ -16896,6 +16940,17 @@
       "fresh": "volatile",
       "date": "2026-11-18",
       "url": "https://gcaptain.com/second-strike-on-lpg-tanker-in-strait-of-hormuz-leaves-one-missing-two-injured/"
+    },
+    {
+      "id": "targa-resources-kinetik-133bn-permian-deal",
+      "t": "타르가 리소시스, 키네틱 홀딩스 133억 달러 인수…퍼미안 처리능력 25% 확대",
+      "c": "경제",
+      "ci": "📉",
+      "s": 86,
+      "d": "타르가 리소시스가 키네틱 홀딩스를 현금·주식 혼합 133억 달러에 인수해 퍼미안 분지 가스처리 능력을 25% 늘린다.",
+      "fresh": "volatile",
+      "date": "2026-11-30",
+      "url": "https://www.businesswire.com/news/home/20261130895671/en/Targa-Resources-Corp.-to-Acquire-Kinetik-Holdings-Inc.-in-an-Immediately-Accretive-Transaction"
     },
     {
       "id": "target-q3-fy2026-eps-265-tariff-refund",
