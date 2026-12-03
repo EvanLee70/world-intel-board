@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 10:32",
+  "generated_at": "2026-12-03 11:44",
   "items": [
     {
       "id": "3m-pfas-735bn-personal-injury-settlement",
@@ -14500,6 +14500,17 @@
       "url": "https://www.washingtonpost.com/health/2026/11/18/eighth-measles-death-reported-pennsylvania-nears-1600-cases/"
     },
     {
+      "id": "pentagon-china-space-weapon-test-confirmed",
+      "t": "펜타곤, 中 저궤도 우주무기 시험 확인…트럼프, 2027년 우주군 예산 2배 증액 추진",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 83,
+      "d": "미 국방부가 중국의 10월 말 저궤도 우주기반 무기 시험을 공식 확인했고, 트럼프 대통령은 이를 계기로 2027년도 우주군 예산을 거의 두 배로 늘리는 방안을 추진하고 있다.",
+      "fresh": "volatile",
+      "date": "2026-12-03",
+      "url": "https://www.washingtonpost.com/politics/2026/12/01/china-space-weapon-test-pentagon-trump/d1187912-eddb-11f1-9a60-dca748881cec_story.html; https://bloomberg.com/news/articles/2026-12-02/pentagon-says-china-conducted-recent-test-of-space-based-weapon; https://www.ibtimes.co.uk/pentagon-china-space-weapon-test-space-force-budget-1836407"
+    },
+    {
       "id": "pentagon-ninth-failed-audit-fy2026-2028",
       "t": "미 국방부 9년 연속 재무감사 실패…자산 4조 8,000억 달러·감사인 1,500명 동원, 중대약점 감소는 '해소 아닌 통합', 헤그세스는 2028년 적정의견 목표",
       "c": "정치",
@@ -16731,6 +16742,17 @@
       "fresh": "volatile",
       "date": "2026-11-16",
       "url": "https://ca.news.yahoo.com/spains-holds-poll-lead-over-154654216.html"
+    },
+    {
+      "id": "spain-poultry-outdoor-ban-bird-flu",
+      "t": "스페인, 12월 3일부터 고위험 지역 가금류 야외 사육 금지…AI H5N1 확산 방지",
+      "c": "경제",
+      "ci": "📉",
+      "s": 68,
+      "d": "스페인이 12월 3일부터 조류인플루엔자(H5N1) 고위험·감시 지역에서 가금류 야외 사육과 박람회·전시회를 금지했으며, EU 전역에서 발생 건수가 늘어나는 가운데 계란·육계 가격에 미칠 영향이 주목된다.",
+      "fresh": "volatile",
+      "date": "2026-12-03",
+      "url": "https://www.yahoo.com/news/world/articles/spain-tightens-poultry-restrictions-prevent-110648097.html; https://gsmglobalnews.com/article/d20261201-gap1740-espflu1.html"
     },
     {
       "id": "sparta-ii-drone-strike-gulf-finland",
