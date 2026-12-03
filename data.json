@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 19:06",
+  "generated_at": "2026-12-03 20:24",
   "items": [
     {
       "id": "3m-pfas-735bn-personal-injury-settlement",
@@ -6083,6 +6083,17 @@
       "fresh": "volatile",
       "date": "2026-12-02",
       "url": "https://www.clickondetroit.com/news/local/2026/12/02/ford-recalls-over-700000-vehicles-over-lethal-carbon-monoxide-risk/"
+    },
+    {
+      "id": "ford-germany-cologne-plant-closure-2028",
+      "t": "포드, 독일 쾰른 니엘 공장 완성차 생산 2028년 종료…최대 22억 달러 충당금",
+      "c": "경제",
+      "ci": "📉",
+      "s": 81,
+      "d": "포드가 유럽 승용차 부문 지속 손실로 독일 쾰른 니엘 공장의 완성차 생산을 2028년 6월 종료하고 최대 22억 달러 세전 특별충당금을 반영한다고 발표했다.",
+      "fresh": "volatile",
+      "date": "2026-12-04",
+      "url": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html"
     },
     {
       "id": "forgotten-particle-matter-antimatter-asymmetry",
@@ -15666,6 +15677,17 @@
       "url": "https://www.themoscowtimes.com/2026/11/05/kremlin-seizes-japan-tobacco-internationals-russian-assets-a94186"
     },
     {
+      "id": "russia-lithuania-kaliningrad-fake-transcript-escalation",
+      "t": "러시아, 마크롱-버남 '가짜 통화 녹취록' 근거로 英·佛 대사 소환…리투아니아는 칼리닌그라드 접경 병력 증강",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 71,
+      "d": "리투아니아가 칼리닌그라드 접경에 병력을 증강한 가운데, 러시아가 마크롱-버남 간 조작된 통화 녹취록을 근거로 영국·프랑스 대사를 소환하고 양국을 핵전쟁 추구 세력으로 비난했다.",
+      "fresh": "volatile",
+      "date": "2026-12-04",
+      "url": "https://meduza.io/en/news/2026/12/03/russia-summoned-the-french-and-british-ambassadors-to-its-foreign-ministry-over-a-fake-macron-burnham-conversation-about-blockading-crimea-and-the-baltic-exclave-of-kaliningrad"
+    },
+    {
       "id": "russia-mfa-estonia-open-war-warning",
       "t": "러시아 외무부, 에스토니아에 \"공개 전쟁 촉발 직전\" 경고 — 12월 1일 국경 전면 폐쇄 앞두고 NATO 회원국 상대 수사 수준 상향",
       "c": "국제",
@@ -16599,6 +16621,17 @@
       "fresh": "volatile",
       "date": "2026-11-13",
       "url": "https://www.gurufocus.com/news/9197430/semiconductor-manufacturing-international-corp-shse688981-q3-2026-earnings-call-highlights-record-revenue-of-319-billion-and-margin-expansion-beat-guidance ; https://www.trendforce.com/news/2026/11/13/news-smic-sees-capacity-tightness-through-2027-possibly-into-2h28-equipment-lead-times-stretch-to-16-24-months/ ; https://technode.global/2026/11/13/smic-q3-profit-ai-demand-revenue/"
+    },
+    {
+      "id": "snowflake-microsoft-azure-multibillion-expansion",
+      "t": "스노우플레이크, 마이크로소프트 애저 수십억 달러 약정으로 AI 동맹 확대…3분기 매출 +43%",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 83,
+      "d": "스노우플레이크가 기존 5년 10억 달러 애저 약정을 수십억 달러로 확대하는 마이크로소프트와의 파트너십 확장을 발표했고, 같은 날 3분기 매출 17.4억 달러(+43%) 실적을 공개했다.",
+      "fresh": "volatile",
+      "date": "2026-12-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001640147/000164014726000046/fy2027q3earnings.htm"
     },
     {
       "id": "softbank-10pct-advantest-tokyo-electron-nov25",
@@ -20960,7 +20993,7 @@
       "t": "비상장화 거래의 규모 구간이 60억 달러대에서 500억 달러로 한 자리 올라갔다 — 다음 시험대는 기업가치가 아니라 메가 LBO 파이낸싱의 조달 가능 여부가 될 전망",
       "d": "GTCR이 글로벌페이먼츠를 부채·프리미엄 포함 약 500억 달러에 인수하는 방안을 11월 20일 공시로 확인하면서, 같은 달 BILL 60억 달러·인티저 57억 달러·와콤 공개매수로 중형 구간에 몰려 있던 비상장화 흐름의 규모 상한이 한 자리 올라갔다. AI 조정으로 금융 섹터가 밀린 국면에서 사모펀드 컨소시엄이 이 규모의 LBO 신용을 모을 수 있는지가 다음 확인 지점이 될 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "HBM4 가격 3배 제시와 1조 달러 SK하이닉스 인수 타진이 같은 날 나온 국면, 메모리가 사이클 자산에서 장기계약으로 묶인 전략 자산으로 재평가될 전망",
