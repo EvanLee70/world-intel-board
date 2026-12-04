@@ -27,9 +27,14 @@ function h(tag, attrs, ...kids) {
   for (const [name, value] of Object.entries(attrs || {})) {
     if (value !== false && value != null) el.setAttribute(name, value);
   }
-  el.append(...kids.flat(Infinity).filter(k => k !== false && k != null && k !== ""));
+  el.append(...kids.flat(Infinity).filter(k => k !== false && k != null && k !== "").map(glue));
   return el;
 }
+
+/* keep-all still lets a line break next to punctuation. A word joiner (U+2060) on both
+   sides keeps the whole space-delimited chunk together. */
+const glue = k => typeof k === "string"
+  ? k.replace(/(?<=\S)(?=[\p{P}\p{Sm}])|(?<=[\p{P}\p{Sm}])(?=\S)/gu, "\u2060") : k;
 
 const safeUrl = u => /^https?:\/\//i.test(u || "") ? u : "";
 const hostOf = u => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch (e) { return "출처 미표시"; } };
@@ -195,7 +200,7 @@ const views = {
     ], null, "h1");
   },
   search(q) {
-    const needle = q.trim().toLowerCase();
+    const needle = q.replaceAll("\u2060", "").trim().toLowerCase(); // pasted titles carry joiners
     const found = needle ? ALL.filter(i => [i.t, i.d, i.content, i.source, i.vendor, i.type, i.fresh]
       .join(" ").toLowerCase().includes(needle)).sort(newest) : [];
     return block(`"${q}" 검색 결과 ${found.length}건`, feed(found), null, "h1");
