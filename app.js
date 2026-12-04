@@ -5,7 +5,7 @@
 const SECTIONS = ["정치", "경제", "사회", "문화", "과학", "기술", "국제", "환경"];
 const LISTS = new Set(["전체", ...SECTIONS, "AI소식"]);
 const PAGES = new Set(["learn", "predict", "ranking", "press"]);
-const TABS = [["#/", "홈"], ["#/s/전체", "전체"], ...SECTIONS.map(c => ["#/s/" + c, c]), null,
+const TABS = [["#/", "홈"], ["#/s/전체", "최신"], ...SECTIONS.map(c => ["#/s/" + c, c]), null,
   ["#/s/AI소식", "AI소식"], ["#/learn", "AI학습"], ["#/predict", "예측"], null,
   ["#/ranking", "랭킹"], ["#/press", "출처별"]];
 const TIERS = { all: [0, 100, "전체 점수"], top: [80, 100, "80점 이상"], high: [70, 79, "70점대"],
@@ -131,18 +131,18 @@ function feed(list) {
   return out;
 }
 
-/* Headline block plus the score-filtered latest list, shared by sections and AI학습. */
+/* Headline block plus the score-filtered latest list, shared by sections and AI학습.
+   "전체" (the 최신 tab) is the list only: home already shows the headlines of all news. */
 function listPage(name, base, tier) {
   const list = inSection(name);
   const key = Object.hasOwn(TIERS, tier) ? tier : "all";
   const [lo, hi] = TIERS[key];
-  return [
-    block(name + " 헤드라인", headlineList(headlines(list, 5)), null, "h1"),
-    block("최신 뉴스", [
-      chips(TIERS, key, k => `${base}/${k}`, ([a, b]) => list.filter(i => i.s >= a && i.s <= b).length),
-      feed(list.filter(i => i.s >= lo && i.s <= hi).sort(newest)),
-    ]),
-  ];
+  const listOnly = name === "전체";
+  const latestBlock = block("최신 뉴스", [
+    chips(TIERS, key, k => `${base}/${k}`, ([a, b]) => list.filter(i => i.s >= a && i.s <= b).length),
+    feed(list.filter(i => i.s >= lo && i.s <= hi).sort(newest)),
+  ], null, listOnly ? "h1" : "h2");
+  return listOnly ? [latestBlock] : [block(name + " 헤드라인", headlineList(headlines(list, 5)), null, "h1"), latestBlock];
 }
 
 const views = {

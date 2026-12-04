@@ -48,6 +48,13 @@ test("normal input: items render in their section and markup stays text", () => 
   assert.ok(text(app.nodes.main).includes("example.com"));
 });
 
+test("latest tab lists all news without repeating the home headlines", () => {
+  const app = load("#/s/%EC%A0%84%EC%B2%B4");
+  app.run(`start({ items: [${JSON.stringify(item)}] })`);
+  assert.match(text(app.nodes.main), /최신 뉴스/);
+  assert.doesNotMatch(text(app.nodes.main), /헤드라인/);
+});
+
 test("empty input: no items shows an empty state", () => {
   const app = load("#/s/%EA%B2%BD%EC%A0%9C");
   app.run("start({})");
