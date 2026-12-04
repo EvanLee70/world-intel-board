@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04 11:41",
+  "generated_at": "2026-12-04 13:07",
   "items": [
     {
       "id": "3m-pfas-735bn-personal-injury-settlement",
@@ -7350,6 +7350,17 @@
       "url": "https://www.bloomberg.com/news/articles/2026-11-20/gtcr-said-to-weigh-possible-50-billion-global-payments-buyout"
     },
     {
+      "id": "gulf-escalation-syrian-navy-chief-saudi-hormuz",
+      "t": "걸프 확전 우려, 사우디 해군기지서 시리아 해군사령관 등 장교 4명 사망…후티 피격 정황 대 양국 \"합동훈련 중 사고\" 주장 충돌, 호르무즈 유조선 피격 주 4~6건",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 67,
+      "d": "사우디 해군기지에서 시리아 해군사령관과 장교 3명이 사망했다. 후티 공격 정황이 거론되지만 시리아·사우디 정부는 합동훈련 중 사고라고 밝혀 설명이 엇갈린다.",
+      "fresh": "volatile",
+      "date": "2026-12-04",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6063947/fears-grow-that-iran-war-is-expanding-after-syrian-officers-killed-in-saudi-arabia"
+    },
+    {
       "id": "gyeongbu-line-sojeongri-freight-derailment",
       "t": "경부선 소정리역 화물열차 5량 탈선, 천안~대전 일반열차 22일 첫차 재개",
       "c": "사회",
@@ -13323,6 +13334,17 @@
       "url": "https://www.nbcnews.com/politics/congress/house-democrats-win-largest-house-majority-hubbard-north-carolina-rcna610708"
     },
     {
+      "id": "ndaa-three-china-chip-bills-attached",
+      "t": "美 의회, 중국 AI칩 3법안(AI Overwatch·Chip Security·MATCH)을 NDAA에 부착…팀 스콧 12월 3일 승인으로 연내 통과 궤도",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 93,
+      "d": "美 상·하원 지도부가 중국 대상 AI칩·장비 수출규제 3법안을 국방수권법(NDAA)에 부착하기로 하면서, 상원 은행위원장 팀 스콧이 12월 3일 서명해 연내 통과 궤도에 올랐다.",
+      "fresh": "volatile",
+      "date": "2026-12-04",
+      "url": "https://www.aiaffairs.com/government/tim-scott-chip-export-bills-china-defence-package/"
+    },
+    {
       "id": "neanderthal-daam1-occipital-schizophrenia",
       "t": "네안데르탈 유래 결실 변이, 후두엽 부피 10% 축소·정신분열증 확률 사본당 5% 감소…DAAM1 유전자 근처, 페보·제베르그 PNAS 논문",
       "c": "과학",
@@ -16656,6 +16678,17 @@
       "url": "https://thehill.com/homenews/senate/6223468-senate-advances-baja-permitting-reform/"
     },
     {
+      "id": "senate-banking-nvidia-board-subpoenas",
+      "t": "상원 은행위, 엔비디아 이사회 전원에 소환장 검토…팀 스콧·워런 공조, 러케츠 제안으로 촉발, 1월 다수당 교체도 걸림돌 아니라고 밝힘",
+      "c": "정치",
+      "ci": "🏛️",
+      "s": 86,
+      "d": "젠슨 황 청문회 직후 상원 은행위 위원장 팀 스콧과 간사 엘리자베스 워런이 엔비디아 이사회 전원 소환장 발부를 검토하기로 공조했다.",
+      "fresh": "volatile",
+      "date": "2026-12-04",
+      "url": "https://www.semafor.com/article/12/03/2026/senate-looking-at-subpoenas-for-nvidia-board-members"
+    },
+    {
       "id": "senate-epstein-files-transparency-act-ii-dec2",
       "t": "미 상원, 엡스타인 파일 투명법 II 만장일치 통과…트럼프 서명 대기",
       "c": "정치",
@@ -17842,6 +17875,17 @@
       "fresh": "volatile",
       "date": "2026-12-04",
       "url": "https://www.pymnts.com/cpi-posts/tesla-spacex-directors-negotiate-potential-3-5-trillion-merger-ft-reports/"
+    },
+    {
+      "id": "tesla-spacex-merger-special-committees-christmas",
+      "t": "테슬라·스페이스X 각각 특별위원회 구성, 크리스마스 전 합병계약 서명 추진…덴홈 의장 \"아직 합의 못 했고 보장 못 한다\", 전액주식·합산 3.4조 달러",
+      "c": "경제",
+      "ci": "📉",
+      "s": 90,
+      "d": "12월 3일 테슬라 주주총회에서 로빈 덴홈 의장이 양사가 각각 합병 검토 특별위원회를 구성했다고 밝혔다. 크리스마스 전 서명을 목표로 하지만 합의는 아직 없다.",
+      "fresh": "volatile",
+      "date": "2026-12-04",
+      "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/"
     },
     {
       "id": "texas-governor-flip-hinojosa",
@@ -19382,6 +19426,17 @@
       "fresh": "volatile",
       "date": "2026-11-23",
       "url": "https://www.pmi.spglobal.com/Public/Home/PressRelease/18abd879261e464fbcc1bc22d4ea64eb"
+    },
+    {
+      "id": "us-nov-nfp-preview-dec9-fomc-hike",
+      "t": "12월 9일 FOMC 앞 마지막 지표, 11월 미국 비농업 고용 컨센서스 8만~10만명(10월 16.5만에서 급감)·실업률 4.1% 유지 전망",
+      "c": "경제",
+      "ci": "📉",
+      "s": 84,
+      "d": "미 노동부가 12월 4일 오전 8시 30분(ET) 11월 고용보고서를 발표한다. 12월 9일 연준 연내 마지막 회의 직전 지표로, 시장은 인상 가능성을 보고 있다.",
+      "fresh": "volatile",
+      "date": "2026-12-04",
+      "url": "https://unusualwhales.com/news/november-jobs-report-preview-fed-hike-odds-2026-12-03"
     },
     {
       "id": "us-oct-housing-permits-772k-lowest-since-jan2023",
@@ -21113,6 +21168,12 @@
       "strength": 0.6
     },
     {
+      "t": "EU가 탄소가격을 깎으면서 직접보조와 인허가 단축을 키웠다 — 유럽 탈탄소 설비 발주가 배출권 가격보다 보조금·허가 일정에 연동될 전망",
+      "d": "유럽의회 환경위 5개 그룹이 ETS 선형감축계수를 2031~2033년 3.8%로 낮추고 투자 미증명 기업에도 무상할당 95%를 유지하기로 합의한 반면, 혁신기금은 산업열·수소 49개 사업에 5억 4,300만 유로를 직접 배정하고 인허가 단축 지침은 잠정합의됐다. 유럽 청정열·전해조 수요가 탄소가격 신호가 아니라 보조금 경매와 허가 일정에 연동될 가능성을 전망한다.",
+      "conf": "낮음~중간",
+      "strength": 0.7
+    },
+    {
       "t": "COP31 결렬 뒤 남은 유일한 전달 경로가 '자발적 연합'인데 그 구성국이 선거에 걸렸다 — 11월 29일 스페인 총선이 90개국 트랙의 첫 시험대가 될 전망",
       "d": "COP31이 결정문 없이 끝난 뒤 기후정책의 전달 경로가 합의제 COP 밖 소규모 연합(내년 화석연료 전환 회의 약 90개국)으로 옮겨갔으나, 그 연합에서 화석연료 로드맵을 발표한 주도국 스페인이 11월 29일 총선에서 PP+Vox 190~210석 우파 과반 전망에 놓여 있어 연합의 구성국 교체 리스크가 먼저 가격화될 가능성을 전망한다.",
       "conf": "낮음~중간",
@@ -21242,7 +21303,7 @@
       "t": "미 AI 감독이 '제재 없는 기한'으로 수렴하고 있다 — 12월 31일 외부 감사인 선임 기한이 프런티어 AI 보증(assurance) 시장의 첫 조달 창을 열 전망",
       "d": "트럼프 AI 태스크포스가 6개 프런티어 랩에 12월 31일 내부 안전팀·외부 감사인, 2027년 1월 31일 독립 컴플라이언스 위원회 기한을 설정했으나 비구속적이고 제재가 없다. 같은 라인에서 나온 12개월 사이버 책임면제 권고와 묶어, 구속력 없는 기한이 실제 지출과 거버넌스 흔적을 남기는 경로를 전망한다.",
       "conf": "중간",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "AI 기업 유출 경로가 칩·가중치가 아니라 사람과 회의실로 드러난 국면, 내부자 통제가 거버넌스·실사 항목으로 제도화될 전망",
@@ -21779,6 +21840,12 @@
       "strength": 1.0
     },
     {
+      "t": "예측시장 규제의 전선이 '관할권'에서 '영업행위'로 옮겨가며, 소송 승패보다 마케팅·인센티브 비용이 먼저 단위경제성을 깎을 전망",
+      "d": "CFTC가 12개 주를 상대로 연방 전속관할 소송을 벌이는 와중에 뉴욕 법원은 칼시에 21세 미만 접근 금지를 명령했고, CFTC 자신이 등록기업의 마케팅·거래유인 인센티브 규제를 예고했다. 드래프트킹스가 예측시장 투자 6.5~7억 달러로 EBITDA 가이던스를 약 70% 깎은 사실과 묶어, 관할권 소송 결과보다 영업행위 규제가 먼저 수익성에 반영될 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.7
+    },
+    {
       "t": "AI 밸류에이션이 사모와 공개시장으로 갈라졌다 — 코그니션 750억·데이터브릭스 2,250억 달러 상향과 나스닥 연간 상승분 소멸이 같은 주에 겹쳐, 둘 중 한쪽이 재평가될 전망",
       "d": "코그니션이 두 달 전 480억 달러에서 750억 달러로, 데이터브릭스가 세 달 전 1,900억 달러에서 약 2,250억 달러로 사모 조달 협상에 들어간 같은 주에 S&P500은 6,910.39(-3.7%), 나스닥은 22,617.73(-5.28%)으로 2026년 상승분을 지우고 SOX는 2001년 이후 최악의 주간을 기록했다. 같은 가격표가 동시에 옳을 수 없으므로 사모 마크의 지연 조정이나 공개시장 반도체의 과매도 중 한쪽이 드러날 것으로 전망한다.",
       "conf": "낮음~중간",
@@ -21819,6 +21886,12 @@
       "d": "11월 8~14일 한국 인플루엔자 입원환자가 926명으로 전주의 1.5배가 되고 65세 이상이 65.4%를 차지했으며, 미국 펜실베이니아는 홍역 사망 8명·확진 1,589명으로 퇴치국 지위를 잃었다. 같은 주 Cell 연구는 학부생이 신종 변이의 최초 전파 집단이었음을 보였다. 12월 호흡기 감염병 부담이 고령층 병상과 백신·진단 수요로 먼저 나타날 가능성을 전망한다.",
       "conf": "낮음~중간(0.54)",
       "strength": 0.8
+    },
+    {
+      "t": "하이퍼스케일러가 서로의 컴퓨팅 용량을 장기 임차하기 시작했다 — 캐펙스 경쟁이 '용량 임차 약정'이라는 부외(簿外) 고정비로 번역될 전망",
+      "d": "구글이 스페이스X에서 월 9억 2,000만 달러로 GPU 용량을 임차하며 확대를 추진하고, 메타는 구글·Crux AI의 TPU를 각각 수백억 달러 규모로 임차 협상 중이며, 스노우플레이크는 애저 약정을 5년 10억 달러에서 수십억 달러로 확대했다. 세 건 모두 자체 설비 증설이 아니라 타사 용량의 장기 임차·약정이어서, AI 투자 부담이 감가상각이 아니라 다년 계약 고정비로 재배치될 가능성을 전망한다.",
+      "conf": "낮음~중간",
+      "strength": 0.7
     },
     {
       "t": "리야드 금융지구 PIF 타워가 닷새 만에 두 번 맞았다 — 다음 비용은 유가가 아니라 오피스 전쟁위험 보험료와 주재원 근무 규정에서 먼저 나타날 전망",
