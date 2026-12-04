@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04 17:26",
+  "generated_at": "2026-12-04 18:52",
   "items": [
     {
       "id": "aaif-agent-commerce-protocol-x402-138m",
@@ -1562,6 +1562,17 @@
       "fresh": "volatile",
       "date": "2026-11-23",
       "url": "https://www.eurekalert.org/news-releases/1140252"
+    },
+    {
+      "id": "baseten-3bn-series-g-30bn-valuation",
+      "t": "베이스텐 30억 달러 시리즈G, 기업가치 260억·300억 달러 2개 트랜치…6월 130억에서 2배, 엔비디아 참여",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 80,
+      "d": "12월 3일 AI 추론 플랫폼 베이스텐이 30억 달러를 조달했다. 260억 달러와 300억 달러 두 트랜치로 나뉘며 샌즈캐피털·알티미터가 공동 주도하고 엔비디아가 참여했다. 6월 130억 달러에서 약 2배로, 누적 조달은 50억 달러를 넘고 연환산 매출은 6월 대비 3배가 됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-04",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-backed-baseten-raises-3-billion-to-help-firms-run-ai"
     },
     {
       "id": "bcma-car-t-enterocolitis-nature-medicine",
@@ -3146,6 +3157,17 @@
       "fresh": "volatile",
       "date": "2026-11-15",
       "url": "https://www.rismedia.com/2026/11/12/compass-sues-15-mlss-8-states-marketing-restrictions/"
+    },
+    {
+      "id": "connected-vehicle-security-act-house-vote-2042",
+      "t": "미 의회 '커넥티드 차량 보안법 2026' 합의…중국·러·이란·북한 연계 차량 수입·생산·판매 금지, 하원 다음 주 3분의 2 표결",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 89,
+      "d": "12월 2일 상·하원 양당 의원이 커넥티드 차량 보안법 2026에 합의했다. 중국 등 적대국 연계 차량의 수입·생산·판매·재판매와 중국산 커넥티드 소프트웨어를 금지하며 2027년 1월 시행, 지분 기준은 2029년까지 20% 초과·이후 15% 초과다. 하원은 다음 주 신속처리(3분의 2 찬성) 표결에 올린다.",
+      "fresh": "volatile",
+      "date": "2026-12-04",
+      "url": "https://www.just-auto.com/news/us-lawmakers-agree-ban-vehicles-china/"
     },
     {
       "id": "constellation-q3-2026-amazon-google-nuclear-ppa",
@@ -5106,6 +5128,17 @@
       "url": "https://www.investing.com/news/stock-market-news/us-ftc-sues-to-block-cencoras-35-billion-sale-of-veterinary-unit-to-covetrus-5026197"
     },
     {
+      "id": "ftse100-first-11000-defensive-rotation",
+      "t": "FTSE 100 사상 첫 11,000 돌파(장중 11,021.58)…AI·크립토 이탈 자금의 방어주 회전, 종가 10,976.26 사상 최고",
+      "c": "경제",
+      "ci": "📉",
+      "s": 88,
+      "d": "12월 4일 영국 FTSE 100이 장중 11,021.58까지 올라 사상 처음 11,000선을 넘고 종가 10,976.26(+0.5%)으로 사상 최고를 썼다. 미국 AI주·암호화폐에서 빠진 자금이 렐엑스·디아지오·아스트라제네카 같은 방어주로 이동한 결과이며, 파운드의 20개월 최저치가 다국적 기업 실적을 보탰다.",
+      "fresh": "volatile",
+      "date": "2026-12-04",
+      "url": "https://mlq.ai/news/ftse-100-tops-11000-milestone-as-relx-diageo-and-astrazeneca-lead-defensive-uk-rally/"
+    },
+    {
       "id": "full-fat-dairy-journal-nutrition-no-adverse-lipids",
       "t": "토론토대 무작위배정 시험, 하루 3회분 전지유제품이 체중·혈중지질·인슐린저항성을 악화시키지 않았다…n=74·12주, Journal of Nutrition 게재",
       "c": "과학",
@@ -6028,6 +6061,17 @@
       "fresh": "volatile",
       "date": "2026-11-04",
       "url": "https://www.universetoday.com/articles/hera-probe-sees-asteroid-pair-separately-for-first-time"
+    },
+    {
+      "id": "hershey-built-brands-28bn-protein-bar",
+      "t": "허쉬, 단백질바 2위 BUILT Brands 28억 달러 현금 인수…미 단백질바 점유율 2.3%→11.7%, 2027년 1분기 종결 목표",
+      "c": "경제",
+      "ci": "📉",
+      "s": 85,
+      "d": "12월 3일 허쉬가 단백질바·단백질퍼프 제조사 BUILT Brands를 28억 달러 전액현금에 인수한다고 발표했다. 최대 4억 달러의 조건부 대가가 붙고, 기존 One Brands·Fulfil을 합쳐 미국 단백질바 점유율이 2.3%에서 11.7%로 올라간다. 종결 목표는 2027년 1분기다.",
+      "fresh": "volatile",
+      "date": "2026-12-04",
+      "url": "https://www.cnbc.com/2026/12/03/hershey-to-buy-protein-bar-maker-built-for-2point8-billion.html"
     },
     {
       "id": "hiv-germline-targeting-bnabs-primates-nature",
@@ -10881,6 +10925,17 @@
       "url": "https://allafrica.com/stories/202611230026.html"
     },
     {
+      "id": "nih-preprint-mandate-draft-bhattacharya",
+      "t": "NIH, 지원 연구 전부에 프리프린트 의무화 초안…저널 투고 시점에 arXiv·bioRxiv 등 게재, 연내 공개 의견수렴",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 73,
+      "d": "12월 3일 NIH 원장 제이 바타차리아가 NIH 지원 연구자에게 저널 투고 시점의 프리프린트 게재를 의무화하는 정책 초안을 발표했다. 2024년 NIH 지원 논문 8만5,000~10만 건 중 프리프린트가 있던 비율은 19%였다. 국가 연구기관으로는 첫 의무화이며 연내 초안 공개 후 의견수렴에 들어간다.",
+      "fresh": "volatile",
+      "date": "2026-12-04",
+      "url": "https://www.science.org/content/article/nih-wants-require-grantees-post-their-papers-preprints"
+    },
+    {
       "id": "nikhil-gupta-235-months-pannun-plot",
       "t": "미 연방법원, 판눈 암살 모의 니킬 굽타에 235개월(19년 7개월) 선고 — 인도 정부 직원 'CC-1'이 섭외",
       "c": "사회",
@@ -13255,6 +13310,17 @@
       "fresh": "volatile",
       "date": "2026-11-08",
       "url": "https://finance.yahoo.com/technology/ai/articles/selloff-didn-t-stop-salesforce-154810226.html"
+    },
+    {
+      "id": "salesforce-openai-chatgptforce-mcp-crm",
+      "t": "세일즈포스·오픈AI 'ChatGPTforce' 발표…CRM을 ChatGPT 안으로, MCP 서버로 연결·플러그인 즉시 사용 가능",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 85,
+      "d": "12월 2일 세일즈포스와 오픈AI가 ChatGPTforce를 발표했다. 세일즈포스의 새 MCP 서버를 통해 Sales·Marketing·Revenue Cloud 스킬을 ChatGPT 안에서 음성으로 쓰는 플러그인이 즉시 사용 가능하며, MuleSoft MCP Bridge는 기존 API를 에이전트용 연결로 바꾼다.",
+      "fresh": "volatile",
+      "date": "2026-12-04",
+      "url": "https://www.salesforce.com/chatgptforce/"
     },
     {
       "id": "samsung-200bn-export-tower-korea-1tn-exports",
@@ -16836,6 +16902,12 @@
       "strength": 0.6
     },
     {
+      "t": "인텔이 HBM 3사 인증을 끝내고 레티클 9배 패키지 초기 양산에 들어간 날 TSMC는 2,650억 달러 애리조나 5단계를 착공했다 — AI 패키징 병목의 다음 판정이 용량 숫자가 아니라 '2027년 고객 테이프아웃 수'에서 날 전망",
+      "d": "인텔 파운드리가 2026년 12월 4일 삼성·SK하이닉스·마이크론 3사 HBM 인증 완료와 레티클 9배(120×120mm) 패키지 초기 양산을 밝힌 같은 날 TSMC가 애리조나 5단계를 착공하고(누적 2,650억 달러, 2팹 2027년 3분기 양산) SEMI 3분기 장비 매출이 488억 4,000만 달러로 3개 분기 연속 최대를 기록해, CoWoS 단일 공급으로 운영돼 온 선단 패키징 병목의 해소 여부가 2027년 고객 수용 지표에서 갈릴 가능성을 전망한다.",
+      "conf": "중간보다 낮음",
+      "strength": 0.7
+    },
+    {
       "t": "북미 대형 농기계 사이클 바닥이 처음 가이던스 숫자로 선언됐으나 그 숫자를 받치는 관세 환급 3억 8,300만 달러와 농업법이 모두 12월 정책 일정에 걸린 국면, 다음 신호는 딜러 재고·선행 주문 쪽에서 먼저 나올 전망",
       "d": "디어가 11월 25일 FY27 북미 대형 농기계 수요를 '+5~15%'로 제시하며 사이클 바닥 통과를 선언했으나 생산·정밀농업은 여전히 매출 -15%·영업이익 -33%이고 FY26 실적에 관세 환급 3억 8,300만 달러가 들어 있어, 회복 신호의 검증이 실적 숫자보다 딜러 재고와 12월 11일 농업법 만료 쪽에서 먼저 나올 가능성을 전망한다.",
       "conf": "중간",
@@ -17841,7 +17913,7 @@
       "t": "AI 조정의 방아쇠가 조달·밸류에이션에서 '최종 수요자의 자체 매출'로 바뀐 첫 세션 — 다음 판정이 지수가 아니라 오픈AI 분기 재무공개와 한국 12월 수출 숫자에서 갈릴 전망",
       "d": "오픈AI ARR이 약 500억 달러에서 정체해 내부 4분기 목표를 20% 밑돈다는 보도 하나로 12월 4일 코스피가 장중 5,682.55에서 5,241.55(-5.01%)로 반전하고 매도 사이드카가 발동한 반면, 같은 주 한국 11월 반도체 수출은 629억 8,000만 달러로 역대 최대였다. 가격은 수요 둔화를, 출하는 수요 초과를 가리키므로 다음 분기점이 주가가 아니라 두 숫자 중 어느 쪽이 먼저 확정 공시되는지에서 나올 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "11월 대형 장애의 원인이 모두 비악성 운영 변경으로 수렴 — 다음 비용은 보안 지출이 아니라 제어평면 이중화·가용성 공시로 갈 전망",
@@ -18112,6 +18184,12 @@
       "d": "COP17 생물다양성총회의 아프리카 자금 감소 논란에 이어 COP31 기후총회가 열리고, 중국의 사상 최대 청정기술 수출이 확인되면서 국제 환경 재원과 감축설비 공급 주체 문제가 연쇄 쟁점이 될 가능성을 전망한다.",
       "conf": "낮음~중간",
       "strength": 1.0
+    },
+    {
+      "t": "12월 6일 23시간 거래 개시 이틀 전, 아시아 시간대에 터진 뉴스가 코스피를 거쳐 미 종가에 도달하는 마지막 사례가 나왔다 — 아시아 시간 가격발견이 대리지표에서 미 현물로 옮겨갈 전망",
+      "d": "나스닥·NYSE아카·Cboe EDGX·MEMX·24X 5개 거래소가 2026년 12월 6일 ET 21:00부터 주 5일 23시간 거래를 시작하는데, 그 이틀 전인 12월 4일에는 아시아 시간대에 나온 오픈AI 매출 보도가 코스피 급락을 거쳐 미 정규장 종가(S&P500 -1.03%, 나스닥 -1.92%)에 뒤늦게 도달했다. 아시아 시간대 충격의 1차 가격발견이 코스피·닛케이·ADR 같은 대리지표에서 미국 현물 야간 세션으로 옮겨갈 가능성을 전망한다.",
+      "conf": "낮음",
+      "strength": 0.6
     },
     {
       "t": "정상은 '초지능의 군사결정에 인간 개입'을 합의했는데 같은 주 집행 레이어는 반대로 조여졌다 — 미중 AI 거버넌스가 선언과 수출통제로 이원화될 전망",
@@ -18550,126 +18628,6 @@
       "date": "2026-11-18"
     },
     {
-      "t": "오픈AI '정렬을 어떻게 측정하는가' 공개 — 평가 방법론 문서화",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "오픈AI가 12월 3일 모델 정렬을 측정하는 자체 방법론을 공개했다. 규제 대응과 기업 조달 심사에서 쓰일 평가 기준의 윤곽을 보여준다.",
-      "fresh": "OpenAI",
-      "date": "2026-12-04",
-      "url": "https://openai.com/index/how-we-measure-alignment/"
-    },
-    {
-      "t": "Ephyra — AI 에이전트용 속성 기반 테스트 라이브러리(Datadog Labs)",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 60,
-      "d": "다양한 입력을 자동 생성해 에이전트 동작을 검증하는 오픈소스 테스트 라이브러리다. 에이전트 품질 검증이 수동 프롬프트 테스트에서 자동화 단계로 넘어가는 흐름을 보여준다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-04",
-      "url": "https://github.com/datadog-labs/ephyra"
-    },
-    {
-      "t": "'PuzzleMixEscape' — 환경 탐색·추론·행동을 묶은 멀티모달 LLM 벤치마크(일간 224추천)",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 60,
-      "d": "멀티모달 LLM이 환경을 탐색하고 문제를 추론해 행동까지 실행하게 만드는 접근으로, 허깅페이스 일간 논문 1위권(224추천)에 올랐다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-04",
-      "url": "https://huggingface.co/papers/2612.00725"
-    },
-    {
-      "t": "'벤치마크 점수는 왜 왜곡되기 시작하나' — 방법론 변경·강화학습이 지표를 무너뜨리는 과정",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "시간이 지나며 측정 방법론 변경과 강화학습이 모델 벤치마크 정확도를 어떻게 왜곡하는지 분석한 글이다. 모델 선정 근거로 벤치마크를 쓰는 조달 판단에 직접 걸린다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-04",
-      "url": "https://folkbench.com/ko/blog/why-benchmark-results-are-distorting"
-    },
-    {
-      "t": "'Recurloop Transformer' — 깊이와 토큰 양쪽에 중첩을 쓰는 구조(일간 108추천)",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "네트워크 깊이와 토큰 시퀀스 양쪽에 중첩(superposition) 원리를 적용한 트랜스포머 변형이다. 같은 파라미터로 더 많은 계산을 끌어내려는 구조 실험 계열이다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-04",
-      "url": "https://huggingface.co/papers/2612.03907"
-    },
-    {
-      "t": "'Seoul World Model 2' — 지상부터 상공까지 서울 전역을 에이전트로 시뮬레이션(일간 78추천)",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 56,
-      "d": "도시 전체를 지상·상공까지 포괄해 에이전트 기반으로 시뮬레이션하는 월드 모델이다. 자율주행·도심항공·물류 시뮬레이션 수요와 맞물린다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-04",
-      "url": "https://huggingface.co/papers/2612.05086"
-    },
-    {
-      "t": "'AnyFlow 2.0' — 궤적 회귀 기반 대규모 증류로 영상 생성 가속(일간 36추천)",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 54,
-      "d": "궤적 회귀 기법을 쓴 대규모 증류로 영상 생성 속도를 끌어올린 연구다. 영상 생성 추론 단가를 낮추는 방향의 작업이다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-04",
-      "url": "https://huggingface.co/papers/2612.05524"
-    },
-    {
-      "t": "Declare — 사람과 AI 에이전트가 함께 읽는 선언형 UI 언어",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 52,
-      "d": "화면 구조·상태·애니메이션을 한 파일에 선언형으로 정의하는 UI 언어다. 에이전트가 UI를 생성·수정하기 쉽게 만드는 포맷 실험이다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-04",
-      "url": "https://github.com/davidtemkin/declarelang"
-    },
-    {
-      "t": "'Grounded Policy Learning for Computer Use Agents' — 컴퓨터 조작 에이전트의 정책 학습을 화면 근거에 묶는 방법(일간 32추천)",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "컴퓨터를 직접 조작하는 에이전트가 화면 근거에 정책을 묶어 학습하도록 한 연구다. 사무 업무 자동화 에이전트의 실패율을 낮추는 쪽 작업이라 업무 도입 판단에 걸린다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-04",
-      "url": "https://huggingface.co/papers/2612.04357"
-    },
-    {
-      "t": "'WBench-Long' — 1분부터 1시간까지 상호작용 월드 모델을 재는 벤치마크(일간 30추천)",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 60,
-      "d": "월드 모델이 1분에서 1시간 길이의 상호작용을 얼마나 버티는지 측정하는 벤치마크다. 월드 모델 성능 주장을 검증할 공통 척도가 생기는 단계다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-04",
-      "url": "https://huggingface.co/papers/2612.05396"
-    },
-    {
-      "t": "'Signals, Not Verdicts' — 도구 쓰는 에이전트에 상태 기반 런타임 보호를 적용(일간 28추천)",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 66,
-      "d": "에이전트의 도구 호출을 차단/허용 판정이 아니라 상태를 유지하는 런타임 신호로 감시하는 보호 기법이다. 사내 에이전트 보안 설계에 바로 참조되는 주제다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-04",
-      "url": "https://huggingface.co/papers/2612.06137"
-    },
-    {
-      "t": "'Rethinking Active Perception with Passive VLMs' — 수동 비전언어모델로 능동 지각을 다시 보기(일간 26추천)",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 56,
-      "d": "카메라를 능동적으로 움직이지 않는 기존 비전언어모델로도 능동 지각 과제를 어디까지 풀 수 있는지 재검토한 연구다. 로봇·검사 자동화의 하드웨어 요구 수준을 깎을 수 있는 방향이다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-04",
-      "url": "https://huggingface.co/papers/2612.03306"
-    },
-    {
       "t": "'ABot-World-0.5' — 규모 확장으로 신뢰성 있는 물리 지능을 노리는 로봇 월드 모델(일간 21추천)",
       "c": "기술",
       "ci": "🤖",
@@ -18748,6 +18706,126 @@
       "fresh": "GeekNews",
       "date": "2026-12-04",
       "url": "https://news.hada.io/topic?id=38157"
+    },
+    {
+      "t": "Qwen 4 공개 — 온디바이스를 겨냥한 Qwen4-35B-A3B 혼합전문가 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 80,
+      "d": "활성 파라미터 3B의 MoE 구조로 기기 안에서 돌리는 것을 목표로 한 차세대 Qwen, 멀티모달 전문가 혼합을 함께 적용했다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-04",
+      "url": "https://news.hada.io/topic?id=38356"
+    },
+    {
+      "t": "구글 딥마인드, 1984년 코헨-렌스트라 5-비틀림 추측 증명 주장 — 제미나이 4 에이전트 군집 'Cogentic'",
+      "c": "과학",
+      "ci": "🤖",
+      "s": 78,
+      "d": "증명·반박 에이전트를 병렬로 돌려 Lean 4로 형식화했으나 Lean 코드는 미공개이고 피어리뷰도 받지 않았다. 수학자 카를로 파가노가 핵심 일반화를 주도했다.",
+      "fresh": "Google DeepMind",
+      "date": "2026-12-04",
+      "url": "https://github.com/google-deepmind/superhuman"
+    },
+    {
+      "t": "'Time to Ground' — GUI 조작 에이전트의 좌표 찾기가 사람 효율에 닿았는지 측정",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 74,
+      "d": "화면 요소를 정확히 집어내는 그라운딩 성능을 사람의 작업 효율과 직접 비교한 벤치마크(일간 242추천, 이번 주 최다).",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-04",
+      "url": "https://huggingface.co/papers/2611.41659"
+    },
+    {
+      "t": "AI타임스: 클로드가 90년 묵은 불변부분공간 문제에 반례 제시",
+      "c": "과학",
+      "ci": "🤖",
+      "s": 73,
+      "d": "앤트로픽 모델이 힐베르트 공간의 불변부분공간 문제에 대한 반례를 내놓아 장기 미해결 수학 문제 해결에 기여했다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-04",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218102"
+    },
+    {
+      "t": "서브쿼드래틱 'SubQ Savant' — 400만 토큰 지원 저비용 추론 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 71,
+      "d": "희소 어텐션으로 장문 처리 연산량을 줄여 400만 토큰 입력을 저가에 처리한다고 주장하는 신규 모델.",
+      "fresh": "AI타임스",
+      "date": "2026-12-04",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218109"
+    },
+    {
+      "t": "벤치마크 점수는 왜 왜곡되기 시작하나 — 측정방식 변경과 강화학습 패턴 분석",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 70,
+      "d": "모델 평가 점수가 방법론 변경과 강화학습 최적화로 비교 불가능해지는 경로를 정리한 분석글.",
+      "fresh": "GeekNews",
+      "date": "2026-12-04",
+      "url": "https://news.hada.io/topic?id=38260"
+    },
+    {
+      "t": "'Agentic Geometric Perception' — 에이전트가 기하 구조를 스스로 탐색해 인식",
+      "c": "과학",
+      "ci": "🤖",
+      "s": 68,
+      "d": "수동적으로 보는 대신 관측 위치를 선택하며 3차원 기하를 파악하는 에이전트 방식(일간 63추천).",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-04",
+      "url": "https://huggingface.co/papers/2612.06322"
+    },
+    {
+      "t": "Voxtral Transcribe 3 내부 구조 해부 — 미스트랄 전사 모델의 설계와 학습법",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 67,
+      "d": "미스트랄 음성전사 모델의 아키텍처와 학습 방법론을 코드 수준에서 분해한 기술 분석.",
+      "fresh": "GeekNews",
+      "date": "2026-12-04",
+      "url": "https://news.hada.io/topic?id=38230"
+    },
+    {
+      "t": "'Evidence-Grounded Agentic Post-Training' — 시각 질문에서 실행으로 가는 체화 에이전트 학습",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 65,
+      "d": "근거를 명시하는 사후학습으로 시각 질의응답 능력을 실제 행동 수행으로 옮기는 방법(일간 38추천).",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-04",
+      "url": "https://huggingface.co/papers/2612.05163"
+    },
+    {
+      "t": "'USDCraft v2' — 물리 타입을 갖춘 일상 사물의 자기개선형 프로그램 모델링",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 63,
+      "d": "시뮬레이션용 사물 자산을 코드로 생성하며 스스로 물리 타입 오류를 고쳐나가는 파이프라인(일간 37추천).",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-04",
+      "url": "https://huggingface.co/papers/2612.03411"
+    },
+    {
+      "t": "라라벨, Rust·Go 기반 풀스택 웹 프레임워크 베타 공개",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "테일러 오트웰이 PHP판의 개발 생산성을 Rust와 Go로 옮긴 Laravel Rust·Laravel Go 베타를 공개했다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-04",
+      "url": "https://news.hada.io/topic?id=38289"
+    },
+    {
+      "t": "AI Slop — 코드리뷰에서 같은 질문이 반복될 때 제품 행동과 테스트로 끊는 법",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "에이전트가 만든 코드 리뷰에서 같은 지적이 되풀이되는 문제를, 문서 대신 제품 동작과 테스트로 구조화해 막는 방법.",
+      "fresh": "GeekNews",
+      "date": "2026-12-04",
+      "url": "https://news.hada.io/topic?id=38228"
     }
   ],
   "learn": [
@@ -19530,6 +19608,18 @@
       "fresh": "GitHub",
       "date": "2026-12-04",
       "url": "https://github.com/langflow-ai/langflow"
+    },
+    {
+      "t": "LocalAI — 내 컴퓨터에서 AI 모델을 돌리는 오픈소스 엔진",
+      "vendor": "기타",
+      "type": "로컬AI",
+      "ci": "🤖",
+      "s": 72,
+      "d": "GPU 없이도 글·그림·음성·영상 모델을 내 PC나 사내 서버에서 실행하고, OpenAI와 같은 방식으로 불러 쓸 수 있게 해주는 엔진.",
+      "content": "컴퓨터에 설치해두면 외부 AI 서비스에 보내지 않고 내 기기 안에서 모델을 돌려주는 프로그램입니다. 글을 쓰는 모델뿐 아니라 이미지·음성·영상 모델도 같은 방식으로 다루고, GPU가 없는 일반 PC에서도 작게 돌아가는 모델을 쓸 수 있다고 안내합니다. 쓰기 좋은 상황은 두 가지입니다 — 회사 자료를 외부로 보내면 안 될 때, 그리고 유료 API 요금 없이 계속 실험해보고 싶을 때입니다. 기존에 OpenAI를 쓰도록 만들어둔 프로그램이 있다면 주소만 바꿔 그대로 연결되는 경우가 많습니다. 주의할 점은 설치와 모델 선택에 한 번은 손이 많이 간다는 것, 그리고 작은 모델은 답변 품질이 상용 서비스보다 눈에 띄게 떨어진다는 것입니다. 난이도: 중급. 라이선스: MIT. GitHub 별 50,693개, 최근 갱신 2026-12-04 (2026-12-04 확인).",
+      "fresh": "GitHub",
+      "date": "2026-12-04",
+      "url": "https://github.com/mudler/LocalAI"
     }
   ]
 }
