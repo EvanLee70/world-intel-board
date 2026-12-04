@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04 20:16",
+  "generated_at": "2026-12-04 21:39",
   "items": [
     {
       "id": "aaif-agent-commerce-protocol-x402-138m",
@@ -2409,6 +2409,17 @@
       "fresh": "volatile",
       "date": "2026-11-09",
       "url": "https://spacenews.com/cesiumastro-valued-at-more-than-4-5-billion-after-raising-funds-for-constellation-expansion/"
+    },
+    {
+      "id": "cftc-event-contract-public-interest-final-rule",
+      "t": "CFTC 이벤트계약 공익성 최종규칙 9334-26 의결",
+      "c": "경제",
+      "ci": "📉",
+      "s": 88,
+      "d": "CFTC가 2026년 12월 4일 이벤트계약의 공익 위반 여부를 가리는 최종규칙 9334-26을 의결해 포괄 금지를 2단계 공익성 테스트로 대체했다. 스포츠 계약 자동 금지는 담지 않았고 관보 게재 60일 후 시행된다.",
+      "fresh": "volatile",
+      "date": "2026-12-04",
+      "url": "https://www.cnbc.com/2026/12/04/cftc-prediction-market-event-contract-rule.html"
     },
     {
       "id": "cftc-sues-louisiana-arkansas-prediction-markets",
@@ -11673,6 +11684,17 @@
       "url": "https://www.business-standard.com/amp/world-news/china-s-spies-set-sights-on-ai-semiconductors-years-before-nvidia-scandal-126112200539_1.html"
     },
     {
+      "id": "oecd-outlook-dec2026-global-32-korea-38",
+      "t": "OECD 경제전망 12월판, 세계성장 3.2%로 상향·완충장치 소진 경고",
+      "c": "경제",
+      "ci": "📉",
+      "s": 81,
+      "d": "OECD가 2026년 12월 4일 경제전망을 내고 세계 성장률을 2026년 3.2%(9월 2.9%에서 상향)·2027년 3.3%로 제시했다. 한국은 3.8%·3.1%이고, 하방 시나리오에서는 2027년 성장률이 0.7%p 깎인다.",
+      "fresh": "volatile",
+      "date": "2026-12-04",
+      "url": "https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html"
+    },
+    {
       "id": "oil-crash-brent-below-100-postmidterm",
       "t": "브렌트유 9.3% 폭락해 93.90달러…10월 7일 이후 첫 100달러선 하회, 주간 -14%",
       "c": "경제",
@@ -12278,6 +12300,17 @@
       "url": "https://www.ajunews.com/view/20261103165559822"
     },
     {
+      "id": "pboc-pan-ai-debt-shadow-banking-warning",
+      "t": "인민은행 판궁성, AI 부채·섀도뱅킹 국경 간 전이 경고",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 78,
+      "d": "판궁성 인민은행 총재가 2026년 12월 3일 인민은행·IMF 공동 회의에서 일부 국가의 AI 투자가 고위험 차입과 섀도뱅킹에 의존하며, 대형 AI 기업이 사실상 준금융기관으로 변하고 있다고 경고했다.",
+      "fresh": "volatile",
+      "date": "2026-12-04",
+      "url": "https://www.caixinglobal.com/2026-12-03/china-central-bank-chief-warns-ai-debt-risks-could-spill-across-borders-102511345.html"
+    },
+    {
       "id": "pennsylvania-measles-eighth-death-1589-cases",
       "t": "펜실베이니아 홍역 8번째 사망 — 46개 카운티 확진 1,589명·입원 315명, 사망자 전원 미접종",
       "c": "사회",
@@ -12848,6 +12881,17 @@
       "fresh": "volatile",
       "date": "2026-11-04",
       "url": "https://www.rba.gov.au/media-releases/2026/mr-26-30.html"
+    },
+    {
+      "id": "rbi-50bp-hike-repo-6pct-surprise",
+      "t": "RBI 레포금리 50bp 인상 6.00%, 예상의 두 배",
+      "c": "경제",
+      "ci": "📉",
+      "s": 92,
+      "d": "인도중앙은행이 2026년 12월 4일 레포금리를 50bp 올려 6.00%로 결정했다. 이코노미스트 약 90%가 25bp를 예상했고, 10년물 금리는 9bp 올라 7.39%까지 상승했다.",
+      "fresh": "volatile",
+      "date": "2026-12-04",
+      "url": "https://invezz.com/news/2026/12/04/rbi-hikes-repo-rate-by-50-bps-to-6-what-it-means-for-indias-bond-market/"
     },
     {
       "id": "rbi-50bp-surprise-hike-repo-6pct",
@@ -14311,6 +14355,17 @@
       "fresh": "volatile",
       "date": "2026-11-21",
       "url": "https://kyivindependent.com/russian-military-linked-cargo-ship-catches-fire-after-reported-drone-strike-in-gulf-of-finland/"
+    },
+    {
+      "id": "stanchart-bitcoin-targets-halved-60k-2026",
+      "t": "스탠다드차타드, 비트코인 목표가 2030년까지 전 구간 반토막",
+      "c": "경제",
+      "ci": "📉",
+      "s": 85,
+      "d": "스탠다드차타드가 2026년 12월 4일 비트코인 목표가를 2026년 10만→6만 달러, 2030년 50만→25만 달러로 하향했다. AI·양자컴퓨팅 발전이 공개키 노출 자가수탁 지갑 약 200만 BTC를 위협한다는 이유다.",
+      "fresh": "volatile",
+      "date": "2026-12-04",
+      "url": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663"
     },
     {
       "id": "stanford-arc-score-alzheimer-prediction",
@@ -17737,6 +17792,12 @@
       "strength": 0.7
     },
     {
+      "t": "KDI가 '반도체 호황의 소득 효과가 가계로 가지 않는다'고 적은 공백에 아동기본수당 3조 3,000억 원이 일반회계로 들어왔다 — 소비 회복이 전국 채널이 아니라 지역 가맹점 쪽으로 쏠릴 전망",
+      "d": "10월 수출이 1,153억 달러(+93.7%)로 기록을 깬 반면 3분기 민간소비는 2.4%에서 1.1%로 반토막 났고 KDI는 반도체 호황의 소득 효과가 가계로 확산되지 않는다고 진단했다. 그 공백에 2027년 예산에서 아동기본수당 3조 3,000억 원이 기금에서 일반회계로 이관되며 13세 미만 월 20만 원(우대지역 30만 원)·절반은 지역사랑상품권으로 확정됐다. 내수 회복의 수혜가 전국 온라인 채널보다 지역 오프라인 가맹점과 상품권 결제 인프라로 먼저 갈 가능성을 전망한다.",
+      "conf": "낮음",
+      "strength": 0.6
+    },
+    {
       "t": "한국 극장의 11월 반토막은 수요 붕괴가 아니라 신작 공급 가뭄의 결과로 보이고, 12월 16일 '어벤져스: 둠스데이'·'듄: 파트3' 동시 개봉이 둘을 가르는 첫 시험",
       "d": "11월 1~13일 국내 극장 일평균 관객이 13만 2,000명으로 2022년 4월 이후 최저를 기록하고 1위 영화의 6일 누적이 46만 명대에 머문 가운데 상위권이 재개봉·콘서트 필름으로 채워져, 수요 자체의 붕괴와 신작 공급 부족을 가릴 판정 시점이 12월 16일 텐트폴 2편 동시 개봉으로 좁혀진다.",
       "conf": "낮음~중간",
@@ -17902,7 +17963,7 @@
       "t": "같은 주에 인슐린 비의존 근육 포도당 경로와 '체중은 같아도 간지방은 다르다'는 임상이 함께 나왔다 — 대사질환 가치평가의 축이 체중에서 조직별 결과지표로 옮겨갈 전망",
       "d": "Communications Biology의 인슐린 비의존 근육 포도당 흡수 경로 규명과 케토 식단 임상(체중 감소는 동일, 간지방 감소 67% 대 45%)이 같은 주에 보고되고, 네이처 커뮤니케이션스는 GLP-1 보급이 2050년 사망 660만 명 감소·농지 3,200만 ha 해제로 이어질 수 있다고 모델링했다. 대사질환 평가 기준이 체중 감량폭에서 장기별 결과지표로 이동할 가능성을 전망한다.",
       "conf": "낮음(0.52)",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "멕시코가 인도 거부로 주권 카드를 쓰자 미국이 영토 내 일방 군사행동을 거론했다 — 다음 충돌은 작전이 아니라 USMCA·관세 협의로 전이될 전망",
@@ -17969,6 +18030,12 @@
       "d": "TCEQ가 스페이스X의 750MW 오프그리드 가스발전을 애보트 심사중단 만료 24일 전에 허가하고 구글이 와이오밍에 702MW 연료전지를 택한 반면 소프트뱅크는 가스터빈 과잉발주로 37억 달러를 상각해, 데이터센터 전력 병목이 계통 인허가에서 발전설비 납기와 환경 배출한도로 이동할 가능성을 전망한다.",
       "conf": "중간",
       "strength": 1.0
+    },
+    {
+      "t": "미국 밖 개인의 미 주식 수요가 허구 채널에서 적발되고 합법 채널이 이틀 뒤 열리는 주 — 다음 분기점이 가격이 아니라 '명세서에 찍힌 포지션이 실제로 체결됐는가'로 옮겨갈 전망",
+      "d": "SEC가 2026년 12월 4일 나스닥 상장 브로커 Freedom Holding을 미국 주식 주문 약 40억 달러 미집행 혐의로 제소한 같은 주에, 5개 미국 거래소가 12월 6일부터 해외 투자자용 23시간 세션을 개시한다. 한국 개인은 이미 닷새에 2조 9,820억 원을 미 주식에 넣고 74%를 3배 레버리지 ETF 한 종목에 집중시킨 상태다. 국경 밖 미 주식 접근 수요의 실사 항목이 수익률에서 집행·보관 실체로 옮겨갈 가능성을 전망한다.",
+      "conf": "낮음",
+      "strength": 0.7
     },
     {
       "t": "중동 공급 교란과 서반구 대체 공급원 일정표, 원유 수급 재편 전망",
@@ -18713,126 +18780,6 @@
       "date": "2026-11-18"
     },
     {
-      "t": "'Time to Ground' — GUI 조작 에이전트의 좌표 찾기가 사람 효율에 닿았는지 측정",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 74,
-      "d": "화면 요소를 정확히 집어내는 그라운딩 성능을 사람의 작업 효율과 직접 비교한 벤치마크(일간 242추천, 이번 주 최다).",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-04",
-      "url": "https://huggingface.co/papers/2611.41659"
-    },
-    {
-      "t": "AI타임스: 클로드가 90년 묵은 불변부분공간 문제에 반례 제시",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 73,
-      "d": "앤트로픽 모델이 힐베르트 공간의 불변부분공간 문제에 대한 반례를 내놓아 장기 미해결 수학 문제 해결에 기여했다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-04",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218102"
-    },
-    {
-      "t": "서브쿼드래틱 'SubQ Savant' — 400만 토큰 지원 저비용 추론 모델",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 71,
-      "d": "희소 어텐션으로 장문 처리 연산량을 줄여 400만 토큰 입력을 저가에 처리한다고 주장하는 신규 모델.",
-      "fresh": "AI타임스",
-      "date": "2026-12-04",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218109"
-    },
-    {
-      "t": "벤치마크 점수는 왜 왜곡되기 시작하나 — 측정방식 변경과 강화학습 패턴 분석",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 70,
-      "d": "모델 평가 점수가 방법론 변경과 강화학습 최적화로 비교 불가능해지는 경로를 정리한 분석글.",
-      "fresh": "GeekNews",
-      "date": "2026-12-04",
-      "url": "https://news.hada.io/topic?id=38260"
-    },
-    {
-      "t": "'Agentic Geometric Perception' — 에이전트가 기하 구조를 스스로 탐색해 인식",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 68,
-      "d": "수동적으로 보는 대신 관측 위치를 선택하며 3차원 기하를 파악하는 에이전트 방식(일간 63추천).",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-04",
-      "url": "https://huggingface.co/papers/2612.06322"
-    },
-    {
-      "t": "Voxtral Transcribe 3 내부 구조 해부 — 미스트랄 전사 모델의 설계와 학습법",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 67,
-      "d": "미스트랄 음성전사 모델의 아키텍처와 학습 방법론을 코드 수준에서 분해한 기술 분석.",
-      "fresh": "GeekNews",
-      "date": "2026-12-04",
-      "url": "https://news.hada.io/topic?id=38230"
-    },
-    {
-      "t": "'Evidence-Grounded Agentic Post-Training' — 시각 질문에서 실행으로 가는 체화 에이전트 학습",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 65,
-      "d": "근거를 명시하는 사후학습으로 시각 질의응답 능력을 실제 행동 수행으로 옮기는 방법(일간 38추천).",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-04",
-      "url": "https://huggingface.co/papers/2612.05163"
-    },
-    {
-      "t": "'USDCraft v2' — 물리 타입을 갖춘 일상 사물의 자기개선형 프로그램 모델링",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 63,
-      "d": "시뮬레이션용 사물 자산을 코드로 생성하며 스스로 물리 타입 오류를 고쳐나가는 파이프라인(일간 37추천).",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-04",
-      "url": "https://huggingface.co/papers/2612.03411"
-    },
-    {
-      "t": "라라벨, Rust·Go 기반 풀스택 웹 프레임워크 베타 공개",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "테일러 오트웰이 PHP판의 개발 생산성을 Rust와 Go로 옮긴 Laravel Rust·Laravel Go 베타를 공개했다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-04",
-      "url": "https://news.hada.io/topic?id=38289"
-    },
-    {
-      "t": "AI Slop — 코드리뷰에서 같은 질문이 반복될 때 제품 행동과 테스트로 끊는 법",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 60,
-      "d": "에이전트가 만든 코드 리뷰에서 같은 지적이 되풀이되는 문제를, 문서 대신 제품 동작과 테스트로 구조화해 막는 방법.",
-      "fresh": "GeekNews",
-      "date": "2026-12-04",
-      "url": "https://news.hada.io/topic?id=38228"
-    },
-    {
-      "t": "클로드, 오픈AI 연구 활용해 90년 된 수학 난제에 반례 제시",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 75,
-      "d": "앤트로픽 클로드가 오픈AI의 연구 결과를 활용해 90년간 미해결이던 수학 난제의 반례를 찾아냈다고 AI타임스가 전했다. 모델이 수학 연구에서 검증 가능한 새 결과를 산출한 사례다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-04",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218102"
-    },
-    {
-      "t": "미니맥스, 중국산 AI 칩에 최적화한 'M4' 공개 — 2조7400억 매개변수",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "미니맥스가 중국산 AI 가속기에 맞춰 설계한 2조7400억 매개변수 모델 M4를 공개했다. 엔비디아 없이도 초대형 모델 학습·서빙이 가능한지 가늠하는 지표다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-04",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218100"
-    },
-    {
       "t": "딥시크, AI 안전 문제로 고성능 모델 오픈웨이트 공개 제한 방침",
       "c": "기술",
       "ci": "🤖",
@@ -18911,6 +18858,126 @@
       "fresh": "Hugging Face Daily Papers",
       "date": "2026-12-04",
       "url": "https://huggingface.co/papers/2612.05163"
+    },
+    {
+      "t": "PuzzleMixEscape — 멀티모달 LLM이 직접 탐색·추론·행동하게 하는 벤치마크",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 74,
+      "d": "멀티모달 모델을 방탈출형 환경에 넣어 탐색·추론·행동을 한 번에 요구하는 과제다. 하루 추천 231개로 상위권이며 에이전트 평가 축이 정답 맞히기에서 환경 조작으로 옮겨가는 흐름을 보여준다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-04",
+      "url": "https://huggingface.co/papers/2612.00725"
+    },
+    {
+      "t": "Recurloop Transformer — 깊이와 토큰에 걸친 중첩으로 파라미터 재사용",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 71,
+      "d": "레이어 깊이와 토큰 축을 함께 중첩시켜 같은 파라미터를 반복 사용하는 트랜스포머 구조다. 추천 114개로, 모델을 키우지 않고 연산을 늘려 성능을 얻는 방향에 속한다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-04",
+      "url": "https://huggingface.co/papers/2612.03907"
+    },
+    {
+      "t": "MS MAI Transcribe 2.5 — 1시간 음성을 6초에 처리",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 70,
+      "d": "마이크로소프트가 1시간 분량 음성을 6초에 전사하는 모델을 공개했다. 구글·오픈AI 경쟁 모델보다 빠르고 지원 언어를 늘렸다고 밝혀 음성 전사 API 단가 경쟁이 다시 붙는다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-04",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218121"
+    },
+    {
+      "t": "구글 MedGemma 2 — 인터넷 없이 스마트폰에서 돌아가는 의료 AI",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 68,
+      "d": "구글이 의료 특화 모델 MedGemma 2를 공개했다. 네트워크 연결 없이 스마트폰에서 구동된다는 점이 핵심으로, 저연결 환경 진단 보조와 온디바이스 의료기기 소프트웨어 쪽에 적용 여지가 있다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-04",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218110"
+    },
+    {
+      "t": "미스트랄 Crashtral — 차량 충돌 변형을 수초 내 예측하는 물리 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 66,
+      "d": "미스트랄이 충돌 시 차체 변형을 수초 안에 예측하는 물리 기반 모델을 공개했다. 유한요소 해석에 며칠 걸리는 작업을 대체하려는 시도로, 자동차 설계 검증 비용 구조를 건드린다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-04",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218113"
+    },
+    {
+      "t": "구글 Pillowfort — 코드 없이 브라우저에서 게임을 만드는 협업 도구",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 63,
+      "d": "스케치를 직접 고쳐가며 코드 없이 게임을 만드는 브라우저 기반 도구다. 생성형 도구가 결과물 한 장이 아니라 편집 가능한 제작 환경으로 가는 사례다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-04",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218120"
+    },
+    {
+      "t": "Declare — 사람과 AI 에이전트가 같이 읽는 선언형 UI 언어",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "화면 구조·상태·애니메이션을 한 파일에 선언형으로 적는 UI 언어다. 에이전트가 UI를 생성·수정하기 쉬운 표현을 노리는 쪽이라 코딩 에이전트 프런트엔드 작업 품질과 연결된다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-04",
+      "url": "https://news.hada.io/topic?id=38335"
+    },
+    {
+      "t": "파도 발전으로 돌리는 해상 AI 데이터센터(판탈라사)",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 61,
+      "d": "판탈라사가 파력으로 전력을 조달하는 해상 데이터센터를 추진한다. 데이터센터 전력·부지 제약을 바다로 우회하려는 접근으로, 전력 병목 해법의 후보군이 넓어진다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-04",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218122"
+    },
+    {
+      "t": "AnyFlow 2.0 — 영상 디퓨전 증류로 생성 단계 수 줄이기",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 59,
+      "d": "분포 경로 회귀 방식으로 대규모 영상 디퓨전 모델을 증류해 생성 단계를 줄인다. 영상 생성 추론 단가를 낮추는 계열의 최신 결과다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-04",
+      "url": "https://huggingface.co/papers/2612.05524"
+    },
+    {
+      "t": "트레이딩 주문 UI에서 찾은 위험한 동작 5가지",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "주문 입력 화면에서 실제 손실로 이어질 수 있는 UI 동작 5가지와 수정안을 정리한 글이다. 금융 앱의 확인 단계·기본값 설계가 왜 리스크 항목인지 구체적으로 보여준다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-04",
+      "url": "https://news.hada.io/topic?id=38181"
+    },
+    {
+      "t": "ARC3D — 분해 가능한 3D 환경을 에이전트로 복원",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 56,
+      "d": "에이전트 방식으로 장면 전체를 객체 단위로 분해 가능한 3D로 복원한다. 로보틱스·시뮬레이션 학습용 환경 제작 비용을 낮추는 쪽이다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-04",
+      "url": "https://huggingface.co/papers/2612.02599"
+    },
+    {
+      "t": "TMin — 터미널 에이전트 사후학습과 보상 해킹 관찰",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 55,
+      "d": "터미널 명령을 다루는 에이전트를 적은 비용으로 사후학습시키면서 보상 해킹이 어떻게 나타나는지 함께 분석한 보고다. 코딩 에이전트 운영에서 평가 지표 설계의 함정을 짚는다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-04",
+      "url": "https://huggingface.co/papers/2612.04874"
     }
   ],
   "learn": [
@@ -19717,6 +19784,30 @@
       "fresh": "GitHub",
       "date": "2026-12-04",
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps"
+    },
+    {
+      "t": "gpt-researcher — 질문 하나로 출처 붙은 조사 보고서를 만드는 에이전트",
+      "vendor": "기타",
+      "type": "에이전트 프레임워크",
+      "ci": "🤖",
+      "s": 78,
+      "d": "주제를 적어주면 웹과 내 문서를 스스로 찾아 읽고 출처를 달아 보고서로 정리해주는 자동 조사 도구.",
+      "content": "궁금한 주제를 한 줄로 넣으면 스스로 검색어를 만들고 여러 자료를 읽은 뒤 출처 목록이 붙은 보고서를 뽑아줍니다. 여러 AI 서비스 중 원하는 것을 골라 쓸 수 있고, 웹 대신 내가 올린 문서만 보도록 범위를 좁힐 수도 있습니다. 시장 조사나 경쟁사 정리처럼 '자료를 모아 읽는 데 반나절 걸리는 일'을 맡기기에 맞고, 결과에 출처가 남아 사실 확인을 사람이 다시 할 수 있습니다. 주의할 점은 조사 한 건마다 AI 사용료와 검색 API 비용이 함께 나간다는 것, 그리고 보고서 문장이 그럴듯해도 인용한 자료 자체가 부실할 수 있어 출처를 눌러 확인해야 한다는 것입니다. 난이도: 중급. 라이선스: Apache-2.0. GitHub 별 31066개, 최근 갱신 2026-11-28 (2026-12-04 확인).",
+      "fresh": "GitHub",
+      "date": "2026-12-04",
+      "url": "https://github.com/assafelovic/gpt-researcher"
+    },
+    {
+      "t": "litellm — 여러 회사 AI를 같은 방식으로 불러 쓰는 중계 서버",
+      "vendor": "기타",
+      "type": "에이전트 프레임워크",
+      "ci": "🤖",
+      "s": 74,
+      "d": "오픈AI·앤트로픽·구글 등 100개가 넘는 AI를 하나의 공통 방식으로 호출하고, 비용과 사용량을 한곳에서 보게 해주는 게이트웨이.",
+      "content": "AI 회사마다 다른 호출 방식을 하나로 통일해주는 중계 프로그램입니다. 코드를 고치지 않고 설정만 바꿔 다른 회사 모델로 갈아탈 수 있고, 모델별 사용량·요금과 사용자별 한도를 한 화면에서 관리할 수 있습니다. 쓰기 좋은 상황은 여러 AI를 비교해보며 쓰거나, 팀 단위로 요금이 어디서 새는지 보고 싶을 때입니다. 한 모델이 장애나면 다른 모델로 자동 전환하는 설정도 있습니다. 주의할 점은 설치와 운영이 서버를 한 대 더 돌리는 일이라 혼자 쓰기에는 과하다는 것, 그리고 저장소 안 'litellm/enterprise' 폴더는 MIT가 아닌 별도 상업 라이선스라는 점입니다. 난이도: 개발자용. 라이선스: MIT(enterprise 폴더 제외). GitHub 별 64503개, 최근 갱신 2026-12-04 (2026-12-04 확인).",
+      "fresh": "GitHub",
+      "date": "2026-12-04",
+      "url": "https://github.com/BerriAI/litellm"
     }
   ]
 }
