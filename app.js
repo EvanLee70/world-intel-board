@@ -1,4 +1,4 @@
-/* Hash-routed views over data.json plus the AI_ITEMS / AI_LEARN_ITEMS arrays in index.html.
+/* Hash-routed views over data.json (news, ai, learn, predictions).
    Every node is built with h(), so collected text only ever lands in text nodes. */
 "use strict";
 
@@ -329,7 +329,7 @@ function lunarSuffix(dateStr) {
 
 function start(data) {
   NEWS = normalize(data.items || [], "news");
-  ALL = NEWS.concat(normalize(AI_ITEMS, "ai"), normalize(AI_LEARN_ITEMS, "learn"));
+  ALL = NEWS.concat(normalize(data.ai || [], "ai"), normalize(data.learn || [], "learn"));
   PREDICTIONS = data.predictions || [];
   latest = NEWS.reduce((max, i) => i.date > max ? i.date : max, "");
   const avg = NEWS.length ? (NEWS.reduce((sum, i) => sum + i.s, 0) / NEWS.length).toFixed(1) : "0";

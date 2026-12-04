@@ -7,8 +7,6 @@ const path = require("node:path");
 const vm = require("node:vm");
 
 const read = name => fs.readFileSync(path.join(__dirname, "..", name), "utf8");
-const indexHtml = read("index.html");
-const dataScript = indexHtml.match(/<script>\n(const AI_ITEMS[\s\S]*?)<\/script>/)[1];
 
 // Just enough DOM for app.js to run: nodes keep their tag, attributes and children.
 function fakeNode(tag) {
@@ -32,7 +30,6 @@ function load(hash) {
       getElementById: id => nodes[id] || (nodes[id] = fakeNode("div")),
     },
   });
-  vm.runInContext(dataScript, context);
   vm.runInContext(read("app.js"), context);
   return { run: code => vm.runInContext(code, context), nodes };
 }
@@ -78,10 +75,18 @@ test("invalid input: bad routes fall back and unsafe URLs are dropped", () => {
   assert.strictEqual(app.run('safeUrl("javascript:alert(1)")'), "");
 });
 
-test("data arrays keep the shape scripts/deploy_webapp.py trims", () => {
-  for (const name of ["AI_ITEMS", "AI_LEARN_ITEMS"]) {
-    const block = indexHtml.match(new RegExp(`const ${name} = \\[([\\s\\S]*?)\\n\\];`));
-    assert.ok(block, name);
-    assert.ok(block[1].split("\n").some(line => line.trim().startsWith("{")), name);
+test("AI tabs come from data.json and a missing feed is empty", () => {
+  const data = { ai: [{ t: "<b>ai item</b>", s: 80, date: "2026-12-01" }],
+    learn: [{ t: "learn item", s: 80, date: "2026-12-01", vendor: "Claude", type: "Skill" }] };
+  for (const [hash, title] of [["#/s/AI%EC%86%8C%EC%8B%9D", "<b>ai item</b>"], ["#/learn", "learn item"]]) {
+    const app = load(hash);
+    app.run(`start(${JSON.stringify(data)})`);
+    assert.ok(text(app.nodes.main).includes(title), title);
+    app.run("start({})");
+    assert.ok(!text(app.nodes.main).includes(title), title);
   }
+});
+
+test("index.html carries no collected data, so bot text is never run as script", () => {
+  assert.doesNotMatch(read("index.html"), /AI_ITEMS|AI_LEARN_ITEMS/);
 });
