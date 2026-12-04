@@ -87,6 +87,14 @@ test("AI tabs come from data.json and a missing feed is empty", () => {
   }
 });
 
+test("politics, culture and environment have no tab, and the brand has no suffix", () => {
+  const app = load("#/");
+  const tabs = app.run('TABS.filter(Boolean).map(t => t[1])');
+  for (const name of ["정치", "문화", "환경"]) assert.ok(!tabs.includes(name), name);
+  assert.strictEqual(app.run("SECTIONS.join()"), "경제,사회,과학,기술,국제");
+  assert.match(read("index.html"), /<span><b>세상의 눈<\/b><\/span>/);
+});
+
 test("index.html carries no collected data, so bot text is never run as script", () => {
   assert.doesNotMatch(read("index.html"), /AI_ITEMS|AI_LEARN_ITEMS/);
 });

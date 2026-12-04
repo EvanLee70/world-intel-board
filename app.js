@@ -2,7 +2,7 @@
    Every node is built with h(), so collected text only ever lands in text nodes. */
 "use strict";
 
-const SECTIONS = ["정치", "경제", "사회", "문화", "과학", "기술", "국제", "환경"];
+const SECTIONS = ["경제", "사회", "과학", "기술", "국제"];
 const LISTS = new Set(["전체", ...SECTIONS, "AI소식"]);
 const PAGES = new Set(["learn", "predict", "ranking", "press"]);
 const TABS = [["#/", "홈"], ["#/s/전체", "최신"], ...SECTIONS.map(c => ["#/s/" + c, c]), null,
