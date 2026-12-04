@@ -216,7 +216,7 @@ const views = {
           h("span", null, it.date),
           h("span", null, `평가 ${it.s}점`),
           it.vendor && h("span", null, `${it.vendor} · ${it.type || "기타"}`),
-          it.fresh && h("span", null, it.fresh)),
+          it.kind !== "news" && it.fresh && h("span", null, it.fresh)),
         h("div", { class: "body" }, it.content || it.d || "(본문 없음)"),
         note("자동 수집·요약한 내용입니다. 정확한 내용은 원문에서 확인하세요."),
         h("div", { class: "actions" },
@@ -365,7 +365,7 @@ addEventListener("hashchange", onRoute);
 render();
 renderCalendar();
 loadJakartaWeather();
-fetch("./data.json?_=" + Date.now())
+fetch("./data.json", { cache: "no-cache" })  // revalidate: unchanged data returns 304
   .then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
   .then(start)
   .catch(e => { $("main").replaceChildren(empty(`뉴스를 불러오지 못했습니다 (${e.message}). 새로고침해 주세요.`)); });

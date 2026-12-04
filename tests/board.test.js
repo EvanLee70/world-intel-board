@@ -48,6 +48,13 @@ test("normal input: items render in their section and markup stays text", () => 
   assert.ok(text(app.nodes.main).includes("example.com"));
 });
 
+test("read view shows fresh only where it names a source, not a news freshness flag", () => {
+  const news = load("#/read/a");
+  news.run(`start(${JSON.stringify({ generated_at: "2026-12-01 00:00", items: [{ ...item, fresh: "volatile" }], predictions: [] })})`);
+  assert.ok(text(news.nodes.main).includes(item.t));
+  assert.ok(!text(news.nodes.main).includes("volatile"));
+});
+
 test("latest tab lists all news without repeating the home headlines", () => {
   const app = load("#/s/%EC%A0%84%EC%B2%B4");
   app.run(`start({ items: [${JSON.stringify(item)}] })`);
