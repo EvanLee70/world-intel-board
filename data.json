@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04 23:06",
+  "generated_at": "2026-12-05 00:32",
   "items": [
     {
       "id": "aaif-agent-commerce-protocol-x402-138m",
@@ -1443,6 +1443,17 @@
       "url": "https://daily.dev/posts/aws-brings-anthropic-s-claude-to-customers-own-data-centers-through-ai-factories-wvjcn2lx5"
     },
     {
+      "id": "aws-madpot-ai-exploit-attempts-800pct",
+      "t": "AWS 허니팟 집계, AI 소프트웨어 취약점 공격 시도 6개월간 약 800% 증가…자율 AI 에이전트가 미끼 MCP 서버를 12.7분에 장악",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 80,
+      "d": "AWS가 re:Invent 2026에서 허니팟 네트워크 MadPot 집계를 공개했다. AI 소프트웨어 취약점 공격 시도가 1분기 68만 건에서 3분기 620만 건으로 약 800% 늘었고, 자율 AI 에이전트로 추정되는 침입자가 미끼 MCP 서버에서 348밀리초 만에 자격증명을 탈취했다.",
+      "fresh": "volatile",
+      "date": "2026-12-05",
+      "url": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence"
+    },
+    {
       "id": "aws-sagemaker-gpu-partitioning-mig",
       "t": "AWS, 세이지메이커 실시간 추론 엔드포인트에 엔비디아 MIG(Multi-Instance GPU) 파티셔닝 추가…GPU 1개를 최대 7개 하드웨어 격리 구역으로 분할, 프로비저닝 시간은 약 17초 증가",
       "c": "기술",
@@ -2475,6 +2486,17 @@
       "fresh": "volatile",
       "date": "2026-11-23",
       "url": "https://www.frontiersin.org/news/2026/11/23/robot-submarine-deepest-ocean-trench-unprecedented-volcanic-activity-frontiers-earth-science"
+    },
+    {
+      "id": "challenger-november-2026-job-cuts-75321-ai-28pct",
+      "t": "미국 11월 감원발표 75,321명으로 전월 대비 71% 급증…AI가 사유인 감원은 20,992명(28%)",
+      "c": "경제",
+      "ci": "📉",
+      "s": 81,
+      "d": "챌린저가 11월 미국 감원발표를 75,321명으로 집계했다. 전월 대비 71% 늘어 2022년 이후 11월 최대이고, 이 중 28%인 20,992명은 사용자가 AI를 사유로 명시했다.",
+      "fresh": "volatile",
+      "date": "2026-12-05",
+      "url": "https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf"
     },
     {
       "id": "challenger-october-2026-layoffs-three-year-low",
@@ -4336,6 +4358,17 @@
       "url": "https://www.themoscowtimes.com/2026/12/03/eu-ministers-agree-to-further-tighten-visa-restrictions-for-russians-a812445"
     },
     {
+      "id": "eu-paris-shadow-fleet-interdiction-pledge",
+      "t": "유럽 외교장관들 파리 회동, 러시아 그림자 선단 '승선 검문 확대' 합의…제재 선박 600척·러 원유 수출 80%가 대상",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 75,
+      "d": "12월 4일 파리에서 유럽 주요국 외교장관들이 러시아 그림자 선단 선박의 차단·승선 검문을 늘리고 편의치적(허위 국적 등록)을 막기로 합의했다. 이미 600척 이상이 제재 지정됐고, 우크라이나 측은 이 선단이 러시아 원유 수출의 80%를 운반한다고 밝혔다.",
+      "fresh": "volatile",
+      "date": "2026-12-05",
+      "url": "https://www.washingtonpost.com/world/2026/12/04/paris-shadow-fleet/c7e46ad2-efce-11f1-9a60-dca748881cec_story.html"
+    },
+    {
       "id": "eu-pharma-package-plenary-vote-nov25",
       "t": "EU 의약품법 전면 개편안, 11월 25일 유럽의회 본회의 최종 표결 — 자료보호 8년+시장보호 1년, 상한 11년(항생제 바우처 시 12년), 희귀약 독점 9년+2년",
       "c": "경제",
@@ -4675,6 +4708,17 @@
       "fresh": "volatile",
       "date": "2026-11-15",
       "url": "https://ascopost.com/news/november-2026/fda-approves-durvalumab-with-enfortumab-vedotin-ejfv-for-muscle-invasive-bladder-cancer/"
+    },
+    {
+      "id": "fda-gazyva-obinutuzumab-sle-approval",
+      "t": "FDA, 로슈 가지바(오비누투주맙) 전신루푸스 승인…루푸스 첫 항CD20 치료제, 52주 SRI-4 76.7% 대 위약 53.5%",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 84,
+      "d": "FDA가 12월 4일 로슈·제넨텍의 오비누투주맙(가지바)을 중등증~중증 전신루푸스에 승인했다. 루푸스에서 승인된 첫 항CD20 항체로, 3상 ALLEGORY에서 52주 SRI-4 반응률이 76.7%(위약 53.5%)였다.",
+      "fresh": "volatile",
+      "date": "2026-12-05",
+      "url": "https://www.globenewswire.com/news-release/2026/12/04/3415768/0/en/fda-approves-roche-s-gazyva-gazyvaro-for-systemic-lupus-erythematosus-the-most-common-form-of-lupus.html"
     },
     {
       "id": "fda-generic-lenacapavir-hiv-prevention",
@@ -14082,6 +14126,17 @@
       "url": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261120-ti-01%ED%98%B8-2026%EB%85%84-11%EC%9B%94-20%EC%9D%BC-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%82%B0%EC%97%85-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD"
     },
     {
+      "id": "sk-hynix-solidigm-drops-45bn-ny-nand-fab",
+      "t": "SK하이닉스 솔리다임, 450억 달러 뉴욕 낸드 팹 계획 철회…다롄 장비 수출허가 불발이 조건이었다",
+      "c": "경제",
+      "ci": "📉",
+      "s": 90,
+      "d": "SK하이닉스 미국 자회사 솔리다임이 뉴욕주 마시에 추진했던 450억 달러(최대 1,000억 달러) 낸드 팹 2기 계획을 철회했다. 다롄 공장용 장비 수출허가를 상무부가 끝내 내주지 않은 것이 직접 원인이고, SK하이닉스 주가는 6.28% 떨어졌다.",
+      "fresh": "volatile",
+      "date": "2026-12-05",
+      "url": "https://www.investing.com/news/stock-market-news/sk-hynix-drops-45-billion-nand-factory-plan-in-upstate-new-york-sources-5067332"
+    },
+    {
       "id": "sk-hynix-solidigm-newyork-nand-fab",
       "t": "SK하이닉스 솔리다임, 뉴욕에 450억 달러 낸드 팹 2곳 추진…美 상무부가 다롄 장비 승인 보류",
       "c": "경제",
@@ -17828,6 +17883,12 @@
       "strength": 1.0
     },
     {
+      "t": "한국이 같은 주에 의결한 복지·의료 3건은 모두 '2027년 시작 + 다년 구속' 구조다 — 단기 수혜는 현금이전보다 공공병원 건립·시스템 발주 쪽에서 먼저 확인될 전망",
+      "d": "제3차 공공보건의료 기본계획(지역의사 10년·국립의전원 15년 의무복무, 국립중앙의료원 499→775병상), 2027년 노인일자리 130만 개와 온동네돌봄, 아동기본수당 3조 3,000억 원이 12월 초 같은 주에 확정됐다. 세 건 모두 2027년에 시작해 다년 고정비로 박히는 구조이며, 투자 쪽 관측 지표는 건립·시스템 발주 공고가 될 것으로 전망한다.",
+      "conf": "낮음~중간",
+      "strength": 0.7
+    },
+    {
       "t": "미국은 50MW 넘는 데이터센터에 전용 요금표를 붙이고 한국은 50MW 이하를 계통평가에서 빼준다 — 같은 50MW 문턱이 반대 방향으로 쓰이며 설비가 문턱에 맞춰 쪼개질 전망",
       "d": "과기정통부·기후에너지환경부가 11월 20일 비수도권 50MW 이하 AI 데이터센터의 전력계통영향평가를 전면 면제하는 시행령을 입법예고한 반면, 노스캐롤라이나는 50MW 이상 데이터센터 전용 요금제를 신설하고 노샘프턴은 규모 무관 1년 모라토리엄을 걸었다. 같은 숫자가 면제 기준과 과금 기준으로 갈려 쓰이면서 사업자 설계가 문턱 아래로 분할될 가능성을 전망한다.",
       "conf": "중간~낮음",
@@ -18266,6 +18327,12 @@
       "strength": 1.0
     },
     {
+      "t": "삼성이 하루에 냉각업체 인수(150억 달러)와 AI인프라 출자(10억 달러)를 함께 내놨다 — 판정은 발표가 아니라 관계사별 수주 공시에서 날 전망",
+      "d": "삼성전자의 모덱서스 150억 달러 인수 막바지 협상과 삼성 6개 관계사의 헬릭스 10억 달러 출자가 같은 날 보도되고, 헬릭스의 첫 캠퍼스가 ERock이 전량 전력공급을 맡은 브라이언트 랜치 486MW다. 메모리 단품에서 반도체·EPC·ESS·냉각 패키지 벤더로 올라서려는 자본배분이며, 실적 반영 여부는 출자·인수가 아니라 후속 공급계약 공시에서 갈릴 것으로 전망한다.",
+      "conf": "중간~높음",
+      "strength": 0.8
+    },
+    {
       "t": "제재 회피 집행에 처음 배심 유죄가 붙었다 — 다음 비용은 추가 지정이 아니라 거래 상대방 실사·보험 인수 심사의 기준 상향에서 나올 전망",
       "d": "11월 24일 브루클린 배심이 화웨이에 이란 제재 회피·영업비밀 절취 공모를 포함해 12개 혐의 중 10개 유죄를 평결했고, 같은 달 메가스피드 7개사 엔티티 리스트 지정과 캐나다 MSB 8곳 재무부 지정이 겹쳐, 제재 회피 집행의 근거가 행정처분에서 사법 판단으로 보강되면서 금융·유통 쪽 실사 기준이 먼저 올라갈 가능성을 전망한다.",
       "conf": "중간~낮음(0.62)",
@@ -18432,6 +18499,12 @@
       "d": "TSMC 자회사가 2026년 11월 24일 텍사스 회계감사관실에 제출한 문서에서 226억 달러 2나노 팹의 브래조스카운티 건설 여부를 JETI 재산세 감면 승인이 '결정한다'고 명시했고, 같은 텍사스가 데이터센터 신규 승인을 중단한 상태여서, 미국 내 설비 입지 경쟁이 연방 보조금이 아니라 주·카운티 과세표준을 축으로 재편될 가능성을 전망한다.",
       "conf": "중간~낮음(0.56)",
       "strength": 0.9
+    },
+    {
+      "t": "미·이란 중재 채널이 카타르·UAE·파키스탄·영국 4갈래로 갈라졌다 — 합의 임박이 아니라 단일 창구 부재의 신호로 보이며, 진전은 성명보다 호르무즈 통항 척수에서 먼저 나타날 전망",
+      "d": "밴스 부통령이 12월 3일 백악관에서 카타르·UAE 당국자를 불러 대이란 메시지를 통일하려 했고, 파키스탄의 이슬라마바드 초청과 영국 중재까지 채널이 4갈래로 늘었다. 이란의 선행조건이 제재 해제와 해상봉쇄 중단이어서, 중재 진전의 1차 관측 지표는 성명이 아니라 호르무즈 통항량·탱커 보험료가 될 것으로 전망한다.",
+      "conf": "중간",
+      "strength": 0.7
     },
     {
       "t": "초박빙 상원 구도에서 현직 의원 건강 변수 전망",
@@ -18852,136 +18925,6 @@
       "date": "2026-11-18"
     },
     {
-      "t": "구글 Pillowfort — 코드 없이 브라우저에서 게임을 만드는 협업 도구",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 63,
-      "d": "스케치를 직접 고쳐가며 코드 없이 게임을 만드는 브라우저 기반 도구다. 생성형 도구가 결과물 한 장이 아니라 편집 가능한 제작 환경으로 가는 사례다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-04",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218120"
-    },
-    {
-      "t": "Declare — 사람과 AI 에이전트가 같이 읽는 선언형 UI 언어",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "화면 구조·상태·애니메이션을 한 파일에 선언형으로 적는 UI 언어다. 에이전트가 UI를 생성·수정하기 쉬운 표현을 노리는 쪽이라 코딩 에이전트 프런트엔드 작업 품질과 연결된다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-04",
-      "url": "https://news.hada.io/topic?id=38335"
-    },
-    {
-      "t": "파도 발전으로 돌리는 해상 AI 데이터센터(판탈라사)",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 61,
-      "d": "판탈라사가 파력으로 전력을 조달하는 해상 데이터센터를 추진한다. 데이터센터 전력·부지 제약을 바다로 우회하려는 접근으로, 전력 병목 해법의 후보군이 넓어진다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-04",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218122"
-    },
-    {
-      "t": "AnyFlow 2.0 — 영상 디퓨전 증류로 생성 단계 수 줄이기",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 59,
-      "d": "분포 경로 회귀 방식으로 대규모 영상 디퓨전 모델을 증류해 생성 단계를 줄인다. 영상 생성 추론 단가를 낮추는 계열의 최신 결과다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-04",
-      "url": "https://huggingface.co/papers/2612.05524"
-    },
-    {
-      "t": "트레이딩 주문 UI에서 찾은 위험한 동작 5가지",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "주문 입력 화면에서 실제 손실로 이어질 수 있는 UI 동작 5가지와 수정안을 정리한 글이다. 금융 앱의 확인 단계·기본값 설계가 왜 리스크 항목인지 구체적으로 보여준다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-04",
-      "url": "https://news.hada.io/topic?id=38181"
-    },
-    {
-      "t": "ARC3D — 분해 가능한 3D 환경을 에이전트로 복원",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 56,
-      "d": "에이전트 방식으로 장면 전체를 객체 단위로 분해 가능한 3D로 복원한다. 로보틱스·시뮬레이션 학습용 환경 제작 비용을 낮추는 쪽이다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-04",
-      "url": "https://huggingface.co/papers/2612.02599"
-    },
-    {
-      "t": "TMin — 터미널 에이전트 사후학습과 보상 해킹 관찰",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 55,
-      "d": "터미널 명령을 다루는 에이전트를 적은 비용으로 사후학습시키면서 보상 해킹이 어떻게 나타나는지 함께 분석한 보고다. 코딩 에이전트 운영에서 평가 지표 설계의 함정을 짚는다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-04",
-      "url": "https://huggingface.co/papers/2612.04874"
-    },
-    {
-      "t": "클라우드플레어, 양자내성암호 전면 전환 목표를 2027년으로 앞당김",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "클라우드플레어가 전 서비스의 양자내성암호(PQC) 전환 완료 시점을 2027년으로 당겼다. 인프라 사업자가 자체 일정을 앞당긴 첫 사례급이라 기업 PQC 전환 압박의 기준선이 바뀐다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-04",
-      "url": "https://news.hada.io/topic?id=38311"
-    },
-    {
-      "t": "Show GN: 키움증권 공식 REST API SDK·MCP 서버 공개",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 70,
-      "d": "키움증권이 공식 REST 기반 API SDK와 MCP 서버를 아파치 2.0으로 공개해 맥·리눅스에서도 쓸 수 있게 했다. 국내 증권사가 에이전트 연결 규격(MCP)을 직접 내놓은 사례다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-04",
-      "url": "https://news.hada.io/topic?id=38340"
-    },
-    {
-      "t": "오픈 웨이트 모델은 폐쇄 모델에 2~6개월 뒤처진다",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 68,
-      "d": "출시 시점 기준 오픈 웨이트 모델이 상용 폐쇄 모델보다 2~6개월 뒤처진다는 분석이다. 자체 호스팅으로 갈아탈 때 감수해야 하는 성능 격차를 숫자로 잡아준다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-04",
-      "url": "https://news.hada.io/topic?id=38323"
-    },
-    {
-      "t": "Signals, Not Verdicts — 툴 쓰는 에이전트용 상태 기반 런타임 보호",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "외부 툴을 호출하는 에이전트를 차단/허용 판정이 아니라 상태를 추적하는 신호 체계로 보호하는 방식을 제안한다. 에이전트 보안 제품의 설계 방향과 맞닿는 논문이다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-04",
-      "url": "https://huggingface.co/papers/2612.06137"
-    },
-    {
-      "t": "TensorLean — 운영 환경 GPU 커널의 형식 검증",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 60,
-      "d": "실제 서비스에 쓰이는 GPU 커널의 정확성을 형식 검증으로 증명하는 작업이다. 추론 최적화 커널을 손으로 짜다 생기는 조용한 오류를 줄이는 쪽이다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-04",
-      "url": "https://huggingface.co/papers/2612.05654"
-    },
-    {
-      "t": "알트먼, 2027년 'AI 르네상스' 예고…\"누구나 우주 최고의 지능 활용\"",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 59,
-      "d": "샘 알트먼이 2027년을 고성능 AI가 누구에게나 열리는 전환점으로 제시했다. 오픈AI 매출 정체 보도와 같은 주에 나온 발언이라 기대치 관리 성격도 함께 읽어야 한다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-04",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218097"
-    },
-    {
       "t": "에이전트 하네스에도 eBPF 같은 통제층이 필요하다",
       "c": "기술",
       "ci": "🤖",
@@ -19050,6 +18993,136 @@
       "fresh": "AI타임스",
       "date": "2026-12-04",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218111"
+    },
+    {
+      "t": "앤트로픽, 12월 21일 나스닥100 지수 편입 확정",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 83,
+      "d": "11월 상장한 앤트로픽이 한 달 만에 나스닥100에 들어간다 — 지수 추종 자금의 기계적 매수가 붙는 날짜가 12월 21일로 고정됐다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-05",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218132"
+    },
+    {
+      "t": "오픈AI, IPO 앞두고 '사용자 성장보다 매출' 로 전략 선회",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 79,
+      "d": "무료 사용자 확대 중심에서 유료 전환·매출 지표 중심으로 사내 우선순위를 바꿨다는 보도. 상장 밸류에이션 근거를 ARR로 옮기려는 움직임.",
+      "fresh": "AI타임스",
+      "date": "2026-12-05",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218128"
+    },
+    {
+      "t": "오픈AI 매출 정체 보도에 세계 AI주 급락…반도체가 직격",
+      "c": "경제",
+      "ci": "🤖",
+      "s": 77,
+      "d": "ARR 정체 보도가 '오픈AI가 1,000억 달러 연산 약정을 지킬 수 있나'라는 질문으로 번져 칩주부터 빠졌다. 엔비디아 10-Q 지연이 악재를 겹쳤다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-05",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218130"
+    },
+    {
+      "t": "Qwen 4 공개 — 온디바이스 실행을 앞세운 최신 모델군",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 76,
+      "d": "알리바바 Qwen 4가 '기기 내 실행'을 전면에 내세우고 나왔다. 로컬 추론 비용과 모바일 탑재 경쟁의 기준선이 다시 올라간다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-05",
+      "url": "https://news.hada.io/topic?id=38356"
+    },
+    {
+      "t": "네이버·쿠팡·무신사, '피클' 등 외부 AI 에이전트 접근 차단",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 74,
+      "d": "국내 플랫폼들이 쇼핑 대행 AI 에이전트의 자동 접근을 막기 시작했다. 에이전트 커머스의 1차 병목이 모델 성능 아니라 플랫폼 약관임을 보여주는 사례.",
+      "fresh": "AI타임스",
+      "date": "2026-12-05",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218106"
+    },
+    {
+      "t": "커서(Cursor)가 'Grok Build'로 이름을 바꾼다",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "AI 코딩 에디터 커서의 브랜드가 Grok Build로 전환된다는 공지. 코딩 에이전트 시장이 모델 공급자 브랜드로 흡수되는 방향.",
+      "fresh": "GeekNews",
+      "date": "2026-12-05",
+      "url": "https://news.hada.io/topic?id=38215"
+    },
+    {
+      "t": "클로드, 오픈AI 모델의 선행 연구를 끌어와 90년 묵은 수학 문제를 풀다",
+      "c": "과학",
+      "ci": "🤖",
+      "s": 68,
+      "d": "서로 다른 회사 모델의 중간 결과를 이어붙여 미해결 문제를 끝낸 사례. 모델 하나의 성능보다 '연구 파이프라인 조립'이 성과를 냈다는 점이 핵심.",
+      "fresh": "AI타임스",
+      "date": "2026-12-05",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218102"
+    },
+    {
+      "t": "Time to Ground — GUI 조작 에이전트가 사람의 효율에 닿을 수 있나",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 66,
+      "d": "화면 요소를 찾아 누르는 GUI 그라운딩을 사람의 작업 효율과 직접 비교한 측정. 자동화 도입 판단에 쓸 기준선 제시.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-05",
+      "url": "https://huggingface.co/papers/2611.41659"
+    },
+    {
+      "t": "Seoul World Model 2 — 지면부터 상공까지 실제 도시를 에이전트로 시뮬레이션",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 65,
+      "d": "도시 단위 환경을 에이전트가 돌아다니며 학습할 수 있게 만든 월드모델. 자율주행·로봇·도시계획 쪽 합성 데이터 수요와 맞물린다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-05",
+      "url": "https://huggingface.co/papers/2612.05086"
+    },
+    {
+      "t": "벤치마크 점수는 왜 왜곡되기 시작하나",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 64,
+      "d": "공개 벤치마크가 학습 데이터로 새어 들어가며 순위가 의미를 잃는 경로를 정리한 글. 모델 선택 때 점수만 보면 안 되는 이유.",
+      "fresh": "GeekNews",
+      "date": "2026-12-05",
+      "url": "https://news.hada.io/topic?id=38260"
+    },
+    {
+      "t": "From Visual Questions to Execution — 근거 기반 사후학습으로 체화 에이전트 훈련",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "시각 질의응답 데이터를 실제 행동 수행 능력으로 바꾸는 사후학습 기법. 로봇 데이터 수집 비용을 낮추는 방향.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-05",
+      "url": "https://huggingface.co/papers/2612.05163"
+    },
+    {
+      "t": "보안은 늘 다음 차례였다 — AI 업무 환경의 구멍",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 61,
+      "d": "사내 AI 도구 도입이 보안 검토를 앞질러 간 상태를 짚은 글. 같은 주 AWS 허니팟 집계(AI 대상 공격 +800%)와 방향이 같다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-05",
+      "url": "https://news.hada.io/topic?id=38186"
+    },
+    {
+      "t": "USDCraft v2 — 물리 속성을 가진 코드로 일상 사물을 스스로 모델링",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "시뮬레이션용 3D 사물을 프로그램으로 생성하고 스스로 고쳐나가는 방식. 로봇 학습용 가상 환경 제작 단가를 떨어뜨린다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-05",
+      "url": "https://huggingface.co/papers/2612.03411"
     }
   ],
   "learn": [
@@ -19904,6 +19977,18 @@
       "fresh": "GitHub",
       "date": "2026-12-04",
       "url": "https://github.com/khoj-ai/khoj"
+    },
+    {
+      "t": "Kiwoom-REST-API — 키움증권 공식 REST API SDK·CLI·MCP 서버",
+      "vendor": "기타",
+      "type": "MCP",
+      "ci": "🤖",
+      "s": 68,
+      "d": "키움증권이 직접 공개한 공식 SDK로, MCP 서버를 켜면 AI에게 내 계좌 조회·시세 질문을 맡길 수 있다.",
+      "content": "키움증권이 공식 계정으로 공개한 저장소로, 국내·미국 주식 337개 API를 파이썬 SDK, 명령줄 도구, 그리고 MCP 서버 세 가지 방식으로 제공한다. MCP 서버를 실행해 클로드 데스크톱 같은 AI 앱에 연결하면 '내 보유 종목 수익률 정리해줘' 처럼 말로 계좌·시세 데이터를 불러올 수 있어, 표를 직접 만들던 작업이 대화로 바뀐다. 시작에는 키움 Open API 신청과 앱키 발급이 필요하고 설정 파일에 키를 넣는 단계가 있어 완전한 초보에게는 한 번의 진입 장벽이 있다. 주문(매수·매도) 기능까지 열어두면 AI의 오판이 실제 체결로 이어질 수 있으니 처음에는 조회 전용 권한과 모의투자 환경으로만 붙이는 것이 안전하다. 난이도: 중급. 라이선스: Apache-2.0. GitHub 별 153개, 최근 갱신 2026-12-03 (2026-12-05 확인).",
+      "fresh": "GitHub",
+      "date": "2026-12-05",
+      "url": "https://github.com/Kiwoom-Securities/Kiwoom-REST-API"
     }
   ]
 }
