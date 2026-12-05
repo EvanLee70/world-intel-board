@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05 03:26",
+  "generated_at": "2026-12-05 04:53",
   "items": [
     {
       "id": "aaif-agent-commerce-protocol-x402-138m",
@@ -4369,6 +4369,17 @@
       "url": "https://globalcompetitionreview.com/article/ribera-eu-set-adopt-final-merger-guidelines-in-coming-days"
     },
     {
+      "id": "eu-nato-e5-ukraine-us-envoy-talks-statement",
+      "t": "미·EU·NATO·우크라이나·E5 공동성명 '특사급 협상 준비 완료'…러시아에 날짜 확정 요구",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 78,
+      "d": "12월 4~5일 위트코프·쿠슈너·그린키비치 미국 대표단과 프랑스·독일·이탈리아·폴란드·영국 안보보좌관, EU·NATO·우크라이나가 특사급 평화협상 준비가 끝났다는 공동성명을 냈고 러시아에 협상 날짜 확정을 요구했다.",
+      "fresh": "volatile",
+      "date": "2026-12-05",
+      "url": "https://tass.com/world/2229989"
+    },
+    {
       "id": "eu-norway-russia-visa-tightening-dec3",
       "t": "EU 27개국·노르웨이, 러시아 국민 비자 추가 제한 합의…관광 비자 최소화·군인 참전용사 금지, 솅겐 발급 2019년 400만→2025년 60만 건",
       "c": "국제",
@@ -4864,6 +4875,17 @@
       "url": "https://www.newsquawk.com/headlines/fed-discount-minutes-requests-by-seven-reserve-banks-to-maintain-the-existing-primary-credit-rate-and-requests-by-five-reserve-banks-to-increase-the-rate-requests-to-renew-secondary-and-seasonal-credit-formulas"
     },
     {
+      "id": "fed-fednow-intermediaries-final-rule",
+      "t": "연준, FedNow 중개기관 이용 허용 최종규칙 의결…국경간 결제의 해외 구간 코레스뱅크 중계 개방",
+      "c": "경제",
+      "ci": "📉",
+      "s": 76,
+      "d": "연방준비제도 이사회가 12월 1일 미국 은행·신용조합이 FedNow로 자금을 이전할 때 중개기관을 쓸 수 있게 하는 최종규칙을 의결했고, 12월 4일 관보 게재로 30일 뒤 발효된다.",
+      "fresh": "volatile",
+      "date": "2026-12-05",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
+    },
+    {
       "id": "fed-fsr-ai-top-stability-risk-87pct",
       "t": "연준 금융안정보고서, AI가 금융시스템 최대 위험으로 1위 — 시장 접촉자 87%가 지목(5월 50%), 미착수 AI 인프라 부채·보증·리스가 3조 달러 초과 가능",
       "c": "경제",
@@ -5225,6 +5247,17 @@
       "fresh": "volatile",
       "date": "2026-12-04",
       "url": "https://mlq.ai/news/ftse-100-tops-11000-milestone-as-relx-diageo-and-astrazeneca-lead-defensive-uk-rally/"
+    },
+    {
+      "id": "fujifilm-hsinchu-cmp-materials-plant-complete",
+      "t": "후지필름, 대만 신주 반도체 소재 신공장 완공…CMP 슬러리 생산능력 2배 이상, 2027년 4월 가동",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 78,
+      "d": "후지필름이 12월 1일 대만 신주 반도체 소재 공장 완공을 발표했고, 연면적 2만5000㎡ 이상 규모로 CMP 슬러리·세정제·현상액 생산능력을 2배 이상 늘려 2027년 4월부터 가동한다.",
+      "fresh": "volatile",
+      "date": "2026-12-05",
+      "url": "https://xenospectrum.com/en/fujifilm-hsinchu-semiconductor-materials-plant/"
     },
     {
       "id": "full-fat-dairy-journal-nutrition-no-adverse-lipids",
@@ -8135,10 +8168,10 @@
       "t": "당정, 5차 국가철도망에 103.6조원 투입 확정…GTX D·E·F 반영, 비수도권 60%",
       "c": "경제",
       "ci": "📉",
-      "s": 84,
+      "s": 86,
       "d": "정부·여당이 2026~2035년 5차 국가철도망 구축계획 투자액을 103조6000억원(4차 대비 2.4배)으로 확정했고, GTX D·E·F 노선에 12조1000억원을 배분하며 전체의 60%를 비수도권에 반영한다.",
       "fresh": "volatile",
-      "date": "2026-12-02",
+      "date": "2026-12-05",
       "url": "https://www.etoday.co.kr/news/view/2655617"
     },
     {
@@ -9341,6 +9374,17 @@
       "url": "https://ladybird.org/posts/alpha/"
     },
     {
+      "id": "lagarde-wef-chair-ecb-succession-de-cos",
+      "t": "WEF 이사회, 라가르드 ECB 총재를 차기 의장으로 만장일치 선출…3월 하순 취임, 후임엔 데 코스 지명",
+      "c": "경제",
+      "ci": "📉",
+      "s": 81,
+      "d": "세계경제포럼 이사회가 12월 4일 만장일치로 크리스틴 라가르드 ECB 총재를 차기 의장으로 선출해 3월 하순 취임 예정이며, ECB 후임으로는 파블로 에르난데스 데 코스 전 스페인 중앙은행 총재가 지명됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-05",
+      "url": "https://thursdaytimes.com/2026/12/05/news/economy/lagarde-picked-chair-world-economic-forum/"
+    },
+    {
       "id": "langchain-300m-series-c-capitalg",
       "t": "랭체인, 캐피털G 주도 3억 달러 시리즈C…기업가치 30억 달러로 1년 만에 2.4배, 랭스미스 7,000개 조직 확보",
       "c": "기술",
@@ -9933,6 +9977,17 @@
       "fresh": "volatile",
       "date": "2026-11-05",
       "url": "https://www.voakorea.com/a/8218944.html"
+    },
+    {
+      "id": "meprin-beta-alzheimer-csf-biomarker",
+      "t": "메프린-베타, 알츠하이머 새 바이오마커 후보로 제시…뇌·척수액 농도가 브라크 단계와 함께 상승",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 60,
+      "d": "12월 4일 공개된 연구에서 알츠하이머 환자의 전두피질과 척수액에서 활성형 메프린-베타 농도가 높고 브라크 병기 진행에 따라 함께 올라가, 이 단백질이 새로운 생물학적 표지자가 될 수 있다는 결과가 제시됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-05",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128193135.htm"
     },
     {
       "id": "merck-kgaa-rpid-075-tender-commence",
@@ -17555,6 +17610,12 @@
       "strength": 0.8
     },
     {
+      "t": "임차 단가는 H100 대비 43% 낮게 찍히는데 게임사는 자가 데이터센터를 짓기로 했다 — 판정은 발표 규모가 아니라 '2027년 6월 30일까지 GPU 구매를 실제로 끝냈는가'에서 날 전망",
+      "d": "크래프톤이 12월 1일 이사회에서 AI 데이터센터 자회사 설립 2,500억원과 GPU 2,770억원을 의결해 GPU 구매를 2027년 6월 30일까지 끝내기로 한 반면, 텐센트는 오라클 해외 용량 10만 장을 H100 표준 임대료보다 약 43% 낮은 함의 단가로 5년 임차했고 메타도 Crux AI 375MW·구글 클라우드 TPU를 수백억 달러 규모로 임차 협상 중이다. 트렌드포스의 2027년 HBM 혼합 ASP +122% 전망이 자가 보유 쪽 원가를 올리는 축이어서, 비하이퍼스케일러의 조달 방식 선택이 2027년 상반기 집행 여부에서 갈릴 가능성을 전망한다.",
+      "conf": "낮음",
+      "strength": 0.8
+    },
+    {
       "t": "COP31 최종 결정문에서 화석연료 문구가 빠진 자리에 숫자 붙은 CCUS 목표가 들어가, 정책 수요가 '감축 규제'에서 '포집 설비 발주'로 옮겨갈 전망",
       "d": "11월 19일 COP31 수정 초안이 화석연료 감축 문구를 삭제하고 2035년 연 5억 톤 CCUS 목표를 넣은 채 폐막 예정일을 넘겨 연장 협상에 들어갔다. 최종본이 이 구조로 채택되면 CCUS 밸류체인에 중기 발주 기대가 실리고 재생에너지 조기 전환 전제의 포지션은 불리해질 가능성을 전망한다.",
       "conf": "중간",
@@ -18296,7 +18357,7 @@
       "t": "미국 밖 개인의 미 주식 수요가 허구 채널에서 적발되고 합법 채널이 이틀 뒤 열리는 주 — 다음 분기점이 가격이 아니라 '명세서에 찍힌 포지션이 실제로 체결됐는가'로 옮겨갈 전망",
       "d": "SEC가 2026년 12월 4일 나스닥 상장 브로커 Freedom Holding을 미국 주식 주문 약 40억 달러 미집행 혐의로 제소한 같은 주에, 5개 미국 거래소가 12월 6일부터 해외 투자자용 23시간 세션을 개시한다. 한국 개인은 이미 닷새에 2조 9,820억 원을 미 주식에 넣고 74%를 3배 레버리지 ETF 한 종목에 집중시킨 상태다. 국경 밖 미 주식 접근 수요의 실사 항목이 수익률에서 집행·보관 실체로 옮겨갈 가능성을 전망한다.",
       "conf": "낮음",
-      "strength": 0.7
+      "strength": 0.8
     },
     {
       "t": "중동 공급 교란과 서반구 대체 공급원 일정표, 원유 수급 재편 전망",
@@ -19071,126 +19132,6 @@
       "date": "2026-11-18"
     },
     {
-      "t": "Z.ai GLM-5.2 공개, 오픈 모델 판도 흔들다",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 70,
-      "d": "중국계 오픈웨이트 모델이 다시 상단을 치면서 자체 호스팅 비용 비교군이 바뀐다 — 폐쇄형 API 가격 협상의 대체재.",
-      "fresh": "The Neuron",
-      "date": "2026-12-05",
-      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-4-2026/"
-    },
-    {
-      "t": "OpenAI 'Astra', 미공개 이론물리 문제 50개 중 49개 풀어",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 68,
-      "d": "수브라트 라주 연구진이 출판 전 문제 50개를 에이전트에 던진 결과 최상위 모델이 49개를 해결하고 인간 전문가 오류도 지적했다는 보고.",
-      "fresh": "AroundPrague",
-      "date": "2026-12-05",
-      "url": "https://aroundprague.cz/en/news/science/ai-solved-49-of-50-physics-problems-and-caught-errors-made-by-human-experts"
-    },
-    {
-      "t": "구글 AMIE, 진단에서 '지속 관리'로 확장",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 64,
-      "d": "의료 대화 에이전트의 범위를 1회성 진단에서 경과 관리까지 넓힌 연구 업데이트 — 임상 워크플로 침투 지점이 바뀐다.",
-      "fresh": "The Neuron",
-      "date": "2026-12-05",
-      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-4-2026/"
-    },
-    {
-      "t": "EmbodiVerse — 1,000개 과제·143개 신체, 프런티어 모델 대부분 실패",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 60,
-      "d": "로봇 형태 143종에 과제 1,000개를 걸어 평가한 결과 최신 모델도 대부분 실패 — 체화 에이전트 상용화 기대치를 내리는 벤치마크.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-05",
-      "url": "https://huggingface.co/papers/2612.04362"
-    },
-    {
-      "t": "Towards Training Your Language Flow Model from Scratch",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 56,
-      "d": "자기회귀 대신 플로우 기반 언어모델을 처음부터 학습하는 레시피 제시 — 학습·추론 비용 구조가 다른 대안 경로.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-05",
-      "url": "https://huggingface.co/papers/2612.06003"
-    },
-    {
-      "t": "알트먼, 2027년 'AI 르네상스' 예고…\"누구나 우주 최고의 지능 활용\"",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "오픈AI CEO의 내년 전망 발언 — IPO를 앞둔 서사 관리 성격이 커서 수치 근거는 제시되지 않았다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-05",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218097"
-    },
-    {
-      "t": "\"AI 안전 명분으로 개발 경쟁 가속\"…앤트로픽에 잇따르는 비판",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 55,
-      "d": "안전 연구 공개가 경쟁 가속의 명분으로 쓰인다는 업계·학계 비판 정리 — IPO·지수 편입 국면에서 평판 리스크 항목.",
-      "fresh": "AI타임스",
-      "date": "2026-12-05",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218078"
-    },
-    {
-      "t": "미니맥스 M4 공개…2.74조 파라미터를 중국산 AI 칩에 맞춰 최적화",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "중국 미니맥스가 2조 7,400억 파라미터 모델 M4를 내놨다. 엔비디아가 아니라 중국산 가속기에서 돌아가도록 맞춘 설계로, 수출통제 아래 중국 모델 공급망이 자체 칩 쪽으로 굳어지는 흐름을 보여준다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-05",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218100"
-    },
-    {
-      "t": "딥시크, 고성능 모델의 오픈웨이트 공개를 제한하기로",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 70,
-      "d": "딥시크가 안전 우려를 이유로 최상위 성능 모델의 가중치 공개를 제한한다고 밝혔다. 중국계 오픈웨이트에 의존해 온 기업·연구자의 조달 경로가 좁아지는 변화다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-05",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218098"
-    },
-    {
-      "t": "런웨이, IPO 주관사에 모건스탠리 추가",
-      "c": "경제",
-      "ci": "🤖",
-      "s": 66,
-      "d": "AI 영상 생성 업체 런웨이가 상장 주관단을 확대했다. 범용 AI 서비스 쪽 사업 방향은 아직 불확실하다는 평가가 함께 나온다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-05",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218099"
-    },
-    {
-      "t": "SubQ Servant, 400만 토큰 처리로 트랜스포머 대체 노린다",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 64,
-      "d": "400만 토큰 입력을 다루는 새 추론 모델이 트랜스포머 기반 구조를 대체하겠다고 나섰다. 긴 문서·코드베이스를 통째로 넣는 작업의 비용 구조가 바뀔지가 관전 포인트다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-05",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218109"
-    },
-    {
-      "t": "메타 뮤즈 챗봇 기기, 판매 예상 초과…후속 제품 검토",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "메타의 AI 기기 뮤즈가 예상보다 많이 팔려 회사가 후속 모델 개발을 검토하고 있다. AI 전용 하드웨어 수요가 실제로 존재하는지에 대한 첫 숫자다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-05",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218115"
-    },
-    {
       "t": "Lumine 2 — AAA 게임을 끝까지 깨는 오픈 범용 에이전트",
       "c": "기술",
       "ci": "🤖",
@@ -19269,6 +19210,126 @@
       "fresh": "GeekNews",
       "date": "2026-12-05",
       "url": "https://news.hada.io/topic?id=38365"
+    },
+    {
+      "t": "알리바바 Qwen4-35B-A3B 공개 — Apache 2.0 MoE, 텍스트·이미지·영상 입력에 네이티브 컨텍스트 104만 8,576토큰",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 87,
+      "d": "12월 3일 올라온 오픈웨이트 모델이 12월 4일 허깅페이스 트렌딩 1위. 노트북급에서 돌아가는 35B(활성 3B) 규모에 100만 토큰 컨텍스트와 멀티모달 입력을 Apache 2.0으로 풀어, 사내 문서 전체를 한 번에 넣는 구성이 라이선스 비용 없이 가능해졌다.",
+      "fresh": "App Developer Magazine",
+      "date": "2026-12-05",
+      "url": "https://appdevelopermagazine.com/qwen-releases-qwen4-35b-a3b/"
+    },
+    {
+      "t": "마이크로소프트 MAI-Transcribe-2.5 공개 — 1시간 음성을 6초 미만에 전사, 시간당 0.10달러·60개 언어 WER 23% 감소",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 81,
+      "d": "12월 3일 애저 스피치·Microsoft Foundry 퍼블릭 프리뷰. 제미나이·Scribe v3·GPT-Transcribe보다 3.7~8.7배 빠르다고 주장하고 OpenRouter·버셀로도 배포해, 음성 전사 단가가 시간당 0.10달러 선으로 내려갔다.",
+      "fresh": "nowosci.ai",
+      "date": "2026-12-05",
+      "url": "https://nowosci.ai/en/article/microsoft-mai-transcribe-2-5-hour-audio-six-seconds"
+    },
+    {
+      "t": "구글 MedGemma 2 공개 — Gemma 4 기반 26B MoE(토큰당 4B 활성)와 E4B, 의료 툴 호출·폰 오프라인 구동",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 79,
+      "d": "12월 3일 발표. 승인된 의료기록 조회, 임상 점수 계산, 진료 가이드라인 근거 제시, 전자의무기록 분석과 출처 인용까지 네이티브 툴 호출로 처리한다. E4B는 폰에서 완전 오프라인 구동되고 허깅페이스·구글 클라우드·온프레미스로 배포된다.",
+      "fresh": "Google Research 블로그",
+      "date": "2026-12-05",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+    },
+    {
+      "t": "NSA, 국가안보 관련 시스템 운영 기관·계약업체에 양자내성암호 전환 '즉시 가속' 요구",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 84,
+      "d": "최첨단 AI 모델이 기존 암호 체계의 취약점을 찾아낸 사례가 나온 직후 발표돼, PQC 마이그레이션이 권고에서 조달 요건으로 넘어가는 분기점이다. 보안 벤더·HSM·TLS 종단 교체 수요에 직접 걸린다.",
+      "fresh": "The Neuron",
+      "date": "2026-12-05",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-4-2026/"
+    },
+    {
+      "t": "앤트로픽·아마존·애플·클라우드플레어·구글·마이크로소프트·오픈AI·오라클 8개사, 양자내성 전환 가이던스 지지 공동성명",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 80,
+      "d": "주요 클라우드·단말·모델 공급사가 한꺼번에 같은 가이던스를 지지해, 고객사 암호 라이브러리 교체 일정이 벤더 로드맵 쪽에서 먼저 고정될 가능성이 커졌다.",
+      "fresh": "aienews.org",
+      "date": "2026-12-05",
+      "url": "https://aienews.org/digest/2026-12-04/"
+    },
+    {
+      "t": "앤트로픽, 안전성 평가에 METR 팀에 '직원급 접근권' 부여…허깅페이스 등 복수 기관과 추가 논의",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 73,
+      "d": "외부 평가기관에 내부와 동등한 접근을 주는 형태는 자율 감독에서 가장 강한 수준이다. 프런티어 랩 외부감사인 선임 시한(12월 31일) 국면에서 '어디까지 열어주는가'의 선례가 된다.",
+      "fresh": "Anthropic 뉴스룸",
+      "date": "2026-12-05",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "t": "미스트랄 Crashtral 공개 — 15억 파라미터 물리 파운데이션 모델로 차량 정면충돌 변형·응력·소성변형 예측",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 76,
+      "d": "유한요소 해석을 대체하려는 소형 물리 모델. 충돌 시뮬레이션 1회당 수 시간 걸리던 설계 루프를 줄이는 쪽이라, 완성차·부품사 CAE 라이선스 구조에 영향을 줄 수 있다.",
+      "fresh": "AI Daily Digest",
+      "date": "2026-12-05",
+      "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-4-2026-agent-swarms-claim-a-42-year-old-math-conjecture-baseten-closes-jm5"
+    },
+    {
+      "t": "딥마인드, 42년 된 수학 추측 관련 260쪽 프리프린트 2건을 공개 저장소에 올림 — 멀티에이전트 하네스 Cogentic과 Aletheia 2 사용",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "12월 3일 이른 시각 깃허브 공개. 저자는 딥마인드·콩코디아대 Carlo Pagano 1인 명의이고, 내부 제미나이 4를 돌리는 Cogentic이 결과를 내고 Aletheia 2가 정리·재작성을 도왔다. 증명 검증은 아직 커뮤니티 몫이다.",
+      "fresh": "explainX",
+      "date": "2026-12-05",
+      "url": "https://explainx.ai/catch-up-on-ai/2026-12-04"
+    },
+    {
+      "t": "Mend.io 조사: 개발자 70%가 '프로덕션 코드의 4분의 1 이상을 AI가 쓴다'고 답",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 66,
+      "d": "코드 생성 도구가 실험 단계를 지나 운영 코드 비중으로 넘어간 비율 지표. 코드 보안·SCA·심사 도구 수요의 밑단 근거가 되지만 자기보고 설문이라 과대 추정 여지가 있다.",
+      "fresh": "AI Weekly",
+      "date": "2026-12-05",
+      "url": "https://aiweekly.co/ai-news-today"
+    },
+    {
+      "t": "Seoul World Model 2 — 지상부터 상공까지 실제 도시를 에이전트로 시뮬레이션 (업보트 71, HF 1위)",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 67,
+      "d": "12월 4일 허깅페이스 데일리 페이퍼 최상위. 실제 도시를 지상·공중 양쪽에서 에이전트가 돌아다니는 월드 모델로 재현해, 자율주행·드론 배송 정책 학습용 합성 환경 쪽에 쓰임새가 있다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-05",
+      "url": "https://github.com/hyeonseo2/daily-huggingface/issues/315"
+    },
+    {
+      "t": "Agentic Geometric Perception — 기하 인식을 에이전트 절차로 바꾼 논문 (업보트 48)",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "단발 추론 대신 도구를 불러 기하 구조를 단계적으로 확인하게 만든 접근. 도면·CAD·검사 자동화처럼 정확한 기하 판정이 필요한 업무 쪽 전처리로 연결될 수 있다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-05",
+      "url": "https://github.com/hyeonseo2/daily-huggingface/issues/314"
+    },
+    {
+      "t": "From Visual Questions to Execution — 근거 기반 에이전틱 사후학습으로 체화 에이전트 학습 (업보트 35)",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "시각 질문에 답하는 데서 멈추지 않고 실제 실행까지 잇는 사후학습 레시피. 로봇·체화 에이전트의 데이터 병목을 사후학습으로 우회하려는 계열이다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-05",
+      "url": "https://trendoday.com/hugging-face/papers/2026/12/04"
     }
   ],
   "learn": [
@@ -20171,6 +20232,42 @@
       "fresh": "GitHub",
       "date": "2026-12-05",
       "url": "https://github.com/huggingface/smol-course"
+    },
+    {
+      "t": "whisper.cpp — 인터넷 없이 내 컴퓨터에서 음성을 글로 바꿔주는 프로그램",
+      "vendor": "기타",
+      "type": "로컬AI",
+      "ci": "🤖",
+      "s": 68,
+      "d": "회의 녹음이나 영상 파일을 외부 서버에 올리지 않고 내 PC에서 한국어 포함 여러 언어로 전사한다.",
+      "content": "오픈AI가 공개한 음성인식 모델 위스퍼를 C/C++로 다시 짜서, 파이썬이나 그래픽카드 없이도 일반 노트북에서 돌아가게 만든 프로그램이다. 녹음 파일을 올려 쓰는 유료 전사 서비스와 달리 파일이 밖으로 나가지 않아, 사내 회의록이나 인터뷰처럼 외부에 보내기 곤란한 음성에 맞다. 모델 파일을 한 번 내려받으면 그 뒤로는 비용이 들지 않는다. 다만 설치는 터미널에서 명령을 몇 줄 입력하는 방식이고 설치형 앱처럼 클릭만으로 끝나지 않아, 처음에는 안내 문서를 따라가며 30분쯤 걸린다고 보면 된다. 난이도: 중급. 라이선스: MIT. GitHub 별 55902개, 최근 갱신 2026-12-01 (2026-12-05 확인).",
+      "fresh": "GitHub",
+      "date": "2026-12-05",
+      "url": "https://github.com/ggml-org/whisper.cpp"
+    },
+    {
+      "t": "haystack — 내 문서를 근거로 답하게 만드는 RAG 조립 도구",
+      "vendor": "기타",
+      "type": "데이터·RAG",
+      "ci": "🤖",
+      "s": 57,
+      "d": "사내 문서를 검색해 그 내용을 근거로 답하는 시스템을 부품 단위로 이어 붙여 만든다.",
+      "content": "문서를 쪼개 저장하고, 질문이 들어오면 관련 대목을 찾아 모델에게 넘겨 답을 만들게 하는 과정을 '파이프라인' 부품으로 나눠 조립하는 프레임워크다. 챗봇에 회사 규정이나 매뉴얼을 물려 '근거를 인용하는 답'을 만들려 할 때 쓴다. 특정 모델 회사에 묶이지 않고 오픈AI·클로드·로컬 모델을 바꿔 끼울 수 있는 점이 장점이다. 다만 파이썬 코드를 직접 쓰는 도구여서 비개발자가 혼자 구축하기는 어렵고, 외주나 사내 개발자에게 ‘이 방식으로 해달라’고 지정하는 용도로 보는 편이 현실적이다. 난이도: 개발자용. 라이선스: Apache-2.0. GitHub 별 27165개, 최근 갱신 2026-12-05 (2026-12-05 확인).",
+      "fresh": "GitHub",
+      "date": "2026-12-05",
+      "url": "https://github.com/deepset-ai/haystack"
+    },
+    {
+      "t": "langchain — AI 에이전트를 만들 때 가장 널리 쓰이는 공통 부품 모음",
+      "vendor": "기타",
+      "type": "에이전트 프레임워크",
+      "ci": "🤖",
+      "s": 58,
+      "d": "여러 AI 모델과 검색·도구 호출을 같은 방식으로 다루게 해주는, 사실상 업계 표준에 가까운 라이브러리.",
+      "content": "모델 회사마다 다른 호출 방식을 하나의 공통 틀로 감싸, 오픈AI에서 클로드로 바꿔도 코드를 거의 그대로 쓸 수 있게 해주는 도구다. 여기에 문서 검색, 외부 도구 호출, 대화 기록 관리 같은 자주 쓰는 부품이 함께 들어 있어, 에이전트를 처음부터 짜는 시간을 줄인다. 별 15만 개로 이 분야에서 가장 많이 쓰이는 만큼 참고 예제와 질문 답변이 많아, 개발자에게 작업을 맡길 때 의사소통 비용이 낮다는 실무적 이점이 있다. 다만 부품이 너무 많아 처음 보면 구조 파악이 어렵고 버전 간 변경이 잦아, 비개발자가 직접 다룰 도구는 아니다. 난이도: 개발자용. 라이선스: MIT. GitHub 별 150399개, 최근 갱신 2026-12-05 (2026-12-05 확인).",
+      "fresh": "GitHub",
+      "date": "2026-12-05",
+      "url": "https://github.com/langchain-ai/langchain"
     }
   ]
 }
