@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05 21:55",
+  "generated_at": "2026-12-05 23:20",
   "items": [
     {
       "id": "aaif-agent-commerce-protocol-x402-138m",
@@ -8736,6 +8736,17 @@
       "url": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251029"
     },
     {
+      "id": "korea-energy-cost-indexation-subcontract-dec3",
+      "t": "납품대금 연동제, 12월 3일부터 전기·가스 등 에너지경비까지 확대 — 납품대금 10% 이상이 요건",
+      "c": "경제",
+      "ci": "📉",
+      "s": 75,
+      "d": "개정 상생협력법 시행으로 2026년 12월 3일부터 납품대금 연동제 대상이 원재료에서 전기·가스·유류 등 에너지경비로 확대됐고, 에너지 요금이 납품대금의 10% 이상일 때 적용된다.",
+      "fresh": "volatile",
+      "date": "2026-12-05",
+      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=749174"
+    },
+    {
       "id": "korea-ev-competitiveness-package-tf",
       "t": "재경부 '기업활력 TF' 11월 5일 첫 회의…'전기차도 국내생산 세액공제 대상에' 건의, 전기차 경쟁력 강화방안 11월 중 발표",
       "c": "경제",
@@ -8998,6 +9009,17 @@
       "fresh": "volatile",
       "date": "2026-12-05",
       "url": "https://news.mtn.co.kr/article/2026120309291667870"
+    },
+    {
+      "id": "korea-motie-2027-budget-134tn-semiconductor-special-account",
+      "t": "산업통상부 2027년 예산 13조4,300억원 확정 — 반도체특별회계 2.6조 신설·서남권 클러스터 1.5조",
+      "c": "경제",
+      "ci": "📉",
+      "s": 83,
+      "d": "산업통상부 2027년 예산이 13조4,300억원(+42.3%)으로 확정되고 반도체특별회계 2조6,000억원이 신설돼, 반도체 지원이 연례 재량 예산에서 고정 재원으로 바뀌었다.",
+      "fresh": "volatile",
+      "date": "2026-12-05",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720270"
     },
     {
       "id": "korea-naesin-smart-device-all-subject-zero",
@@ -13092,6 +13114,17 @@
       "url": "https://cybersecuritynews.com/php-critical-vulnerabilities/"
     },
     {
+      "id": "pipedream-platform-shutdown-api-key-theft",
+      "t": "Pipedream, API 키 탈취로 통합 플랫폼 전면 중단 — 12월 4일 17:27 UTC부터 복구 시점 미공개",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 85,
+      "d": "Pipedream이 워크스페이스 초대 기능 취약점으로 고객 정적 API 키를 탈취당한 뒤 12월 4일 플랫폼 전체를 중단했고, 공격자가 일부 사용자 명의로 제3자 시스템을 호출했다.",
+      "fresh": "volatile",
+      "date": "2026-12-05",
+      "url": "https://timelinedigi.com/news/pipedream-integration-platform-offline-after-api-key-theft-what-businesses-should-do"
+    },
+    {
       "id": "pmdd-three-subtypes-nature-comms-uppsala",
       "t": "웁살라대, 월경전불쾌장애(PMDD)는 3개 아형…환자 98%가 두 주기에서 아형이 바뀌었다",
       "c": "과학",
@@ -15204,6 +15237,17 @@
       "url": "https://www.globenewswire.com/news-release/2026/12/03/3414474/0/en/stmicroelectronics-to-expand-silicon-photonics-design-and-development-capabilities-with-the-acquisition-of-picadvanced.html"
     },
     {
+      "id": "stadium-crowd-crush-67-events-scientific-reports",
+      "t": "경기장 압사 참사 67건·사망 1,470명 전수 분석 — 사망자 88%가 1인당 GDP 2만 달러 미만 국가",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 51,
+      "d": "사이언티픽 리포츠 12월 5일 논문이 1979~2025년 경기장 압사 67건·사망 1,470명을 42개국에서 분석해, 사망의 88%가 1인당 GDP 2만 달러 미만 국가와 1950~1990년 건설 시설에 몰렸다고 보고했다.",
+      "fresh": "volatile",
+      "date": "2026-12-05",
+      "url": "https://www.nature.com/articles/s41598-026-78422-4"
+    },
+    {
       "id": "stanchart-bitcoin-targets-halved-60k-2026",
       "t": "스탠다드차타드, 비트코인 목표가 2030년까지 전 구간 반토막",
       "c": "경제",
@@ -15455,6 +15499,17 @@
       "fresh": "volatile",
       "date": "2026-11-05",
       "url": "https://asia.nikkei.com/economy/trade/taiwan-and-japan-eye-trade-deal-akin-to-taipei-london-pact-sources-say"
+    },
+    {
+      "id": "taiwan-japan-trade-pact-signing-next-week",
+      "t": "대만-일본 경제무역협정 '다음 주' 서명 예정 — 5대 분야, 반도체·공급망 협력 포함",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 63,
+      "d": "대만 집권 민진당 추즈웨이 의원이 12월 2일 입법원에서 대만-일본 경제무역협정을 다음 주 서명한다고 밝혔고, 협정은 경제 회복력·방재·디지털 무역 등 5대 분야를 담는다.",
+      "fresh": "volatile",
+      "date": "2026-12-05",
+      "url": "https://news.jkn.co.kr/post/1142248"
     },
     {
       "id": "taiwan-supplementary-budget-defense-deadlock-nov6",
@@ -18062,7 +18117,7 @@
       "t": "AI 글 탐지 벤더 간 벤치마크 상호반박 — 조달 조건이 '탐지율'에서 '독립 재현된 오탐률'로 옮겨갈 전망",
       "d": "팬그램이 오탐률 0.01%로 2억 5,000만 달러 밸류를 받은 반면 GPT제로는 0.002%를 주장하며 팬그램4의 피어리뷰 변조 탐지율을 58.7%로 공개 반박했고, 같은 주 네이처 MI 논문은 LLM 출력의 어휘는 다양한데 의미는 수렴한다고 보고했다. 세 건 모두 독립 재현이 없어 학교·학술지·채용 측의 조달 조건이 벤더 자체 벤치마크에서 제3자 검증으로 옮겨갈 가능성이 있다.",
       "conf": "중간",
-      "strength": 0.7
+      "strength": 0.8
     },
     {
       "t": "AI 조기진단의 증거가 영상 밖(전자의료기록 12개월 선행)과 영상 안(자율판독 17편)에서 동시에 나온 2주, 11월 29일 RSNA가 '보조에서 자율'의 가격 분기점이 될 전망",
@@ -18296,7 +18351,7 @@
       "t": "의료 AI가 무작위배정 임상 두 건에서 1차 평가변수를 충족했는데 최대 기여 항목은 둘 다 '프로세스 지표'였다 — 조달 근거가 임상결과가 아니라 청구코드·진단 확실성으로 좁혀질 전망",
       "d": "앰비언트 AI의 24주 개인 무작위배정 임상(의료진 66명)은 소진 감소와 진단 청구코드 개선(P<0.001)을 보였으나 직업적 성취감은 유의하게 올리지 못했고, 클리어리 PARAMOUNT는 승률비 2.00(p<0.0001)로 1차 평가변수를 충족했으나 최대 기여 항목이 경성 심혈관 사건이 아니라 '진단 확실성'(승차 16.6%p)이었다. 의료 AI 구매 심사 기준이 임상결과 개선이 아니라 수익주기·프로세스 지표로 좁혀질 가능성을 전망한다.",
       "conf": "낮음~중간",
-      "strength": 0.6
+      "strength": 0.7
     },
     {
       "t": "해안 침수의 세 층(해수면 가속·엘니뇨 정점·상단 꼬리 하향)이 11월에 각각 수치로 특정됐고, 샌프란시스코 조위 기록 경신이 그 조합의 첫 실현 사례 — 12월 엘니뇨 정점 구간에 태평양 연안 기록 경신이 추가로 나올 전망",
@@ -18743,6 +18798,12 @@
       "strength": 1.0
     },
     {
+      "t": "인도가 12월 11~16일 2주 안에 교역개방(EU FTA 서명)·관세협상(301(b) 17%)·금리긴축(레포 6.00%)·자본시장 개방(타타선즈 상장계획)을 동시에 통과시키는 국면 — 인도 자산의 가격결정 변수가 '성장'에서 '정책 집행 일정'으로 옮겨갈 전망",
+      "d": "인도-EU FTA 12월 16일 브뤼셀 서명, 타타선즈 상장 이행계획 RBI 제출 시한 12월 11일, 12월 4일 RBI 레포금리 50bp 전격 인상(6.00%), 미국 301(b)조 인도 관세 '타결 시 17%·미타결 시 25%'가 모두 같은 2주 창에 겹쳐, 인도 교역·금리·자본조달 세 채널이 동시에 움직이는 국면이 될 전망이다.",
+      "conf": "중간",
+      "strength": 0.8
+    },
+    {
       "t": "사흘 사이 오픈웨이트 가중치 6건이 공개되고 구매 측은 예산을 깎은 국면, 추론 원가 디플레이션이 API 매출 구조를 먼저 압박할 전망",
       "d": "11월 4~6일 ERNIE 5.5 Flash Base·Kimi K3.1 Pro·Ling-3.2-flash·Ripple-65B·Inkling 2 Small·Kanana-2-v-decide가 연달아 공개되고 구글이 영상 생성가를 30% 내린 반면 레볼루트는 자체호스팅으로 90% 절감하고 애플은 AI 예산을 3분의 2 깎아, 추론 원가 하락이 수요 측 지출 통제와 맞물릴 가능성을 전망한다.",
       "conf": "중간",
@@ -18805,6 +18866,12 @@
     {
       "t": "일본 소재·아날로그 업체가 같은 주에 택한 건 그린필드 팹이 아니라 '고객 옆 증설'과 '유휴 설비 전용' — AI 공급망 비메모리 구간의 다음 병목을 전망",
       "d": "후지필름이 12월 1일 대만 신주 CMP 슬러리 공장을 완공해 대만 캐파를 2배 이상으로 늘리고, 르네사스는 샤프 가메야마 제2 LCD 공장을 700억 엔에 인수해 AI 서버용 PMIC 전공정 팹으로 전환한다. 둘 다 저비용 경로를 택했다는 공통점에서 다음에 좁혀질 병목을 전망한다.",
+      "conf": "중간",
+      "strength": 0.6
+    },
+    {
+      "t": "이틀 사이 KEV에 오른 두 취약점이 모두 CWE-863 권한부여 오류이고 모두 관리·백업 평면이어서 — 연방 조치 기한이 등재 후 2주 이내로 압축되고 '패치 완료'가 사고 종결로 인정되지 않는 쪽으로 옮겨갈 전망",
+      "d": "Azure API Management의 CVE-2026-139934(CVSS 9.8, 기한 12월 7일)와 아크로니스 백업 플러그인의 CVE-2026-87887(기한 12월 17일)이 12월 3~4일 이틀 사이 CISA KEV에 등재됐다. 둘 다 CWE-863 권한부여 오류로 인증 없이 관리 작업과 시크릿에 도달하는 구조여서, 대응의 초점이 패치 적용에서 노출 기간 중 유출된 자격증명 교체로 옮겨갈 전망이다.",
       "conf": "중간",
       "strength": 0.6
     },
@@ -19937,86 +20004,6 @@
       "url": "https://www.anthropic.com/news/joint-statement-cryptography"
     },
     {
-      "t": "마이크로소프트 AI CEO \"재귀적 자기개선은 이미 시작\"…6~18개월 내 초지능 가능성 언급",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 66,
-      "d": "성능 개선 속도가 현재의 지수 성장보다 더 빨라질 수 있고 앞으로 12개월의 결정이 중요하다는 주장. 경영진 발언이라 근거 데이터는 제시되지 않음.",
-      "fresh": "AI타임스",
-      "date": "2026-12-05",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218142"
-    },
-    {
-      "t": "오픈AI, 자사가 직접 고른 외부 안전성 평가기관의 접근 권한을 제한해 논란",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 64,
-      "d": "평가기관 선정과 접근 범위를 모델 제공사가 쥐고 있다는 구조적 문제가 드러난 사례. 제3자 검증을 전제로 한 규제 설계에 직접 영향.",
-      "fresh": "AI타임스",
-      "date": "2026-12-05",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218140"
-    },
-    {
-      "t": "딥시크·문샷·미니맥스, 피지컬 AI 본격화…로봇 두뇌 경쟁 가세",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "중국 LLM 3社가 언어모델 역량을 제조 기반과 묶어 로봇 제어로 확장. 휴머노이드 부품·구동계 공급망 수요에 연결되는 움직임.",
-      "fresh": "AI타임스",
-      "date": "2026-12-05",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218141"
-    },
-    {
-      "t": "벤치마크 점수가 왜곡되기 시작한 이유 — 지수 개정과 Terminal-Bench 2.1 이후의 하락",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 60,
-      "d": "에이전트 벤치마크 지수가 개정될 때 점수가 구조적으로 어떻게 움직이는지 분석. 모델 선택을 점수표로 하는 조달·도입 판단에 쓸 수 있는 반례 모음.",
-      "fresh": "GeekNews",
-      "date": "2026-12-05",
-      "url": "https://folkbench.com/ko/blog/why-benchmark-results-are-distorting"
-    },
-    {
-      "t": "Ephyra — 데이터독이 공개한 AI 에이전트용 속성 기반 테스트 라이브러리",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "에이전트 동작을 개별 사례가 아니라 '항상 성립해야 하는 속성'으로 검증하는 오픈소스 테스트 도구. 에이전트 회귀 검증을 자동화할 수 있다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-05",
-      "url": "https://github.com/datadog-labs/ephyra"
-    },
-    {
-      "t": "미스트랄 Voxtral Transcribe 3 내부 구조 해부",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 56,
-      "d": "음성 인식 모델의 아키텍처를 제작사가 직접 상세 공개. 자체 STT 파이프라인 설계·비용 비교에 쓸 수 있는 1차 자료.",
-      "fresh": "GeekNews",
-      "date": "2026-12-05",
-      "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
-    },
-    {
-      "t": "Declare — 사람과 AI 에이전트가 함께 쓰는 선언형 UI 언어",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 50,
-      "d": "에이전트가 생성·수정하기 쉬운 형태로 UI를 선언하는 실험적 언어. 코드 생성 에이전트의 프런트엔드 산출물 품질 문제를 언어 층에서 다룬 접근.",
-      "fresh": "GeekNews",
-      "date": "2026-12-05",
-      "url": "https://github.com/davidtemkin/declarelang"
-    },
-    {
-      "t": "라라벨, 러스트·고 기반 풀스택 웹 프레임워크 발표",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 48,
-      "d": "PHP 생태계 대표 프레임워크가 러스트·고 버전을 함께 내놨다(당일 GeekNews 최다 포인트 12점). 런타임 성능이 병목인 서비스의 선택지가 늘어남.",
-      "fresh": "GeekNews",
-      "date": "2026-12-05",
-      "url": "https://laravel.com/rust"
-    },
-    {
       "t": "알리바바 큐원4-35B-A3B 공개 — 노트북에서 돌아가는 100만 토큰 컨텍스트 MoE",
       "c": "기술",
       "ci": "🤖",
@@ -20135,6 +20122,86 @@
       "fresh": "AI타임스",
       "date": "2026-12-05",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218139"
+    },
+    {
+      "t": "미니맥스 M4, API 먼저 공개 — 100만 토큰에 입력 100만당 0.80달러, 가중치는 '곧'",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 78,
+      "d": "컨텍스트 100만 토큰, 입력 0.80·출력 3.10·캐시입력 0.05달러(100만 토큰당). 오픈웨이트 공개는 보류 상태로, 중국 랩의 '싸게 먼저 API' 전략이 다시 확인됐다.",
+      "fresh": "MiniMax 공식 블로그",
+      "date": "2026-12-05",
+      "url": "https://www.minimax.io/blog/m4"
+    },
+    {
+      "t": "AWS Continuum — 에이전트 공급망(패키지·스킬·MCP 서버)을 설치 전에 검사",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 76,
+      "d": "패키지·에이전트 스킬·MCP 서버를 설치 전 점검하고, 실행 중 애플리케이션을 AWS·Azure·구글클라우드에 걸쳐 모니터링한다. MCP 공급망 보안이 클라우드 사업자 유료 기능으로 넘어갔다.",
+      "fresh": "AWS(About Amazon)",
+      "date": "2026-12-05",
+      "url": "https://www.aboutamazon.com/news/aws/aws-continuum-end-to-end-security-ai-agents"
+    },
+    {
+      "t": "세일즈포스, 승인된 업무를 ChatGPT 안으로 더 넘김 — 세일즈·마케팅·레브뉴 클라우드 확대",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 74,
+      "d": "쓰기 권한은 워크스페이스 관리자가 통제하고 규칙 집행은 세일즈포스가 맡는다. CRM 접점이 ChatGPT로 옮겨가는 흐름이 세 개 클라우드로 넓어졌다.",
+      "fresh": "OpenAI 공식 블로그",
+      "date": "2026-12-05",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership"
+    },
+    {
+      "t": "미스트랄, 유럽 엔드포인트로 GLM 5.4 호스팅 — 100만 토큰 컨텍스트",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 71,
+      "d": "입력 1.40·캐시 0.14·출력 4.40달러(100만 토큰당). 중국 오픈웨이트 모델을 유럽 사업자가 데이터 주권 포장으로 재판매하는 구조가 가격표까지 공개됐다.",
+      "fresh": "Mistral 공식 블로그",
+      "date": "2026-12-05",
+      "url": "https://mistral.ai/news/glm-5-4/"
+    },
+    {
+      "t": "DR Tulu 2 — 시뮬레이션 검색 환경으로 리서치 에이전트 학습비를 4,548달러에서 17.52달러로",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 70,
+      "d": "40억 파라미터로 10개 벤치마크 평균 49.3점(통이 딥리서치 39.6). 실제 웹 대신 시뮬레이션 검색으로 학습해 추정 비용이 260분의 1로 줄었고, 가중치·학습코드 공개.",
+      "fresh": "Allen AI",
+      "date": "2026-12-05",
+      "url": "https://allenai.org/papers/dr-tulu2"
+    },
+    {
+      "t": "메타, 광고 랭킹에 장기 이력 검색 도입 — 페이스북 피드·릴스 CTR +1%",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 69,
+      "d": "전환은 +1.2%, 연산은 선형 확장 대비 5~10배 효율. 추천·광고에서 '컨텍스트 늘리기'가 매출 지표로 환산된 드문 공개 수치다.",
+      "fresh": "Meta Engineering",
+      "date": "2026-12-05",
+      "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/"
+    },
+    {
+      "t": "ReproBoundary — 423회 실행에서 연구 재현 성공률 23.9%",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 66,
+      "d": "47개 재현 과제, 9개 모델·프레임워크 조합, 실행당 24시간 제한. 벤치마크 점수와 달리 '끝까지 돌려 결과를 내는' 능력은 여전히 4분의 1 수준이라는 뜻이다.",
+      "fresh": "arXiv",
+      "date": "2026-12-05",
+      "url": "https://arxiv.org/abs/2612.03381"
+    },
+    {
+      "t": "AudioAgentBench — 음성 에이전트 7종, 말은 유창하나 행동 정확도는 최고 61.4%",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 64,
+      "d": "408개 채점 세션에서 종합 통과율 최고 80.3%, 행동 단위 정확도는 61.4%가 한계. 음성 상담 자동화의 실패는 이해가 아니라 실행 단계에 몰려 있다.",
+      "fresh": "arXiv",
+      "date": "2026-12-05",
+      "url": "https://arxiv.org/abs/2612.04598"
     }
   ],
   "learn": [
