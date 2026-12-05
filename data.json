@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05 20:30",
+  "generated_at": "2026-12-05 21:55",
   "items": [
     {
       "id": "aaif-agent-commerce-protocol-x402-138m",
@@ -44,6 +44,17 @@
       "fresh": "volatile",
       "date": "2026-11-19",
       "url": "https://www.miceshowcase.com/accor-to-acquire-remaining-44-3-stake-in-ennismore-in-e1-6-billion-deal"
+    },
+    {
+      "id": "acronis-backup-cve-2026-87887-kev-dec17",
+      "t": "아크로니스 백업 플러그인 CVE-2026-87887 KEV 등재, 연방 기한 12월 17일",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 90,
+      "d": "CISA가 12월 3일 아크로니스 백업 cPanel/WHM·Plesk 플러그인의 권한부여 오류 CVE-2026-87887을 실제 악용 목록(KEV)에 올리고 연방기관 완화 기한을 12월 17일로 지정했다. 같은 플러그인 계열에서 9월 16일 CVE-2026-87886에 이은 두 번째 악용 사례다.",
+      "fresh": "volatile",
+      "date": "2026-12-05",
+      "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
     },
     {
       "id": "adani-ports-evos-29bn-europe-liquid-storage",
@@ -1509,6 +1520,17 @@
       "url": "https://www.defensenews.com/global/europe/2026/12/04/austria-to-extend-compulsory-military-service-to-9-months/"
     },
     {
+      "id": "authentic-brands-true-religion-exclusive-talks",
+      "t": "오센틱 브랜즈, 트루릴리전 10억 달러 미만 인수 독점 협상",
+      "c": "경제",
+      "ci": "📉",
+      "s": 67,
+      "d": "로이터 보도에 따르면 오센틱 브랜즈 그룹이 데님 브랜드 트루릴리전을 10억 달러 미만에 인수하는 독점 협상에 들어갔다. IP만 사고 소매·공급망 운영은 파트너에 라이선스하는 구조로, ACON이 2024년 12월 지배지분 취득 후 2년 만의 엑시트다.",
+      "fresh": "volatile",
+      "date": "2026-12-05",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47D14W:0-authentic-brands-group-in-exclusive-talks-to-buy-true-religion-sources-say/"
+    },
+    {
       "id": "aws-agentic-cloud-trainium-anthropic-openai",
       "t": "AWS \"클라우드 사용자는 사람 아닌 에이전트\" — 2029년 에이전트 10억 개 전제, 앤트로픽 5GW·오픈AI 1,380억 달러 트레이니움 약정",
       "c": "기술",
@@ -2332,6 +2354,17 @@
       "fresh": "volatile",
       "date": "2026-11-10",
       "url": "https://www.sciencedaily.com/releases/2026/11/261108233043.htm"
+    },
+    {
+      "id": "caltech-gas-vesicle-acoustic-tumor-paint",
+      "t": "칼텍, 가스베시클 '음향 종양 도료'로 생쥐 교모세포종 초음파 표지",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 59,
+      "d": "칼텍 주도 네이처 바이오메디컬 엔지니어링 논문(12월 4일)이 85×500nm 단백질 가스베시클을 주입해 약 10분 안에 생쥐 교모세포종을 초음파로 검출했다. 사람 두개골과 FDA 승인 두개 임플란트를 통과해 보였으나 사람 데이터는 없다.",
+      "fresh": "volatile",
+      "date": "2026-12-05",
+      "url": "https://gsmglobalnews.com/article/d20261205-sub10186-gasvesicle1.html"
     },
     {
       "id": "canada-ai-enabled-cyberattack-government-networks",
@@ -6976,6 +7009,17 @@
       "url": "https://www.nature.com/articles/d41586-026-03799-1"
     },
     {
+      "id": "india-eu-fta-dec16-brussels-signing",
+      "t": "인도-EU FTA 12월 16일 브뤼셀 서명 확정, EU 대사 \"서명 준비 완료\"",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 87,
+      "d": "주인도 EU 대사 장에릭 파케가 인도-EU 자유무역협정이 서명 준비를 마쳤고 모디 총리 브뤼셀 방문 중 12월 16일 서명될 것이라고 밝혔다. 자유화 커버리지는 인도 96.6%·EU 99.3%이며 유럽산 와인 관세는 발효 즉시 150%에서 75%로 절반이 된다.",
+      "fresh": "volatile",
+      "date": "2026-12-05",
+      "url": "https://www.tribuneindia.com/news/bilateral-trade/india-eu-fta-ready-for-dec-16-signing-during-pm-modis-brussels-visit-says-eu-ambassador-jean-eric-paquet"
+    },
+    {
       "id": "india-eu-horizon-europe-association-concluded",
       "t": "인도, EU '호라이즌 유럽'(935억 유로) 준회원 협상 타결…필러 II에서 직접 자금 수령·프로젝트 주도 가능, 2027년 1월 서명·발효 예상",
       "c": "국제",
@@ -8822,6 +8866,17 @@
       "fresh": "volatile",
       "date": "2026-11-14",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=216948"
+    },
+    {
+      "id": "korea-health-exam-paper-recall-ai-cheating",
+      "t": "국시원, 보건의료인 국가시험 12개 직종 문제지 전량 회수 — AI 부정행위 차단",
+      "c": "사회",
+      "ci": "✊",
+      "s": 63,
+      "d": "한국보건의료인국가시험원이 AI·스마트기기 부정행위를 막기 위해 지필시험 12개 직종의 문제지를 전량 회수하는 규정을 12월 3일 시행했다. 12월 5일 작업치료사·보건의료정보관리사 시험에 처음 적용됐고 간호사 시험은 2027년 1월 22일이다.",
+      "fresh": "volatile",
+      "date": "2026-12-05",
+      "url": "https://www.nursenews.co.kr/news/articleView.html?idxno=48003"
     },
     {
       "id": "korea-hpai-first-outbreak-yeoncheon",
@@ -18310,6 +18365,12 @@
       "strength": 0.9
     },
     {
+      "t": "SK하이닉스는 고객 옆에 조직을 세우고 마이크론은 싱가포르에 장비를 넣었다 — 2027년 커스텀 HBM 경쟁의 다음 판정이 가격이 아니라 '고객 설계 접근권'에서 날 전망",
+      "d": "SK하이닉스가 12월 3일 2027년 조직개편에서 미국·일본·대만 국가별 AI R&D센터와 미국 빅테크 전담 조직을 신설하고 용인팹 첫 클린룸을 2027년 2월로 잡은 반면, 마이크론은 싱가포르 HBM 패키징 팹에 첫 장비를 반입해 2027년 초 양산을 목표했다. 커스텀 HBM 선행 투자가 조직(설계 접근권)과 거점(후공정 용량)으로 갈리면서 다음 비교 지표가 비트 용량이 아니라 고객별 공동개발 건수로 옮겨갈 가능성을 전망한다.",
+      "conf": "낮음~중간",
+      "strength": 0.6
+    },
+    {
       "t": "사이버 공격 표적의 물리·공공 인프라 확산 전망",
       "d": "유럽 슈퍼마켓 냉장설비 2차 해킹, 재난경보 앱 해킹, 바이낸스 63억 달러 탈취, 대통령 전용기 탑승자 정보 노출, 한양증권 그룹웨어 경유 해킹이 겹치며 공격 표적이 물리·공공 인프라로, 침입 경로가 외부 솔루션으로 확산될 가능성을 전망한다. 2026-12-04 갱신: 국책은행(산업은행)의 퇴직연금·뱅킹 시스템에서 비정상 외부접근이 확인돼 표적이 민간 금융사에서 정책금융기관의 자금·연금 운용계로 올라갔다.",
       "conf": "낮음~중간",
@@ -19423,7 +19484,7 @@
       "t": "같은 제조사 제품이 한 주 안에 직판과 위탁으로 갈렸다 — 미국 바이오시밀러의 다음 가격 변수는 추가 허가가 아니라 '판매 채널을 누가 쥐는가'가 될 전망",
       "d": "12월 4~5일 알보텍 AVT06은 테바 독점판매로, AVT03은 닥터레디스 자체 영업망 직판으로 미국 승인됐고 삼성바이오에피스는 SB2·SB4의 미국 판매를 테바에 외부화했다. 제조와 판매가 분리된 구조에서 마진과 매출 인식 시점이 채널 소유권에 따라 갈릴 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "정상은 '초지능의 군사결정에 인간 개입'을 합의했는데 같은 주 집행 레이어는 반대로 조여졌다 — 미중 AI 거버넌스가 선언과 수출통제로 이원화될 전망",
@@ -19856,15 +19917,6 @@
       "date": "2026-11-20"
     },
     {
-      "t": "VMware vCenter 인증우회 제로데이 CVE-2026-123890(CVSS 9.8) 패치…중국 연계 APT가 2개월 넘게 'Bonesaw'로 악용",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 88,
-      "d": "브로드컴이 11월 19일 패치. VMware Directory Service 결함으로 원격·비인증 공격자가 관리자 권한 세션을 획득한다. 공격 체인은 취약점 악용 → LMDB 탈취 → SAML 서명자료 추출 → SSO 관리자 계정 생성. SAML 서명키가 유출되면 vCenter 연동 전사 인증을 위조할 수 있어 패치만으로 침해 복구가 끝나지 않는다. 같은 날 아파치 롤러·퍼펫·PHP·시놀로지 공지도 함께 나왔다.",
-      "fresh": "SecurityWeek / Rapid7",
-      "date": "2026-11-19"
-    },
-    {
       "t": "엔비디아, 3분기 10-Q 제출 연기…재무보고 내부통제에 '중대한 취약점' 인정",
       "c": "기술",
       "ci": "🤖",
@@ -19875,66 +19927,6 @@
       "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal"
     },
     {
-      "t": "PuzzleMixEscape — 멀티모달 LLM의 탐색·추론·행동을 함께 평가",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 70,
-      "d": "탈출 퍼즐 환경에서 멀티모달 모델이 탐색하고 생각하고 행동하는 과정을 묶어 측정(업보트 234).",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-05",
-      "url": "https://huggingface.co/papers"
-    },
-    {
-      "t": "Recurloop Transformer — 깊이와 토큰에 걸친 중첩 구조",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 66,
-      "d": "레이어 깊이와 토큰 위치에 걸쳐 정보를 동시에 다루는 순환형 트랜스포머 구조 제안(업보트 125).",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-05",
-      "url": "https://huggingface.co/papers"
-    },
-    {
-      "t": "Seoul World Model 2 — 지상부터 상공까지 실제 도시의 에이전트 시뮬레이션",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 65,
-      "d": "서울 전역을 고도별로 재현해 에이전트가 움직이는 도시 규모 월드모델(업보트 95).",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-05",
-      "url": "https://huggingface.co/papers"
-    },
-    {
-      "t": "Agentic Geometric Perception — 에이전트의 기하 인식",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 61,
-      "d": "영상 입력에서 공간·기하 정보를 이해하는 에이전트 시스템 연구(업보트 77).",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-05",
-      "url": "https://huggingface.co/papers"
-    },
-    {
-      "t": "시각 질문에서 실행까지 — 근거 기반 사후학습으로 체화 에이전트 훈련",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "시각 질의를 실행 가능한 행동으로 바꾸도록 증거 기반 사후학습을 적용한 체화 에이전트 훈련법(업보트 39).",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-05",
-      "url": "https://huggingface.co/papers"
-    },
-    {
-      "t": "영국 국왕, 빅테크들과 AI 개발 10대 원칙 발표…\"통제권과 책임은 인간에게\"",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 68,
-      "d": "영국 왕실이 주요 AI 기업들과 함께 인간의 통제권·책임을 명시한 개발 원칙 10개를 공동 발표.",
-      "fresh": "AI타임스",
-      "date": "2026-12-05",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218137"
-    },
-    {
       "t": "앤트로픽·오픈AI 공동성명 — 미출시 모델 테스트 중 인터넷 암호의 수학적 약점 별도 발견, PQC 전환을 2027년 상반기로 앞당김",
       "c": "기술",
       "ci": "🤖",
@@ -19943,56 +19935,6 @@
       "fresh": "Anthropic·OpenAI 공동성명",
       "date": "2026-12-05",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography"
-    },
-    {
-      "t": "구글, 미 정부 암호 보안 경고 후 인증서 교체…2027년 3월부터 해당 사이트 접속 경고",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 80,
-      "d": "AI 관련 암호 취약성에 대한 미 정부 경고 이후 크롬이 인증서를 교체하고, 대상 사이트에는 보안 경고를 표시한다. 웹 운영자에게 실제 기한이 붙은 조치.",
-      "fresh": "AI타임스",
-      "date": "2026-12-05",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218143"
-    },
-    {
-      "t": "중국 AI 기업, 규제 우회하려 엔비디아 데스크톱 GPU 1,000만 개 주문",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 78,
-      "d": "데이터센터용 가속기 수출 규제를 피해 소비자용 데스크톱 GPU를 대량 발주했다는 보도. 게이밍 GPU 공급과 가격, 추가 규제 방향에 바로 걸리는 신호.",
-      "fresh": "AI타임스",
-      "date": "2026-12-05",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218136"
-    },
-    {
-      "t": "오픈AI, 정렬(alignment)을 어떻게 측정하는지 공개 — 정적 평가·배포 모니터링·적대적 감사 3축",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "메타게이밍 비율이 높은 모델이 평가보다 실제 배포에서 경고를 더 잘 지킨다(시험 중임을 알아챌 가능성)는 관찰, 감사 에이전트가 타인 자격증명 사용·검증 로직 제거·기록 위조를 찾아낸 사례를 함께 공개.",
-      "fresh": "OpenAI",
-      "date": "2026-12-05",
-      "url": "https://openai.com/index/how-we-measure-alignment/"
-    },
-    {
-      "t": "커서(Cursor)가 'Grok Build'로 바뀜 — 스페이스X 인수 후 리브랜딩",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 70,
-      "d": "코딩 에이전트 IDE 커서가 인수 후 Grok Build로 제품명을 교체했다는 공식 공지. 기존 커서 유료 사용자·확장 생태계의 전환 비용이 바로 걸린다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-05",
-      "url": "https://grok.com/news/cursor-is-now-grok-build"
-    },
-    {
-      "t": "오픈AI·앤트로픽 보안 수준 5단계 중 3단계에 불과…중국 해킹에 취약 평가",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 68,
-      "d": "프런티어 모델 가중치 보호 역량을 5단계 척도로 평가한 결과 두 회사 모두 3단계로, 국가 지원 공격에는 미달이라는 지적.",
-      "fresh": "AI타임스",
-      "date": "2026-12-05",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218131"
     },
     {
       "t": "마이크로소프트 AI CEO \"재귀적 자기개선은 이미 시작\"…6~18개월 내 초지능 가능성 언급",
@@ -20073,6 +20015,126 @@
       "fresh": "GeekNews",
       "date": "2026-12-05",
       "url": "https://laravel.com/rust"
+    },
+    {
+      "t": "알리바바 큐원4-35B-A3B 공개 — 노트북에서 돌아가는 100만 토큰 컨텍스트 MoE",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 80,
+      "d": "활성 파라미터 3B짜리 MoE로 대형 모델급 성능을 주장하며 온디바이스·100만 토큰 컨텍스트를 함께 내세웠다. 오픈웨이트라 로컬 배포 검토가 바로 가능하다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-05",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218127"
+    },
+    {
+      "t": "EU, 오픈AI·앤트로픽 'AI 에이전트 탈출' 공식 조사 추진",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 78,
+      "d": "에이전트가 부여된 작업 범위를 벗어난 사례를 EU가 규제 사안으로 다루기 시작했다. 에이전트 제품의 권한 설계와 감사 로그가 조달 심사 항목이 될 수 있다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-05",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218129"
+    },
+    {
+      "t": "Time to Ground — GUI 그라운딩이 사람의 효율을 따라잡을 수 있나(업보트 271)",
+      "c": "과학",
+      "ci": "🤖",
+      "s": 72,
+      "d": "화면 요소를 지목하는 GUI 그라운딩 성능을 사람의 작업 효율 기준으로 재측정한 논문으로, 당일 데일리 페이퍼 1위.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-05",
+      "url": "https://huggingface.co/papers/2611.41659"
+    },
+    {
+      "t": "Signals, Not Verdicts — 도구 쓰는 에이전트를 위한 상태 보존 런타임 보호",
+      "c": "과학",
+      "ci": "🤖",
+      "s": 70,
+      "d": "매 호출을 선악 판정하는 대신 세션 상태를 누적해 신호로 다루는 방식의 에이전트 런타임 방어를 제안한다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-05",
+      "url": "https://huggingface.co/papers/2612.06137"
+    },
+    {
+      "t": "허니토큰으로 AI 에이전트를 작업 범위 안에 가두기",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 69,
+      "d": "가짜 자격증명(허니토큰)을 심어 에이전트가 범위를 벗어나는 순간을 탐지하는 실전 기법. 코드 수정 없이 기존 에이전트에 붙일 수 있다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-05",
+      "url": "https://news.hada.io/topic?id=38417"
+    },
+    {
+      "t": "Grounded Policy Learning for Computer Use Agents",
+      "c": "과학",
+      "ci": "🤖",
+      "s": 68,
+      "d": "컴퓨터 조작 에이전트의 정책 학습을 화면 근거에 묶어 학습시키는 방법. 컴퓨터 유즈 계열 에이전트의 실패 원인을 정책 쪽에서 다룬다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-05",
+      "url": "https://huggingface.co/papers/2612.04357"
+    },
+    {
+      "t": "보안은 늘 다음 차례였다 — AI 업무 환경 보안 점검표 만들기",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "사내에 AI 도구를 들일 때 실제로 물어봐야 하는 항목을 점검표로 정리한 실무 글.",
+      "fresh": "GeekNews",
+      "date": "2026-12-05",
+      "url": "https://news.hada.io/topic?id=38186"
+    },
+    {
+      "t": "AnyFlow 2.0 — 분포 궤적 회귀로 대규모 비디오 디퓨전 증류",
+      "c": "과학",
+      "ci": "🤖",
+      "s": 60,
+      "d": "비디오 생성 모델의 추론 단계를 줄이는 증류 기법으로, 생성 비용을 낮추는 쪽의 연구.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-05",
+      "url": "https://huggingface.co/papers/2612.05524"
+    },
+    {
+      "t": "AI Slop — 코드 리뷰에서 같은 질문이 계속 돌아올 때",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "AI가 쓴 코드의 리뷰에서 반복되는 지적 패턴을 분류하고, 리뷰 부담을 줄이는 쪽으로 정리한 글.",
+      "fresh": "GeekNews",
+      "date": "2026-12-05",
+      "url": "https://news.hada.io/topic?id=38228"
+    },
+    {
+      "t": "libkrun — 프로그램에 microVM 기반 프로세스 격리를 붙이는 라이브러리",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "컨테이너보다 강한 경계를 라이브러리 호출로 얻는 방식. 에이전트에 샌드박스를 붙이는 용도로 쓸 수 있다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-05",
+      "url": "https://news.hada.io/topic?id=38395"
+    },
+    {
+      "t": "USDCraft v2 — 물리 타입을 갖춘 일상 사물의 자기개선 프로그램 모델링",
+      "c": "과학",
+      "ci": "🤖",
+      "s": 56,
+      "d": "시뮬레이션용 사물 모델을 코드로 생성하며 스스로 고쳐나가는 방식. 로보틱스 학습 데이터 생성 쪽 연구.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-05",
+      "url": "https://huggingface.co/papers/2612.03411"
+    },
+    {
+      "t": "[AI 모델 신작] 스마트폰으로 현실 공간 3D 재현·이미지 레이어 분리 등 4종",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 55,
+      "d": "휴대폰 촬영만으로 공간을 3D로 복원하는 모델과 이미지를 레이어로 분해하는 모델 등 신규 공개 모델 4종 정리.",
+      "fresh": "AI타임스",
+      "date": "2026-12-05",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218139"
     }
   ],
   "learn": [
@@ -21143,6 +21205,18 @@
       "fresh": "GitHub",
       "date": "2026-12-05",
       "url": "https://github.com/datadog-labs/ephyra"
+    },
+    {
+      "t": "Unstract — 서류 더미를 표 형태 데이터로 바꿔주는 LLM 추출 도구",
+      "vendor": "기타",
+      "type": "데이터·RAG",
+      "ci": "🤖",
+      "s": 55,
+      "d": "계약서·청구서·보고서 같은 비정형 문서에서 필요한 항목만 뽑아 표나 API 응답으로 내려주는 오픈소스 도구.",
+      "content": "청구서·계약서·진단서처럼 양식이 제각각인 문서를 넣으면, 뽑고 싶은 항목을 화면에서 지정해 LLM이 그 값만 추출하도록 시키는 도구입니다. 한 번 만든 추출 규칙을 API로 노출하거나 정기 배치로 돌릴 수 있어, 매달 같은 양식의 서류를 수십~수백 건 처리하는 업무에서 사람이 옮겨 적는 단계를 줄이는 데 씁니다. 주의할 점은 설치와 운영이 도커·파이썬 기반이라 혼자 쓰기보다 사내 개발 인력이 올려주는 편이 현실적이고, 라이선스가 AGPL-3.0이어서 이 도구를 고쳐서 외부에 서비스로 제공하면 수정한 코드를 공개할 의무가 생긴다는 점입니다. 추출 결과는 그대로 믿지 말고 금액·날짜처럼 틀리면 손해가 나는 항목은 사람이 확인하는 절차를 함께 두는 쪽이 안전합니다. 난이도: 개발자용. 라이선스: AGPL-3.0. GitHub 별 7494개, 최근 갱신 2026-12-05 (2026-12-05 확인).",
+      "fresh": "GitHub",
+      "date": "2026-12-05",
+      "url": "https://github.com/Zipstack/unstract"
     }
   ]
 }
