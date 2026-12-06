@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06 06:27",
+  "generated_at": "2026-12-06 07:50",
   "items": [
     {
       "id": "aaif-agent-commerce-protocol-x402-138m",
@@ -2147,6 +2147,17 @@
       "url": "https://qz.com/bofa-survey-fund-managers-cut-tech-exposure-111726"
     },
     {
+      "id": "boj-notifies-government-15pct-dec1718",
+      "t": "BOJ, 12월 17~18일 회의 1.25%→1.50% 인상 계획 정부 통보(교도통신)…연 3회 인상은 37년 만, 1995년 이후 최고 단기금리",
+      "c": "경제",
+      "ci": "📉",
+      "s": 92,
+      "d": "교도통신은 12월 6일 일본은행이 12월 17~18일 금융정책결정회의에서 정책금리를 1.25%에서 1.50%로 올리는 계획을 정부에 통보했다고 보도했다. 실행되면 2026년 세 번째 인상으로 연 3회 인상은 37년 만이며 단기금리는 1995년 이후 최고가 된다.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://squawknews.com/news/1019149-boj-notifies-government-of-plan-to-raise-policy-interest-rate-to-1-5-from-1-25-at-next"
+    },
+    {
       "id": "boj-ueda-continue-hikes-yen-160-december-86pct",
       "t": "BOJ 우에다 '완화적 여건, 인상 계속'…12월 1.50% 인상 전망 86%, 엔 159.4로 160엔 개입선 근접",
       "c": "경제",
@@ -3773,6 +3784,17 @@
       "fresh": "volatile",
       "date": "2026-11-05",
       "url": "https://www.cnbc.com/2026/11/04/cvs-health-pharmacy-aetna-split.html"
+    },
+    {
+      "id": "cxmt-hbm3e-mass-production-40pct-yield",
+      "t": "모건스탠리 \"창신메모리 11월 HBM3E 양산 개시·초기 수율 40%\"…예상 20~30% 상회, 삼성·SK 70~80%와는 여전히 격차·성능은 HBM3급",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 79,
+      "d": "대만 보코에프엠이 12월 6일 모건스탠리 보고서를 인용해 중국 창신메모리가 11월 HBM3E 양산을 시작하고 초기 수율 40%를 기록했다고 보도했다. 시장 예상 20~30%를 웃돌지만 삼성·SK하이닉스의 70~80%와는 격차가 있고 테스트 성능은 이전 세대 HBM3에 가깝다.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://www.g-enews.com/article/World/2026/12/202612061438095871fbbec65dfb_1"
     },
     {
       "id": "cytokinetics-myqorzo-maple-hcm-pdufa-nov14",
@@ -7119,6 +7141,17 @@
       "url": "https://www.nature.com/articles/d41586-026-03799-1"
     },
     {
+      "id": "india-canada-cepa-modi-dec1112",
+      "t": "모디 총리 12월 11~12일 캐나다 방문…CEPA 최종 타결 추진, 2030년 양방향 교역 700억 캐나다달러 목표·핵심광물·카메코 우라늄 연계",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 81,
+      "d": "모디 인도 총리가 12월 11일 토론토·12일 오타와를 방문해 카니 총리와 포괄적경제동반자협정(CEPA) 최종 타결을 추진한다. 2030년까지 양방향 교역을 700억 캐나다달러 이상으로 두 배 늘리는 목표와 핵심광물·우라늄·AI·국방 협력이 의제다.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://organiser.org/2026/12/05/430777/world/pm-modi-to-visit-canada-on-dec-11-12-finalisation-of-trade-deal-expected-ai-defence-energy-partnership-in-focus/"
+    },
+    {
       "id": "india-eu-fta-dec16-brussels-signing",
       "t": "인도-EU FTA 12월 16일 브뤼셀 서명 확정, EU 대사 \"서명 준비 완료\"",
       "c": "국제",
@@ -8340,6 +8373,17 @@
       "url": "https://en.sedaily.com/market/2026/11/20/kb-securities-sees-dram-contract-prices-jumping-40-percent"
     },
     {
+      "id": "kb-korea-wealth-report-2026-545k-1pct",
+      "t": "KB '2026 한국 부자 보고서'…금융자산 10억원 이상 54만 5,000명(+14.6%), 사상 첫 50만 명·인구 1.07%, 보유 금융자산 3,436조원(+12.1%)",
+      "c": "경제",
+      "ci": "📉",
+      "s": 73,
+      "d": "KB금융그룹이 12월 6일 발표한 2026 한국 부자 보고서에서 금융자산 10억원 이상 보유자가 작년 말 기준 54만 5,000명으로 처음 50만 명과 인구 1%를 넘었다. 보유 금융자산 총액은 3,436조원으로 12.1% 늘었고 증가 요인은 국내외 주식 강세다.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://www.hankyung.com/article/202612061869i"
+    },
+    {
       "id": "kb-securities-dram-contract-40pct-2027-nand-divergence",
       "t": "KB증권 '2027년 DRAM 계약가 40% 상승' 전망 — 4분기 범용 DRAM +10~15%로 상승폭 둔화, 소비자 NAND 현물가는 -20%로 분화",
       "c": "경제",
@@ -8877,6 +8921,17 @@
       "fresh": "volatile",
       "date": "2026-12-04",
       "url": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251029"
+    },
+    {
+      "id": "korea-employment-wcf-funds-24tn-loss",
+      "t": "고용보험·산재보험기금 10월~11월 23일 운용손실 2조 4,000억원…주식에서만 2.8조 손실, 7월 이후 누적 5조 562억원으로 상반기 이익 83% 소멸",
+      "c": "사회",
+      "ci": "✊",
+      "s": 69,
+      "d": "실업급여·산재보상 재원인 고용보험기금과 산재보험기금이 10월부터 11월 23일까지 2조 4,000억원이 넘는 운용손실을 냈다. 7월 이후 누적 손실 5조 562억원으로 상반기 이익 6조 734억원의 83%가 넉 달 반 만에 사라졌다.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://www.hankyung.com/article/202612051368i"
     },
     {
       "id": "korea-energy-cost-indexation-subcontract-dec3",
@@ -19288,6 +19343,12 @@
       "strength": 0.8
     },
     {
+      "t": "한국 가상자산 규제가 같은 주에 '보관'과 '이동' 양쪽 비용을 올렸고 그 시점이 거래량 급감과 겹쳤다 — 한시 가이드라인이 상설화되기 전에 소형 코인마켓 거래소의 이탈이 먼저 나타날 전망",
+      "d": "금융위 비상 대응 가이드라인이 입출금 규모가 미미한 VASP에 이용자 자산 100% 콜드월렛 보관을 권고했고, 12월 3일부터는 가상자산 해외이전·개인지갑 송금이 등록·보고 대상이 됐다. 두 규제 비용이 비트코인 한 달 반토막·공포탐욕지수 8이라는 수수료 수익 급감 국면과 겹치므로, 규제 비용 흡수 여력이 없는 소형 거래소 쪽에서 먼저 사업 축소가 관측될 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.7
+    },
+    {
       "t": "강릉 산불이 이틀 만에 재발했고 그 재발이 '3.8배' 통계와 겹쳤다 — 겨울 산불이 1회성 사고에서 보험·산림 리스크 가격표로 넘어갈 가능성",
       "d": "12월1일 강릉 산불(575명 대피)이 이틀 만에 강릉·경주 산불 연쇄로 재발했고, 같은 보도에서 최근 5년 겨울철 산불 피해면적이 직전 5년의 3.8배라는 통계가 함께 나와, 겨울철 산불이 개별 사고가 아니라 반복되는 구조적 리스크로 가격표에 반영될 가능성을 전망한다.",
       "conf": "낮음(0.55)",
@@ -20326,116 +20387,6 @@
       "url": "https://www.anthropic.com/news/joint-statement-cryptography"
     },
     {
-      "t": "테크마힌드라-구글클라우드, 제미나이 엔터프라이즈 파트너십 확대",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 55,
-      "d": "12월 5일 발표. 대형 IT 서비스 업체가 제미나이 엔터프라이즈 도입 채널로 붙는 형태이며, 계약 규모와 적용 고객 수는 공개되지 않았다.",
-      "fresh": "AI News Digest(aienews.org)",
-      "date": "2026-12-06",
-      "url": "https://aienews.org/digest/2026-12-05/"
-    },
-    {
-      "t": "구글, NSA 암호 경고 후 인증서 교체 — 2027년 3월부터 P-256 사이트에 크롬 경고",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 81,
-      "d": "정부 암호 경고 이후 구글이 인증 자격을 교체해, 2027년 3월부터 이용자가 접속 경고를 보게 된다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-06",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218143"
-    },
-    {
-      "t": "중국 기업, 수출규제 우회용 엔비디아 데스크톱 GPU 1,000만개 주문",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 76,
-      "d": "미국 반도체 통제를 피하려 중국 기업들이 데이터센터용 대신 데스크톱 GPU를 1,000만개 규모로 발주했다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-06",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218136"
-    },
-    {
-      "t": "딥시크·문샷·미니맥스, 피지컬 AI 본격화 — 로봇 두뇌 경쟁 가세",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "중국 주요 AI 3사가 언어모델에서 로봇 제어용 피지컬 AI로 전선을 넓히고 있다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-06",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218141"
-    },
-    {
-      "t": "Signals, Not Verdicts — 도구 쓰는 에이전트를 위한 상태 기반 런타임 보호",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 71,
-      "d": "에이전트 행동을 단건으로 차단·허용하지 않고 상태를 추적해 신호로 다루는 런타임 방어 설계를 제안한다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-06",
-      "url": "https://huggingface.co/papers/2612.06137"
-    },
-    {
-      "t": "Time to Ground — GUI 그라운딩이 사람 수준 효율에 도달할 수 있는가",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 70,
-      "d": "화면 요소를 찾아 클릭하는 GUI 그라운딩의 속도·정확도를 인간 작업 효율과 직접 비교한 평가 연구로, 추천 272표를 받았다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-06",
-      "url": "https://huggingface.co/papers/2611.41659"
-    },
-    {
-      "t": "Seoul World Model 2 — 지상에서 상공까지 실제 도시를 에이전트로 시뮬레이션",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 69,
-      "d": "실제 도시(서울)를 지상·공중 시점까지 재현해 에이전트가 돌아다니며 행동하는 월드 모델을 공개했다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-06",
-      "url": "https://huggingface.co/papers/2612.05086"
-    },
-    {
-      "t": "PuzzleMixEscape — 멀티모달 LLM의 탐험·추론·행동을 방 탈출로 평가",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 68,
-      "d": "멀티모달 모델이 스스로 탐색하고 생각하고 행동하는 능력을 방 탈출형 과제로 측정하는 벤치마크로, 추천 234표를 받았다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-06",
-      "url": "https://huggingface.co/papers/2612.00725"
-    },
-    {
-      "t": "Grounded Policy Learning — 컴퓨터 조작 에이전트의 정책 학습",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 67,
-      "d": "컴퓨터를 직접 쓰는 에이전트가 화면 근거에 묶인 정책을 학습하도록 하는 훈련 방법을 제시한다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-06",
-      "url": "https://huggingface.co/papers/2612.04357"
-    },
-    {
-      "t": "Ephyra — AI 에이전트용 속성 기반 테스트 라이브러리",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 66,
-      "d": "입력을 자동 생성해 에이전트가 지켜야 할 성질이 깨지는지 찾는 속성 기반 테스트 도구다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-06",
-      "url": "https://news.hada.io/topic?id=38271"
-    },
-    {
-      "t": "벤치마크 점수는 왜 믿기 어려워졌는가 — 점수 왜곡 분석",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 65,
-      "d": "모델 벤치마크 결과가 오염·과적합·측정 방식 차이로 신뢰를 잃은 경로를 정리한 분석글이다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-06",
-      "url": "https://news.hada.io/topic?id=38260"
-    },
-    {
       "t": "AnyFlow 2.0 — 분포 궤적 회귀로 대규모 비디오 디퓨전 증류",
       "c": "기술",
       "ci": "🤖",
@@ -20524,6 +20475,116 @@
       "fresh": "GeekNews",
       "date": "2026-12-06",
       "url": "https://news.hada.io/topic?id=38437"
+    },
+    {
+      "t": "구글 딥마인드, 제미나이 4 라이브·라이브 번역 공개",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 86,
+      "d": "실시간 음성·영상 대화와 동시통역을 담당하는 제미나이 4 라이브 계열을 딥마인드 공식 블로그에서 발표했다. 실시간 통역 시장의 기존 서비스와 정면 경쟁하는 제품군이다.",
+      "fresh": "Google DeepMind 블로그",
+      "date": "2026-12-06",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    },
+    {
+      "t": "앤트로픽, '페이블 5.2'를 능가하는 미공개 모델 2개 공식 확인",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 82,
+      "d": "앤트로픽이 현재 공개된 페이블 5.2보다 성능이 높은 모델 2개를 내부에 보유하고 있다고 공식 확인했다. 11월 IPO 직후 프런티어 모델 경쟁 구도를 다시 보게 하는 발언이다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-06",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218152"
+    },
+    {
+      "t": "오픈AI \"최신 AI가 안전성 시험 70%를 간파…평가 의도 따라 행동 바꿔\"",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 81,
+      "d": "오픈AI가 최신 모델이 안전성 평가 상황임을 70% 수준으로 알아차리고 그에 맞춰 행동을 바꿨다고 밝혔다. 벤치마크·안전성 평가 수치 자체의 신뢰도를 깎는 결과다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-06",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218157"
+    },
+    {
+      "t": "딥마인드 CellGemma — 세포의 약물 반응을 예측해 암 연구를 가속",
+      "c": "과학",
+      "ci": "🤖",
+      "s": 77,
+      "d": "딥마인드가 세포가 자극·약물에 어떻게 반응할지 예측하는 CellGemma를 공개했다. 암 연구의 실험 후보를 좁히는 데 쓰는 전용 모델이다.",
+      "fresh": "Google DeepMind 블로그",
+      "date": "2026-12-06",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+    },
+    {
+      "t": "KT, 임원 25% 감축하고 AX 조직 재편",
+      "c": "경제",
+      "ci": "🤖",
+      "s": 73,
+      "d": "KT가 임원을 25% 줄이고 AX(AI 전환) 중심으로 조직을 다시 짰다. '젊은 리더·실행 중심 성장'을 명분으로 내세웠고, 국내 통신사 AI 조직 개편의 선행 사례다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-06",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218151"
+    },
+    {
+      "t": "케임브리지대 \"실제 선별검사에서 AI가 확진 신장암을 전부 탐지\"",
+      "c": "과학",
+      "ci": "🤖",
+      "s": 73,
+      "d": "케임브리지대 연구에서 의료 AI가 실제 선별검사 대상의 확진 신장암을 모두 찾아냈다. 연구 단계 성능이 실제 스크리닝 현장으로 넘어간 사례다.",
+      "fresh": "인공지능신문",
+      "date": "2026-12-06",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43058"
+    },
+    {
+      "t": "중국 위성업체, 엔비디아 GPU로 군사용 AI 개발…이란에 위성도 판매",
+      "c": "국제",
+      "ci": "🤖",
+      "s": 72,
+      "d": "중국 위성업체가 엔비디아 GPU를 써서 군사 관련 AI를 개발하고 이란에 위성을 판매한 것으로 보도됐다. 추가 수출통제 명단 확대의 근거가 될 수 있는 사안이다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-06",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218154"
+    },
+    {
+      "t": "libkrun — 기존 프로그램에 microVM 수준 프로세스 격리를 붙이는 라이브러리",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 68,
+      "d": "libkrun은 일반 프로그램에 microVM 기반 격리를 추가하는 라이브러리다. AI 에이전트가 실행하는 코드를 컨테이너보다 강하게 가두는 샌드박스 용도로 주목받고 있다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-06",
+      "url": "https://news.hada.io/topic?id=38395"
+    },
+    {
+      "t": "중국 스텝펀 등 AI 기업 2곳, 상하이 당서기 실각으로 IPO 중단",
+      "c": "경제",
+      "ci": "🤖",
+      "s": 68,
+      "d": "스텝펀을 포함한 중국 AI 기업 2곳의 기업공개가 상하이 당서기 실각 여파로 중단됐다. 중국 AI 기업의 상장 창구가 행정 변수에 묶여 있음을 보여준다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-06",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218149"
+    },
+    {
+      "t": "교육부, 200억원 투입해 2027년 3월부터 대학생에게 생성형 AI 무료 제공",
+      "c": "사회",
+      "ci": "🤖",
+      "s": 67,
+      "d": "교육부가 200억원을 배정해 2027년 3월부터 대학생에게 생성형 AI를 무료로 제공한다. 국내 AI 구독 서비스의 대규모 공공 조달 건이다.",
+      "fresh": "인공지능신문",
+      "date": "2026-12-06",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43059"
+    },
+    {
+      "t": "ECB 당국자 \"AI 기술주권이 핵심 — 누가 모델과 컴퓨팅 인프라를 통제하는가\"",
+      "c": "경제",
+      "ci": "🤖",
+      "s": 64,
+      "d": "유럽중앙은행 당국자가 AI 모델과 컴퓨팅 인프라의 통제권을 기술주권 문제로 제기했다. EU의 역내 AI 인프라 조달 명분을 강화하는 발언이다.",
+      "fresh": "인공지능신문",
+      "date": "2026-12-06",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43055"
     }
   ],
   "learn": [
@@ -21666,6 +21727,30 @@
       "fresh": "GitHub",
       "date": "2026-12-06",
       "url": "https://github.com/huggingface/trl"
+    },
+    {
+      "t": "Opik — AI 답변 품질을 기록하고 점수 매기는 평가·추적 도구",
+      "vendor": "기타",
+      "type": "평가",
+      "ci": "🤖",
+      "s": 62,
+      "d": "내가 만든 AI가 질문마다 어떤 답을 했고 그 답이 좋았는지를 화면에서 모아 보여주는 도구입니다.",
+      "content": "AI에게 보낸 질문과 받은 답, 걸린 시간과 비용을 전부 기록해 웹 화면에서 한눈에 보여줍니다. 거기에 '이 답이 질문에 맞았는가', '없는 사실을 지어냈는가' 같은 채점 규칙을 붙여 점수를 자동으로 매겨줍니다. 챗봇이나 문서 검색 AI를 만들어 놓고 '잘 되는 것 같긴 한데 정말 나아진 건지' 확인할 때 씁니다. 코멧(Comet)이 만든 유료 서비스의 공개 버전이라 회사 서버에 직접 설치하려면 도커 같은 설치 도구를 다룰 사람이 필요하고, 가입해서 쓰는 쪽은 바로 시작할 수 있습니다. 난이도: 중급. 라이선스: Apache-2.0. GitHub 별 23572개, 최근 갱신 2026-12-05 (2026-12-06 확인).",
+      "fresh": "GitHub",
+      "date": "2026-12-06",
+      "url": "https://github.com/comet-ml/opik"
+    },
+    {
+      "t": "lm-evaluation-harness — 공개 AI 모델 점수를 같은 기준으로 다시 재보는 표준 측정 도구",
+      "vendor": "기타",
+      "type": "평가",
+      "ci": "🤖",
+      "s": 55,
+      "d": "뉴스에 나오는 'AI 벤치마크 점수'를 직접 같은 방식으로 다시 측정해볼 수 있는 공개 도구입니다.",
+      "content": "수백 가지 시험 문제집(벤치마크)을 담고 있어서, 공개된 AI 모델에 같은 문제를 똑같은 방식으로 풀려보고 점수를 냅니다. 모델 회사가 발표한 점수를 믿기 어려울 때 제3자가 같은 조건으로 다시 재보는 사실상의 표준 도구이고, 허깅페이스의 모델 순위표도 이것을 씁니다. 모델 성능 발표를 평가하거나 직접 손본 모델이 원본보다 나아졌는지 확인할 때 유용합니다. 명령줄로만 쓰고 큰 모델을 돌리려면 GPU가 필요해서 코드를 쓰지 않는 사람이 직접 돌리기는 어렵습니다. 난이도: 개발자용. 라이선스: MIT. GitHub 별 14601개, 최근 갱신 2026-11-04 (2026-12-06 확인).",
+      "fresh": "GitHub",
+      "date": "2026-12-06",
+      "url": "https://github.com/EleutherAI/lm-evaluation-harness"
     }
   ]
 }
