@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06 05:08",
+  "generated_at": "2026-12-06 06:27",
   "items": [
     {
       "id": "aaif-agent-commerce-protocol-x402-138m",
@@ -1947,6 +1947,17 @@
       "fresh": "volatile",
       "date": "2026-12-05",
       "url": "https://investors.biogen.com/news-releases/news-release-details/biogen-announces-topline-phase-3-results-litifilimab-program"
+    },
+    {
+      "id": "bitcoin-43041-dec5-quantum-fear",
+      "t": "비트코인 4만3041달러, 양자 공포에 한 달 만에 반토막·공포탐욕지수 8",
+      "c": "경제",
+      "ci": "📉",
+      "s": 90,
+      "d": "12월 5일 비트코인이 24시간 전보다 14.74% 급락한 4만3041달러를 기록해 한 달 전 8만달러 대비 반토막 났고, AI·양자컴퓨터의 암호체계 무력화 우려와 거래소 보안 경보가 하락 원인으로 지목됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091741"
     },
     {
       "id": "bitcoin-51734-2yr-low-pqc-warning",
@@ -5392,6 +5403,17 @@
       "url": "https://www.manilatimes.net/2026/11/20/tmt-newswire/globenewswire/fro-third-quarter-and-nine-months-2026-results/2474780"
     },
     {
+      "id": "fsc-100pct-coldwallet-small-vasp",
+      "t": "금융위, 입출금 적은 가상자산사업자에 이용자 자산 100% 콜드월렛 보관 권고",
+      "c": "경제",
+      "ci": "📉",
+      "s": 77,
+      "d": "금융위원회 가상자산사업자 보안사고 비상 대응 가이드라인에 따라 입·출금 규모가 미미한 거래소는 이용자 위탁 자산 전량을 콜드월렛에 보관하도록 권고받았고, 포블·플라이빗 등은 이미 전량 이전을 마쳤다.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://biz.sbs.co.kr/article/20000351019"
+    },
+    {
       "id": "fsc-digital-asset-act-krw-stablecoin-bill",
       "t": "금융위 디지털자산법 정부안 공개 — 원화 스테이블코인은 은행 과반 컨소시엄만(자기자본 50억·인가), 거래소 지분 20%(승인 시 34%)·3년 유예, 국내 ICO 허용",
       "c": "경제",
@@ -6534,6 +6556,17 @@
       "fresh": "volatile",
       "date": "2026-11-10",
       "url": "https://www.sciencedaily.com/releases/2026/11/261108233037.htm"
+    },
+    {
+      "id": "hohle-fels-two-ivory-bird-figurines",
+      "t": "독일 홀레펠스 동굴서 4만년 전 매머드 상아 새 조각상 2점 발견",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 46,
+      "d": "튀빙겐대 발굴팀이 독일 슈바비안 유라 홀레펠스 동굴에서 약 4만년 전 매머드 상아로 깎은 길이 2센티미터 새 조각상 2점을 찾아내, 이 시기 유물 중 가장 작은 조각상으로 보고됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://www.24newshd.tv/05-Dec-2026/archaeologists-discover-40-000-year-old-bird-figurines-german-cave"
     },
     {
       "id": "home-depot-q3-fy2026-comp-22-guidance-low-end",
@@ -11035,6 +11068,17 @@
       "url": "https://www.benzinga.com/markets/earnings/26/11/62992871/moderna-stuns-wall-street-with-surprise-profit-raises-outlook"
     },
     {
+      "id": "moel-2026-labor-plan-youth-34-wage-guarantee-6m",
+      "t": "고용노동부 2026년 업무보고 — 청년 연령 34세 상향·대지급금 6개월·AI 교육 15만 명",
+      "c": "사회",
+      "ci": "✊",
+      "s": 64,
+      "d": "고용노동부가 3대 중점과제와 12개 세부과제를 담은 2026년 업무보고를 발표하며 청년 지원 연령을 34세로 올리고 도산 시 대지급금을 6개월분으로 확대하며 AI 역량 교육 15만 명을 추진한다.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://moel.go.kr/news/enews/report/enewsView.do?news_seq=18725"
+    },
+    {
       "id": "mofgen-agentic-ai-five-synthesized-mofs",
       "t": "MOFGen, 에이전트형 AI가 설계한 신규 MOF 5종 실제 합성 성공 (Nature Computational Science)",
       "c": "과학",
@@ -14929,6 +14973,17 @@
       "url": "https://www.etnews.com/20261120000053"
     },
     {
+      "id": "sgmy-chip-curb-response-wong-anwar",
+      "t": "싱가포르·말레이시아, 미 AI칩 수출통제에 \"확인은 지원, 집행은 거부\" 공동 대응",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 77,
+      "d": "제13차 말레이시아-싱가포르 리더스 리트릿에서 웡 총리는 엔비디아 칩 이동에 대한 미국의 확인은 돕되 수출통제를 대신 집행하지는 않겠다고 밝혔고, 안와르 총리는 MITI에 칩 규제 영향 평가를 지시했다.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://www.pmo.gov.sg/newsroom/joint-statement-by-pm-lawrence-wong-and-malaysia-pm-dato-seri-anwar-ibrahim-at-the-13th-malaysia-singapore-leaders-retreat/"
+    },
+    {
       "id": "sharaa-doha-forum-israel-security-pact-conditions",
       "t": "알샤라, 도하포럼서 \"새 이스라엘 정부 구성되면 안보협정 서명\"…1974년 분리협정·12월 8일 이전 선 복귀 조건 제시",
       "c": "국제",
@@ -17547,6 +17602,17 @@
       "url": "https://www.offshore-energy.biz/2026/11/23/dollar44-billion-play-for-conocophillips-norwegian-oil-and-gas-assets-and-uk-infrastructure-expands-var-energis-north-sea-footprint"
     },
     {
+      "id": "vdyne-167m-trinova-ttvr",
+      "t": "VDyne, TriNova 경카테터 삼첨판 치환 프로그램에 1억6700만 달러 조달",
+      "c": "경제",
+      "ci": "📉",
+      "s": 76,
+      "d": "VDyne이 Vensana Capital 주도로 총 1억6700만 달러를 조달해 TriNova 경카테터 삼첨판 치환 시스템의 TRIVITA 핵심 IDE 임상과 VISTA 임상을 진행하며, 해당 임상은 에드워즈 기기와 직접 비교로 설계됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://www.medtechdive.com/news/vdyne-raises-167m-for-head-to-head-trial-against-edwards-device/876244/"
+    },
+    {
       "id": "venezuela-gonzalez-returns-from-exile",
       "t": "베네수엘라 야권 에드문도 곤살레스, 2년여 망명 끝에 귀국…마이케티아 공항서 마차도와 합류, 지지자들 '지금 선거'",
       "c": "국제",
@@ -18397,7 +18463,7 @@
       "t": "알츠하이머 평가지표가 아밀로이드 단일축에서 '배출·표상 안정성' 층화 지표로 분화할 전망",
       "d": "메프린-베타 척수액 바이오마커, MIT의 수면 중 뇌척수액 파동 감소, 노화 쥐의 기억 재활성화 일관성 저하가 같은 방향을 가리키는 가운데 레켐비 LEADER 3년 실사용 데이터가 치료 기준선을 제공해, 알츠하이머 임상의 층화 변수와 진단 패널이 아밀로이드 부하 단독에서 배출·표상 안정성 지표로 넓어질 가능성을 전망한다.",
       "conf": "낮음~중간",
-      "strength": 0.8
+      "strength": 1.0
     },
     {
       "t": "앤트로픽 상장이 '칩 공급사가 고객 지분을 사는' 순환 자금구조를 공모가에 고정, 2일차 83달러 복귀로 그 구조가 처음 시험받을 전망",
@@ -19297,7 +19363,7 @@
       "t": "AI 애플리케이션 멀티플이 눌리는 국면에서 데이터 수집·동의 레이어는 반복매출 3.1~4.3배를 받았다 — 마케팅·워크플로 SaaS의 과금 근거가 '툴·좌석'에서 '데이터·성과'로 옮겨갈 전망",
       "d": "제타 글로벌이 CDP 기업 틸리움을 반복매출 약 1억 7,000만 달러 대비 선지급 3.1배(어낫 상단 4.3배)에 인수하고, 애플로빈은 반도체 급락 세션에 30.7% 급등했고, 도큐사인은 ARR 성장률 가이던스를 상향했다. 세 사건을 과금 근거 이동이라는 하나의 축으로 묶어 다음 분기 재평가 경로를 전망한다.",
       "conf": "낮음~중간",
-      "strength": 0.7
+      "strength": 0.8
     },
     {
       "t": "수출통제의 저항 지점이 중국에서 동맹국 정부로 옮겨갔다 — MATCH Act가 법률이 되면 ASML 쪽에서 먼저 깎이는 것은 신규 장비 매출이 아니라 중국 설치기반 서비스 매출일 전망",
@@ -20260,66 +20326,6 @@
       "url": "https://www.anthropic.com/news/joint-statement-cryptography"
     },
     {
-      "t": "libkrun — 애플리케이션에 마이크로VM 기반 프로세스 격리를 붙이는 라이브러리",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "컨테이너보다 강한 격리가 필요할 때 애플리케이션 안에서 마이크로VM을 띄워 프로세스를 가두는 라이브러리. AI 에이전트가 생성한 코드를 실행할 샌드박스 용도로 주목받는다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-06",
-      "url": "https://news.hada.io/topic?id=38395"
-    },
-    {
-      "t": "AI 모델 신작 4종 — 스마트폰으로 현실 공간 3D 재현·이미지 레이어 분리",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 52,
-      "d": "스마트폰 촬영만으로 현실 공간을 3D로 복원하는 모델과 이미지를 레이어 단위로 분리하는 모델 등 신작 4종 소개. 별도 장비 없이 공간 데이터를 만들 수 있다는 점이 핵심이다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-06",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218139"
-    },
-    {
-      "t": "젠슨 황 하원 비공개 증언록 공개 — \"블랙웰은 이제 구세대 제품\"·'모른다·기억 안 난다' 260회",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 84,
-      "d": "12월 4일 하원 외교위 마스트·미중특위 물레나르 위원장이 공개한 11시간 넘는 속기록에서 황 CEO가 260회 '모른다/기억나지 않는다'로 답했고, 블랙웰을 구세대로 규정하며 중국 판매가 미국에 이롭다고 진술했다.",
-      "fresh": "ABC7(하원 외교위 공개 속기록)",
-      "date": "2026-12-06",
-      "url": "https://abc7chicago.com/story/transcript-nvidia-ceo-jensen-huangs-closed-door-testimony-released/20119653/"
-    },
-    {
-      "t": "오픈AI, 조달 목표 300억 → 200억 달러로 하향 — 11월 말 ARR 500억 달러로 목표 대비 20% 미달",
-      "c": "경제",
-      "ci": "🤖",
-      "s": 83,
-      "d": "연간 현금소진이 450억 달러에 이를 전망인 가운데 모금 목표를 3분의 1 줄였다. 추론 수요가 아니라 매출 목표 미달이 자금계획을 먼저 움직인 사례다.",
-      "fresh": "ByteBrief Daily Tech Brief",
-      "date": "2026-12-06",
-      "url": "https://bytebrief.ai/brief/2026-12-05"
-    },
-    {
-      "t": "앤트로픽, 사전학습 손실 곡선 공개하고 '손실 단독 지표' 폐기 제안 — 능력·위험 다중지표로 프런티어 속도 조절",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "12월 5일 공개 자료에서 사전학습 손실만으로 프런티어 모델 진전을 가늠하지 말고 능력 측정치와 위험 측정치를 함께 쓰자고 제안했다. 평가·거버넌스 논쟁의 기준선을 바꾸려는 시도다.",
-      "fresh": "Anthropic",
-      "date": "2026-12-06",
-      "url": "https://www.anthropic.com/news"
-    },
-    {
-      "t": "구글 안티그래비티, 이클립스 마켓플레이스 등록 — 제미나이 자율 에이전트를 기업 이클립스 작업공간에 직접 배포",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "VS Code 계열 밖의 레거시 자바 개발 환경이 코딩 에이전트의 다음 유통 경로로 열렸다. 기업 내부 개발도구 교체 없이 에이전트를 넣는 방식이다.",
-      "fresh": "Latest AI announcements(blog.mean.ceo)",
-      "date": "2026-12-06",
-      "url": "https://blog.mean.ceo/latest-ai-announcements-news-december-2026/"
-    },
-    {
       "t": "테크마힌드라-구글클라우드, 제미나이 엔터프라이즈 파트너십 확대",
       "c": "기술",
       "ci": "🤖",
@@ -20458,6 +20464,66 @@
       "fresh": "Hugging Face Daily Papers",
       "date": "2026-12-06",
       "url": "https://huggingface.co/papers/2612.03411"
+    },
+    {
+      "t": "앤트로픽, 허니토큰으로 AI 에이전트 작업범위 이탈 탐지 제안",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "에이전트가 허가 범위를 넘어 접근하면 걸리도록 미끼 토큰을 심어 탐지·차단하는 방식을 제안한 글.",
+      "fresh": "GeekNews",
+      "date": "2026-12-06",
+      "url": "https://news.hada.io/topic?id=38417"
+    },
+    {
+      "t": "Qwen 4 공개 — 온디바이스용 Qwen4-35B-A3B MoE",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 70,
+      "d": "전문가 혼합(MoE) 구조로 기기 내 추론을 노린 Qwen4-35B-A3B 모델군이 공개됐다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-06",
+      "url": "https://news.hada.io/topic?id=38356"
+    },
+    {
+      "t": "Declare — 사람과 AI 에이전트가 함께 쓰는 선언형 UI 언어",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "구조·상태·레이아웃·애니메이션을 한 파일에 선언해 에이전트가 UI를 생성·수정하기 쉽게 만든 언어.",
+      "fresh": "GeekNews",
+      "date": "2026-12-06",
+      "url": "https://news.hada.io/topic?id=38335"
+    },
+    {
+      "t": "라라벨 창시자, Rust·Go 기반 풀스택 웹 프레임워크 베타 공개",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 55,
+      "d": "PHP 라라벨의 개발 철학을 유지한 Rust·Go 프레임워크 베타가 나왔다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-06",
+      "url": "https://news.hada.io/topic?id=38289"
+    },
+    {
+      "t": "Ephyra — AI 에이전트용 속성 기반 테스트 라이브러리",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "입력을 자동 생성해 에이전트 동작의 불변식을 검증하는 속성 기반 테스트 도구.",
+      "fresh": "GeekNews",
+      "date": "2026-12-06",
+      "url": "https://news.hada.io/topic?id=38271"
+    },
+    {
+      "t": "1timeio — 비밀번호·파일을 일회용 암호화 링크로 공유하는 오픈소스 도구",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 52,
+      "d": "가입 없이 비밀번호·API 키·파일을 한 번만 열리는 암호화 링크로 전달한다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-06",
+      "url": "https://news.hada.io/topic?id=38437"
     }
   ],
   "learn": [
