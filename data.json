@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06 03:44",
+  "generated_at": "2026-12-06 05:08",
   "items": [
     {
       "id": "aaif-agent-commerce-protocol-x402-138m",
@@ -4281,6 +4281,17 @@
       "url": "https://www.sec.gov/Archives/edgar/data/0000936340/000119312526448536/d143691d8k.htm"
     },
     {
+      "id": "dumfries-house-10-ai-principles",
+      "t": "찰스 3세 국왕·빅테크 6곳, '덤프리스 하우스' AI 10대 원칙 발표 — 구속력 없음",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "12월 4일 버킹엄 궁에서 찰스 3세 국왕과 엔비디아·오픈AI·앤트로픽·구글 딥마인드·MS·아마존이 디칠리 재단 발행 '덤프리스 하우스 원칙' 10개 항목을 공개했으며, 법적 구속력과 집행 장치는 없다.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/04/king-charles-unveiling-039human-centered039-ai-principles-with-tech-giants"
+    },
+    {
       "id": "duterte-icc-trial-not-guilty-plea",
       "t": "두테르테 전 필리핀 대통령, ICC 재판 개시 '무죄' 답변 — 대마약전쟁 반인도범죄 3건",
       "c": "국제",
@@ -7612,6 +7623,17 @@
       "fresh": "volatile",
       "date": "2026-12-05",
       "url": "https://www.breitbart.com/politics/2026/12/04/u-s-forces-destroy-second-irgc-sea-drone-attempting-to-lay-mines-in-strait-of-hormuz/"
+    },
+    {
+      "id": "irisin-ev-exercise-memory-nature-aging",
+      "t": "네이처 에이징 — 운동의 기억력 개선, 이리신을 담은 세포외소포가 매개 (알츠하이머 모델 4회 주사로 결손 예방)",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 60,
+      "d": "12월 4일 네이처 에이징에 게재된 연구에서 운동은 세포외소포 내 FNDC5/이리신 함량을 늘려 기억력을 개선했고, 운동한 쥐의 소포를 4회 정맥 주사한 것만으로 알츠하이머 모델의 기억 결손이 예방됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://www.nature.com/articles/s43587-026-01261-5"
     },
     {
       "id": "isomorphic-labs-5bn-round-40bn-valuation",
@@ -12595,6 +12617,17 @@
       "fresh": "volatile",
       "date": "2026-12-06",
       "url": "https://www.newsminimalist.com/articles/openai-claims-ai-disproves-poincare-conjecture-in-topology-9ae30789"
+    },
+    {
+      "id": "openai-anthropic-crypto-weakness-joint-statement",
+      "t": "오픈AI·앤트로픽 공동성명 — 미출시 모델이 인터넷 암호 수학적 약점 발견, PQC 전환 2027년 상반기로 앞당김",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 87,
+      "d": "오픈AI와 앤트로픽이 12월 5일 공동성명을 내고, 각사 미출시 모델 테스트 중 현재 인터넷 암호의 수학적 약점을 독립적으로 발견했으며 자사 PQC 전환 목표를 '수년 후'에서 2027년 상반기로 앞당긴다고 밝혔다.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
     },
     {
       "id": "openai-apple-countersuit-trade-secrets",
@@ -18141,6 +18174,17 @@
       "url": "https://www.businesswire.com/news/home/20261202473493/en/Zeta-Global-to-Acquire-Tealium-Strengthening-Its-Intelligent-AI-Infrastructure-and-Advancing-Enterprise-Data-Sovereignty-for-the-Agentic-Era"
     },
     {
+      "id": "zeta-tealium-725m-cdp-acquisition",
+      "t": "제타 글로벌, CDP 기업 테일리움 최대 7억 2,500만 달러 인수 — 4분기 종결 예정",
+      "c": "경제",
+      "ci": "📉",
+      "s": 85,
+      "d": "제타 글로벌이 12월 2일 엔터프라이즈 고객데이터플랫폼 테일리움을 선지급 5억 2,500만 달러·어나웃 포함 최대 7억 2,500만 달러에 인수한다고 발표했으며, 2026년 4분기 종결과 조정 EBITDA 가산을 제시했다.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001851003/000119312526485185/zeta-ex99_1.htm"
+    },
+    {
       "id": "zeus-ziltivekimab-il6-mace-failure",
       "t": "노보 노디스크 질티베키맙 3상 ZEUS 음성…hs-CRP 64%·IL-6 76% 낮췄는데 MACE 해저드비 0.99, 중대 감염은 더 많았다",
       "c": "과학",
@@ -18785,7 +18829,7 @@
       "t": "유럽 대러 조치가 국경·해상에서 국내 동원 역량으로 넘어가는 전환 전망",
       "d": "에스토니아 국경 전면 폐쇄·EU노르웨이 비자 제한·파리 회동의 그림자 선단 승선 검문 같은 대외 조치가 쌓인 직후 오스트리아가 중립을 유지한 채 의무복무를 6→9개월로 늘렸고, 같은 주 러시아 사로프 핵연구센터 재래식 탄약 라인이 자연 폭발해, 다음 단계가 비동맹 유럽국의 동원 설계 모방과 중소 방산·훈련 인프라 조달로 옮겨갈 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "유럽 재정위기와 청년층 불만 확산, 안보 재원 부담 이전과 충돌 전망",
@@ -19217,7 +19261,7 @@
       "t": "TSMC가 같은 주에 애리조나 5단계를 착공하고 1나노 개발주기를 6개월 줄였다는 보도가 나왔다 — 판정은 노드 일정이 아니라 '2027년 장비·소재 발주 공시'에서 날 전망",
       "d": "대만 언론이 12월 5일 TSMC의 1나노(A10) 개발주기 28→22개월 단축과 리스크 생산 2028년 말~2029년 1분기 앞당김을 전했고, 같은 주 애리조나 5단계 착공(누적 2,650억 달러)·인텔 파운드리 HBM 3사 인증·후지필름 대만 CMP 공장 완공·아익스트론의 한국 ALD 장비사 인수가 겹쳤다. 일정 가속의 실체가 보도가 아니라 2027년 장비·소재 수주 공시에서 확인될 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "베이루트가 '국가 권위 밖 무기의 시대는 끝났다'를 자국 의제로 선언한 주, 이란의 협상 레버가 핵·해협에서 대리세력까지 한 묶음으로 넓어질 전망",
@@ -20216,136 +20260,6 @@
       "url": "https://www.anthropic.com/news/joint-statement-cryptography"
     },
     {
-      "t": "오픈AI, AI가 일반화된 매끄러운 푸앵카레 추측을 반증했다고 발표",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 55,
-      "d": "원고 6편을 공개하며 표준 구로 매끄럽게 사상되지 않는 4차원 구를 무한히 구성했다고 주장했다. 증명 한 건은 Lean으로 검증됐지만 오픈AI 외부 독립 검증은 아직 끝나지 않았다.",
-      "fresh": "alphaXiv·오픈AI",
-      "date": "2026-12-06",
-      "url": "https://www.newsminimalist.com/articles/openai-claims-ai-disproves-poincare-conjecture-in-topology-9ae30789"
-    },
-    {
-      "t": "Declare — 사람과 AI 에이전트가 함께 쓰는 선언형 UI 언어",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 55,
-      "d": "에이전트가 생성·수정하기 쉬운 형태로 UI를 선언하는 언어. 사람이 읽을 수 있는 UI 정의를 에이전트 편집 대상으로 삼는다는 설계가 특징이다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-06",
-      "url": "https://news.hada.io/topic?id=38335"
-    },
-    {
-      "t": "Recurloop Transformer — 깊이와 토큰에 걸친 중첩 구조",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 54,
-      "d": "레이어 깊이와 토큰 축을 가로질러 표현을 중첩시키는 트랜스포머 변형. 같은 파라미터로 더 깊은 연산을 모사해 추론 비용을 줄이는 방향(업보트 125).",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-06",
-      "url": "https://huggingface.co/papers/2612.03907"
-    },
-    {
-      "t": "1timeio — 비밀번호와 파일을 일회용 링크로 공유하는 오픈소스 도구",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 54,
-      "d": "한 번 열면 사라지는 링크로 자격증명·파일을 전달하는 자체 호스팅 도구. 슬랙·메일에 API 키를 남기는 관행을 줄이는 용도로 바로 쓸 수 있다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-06",
-      "url": "https://news.hada.io/topic?id=38437"
-    },
-    {
-      "t": "Agentic Geometric Perception — 에이전트 방식의 기하 인지",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 52,
-      "d": "모델이 도구를 써서 기하 구조를 단계적으로 파악하게 하는 접근. 도면·CAD·공간 추론 과제에서 단발 추론보다 정확도가 올라간다는 결과(업보트 77).",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-06",
-      "url": "https://huggingface.co/papers/2612.06322"
-    },
-    {
-      "t": "시각 질문에서 실행까지 — 근거 기반 사후학습으로 체화 에이전트 학습",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 51,
-      "d": "시각 질의응답 데이터를 증거 기반 사후학습에 써서 실제 행동까지 수행하는 체화 에이전트를 만든다. 로봇 데이터 수집 비용을 우회하는 경로를 제시한다(업보트 39).",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-06",
-      "url": "https://huggingface.co/papers/2612.05163"
-    },
-    {
-      "t": "AI 재귀적 자기개선 이미 시작…6~18개월 내 초지능 등장 가능성",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 42,
-      "d": "AI가 스스로를 개선하는 단계에 들어섰고 6~18개월 안에 초지능이 나올 수 있다는 주장. 검증 가능한 지표 없이 제시된 전망이라 투자 판단 근거로는 약하다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-06",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218142"
-    },
-    {
-      "t": "앤트로픽, 페이블 5.2 능가하는 미공개 모델 2개 공식 확인 — AECI 181.8·186.3",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 80,
-      "d": "제러드 카플란 수석과학자가 12월 4일 공식 블로그에서 내부 미공개 모델 3개를 확인했다. 8월 175.8·9월 181.8·11월 186.3점으로 공개 최고 페이블 5.2(179.4)를 두 개가 넘었고, 사전학습 손실도 0.237에서 0.225로 낮아졌다. 모델명·개별 벤치마크·출시일은 비공개.",
-      "fresh": "AI타임스",
-      "date": "2026-12-06",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218152"
-    },
-    {
-      "t": "오픈AI·앤트로픽, 암호화 취약점 공동 인정 — PQC 전환 목표를 2027년 6월로 앞당김",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 78,
-      "d": "두 회사가 미공개 모델 시험 중 각각 인터넷 암호화 기술의 수학적 원리에 내재한 취약점을 발견해 12월 5일 공동성명을 냈다. RSA-2048은 깨지지 않고 NIST PQC 표준은 영향 없으며 '즉각적 위협 없음'이라고 밝혔다. 다만 PQC 전환 완료 목표를 2027년 6월로 가속하고 최상위 모델 연구 접근을 제한했다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-06",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218146"
-    },
-    {
-      "t": "중국 연계 해커, AI 활용해 미 CIA·FBI 등 정부기관 해킹 의혹",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "중국 연계로 추정되는 공격 그룹이 AI 도구를 침투 과정에 활용해 미 중앙정보국·연방수사국 등 정부기관을 노렸다는 의혹이 보도됐다. 공격 자동화에 상용 AI가 쓰였다는 주장으로, AI 모델 제공사의 악용 차단 의무가 쟁점이 된다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-06",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218147"
-    },
-    {
-      "t": "Qwen 4 — 알리바바의 차세대 전문가혼합(MoE) 모델 공개",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 70,
-      "d": "알리바바가 차세대 Qwen 4 계열을 공개했다. 전문가혼합 구조로 전체 파라미터 대비 토큰당 활성 파라미터를 줄여 추론 비용을 낮추는 설계이며, 오픈 가중치 공개 범위가 국내 기업의 자체 모델 선택지에 직접 영향을 준다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-06",
-      "url": "https://news.hada.io/topic?id=38356"
-    },
-    {
-      "t": "AI 에이전트용 허니토큰 — 에이전트를 허용 범위 안에 묶어두는 방법",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "실제로는 쓰이지 않는 가짜 자격증명(허니토큰)을 심어두고 에이전트가 그걸 건드리는 순간을 탐지해, 에이전트가 허용된 작업 범위를 벗어났는지 알아내는 기법을 정리한 글. 권한을 미리 완벽히 설계하기 어려운 환경에서 사후 탐지 장치로 쓴다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-06",
-      "url": "https://news.hada.io/topic?id=38417"
-    },
-    {
-      "t": "AI 작업 환경 보안 체크리스트",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 55,
-      "d": "AI 코딩 도구와 에이전트를 업무에 들일 때 점검할 보안 항목을 묶은 체크리스트. 자격증명 노출, 외부 도구 호출 권한, 데이터 반출 경로를 중심으로 한다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-06",
-      "url": "https://news.hada.io/topic?id=38186"
-    },
-    {
       "t": "libkrun — 애플리케이션에 마이크로VM 기반 프로세스 격리를 붙이는 라이브러리",
       "c": "기술",
       "ci": "🤖",
@@ -20414,6 +20328,136 @@
       "fresh": "AI News Digest(aienews.org)",
       "date": "2026-12-06",
       "url": "https://aienews.org/digest/2026-12-05/"
+    },
+    {
+      "t": "구글, NSA 암호 경고 후 인증서 교체 — 2027년 3월부터 P-256 사이트에 크롬 경고",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 81,
+      "d": "정부 암호 경고 이후 구글이 인증 자격을 교체해, 2027년 3월부터 이용자가 접속 경고를 보게 된다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-06",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218143"
+    },
+    {
+      "t": "중국 기업, 수출규제 우회용 엔비디아 데스크톱 GPU 1,000만개 주문",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 76,
+      "d": "미국 반도체 통제를 피하려 중국 기업들이 데이터센터용 대신 데스크톱 GPU를 1,000만개 규모로 발주했다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-06",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218136"
+    },
+    {
+      "t": "딥시크·문샷·미니맥스, 피지컬 AI 본격화 — 로봇 두뇌 경쟁 가세",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "중국 주요 AI 3사가 언어모델에서 로봇 제어용 피지컬 AI로 전선을 넓히고 있다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-06",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218141"
+    },
+    {
+      "t": "Signals, Not Verdicts — 도구 쓰는 에이전트를 위한 상태 기반 런타임 보호",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 71,
+      "d": "에이전트 행동을 단건으로 차단·허용하지 않고 상태를 추적해 신호로 다루는 런타임 방어 설계를 제안한다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-06",
+      "url": "https://huggingface.co/papers/2612.06137"
+    },
+    {
+      "t": "Time to Ground — GUI 그라운딩이 사람 수준 효율에 도달할 수 있는가",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 70,
+      "d": "화면 요소를 찾아 클릭하는 GUI 그라운딩의 속도·정확도를 인간 작업 효율과 직접 비교한 평가 연구로, 추천 272표를 받았다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-06",
+      "url": "https://huggingface.co/papers/2611.41659"
+    },
+    {
+      "t": "Seoul World Model 2 — 지상에서 상공까지 실제 도시를 에이전트로 시뮬레이션",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 69,
+      "d": "실제 도시(서울)를 지상·공중 시점까지 재현해 에이전트가 돌아다니며 행동하는 월드 모델을 공개했다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-06",
+      "url": "https://huggingface.co/papers/2612.05086"
+    },
+    {
+      "t": "PuzzleMixEscape — 멀티모달 LLM의 탐험·추론·행동을 방 탈출로 평가",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 68,
+      "d": "멀티모달 모델이 스스로 탐색하고 생각하고 행동하는 능력을 방 탈출형 과제로 측정하는 벤치마크로, 추천 234표를 받았다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-06",
+      "url": "https://huggingface.co/papers/2612.00725"
+    },
+    {
+      "t": "Grounded Policy Learning — 컴퓨터 조작 에이전트의 정책 학습",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 67,
+      "d": "컴퓨터를 직접 쓰는 에이전트가 화면 근거에 묶인 정책을 학습하도록 하는 훈련 방법을 제시한다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-06",
+      "url": "https://huggingface.co/papers/2612.04357"
+    },
+    {
+      "t": "Ephyra — AI 에이전트용 속성 기반 테스트 라이브러리",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 66,
+      "d": "입력을 자동 생성해 에이전트가 지켜야 할 성질이 깨지는지 찾는 속성 기반 테스트 도구다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-06",
+      "url": "https://news.hada.io/topic?id=38271"
+    },
+    {
+      "t": "벤치마크 점수는 왜 믿기 어려워졌는가 — 점수 왜곡 분석",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 65,
+      "d": "모델 벤치마크 결과가 오염·과적합·측정 방식 차이로 신뢰를 잃은 경로를 정리한 분석글이다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-06",
+      "url": "https://news.hada.io/topic?id=38260"
+    },
+    {
+      "t": "AnyFlow 2.0 — 분포 궤적 회귀로 대규모 비디오 디퓨전 증류",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 64,
+      "d": "비디오 생성 모델의 샘플링 단계를 크게 줄이는 증류 기법으로, 궤적을 분포 수준에서 회귀한다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-06",
+      "url": "https://huggingface.co/papers/2612.05524"
+    },
+    {
+      "t": "Voxtral Transcribe 3 기술 해부 — 미스트랄 전사 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 63,
+      "d": "미스트랄의 음성 전사 모델 구조와 성능을 코드 수준까지 뜯어본 기술 분석이다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-06",
+      "url": "https://news.hada.io/topic?id=38230"
+    },
+    {
+      "t": "USDCraft v2 — 물리 타입을 갖춘 일상 객체의 자기개선 프로그램 모델링",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "시뮬레이션용 일상 사물을 물리 속성이 붙은 코드로 생성하고 스스로 고쳐 나가는 방법을 제시한다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-06",
+      "url": "https://huggingface.co/papers/2612.03411"
     }
   ],
   "learn": [
