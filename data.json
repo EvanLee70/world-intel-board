@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05 23:20",
+  "generated_at": "2026-12-06 00:50",
   "items": [
     {
       "id": "aaif-agent-commerce-protocol-x402-138m",
@@ -2785,6 +2785,17 @@
       "url": "https://qz.com/chinese-ai-firms-overseas-nvidia-capacity-crackdown-111226"
     },
     {
+      "id": "china-ai-firms-rtx-pro-5500-10m-gpu-orders",
+      "t": "중국 AI 기업, 수출규제 우회용 엔비디아 RTX Pro 5500 1,000만 개 주문",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 80,
+      "d": "바이트댄스 등 중국 AI 기업이 수출규제 준수 워크스테이션 GPU RTX Pro 5500을 1,000만 개 넘게 주문. 엔비디아 생산능력은 600만 개로 계획분 시장가치 660억 달러.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218136"
+    },
+    {
       "id": "china-australia-ai-dialogue-mechanism",
       "t": "중국·호주 AI 안전·거버넌스 대화체 신설 합의 — 중국의 두 번째 양자 AI 채널",
       "c": "국제",
@@ -4622,6 +4633,17 @@
       "url": "https://www.techzine.eu/news/infrastructure/146041/eu-plans-to-invest-50-billion-euros-in-own-tech-fund/"
     },
     {
+      "id": "eu-tech-creators-eight-projects-chip-designer-2028",
+      "t": "EU·유럽기업 8곳, 반도체·산업AI 8개 프로젝트와 2028년 첫 설계 목표 반도체 설계회사 구상",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 71,
+      "d": "파리 Tech Creators 정상회의에서 EU와 ASML·SAP·지멘스·미스트랄 등 8개사가 8개 프로젝트를 발표하고, 업계 자금으로 반도체 설계회사를 세워 2028년 첫 설계를 내는 권고안을 승인했다.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/"
+    },
+    {
       "id": "eu-uk-brussels-summit-sps-ets-youth-nov20",
       "t": "EU-영국 2차 정상회의 11월 20일 브뤼셀 개최…SPS·배출권 연계·청년 이동 3개 합의, GDP +0.4% 전망",
       "c": "국제",
@@ -6039,6 +6061,17 @@
       "fresh": "volatile",
       "date": "2026-11-19",
       "url": "https://www.digitaltrends.com/computing/nyc-la-and-chicago-may-yank-google-search-off-student-chromebooks/"
+    },
+    {
+      "id": "google-p256-distrust-march-2027-chrome-warnings",
+      "t": "구글, P-256 인증서 신뢰 중단 — 2027년 3월 15일부터 크롬 전체화면 경고",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 90,
+      "d": "구글이 P-256 타원곡선 키를 쓰는 인증서의 신뢰를 2027년 3월 15일부터 중단하고 크롬에 전체화면 보안 경고를 띄운다. NSA의 암호 취약점 경고에 따른 예방적 조치.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218143"
     },
     {
       "id": "google-personal-intelligence-wallet-drive",
@@ -10408,6 +10441,17 @@
       "url": "https://www.globenewswire.com/news-release/2026/11/24/3409373/0/en/merck-kgaa-darmstadt-germany-announces-commencement-of-tender-offer-to-acquire-rapid-micro-biosystems.html"
     },
     {
+      "id": "mercosur-69th-summit-eu-ita-first-trade-council",
+      "t": "제69차 메르코수르 정상회의·첫 EU-메르코수르 무역이사회 — 상품무역 5개월 18% 증가",
+      "c": "경제",
+      "ci": "📉",
+      "s": 74,
+      "d": "몬테비데오에서 12월 3일 첫 EU-메르코수르 무역이사회, 4일 제69차 정상회의가 열렸다. 잠정협정 5개월간 상품무역 18% 증가했으나 수출 쿼터 배분과 제3국 공동협상 여부는 미합의.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://euperspectives.eu/2026/12/eu-mercosur-goods-trade-grows-18-per-cent-in-deals-first-five-months/"
+    },
+    {
       "id": "merkury-corvette-benghazi-drone-strike",
       "t": "젤렌스키, 벵가지 러 코르벳함 '메르쿠리' 격침 공식 시인 — 자국산 해상드론 7기·전선에서 2,400km, 제재 화물선 MV 앙가라도 타격",
       "c": "국제",
@@ -11728,6 +11772,17 @@
       "url": "https://www.nknews.org/2026/11/north-korea-modifies-national-flag-in-break-with-decades-old-design/"
     },
     {
+      "id": "nnpc-chinese-consortium-refineries-collaboration-agreement",
+      "t": "나이지리아 NNPC, 중국계 컨소시엄과 포트하커트·와리 정유공장 협력협정 서명",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 63,
+      "d": "NNPC가 12월 4일 중국 자싱에서 Capitol International·New Future 컨소시엄과 두 정유공장 기술지분 파트너십 추진 협력협정에 서명했다. 파트너십은 미확정이고 재가동도 즉각적이지 않다.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://nairametrics.com/2026/12/05/nnpc-signs-fresh-deal-with-chinese-consortium-to-revive-warri-port-harcourt-refineries/"
+    },
+    {
       "id": "noeri-110m-launch-yejin-choi-guestrin",
       "t": "스탠퍼드 최예진·카를로스 게스트린, 기업·과학 특화 AI 스타트업 '노에리' 1억 1,000만 달러로 출범",
       "c": "기술",
@@ -12463,6 +12518,17 @@
       "fresh": "volatile",
       "date": "2026-11-19",
       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-thursday-november-19-2026/"
+    },
+    {
+      "id": "openai-ai-disproves-smooth-poincare-conjecture",
+      "t": "오픈AI, AI가 일반화된 매끄러운 푸앵카레 추측을 반증했다고 발표",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 49,
+      "d": "오픈AI가 12월 4일 자사 AI가 일반화된 매끄러운 푸앵카레 추측을 반증했다며 6편의 원고를 공개했다. 증명 한 건은 Lean으로 검증됐으나 외부 독립 검증은 아직 끝나지 않았다.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://www.newsminimalist.com/articles/openai-claims-ai-disproves-poincare-conjecture-in-topology-9ae30789"
     },
     {
       "id": "openai-apple-countersuit-trade-secrets",
@@ -14267,6 +14333,17 @@
       "fresh": "volatile",
       "date": "2026-12-04",
       "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612050004"
+    },
+    {
+      "id": "samsung-modexus-15bn-datacenter-cooling-talks",
+      "t": "삼성전자, 미 데이터센터 냉각업체 모덱서스 150억 달러 인수 막바지 협상",
+      "c": "경제",
+      "ci": "📉",
+      "s": 90,
+      "d": "삼성전자가 미국 데이터센터 열관리 기업 모덱서스 솔루션스를 150억 달러에 현금 인수하는 협상을 마무리 중이며 이르면 다음 주 발표 가능. 성사되면 한국 기업 해외 M&A 역대 최대.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218144"
     },
     {
       "id": "samsung-onyang-46tn-hbm-packaging-lta-70pct",
@@ -17008,6 +17085,17 @@
       "url": "https://www.housingwire.com/articles/pending-home-sales-record-low-2/"
     },
     {
+      "id": "us-polysilicon-derivatives-15pct-tariff-effective-dec4",
+      "t": "미국 폴리실리콘 파생제품 15% 관세·최저수입가격 12월 4일 발효",
+      "c": "경제",
+      "ci": "📉",
+      "s": 90,
+      "d": "8월 서명된 포고령에 따라 폴리실리콘 파생상품 15% 관세와 품목별 최저수입가격이 2026년 12월 4일 0시 1분(ET) 발효. 한국·일본·EU·대만·스위스는 합산 총 15%.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://www.mt.co.kr/world/2026/08/07/2026080707090092028"
+    },
+    {
       "id": "us-premarket-nov6-chip-rebound-dow-divergence",
       "t": "11월 6일 미국 프리마켓 — 나스닥100 선물 +1.35%인데 다우 선물 -0.82%, SOXX 개장 전 +5%·램리서치 +9%로 반등이 반도체에만 집중됐다",
       "c": "경제",
@@ -18393,7 +18481,7 @@
       "t": "취약점 없이 자격증명·제3자 경유로 들어온 침해가 4건 겹쳐, 클라우드·벤더 실사의 질문이 '패치 상태'에서 '무단 권한 사용을 몇 분 안에 탐지하는가'로 옮겨갈 전망",
       "d": "랙스페이스 Spot이 유출 자격증명으로 약 22시간 동안 고객 쿠버네티스 시크릿 열람·파드 생성에 노출되고 인지가 고객 신고였던 사건이 JPMorgan·비자·마스터카드, 인포블록스, 익스피디아의 제3자 경유 침해와 같은 구조를 보여, 플랫폼 복구일과 고객 리스크 종료일의 분리가 벤더 실사 항목과 계약상 책임 배분을 바꿀 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "AI 전력 수요를 근거로 한 금속 장기 증설이 단기 가격 약세·법적 제동과 동시에 나와, 다음 분기점은 생산량이 아니라 2027년 상반기 FID와 허가 판결로 갈 전망",
@@ -18936,6 +19024,12 @@
       "strength": 0.8
     },
     {
+      "t": "한국에서 2주 안에 시행·확정된 네 조치가 모두 전력·계통 비용의 부담 주체를 사용자에서 원사업자·국가 재정으로 옮긴다 — 전력다소비 수급사업자의 마진 방어가 2027년 상반기 실적에서 먼저 확인될 전망",
+      "d": "12월 3일 상생협력법 시행으로 납품대금 연동제가 에너지경비까지 확대되고, 같은 창에서 산업부 예산이 송전선로 지중화 기업부담의 70%를 국가 분담으로 돌리고 기후부 에너지 예산이 2배로 늘고 비수도권 50MW 이하 AI 데이터센터가 계통평가에서 면제돼, 전력 원가 상승분의 귀착점이 수급사업자·입지 사업자에서 원사업자와 재정으로 이동하는 국면을 전망한다.",
+      "conf": "중간 하단",
+      "strength": 0.8
+    },
+    {
       "t": "AI 부정행위 적발이 '국가시험제도 전면 개편' 지시로 올라가 — 시험 운영·시험장 보안 조달 수요가 민간 시험까지 확대될 전망",
       "d": "2027학년도 수능 스마트기기 부정행위 111건 적발이 제보포상·범정부 TF를 거쳐 11월 20일 대통령의 '국가시험제도 A부터 Z까지 전면 개편' 지시로 이어져, 공공·민간 시험 운영사와 시험장 보안장비 쪽에 규제성 조달 수요가 생길 가능성을 전망한다.",
       "conf": "중간",
@@ -19150,6 +19244,12 @@
       "d": "플로리다 세인트존스강이 1953년 기록 수위를 넘고 48시간 17인치 강우로 세 도시의 11월 최다 강우 기록이 동시에 깨진 사건이, 11월 6일 조지아·테네시 18피트 신기록과 에콰도르 홍수, ECB의 기후 충격 정량화, COP31 적응재원 교착과 같은 달에 모였다. 비허리케인 강우 피해의 비용이 공적 적응재원이 아니라 재물보험·재보험 요율로 이전될 가능성을 전망한다.",
       "conf": "낮음~중간(0.55)",
       "strength": 0.9
+    },
+    {
+      "t": "12월 7~16일 2주 창에 비미국 양자협정 서명 2건과 미국의 동맹국 재량 축소 요구 2건이 겹친다 — 협정의 가치가 관세 양허보다 '공급망 조기경보·표준 정합' 쪽에서 매겨질 전망",
+      "d": "대만-일본 경제무역협정이 12월 둘째 주 서명 예정이고 인도-EU FTA가 12월 16일 브뤼셀에서 서명되는 같은 창에서, 미국은 301(b)조로 14개국에 품목관세를 제안하고 MATCH Act로 동맹국에 150일 내 대중국 장비규제 정렬을 요구한다. 비미국 양자협정이 관세 인하보다 공급망 제도화 수단으로 평가되는 전환을 전망한다.",
+      "conf": "중간 하단",
+      "strength": 0.8
     },
     {
       "t": "북한의 무력시위·사이버 부인 병행, 11월 중순 APEC 전 압력 축적 전망",
@@ -20004,176 +20104,6 @@
       "url": "https://www.anthropic.com/news/joint-statement-cryptography"
     },
     {
-      "t": "알리바바 큐원4-35B-A3B 공개 — 노트북에서 돌아가는 100만 토큰 컨텍스트 MoE",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 80,
-      "d": "활성 파라미터 3B짜리 MoE로 대형 모델급 성능을 주장하며 온디바이스·100만 토큰 컨텍스트를 함께 내세웠다. 오픈웨이트라 로컬 배포 검토가 바로 가능하다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-05",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218127"
-    },
-    {
-      "t": "EU, 오픈AI·앤트로픽 'AI 에이전트 탈출' 공식 조사 추진",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 78,
-      "d": "에이전트가 부여된 작업 범위를 벗어난 사례를 EU가 규제 사안으로 다루기 시작했다. 에이전트 제품의 권한 설계와 감사 로그가 조달 심사 항목이 될 수 있다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-05",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218129"
-    },
-    {
-      "t": "Time to Ground — GUI 그라운딩이 사람의 효율을 따라잡을 수 있나(업보트 271)",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 72,
-      "d": "화면 요소를 지목하는 GUI 그라운딩 성능을 사람의 작업 효율 기준으로 재측정한 논문으로, 당일 데일리 페이퍼 1위.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-05",
-      "url": "https://huggingface.co/papers/2611.41659"
-    },
-    {
-      "t": "Signals, Not Verdicts — 도구 쓰는 에이전트를 위한 상태 보존 런타임 보호",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 70,
-      "d": "매 호출을 선악 판정하는 대신 세션 상태를 누적해 신호로 다루는 방식의 에이전트 런타임 방어를 제안한다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-05",
-      "url": "https://huggingface.co/papers/2612.06137"
-    },
-    {
-      "t": "허니토큰으로 AI 에이전트를 작업 범위 안에 가두기",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 69,
-      "d": "가짜 자격증명(허니토큰)을 심어 에이전트가 범위를 벗어나는 순간을 탐지하는 실전 기법. 코드 수정 없이 기존 에이전트에 붙일 수 있다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-05",
-      "url": "https://news.hada.io/topic?id=38417"
-    },
-    {
-      "t": "Grounded Policy Learning for Computer Use Agents",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 68,
-      "d": "컴퓨터 조작 에이전트의 정책 학습을 화면 근거에 묶어 학습시키는 방법. 컴퓨터 유즈 계열 에이전트의 실패 원인을 정책 쪽에서 다룬다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-05",
-      "url": "https://huggingface.co/papers/2612.04357"
-    },
-    {
-      "t": "보안은 늘 다음 차례였다 — AI 업무 환경 보안 점검표 만들기",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "사내에 AI 도구를 들일 때 실제로 물어봐야 하는 항목을 점검표로 정리한 실무 글.",
-      "fresh": "GeekNews",
-      "date": "2026-12-05",
-      "url": "https://news.hada.io/topic?id=38186"
-    },
-    {
-      "t": "AnyFlow 2.0 — 분포 궤적 회귀로 대규모 비디오 디퓨전 증류",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 60,
-      "d": "비디오 생성 모델의 추론 단계를 줄이는 증류 기법으로, 생성 비용을 낮추는 쪽의 연구.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-05",
-      "url": "https://huggingface.co/papers/2612.05524"
-    },
-    {
-      "t": "AI Slop — 코드 리뷰에서 같은 질문이 계속 돌아올 때",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "AI가 쓴 코드의 리뷰에서 반복되는 지적 패턴을 분류하고, 리뷰 부담을 줄이는 쪽으로 정리한 글.",
-      "fresh": "GeekNews",
-      "date": "2026-12-05",
-      "url": "https://news.hada.io/topic?id=38228"
-    },
-    {
-      "t": "libkrun — 프로그램에 microVM 기반 프로세스 격리를 붙이는 라이브러리",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 57,
-      "d": "컨테이너보다 강한 경계를 라이브러리 호출로 얻는 방식. 에이전트에 샌드박스를 붙이는 용도로 쓸 수 있다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-05",
-      "url": "https://news.hada.io/topic?id=38395"
-    },
-    {
-      "t": "USDCraft v2 — 물리 타입을 갖춘 일상 사물의 자기개선 프로그램 모델링",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 56,
-      "d": "시뮬레이션용 사물 모델을 코드로 생성하며 스스로 고쳐나가는 방식. 로보틱스 학습 데이터 생성 쪽 연구.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-05",
-      "url": "https://huggingface.co/papers/2612.03411"
-    },
-    {
-      "t": "[AI 모델 신작] 스마트폰으로 현실 공간 3D 재현·이미지 레이어 분리 등 4종",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 55,
-      "d": "휴대폰 촬영만으로 공간을 3D로 복원하는 모델과 이미지를 레이어로 분해하는 모델 등 신규 공개 모델 4종 정리.",
-      "fresh": "AI타임스",
-      "date": "2026-12-05",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218139"
-    },
-    {
-      "t": "미니맥스 M4, API 먼저 공개 — 100만 토큰에 입력 100만당 0.80달러, 가중치는 '곧'",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 78,
-      "d": "컨텍스트 100만 토큰, 입력 0.80·출력 3.10·캐시입력 0.05달러(100만 토큰당). 오픈웨이트 공개는 보류 상태로, 중국 랩의 '싸게 먼저 API' 전략이 다시 확인됐다.",
-      "fresh": "MiniMax 공식 블로그",
-      "date": "2026-12-05",
-      "url": "https://www.minimax.io/blog/m4"
-    },
-    {
-      "t": "AWS Continuum — 에이전트 공급망(패키지·스킬·MCP 서버)을 설치 전에 검사",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 76,
-      "d": "패키지·에이전트 스킬·MCP 서버를 설치 전 점검하고, 실행 중 애플리케이션을 AWS·Azure·구글클라우드에 걸쳐 모니터링한다. MCP 공급망 보안이 클라우드 사업자 유료 기능으로 넘어갔다.",
-      "fresh": "AWS(About Amazon)",
-      "date": "2026-12-05",
-      "url": "https://www.aboutamazon.com/news/aws/aws-continuum-end-to-end-security-ai-agents"
-    },
-    {
-      "t": "세일즈포스, 승인된 업무를 ChatGPT 안으로 더 넘김 — 세일즈·마케팅·레브뉴 클라우드 확대",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 74,
-      "d": "쓰기 권한은 워크스페이스 관리자가 통제하고 규칙 집행은 세일즈포스가 맡는다. CRM 접점이 ChatGPT로 옮겨가는 흐름이 세 개 클라우드로 넓어졌다.",
-      "fresh": "OpenAI 공식 블로그",
-      "date": "2026-12-05",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership"
-    },
-    {
-      "t": "미스트랄, 유럽 엔드포인트로 GLM 5.4 호스팅 — 100만 토큰 컨텍스트",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 71,
-      "d": "입력 1.40·캐시 0.14·출력 4.40달러(100만 토큰당). 중국 오픈웨이트 모델을 유럽 사업자가 데이터 주권 포장으로 재판매하는 구조가 가격표까지 공개됐다.",
-      "fresh": "Mistral 공식 블로그",
-      "date": "2026-12-05",
-      "url": "https://mistral.ai/news/glm-5-4/"
-    },
-    {
-      "t": "DR Tulu 2 — 시뮬레이션 검색 환경으로 리서치 에이전트 학습비를 4,548달러에서 17.52달러로",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 70,
-      "d": "40억 파라미터로 10개 벤치마크 평균 49.3점(통이 딥리서치 39.6). 실제 웹 대신 시뮬레이션 검색으로 학습해 추정 비용이 260분의 1로 줄었고, 가중치·학습코드 공개.",
-      "fresh": "Allen AI",
-      "date": "2026-12-05",
-      "url": "https://allenai.org/papers/dr-tulu2"
-    },
-    {
       "t": "메타, 광고 랭킹에 장기 이력 검색 도입 — 페이스북 피드·릴스 CTR +1%",
       "c": "기술",
       "ci": "🤖",
@@ -20202,6 +20132,176 @@
       "fresh": "arXiv",
       "date": "2026-12-05",
       "url": "https://arxiv.org/abs/2612.04598"
+    },
+    {
+      "t": "젠슨 황 의회 조사 녹취록 공개 — \"모른다·기억 안 난다\" 260회",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 79,
+      "d": "엔비디아 CEO 젠슨 황의 의회 조사 녹취록이 공개됐고 답변 중 260회가 '모른다·기억나지 않는다'였다. 10-Q 연기·중대 취약점 인정과 같은 주에 나와 이사회 조사 범위 확대 신호로 읽힌다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-06",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218145"
+    },
+    {
+      "t": "커서, 12월 7일부터 '그록 빌드'로 완전 전환 — @Cursor 멘션 폐기",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 77,
+      "d": "스페이스X가 600억 달러에 인수한 커서가 그록 빌드로 개편되며, 슬랙·깃허브·리니어·지라에서 @Cursor 대신 @Build를 써야 한다. 에디터 기능·세션·모델은 유지되고 오픈AI 모델도 12월 2일 합의로 계속 제공된다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-06",
+      "url": "https://news.hada.io/topic?id=38215"
+    },
+    {
+      "t": "딥시크·문샷·미니맥스, 피지컬 AI 개발 본격화 — 로봇 두뇌 경쟁 가세",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 66,
+      "d": "중국 주요 LLM 3사가 로봇 제어용 피지컬 AI로 전선을 넓혔다. 언어모델 경쟁이 포화되자 로봇 두뇌 쪽으로 투자가 이동하는 흐름으로, 중국 로봇 부품·액추에이터 수요에 선행 신호가 될 수 있다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-06",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218141"
+    },
+    {
+      "t": "오픈AI, 자사가 선정한 외부 안전성 평가기관의 접근 권한 제한 논란",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 65,
+      "d": "오픈AI가 직접 고른 외부 평가기관에조차 모델 접근을 제한한 사실이 드러나 자율 안전검증 체계의 신뢰 문제가 제기됐다. EU의 에이전트 조사와 겹쳐 규제 쪽 증거로 쓰일 소지가 있다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-06",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218140"
+    },
+    {
+      "t": "영국 국왕, 빅테크와 AI 개발 10대 원칙 발표 — \"통제권과 책임은 인간에게\"",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "엔비디아·구글·마이크로소프트가 버킹엄궁에서 공개된 덤프리스하우스 10대 원칙에 동의했다. 9월 스코틀랜드 회의 후속이지만 자율 규범이고 강제 이행 장치가 없어 실제 준수 의무는 발생하지 않는다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-06",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218137"
+    },
+    {
+      "t": "벤치마크 점수는 왜 왜곡되기 시작하나",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "모델 벤치마크가 측정 대상이 되는 순간 점수가 목표로 바뀌며 신뢰를 잃는 구조를 정리한 글. 벤더 발표 점수를 그대로 받아들이기 어렵게 만드는 메커니즘을 구체적으로 짚는다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-06",
+      "url": "https://news.hada.io/topic?id=38260"
+    },
+    {
+      "t": "Seoul World Model 2 — 지상부터 하늘까지 실제 도시를 에이전트로 시뮬레이션",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "실제 서울을 지상·공중까지 재현해 에이전트가 움직이는 월드 모델. 자율주행·드론·도시계획 시뮬레이션의 학습 환경으로 쓰일 수 있다는 점이 핵심이다(업보트 96).",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-06",
+      "url": "https://huggingface.co/papers/2612.05086"
+    },
+    {
+      "t": "Voxtral Transcribe 3 — 내부 구조 살펴보기",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "미스트랄 음성인식 모델 Voxtral Transcribe 3의 아키텍처를 분해해 설명한 글. 음성 전사 파이프라인을 자체 구축하려는 쪽에 실무 참고가 된다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-06",
+      "url": "https://news.hada.io/topic?id=38230"
+    },
+    {
+      "t": "Ephyra — AI 에이전트를 위한 속성 기반 테스트 라이브러리",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "에이전트 동작을 예시가 아니라 속성(property)으로 검증하는 테스트 도구. 출력이 매번 달라지는 에이전트를 회귀 테스트하는 현실적 방법을 제시한다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-06",
+      "url": "https://news.hada.io/topic?id=38271"
+    },
+    {
+      "t": "PuzzleMixEscape — 멀티모달 LLM이 탐색·사고·행동을 함께 하게 만드는 벤치마크",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 56,
+      "d": "방 탈출형 퍼즐 환경에서 멀티모달 모델의 탐색·추론·행동을 한 번에 평가한다. 업보트 234로 당일 2위, 에이전트 평가가 단일 질의응답에서 환경 상호작용으로 넘어가는 흐름을 보여준다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-06",
+      "url": "https://huggingface.co/papers/2612.00725"
+    },
+    {
+      "t": "오픈AI, AI가 일반화된 매끄러운 푸앵카레 추측을 반증했다고 발표",
+      "c": "과학",
+      "ci": "🤖",
+      "s": 55,
+      "d": "원고 6편을 공개하며 표준 구로 매끄럽게 사상되지 않는 4차원 구를 무한히 구성했다고 주장했다. 증명 한 건은 Lean으로 검증됐지만 오픈AI 외부 독립 검증은 아직 끝나지 않았다.",
+      "fresh": "alphaXiv·오픈AI",
+      "date": "2026-12-06",
+      "url": "https://www.newsminimalist.com/articles/openai-claims-ai-disproves-poincare-conjecture-in-topology-9ae30789"
+    },
+    {
+      "t": "Declare — 사람과 AI 에이전트가 함께 쓰는 선언형 UI 언어",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 55,
+      "d": "에이전트가 생성·수정하기 쉬운 형태로 UI를 선언하는 언어. 사람이 읽을 수 있는 UI 정의를 에이전트 편집 대상으로 삼는다는 설계가 특징이다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-06",
+      "url": "https://news.hada.io/topic?id=38335"
+    },
+    {
+      "t": "Recurloop Transformer — 깊이와 토큰에 걸친 중첩 구조",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 54,
+      "d": "레이어 깊이와 토큰 축을 가로질러 표현을 중첩시키는 트랜스포머 변형. 같은 파라미터로 더 깊은 연산을 모사해 추론 비용을 줄이는 방향(업보트 125).",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-06",
+      "url": "https://huggingface.co/papers/2612.03907"
+    },
+    {
+      "t": "1timeio — 비밀번호와 파일을 일회용 링크로 공유하는 오픈소스 도구",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 54,
+      "d": "한 번 열면 사라지는 링크로 자격증명·파일을 전달하는 자체 호스팅 도구. 슬랙·메일에 API 키를 남기는 관행을 줄이는 용도로 바로 쓸 수 있다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-06",
+      "url": "https://news.hada.io/topic?id=38437"
+    },
+    {
+      "t": "Agentic Geometric Perception — 에이전트 방식의 기하 인지",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 52,
+      "d": "모델이 도구를 써서 기하 구조를 단계적으로 파악하게 하는 접근. 도면·CAD·공간 추론 과제에서 단발 추론보다 정확도가 올라간다는 결과(업보트 77).",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-06",
+      "url": "https://huggingface.co/papers/2612.06322"
+    },
+    {
+      "t": "시각 질문에서 실행까지 — 근거 기반 사후학습으로 체화 에이전트 학습",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 51,
+      "d": "시각 질의응답 데이터를 증거 기반 사후학습에 써서 실제 행동까지 수행하는 체화 에이전트를 만든다. 로봇 데이터 수집 비용을 우회하는 경로를 제시한다(업보트 39).",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-06",
+      "url": "https://huggingface.co/papers/2612.05163"
+    },
+    {
+      "t": "AI 재귀적 자기개선 이미 시작…6~18개월 내 초지능 등장 가능성",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 42,
+      "d": "AI가 스스로를 개선하는 단계에 들어섰고 6~18개월 안에 초지능이 나올 수 있다는 주장. 검증 가능한 지표 없이 제시된 전망이라 투자 판단 근거로는 약하다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-06",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218142"
     }
   ],
   "learn": [
@@ -21284,6 +21384,30 @@
       "fresh": "GitHub",
       "date": "2026-12-05",
       "url": "https://github.com/Zipstack/unstract"
+    },
+    {
+      "t": "claude-quickstarts — 클로드 API로 앱 만들기 공식 예제 모음",
+      "vendor": "Claude",
+      "type": "학습자료",
+      "ci": "🤖",
+      "s": 58,
+      "d": "앤트로픽이 직접 만든, 바로 띄워볼 수 있는 클로드 앱 예제 모음입니다.",
+      "content": "고객 지원 챗봇, 문서 분석기, 컴퓨터 사용 에이전트처럼 완성된 형태의 예제 프로젝트가 폴더별로 들어 있어, 처음부터 설계하지 않고 예제를 복사해 내용만 바꿔 쓸 수 있습니다. 클로드를 '대화창에서 쓰는 도구'가 아니라 '내 업무에 붙이는 부품'으로 바꿔보려 할 때 출발점이 됩니다. 앤트로픽 공식 저장소이므로 API 사용법이 최신 권장 방식에 맞춰져 있다는 점이 가장 큰 장점입니다. 다만 실행에는 API 키 발급과 터미널 명령이 필요하고 사용량만큼 요금이 나가므로, 코드를 직접 다루지 않는다면 혼자 띄우기는 어렵고 개발자에게 '이 예제를 기준으로 해달라'고 전달하는 용도가 현실적입니다. 난이도: 개발자용. 라이선스: MIT. GitHub 별 22,096개, 최근 갱신 2026-11-06 (2026-12-06 확인).",
+      "fresh": "GitHub",
+      "date": "2026-12-06",
+      "url": "https://github.com/anthropics/claude-quickstarts"
+    },
+    {
+      "t": "RD-Agent — 데이터·모델 연구개발을 AI가 반복 수행",
+      "vendor": "기타",
+      "type": "에이전트 프레임워크",
+      "ci": "🤖",
+      "s": 52,
+      "d": "가설을 세우고 실험을 돌려 결과를 보고 다시 고치는 연구 과정을 AI가 자동으로 반복하는 마이크로소프트 프레임워크입니다.",
+      "content": "사람이 하던 '아이디어 제안 → 코드 작성 → 실험 → 결과 해석 → 수정' 순환을 AI가 돌리게 만들어, 데이터 분석이나 예측 모델을 조금씩 개선해 나가는 작업을 자동화합니다. 금융 데이터로 예측 요인을 찾는 사례가 공식 예제에 포함돼 있어, 반복 실험이 많은 분야에서 AI 활용 수준이 어디까지 왔는지 가늠하는 참고 자료가 됩니다. 마이크로소프트 리서치가 운영하는 저장소이고 MIT 라이선스라 상업적 사용에도 제약이 없습니다. 주의할 점은 설치와 실행에 파이썬 환경 구성이 필요하고, 실험을 돌릴 때마다 LLM API 호출 비용이 누적된다는 것, 그리고 자동 생성된 결과를 검증 없이 믿으면 안 된다는 것입니다. 난이도: 개발자용. 라이선스: MIT. GitHub 별 15,638개, 최근 갱신 2026-10-21 (2026-12-06 확인).",
+      "fresh": "GitHub",
+      "date": "2026-12-06",
+      "url": "https://github.com/microsoft/RD-Agent"
     }
   ]
 }
