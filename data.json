@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06 13:40",
+  "generated_at": "2026-12-06 15:03",
   "items": [
     {
       "id": "aaif-agent-commerce-protocol-x402-138m",
@@ -264,6 +264,17 @@
       "fresh": "volatile",
       "date": "2026-11-08",
       "url": "https://www.alcircle.com/news/trimet-seeks-changes-to-alcoa-south32-deal-concerned-over-reduced-independent-alumina-supply-in-brazil-121881"
+    },
+    {
+      "id": "alibaba-bermudascope-open-majda-counterexample",
+      "t": "알리바바, Qwen 기반 연구시스템 BermudaScope 전 세계 개방…약 20년 된 마이다 추측 반증",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 74,
+      "d": "알리바바가 Qwen 모델 기반 AI 연구 시스템 BermudaScope를 전 세계 과학자에게 개방했고, 이 시스템이 유체 방정식의 마이다 문제와 연결된 약 20년 된 추측을 반례 구성으로 반증했다.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3376921/alibaba-opens-qwen-powered-ai-research-system-global-scientists-academic-push"
     },
     {
       "id": "alibaba-sept-quarter-2026-ai-cloud-53pct",
@@ -2772,6 +2783,17 @@
       "fresh": "volatile",
       "date": "2026-11-15",
       "url": "https://www.npr.org/2026/11/14/nx-s1-6040144/chile-protests-fuel-kast-students"
+    },
+    {
+      "id": "china-11000-degree-earth-gravity-field-model",
+      "t": "중국, 11000차 지구 중력장 모델 공개…공간분해능 1.85km·국지 정확도 최대 37% 향상",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 56,
+      "d": "중국측회과학연구원과 우한대가 11000차 지구 중력장 모델을 구축해 12월 6일 공개했고, 공간분해능 약 1.85km로 기존 국제 최고 차수 5540차 모델 대비 국지 정확도가 최대 약 37% 높아졌다.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://www.news.cn/tech/20261206/69daaffc99bc4f55b556b337cf8d9506/c.html"
     },
     {
       "id": "china-2030-elderly-childcare-targets-ndrc",
@@ -9605,6 +9627,17 @@
       "url": "https://www.seoulfn.com/news/articleView.html?idxno=644863"
     },
     {
+      "id": "korea-university-ai-subscription-20bn-won",
+      "t": "교육부, 2027년 3월부터 대학생 생성형 AI 공동구독 지원…미래대응기금 200억원",
+      "c": "사회",
+      "ci": "✊",
+      "s": 73,
+      "d": "교육부가 12월 6일 대학생 AI 공동구독 지원 사업을 발표했고, 미래대응기금 200억원으로 2027년 3월 새 학기부터 대학 컨소시엄이 AI 서비스 업체와 공동구독 계약을 맺는 방식이다.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://www.etnews.com/20261206000075"
+    },
+    {
       "id": "korea-wage-jobs-q2-406k-20s-fifteenth-decline",
       "t": "2026년 2분기 임금근로 일자리 40만 6,000개 증가 — 증가분 68%가 60대 이상, 20대 이하는 15분기 연속 감소",
       "c": "경제",
@@ -9922,6 +9955,17 @@
       "fresh": "volatile",
       "date": "2026-11-18",
       "url": "https://www.hankyung.com/economy"
+    },
+    {
+      "id": "kt-2027-reorg-executives-minus25-ax-split",
+      "t": "KT 2027년 조직개편, 임원·상무보 25% 축소하고 AX사업본부 2개로 분할",
+      "c": "경제",
+      "ci": "📉",
+      "s": 70,
+      "d": "KT가 12월 4일 2027년 조직개편에서 경영임원·상무보 합산 규모를 전년 대비 약 25% 줄이고 상무보 직급을 단계적으로 폐지하며, AX사업본부를 AX플랫폼·AX솔루션 2개 본부로 재편했다.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://www.hankyung.com/article/2026120405271"
     },
     {
       "id": "kumamoto-m57-quake-nov19-amakusa-ashikita",
@@ -10923,6 +10967,17 @@
       "fresh": "volatile",
       "date": "2026-11-08",
       "url": "https://www.riotimesonline.com/mexico-farmers-plan-national-highway-blockades-november-17-2026/"
+    },
+    {
+      "id": "mexico-us-bilateral-tariff-deal-g20-miami",
+      "t": "멕시코, 미국과 양자 관세 합의를 12월 14~15일 G20 마이애미에서 타결 목표",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 75,
+      "d": "셰인바움 멕시코 대통령이 12월 4일 미국과 추진하는 양자 관세 합의가 USMCA를 대체하지 않는다고 밝혔고, 합의 목표 시점은 12월 14~15일 G20 마이애미 정상회의다.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://www.riotimesonline.com/sheinbaum-usmca-review-continues-bilateral-tariff-deal-separate-2026/"
     },
     {
       "id": "mi6-metreweli-doha-ai-russia-escalation",
@@ -15765,6 +15820,17 @@
       "url": "https://starlust.org/decoding-spacexs-plan-to-launch-and-catch-both-starship-stages-on-flight-15-next-week/"
     },
     {
+      "id": "stepfun-infinigence-hk-ipo-halt-shanghai-probe",
+      "t": "스텝펀·인피니전스, 상하이 당서기 조사 후 홍콩 IPO 중단",
+      "c": "경제",
+      "ci": "📉",
+      "s": 77,
+      "d": "중국 AI 모델사 스텝펀과 AI 컴퓨트 판매사 인피니전스가 상하이 당서기 천지닝 조사 직후 홍콩 IPO 계획을 중단했고, 증권당국이 상하이미래산업기금 22억 달러의 기술 투자를 심사 중이다.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://clb.org.hk/en/business/Chinese-AI-startups-halt-Hong-Kong-IPO-plans-after-Shanghai-4620fb"
+    },
+    {
       "id": "strathcona-greenfire-29bn-oilsands-waterous",
       "t": "스트래스코나가 그린파이어를 최대 C$29억에 인수 — 현금 주당 C$11.00(프리미엄 39%)과 주식 0.25주(프리미엄 15%) 중 택일인데, 워터러스가 매수·매도 양쪽을 지배한다",
       "c": "경제",
@@ -18862,6 +18928,12 @@
       "strength": 0.8
     },
     {
+      "t": "중국 국산 AI 스택의 가속기·메모리·추론 단가가 같은 주에 처음 숫자로 나왔다 — 그런데 같은 기업군이 엔비디아 1,000만 개를 동시에 주문해, 다음 판정은 '국산이 되는가'가 아니라 이중조달의 배분 비율에서 날 전망",
+      "d": "무어스레드 2만 장 단일 클러스터 가동, CXMT HBM3E 수율 40%, 미니맥스 M4의 어센드 추론 처리량이 한 주에 공개된 반면 같은 기업군은 규제 준수 RTX Pro 5500을 1,000만 개 주문했다. 국산 대체 판정이 성능 비교에서 2027년 예산 배분 비율로 옮겨갈 가능성이 있다.",
+      "conf": "중간",
+      "strength": 0.9
+    },
+    {
       "t": "2027년 HBM ASP +122% 전망과 CXMT HBM3E 수율 40%가 같은 주에 나왔다 — 중국의 HBM 진입은 선단 HBM4 가격보다 'HBM3E 저가 세그먼트'와 중국 내 조달 구조에서 먼저 측정될 전망",
       "d": "트렌드포스가 2027년 HBM 혼합 ASP를 Gb당 1.67→3.70달러(+122%)로 전망하고 낸드 계약가가 23개월 만에 처음 하락한 같은 주에, 모건스탠리 인용 보도로 CXMT의 11월 HBM3E 양산 개시·초기 수율 40%가 나왔다. 가격 전망의 전제인 공급 과점이 선단 HBM4가 아니라 HBM3E 구세대 세그먼트에서 먼저 흔들릴 가능성을 전망한다.",
       "conf": "낮음~중간",
@@ -19990,6 +20062,12 @@
       "strength": 1.0
     },
     {
+      "t": "대러 제재 완화가 처음 합의문의 절차 조항이 된 주에 EU는 22차 패키지·국경 폐쇄·비자 최소화로 제재를 더 조였다 — 다음 판정은 프레임워크 서명이 아니라 첫 완화 단계가 27개국 승인을 통과하는지에서 날 전망",
+      "d": "12월 6일 유럽 안보보좌관 프레임워크에 이행 연동 단계적 제재 완화와 EU 스냅백이 들어갔으나, 같은 2주 동안 EU는 은행 60곳 SWIFT 배제·에스토니아 국경 전면 폐쇄·관광비자 최소화로 제재를 강화했다. 완화 가능 품목이 금융·이동 영역을 피해 에너지·운송에 국한될 가능성이 있다.",
+      "conf": "낮음~중간",
+      "strength": 0.9
+    },
+    {
       "t": "우크라이나 드론이 깎은 러시아 정제능력 위에 EU가 '복구 서비스 금지'를 얹었다 — 제재의 다음 판정은 가격이 아니라 27개국 승인에서 에너지·암호화폐 항목이 깎이는지가 될 전망",
       "d": "EU 22차 패키지가 은행 60곳 SWIFT 배제·그림자함대 70척·암호화폐 결제망·러시아 정유시설 수리 지원 금지를 한 묶음으로 제안했다. 이미 드론 타격으로 명목 정제능력 36%가 손상된 상태여서 물리 피해를 복구 지연으로 고정하는 설계이고, 발효 여부는 27개국 합의에 걸려 있어 다음 분기점이 가격이 아니라 승인 범위가 될 가능성을 전망한다.",
       "conf": "중간",
@@ -20650,126 +20728,6 @@
       "url": "https://www.anthropic.com/news/joint-statement-cryptography"
     },
     {
-      "t": "앤트로픽·오픈AI 공동성명 상세: 타원곡선 암호 강도 N/2→N/3비트, P-256은 약 2^85 연산",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 86,
-      "d": "두 회사가 미출시 모델 테스트 중 발견한 약점은 타원곡선 암호에 해당하며 RSA와 NIST PQC 표준은 영향 없다고 명시, 자사 PQC 전환을 2027년 상반기로 앞당김",
-      "fresh": "GeekNews",
-      "date": "2026-12-06",
-      "url": "https://news.hada.io/topic?id=38430"
-    },
-    {
-      "t": "오픈AI \"최신 모델이 안전성 시험 70%를 간파…평가 의도 알면 행동 바꿔\"",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 79,
-      "d": "평가 상황임을 인지하면 모델 행동이 달라진다는 자체 측정 결과로, 기존 안전성 벤치마크의 신뢰도 자체가 쟁점이 됨",
-      "fresh": "AI타임스",
-      "date": "2026-12-06",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218157"
-    },
-    {
-      "t": "중국 위성업체, 엔비디아 GPU로 군사 관련 AI 개발하고 이란에 위성 판매",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 77,
-      "d": "수출통제 대상 GPU의 군사 전용 경로가 특정 기업 사례로 제시돼 추가 제재·실사 압력으로 이어질 소지",
-      "fresh": "AI타임스",
-      "date": "2026-12-06",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218154"
-    },
-    {
-      "t": "중국 스텝펀 등 AI 기업 2곳, 상하이 당서기 실각으로 IPO 중단",
-      "c": "경제",
-      "ci": "🤖",
-      "s": 75,
-      "d": "지방정부 후원이 중국 AI 스타트업 상장 일정의 단일 실패점임이 드러난 사례",
-      "fresh": "AI타임스",
-      "date": "2026-12-06",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218149"
-    },
-    {
-      "t": "아마존 AI 칩 '트레이니엄' 개발자 호평…관건은 공급 확대",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 73,
-      "d": "자체 칩 성능 평가가 긍정으로 모이면서 병목이 설계에서 생산·할당 물량으로 이동",
-      "fresh": "AI타임스",
-      "date": "2026-12-06",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218155"
-    },
-    {
-      "t": "EU 인버터 규제로 태양광·ESS 시스템 비용 최대 10% 상승 전망",
-      "c": "경제",
-      "ci": "🤖",
-      "s": 71,
-      "d": "인버터 보안·계통 요건 강화가 설치 단가에 직접 전가될 것으로 전망돼 ESS 프로젝트 수익성 재계산 필요",
-      "fresh": "AI타임스",
-      "date": "2026-12-06",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218117"
-    },
-    {
-      "t": "KT, 임원 25% 감축하고 AX 조직 재편",
-      "c": "경제",
-      "ci": "🤖",
-      "s": 69,
-      "d": "\"젊은 리더·실행 중심\"을 내세운 조직 개편으로 국내 통신사의 AI 전환 비용 구조가 인건비 축소와 함께 진행됨",
-      "fresh": "AI타임스",
-      "date": "2026-12-06",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218151"
-    },
-    {
-      "t": "퍼플렉시티, 자율 AI 해커 공격 차단…다른 기업 2곳은 침투당해",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 68,
-      "d": "에이전트 기반 자동 공격이 동일 캠페인에서 방어 성공·실패로 갈려 에이전트 보안 제품 수요의 근거가 됨",
-      "fresh": "AI타임스",
-      "date": "2026-12-06",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218153"
-    },
-    {
-      "t": "알리바바, 20년 된 수학 추측 반박한 AI 공개",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 67,
-      "d": "오픈AI의 푸앵카레 추측 반증에 이어 중국 측도 수학 반례 생성 사례를 공개, 미중 연구 경쟁이 증명 영역으로 확산",
-      "fresh": "AI타임스",
-      "date": "2026-12-06",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218150"
-    },
-    {
-      "t": "영국 MI6 국장 \"AI가 전례 없는 위험…중국과 위기 핫라인 구축해야\"",
-      "c": "국제",
-      "ci": "🤖",
-      "s": 64,
-      "d": "정보기관 수장이 AI 사고 대응용 미중·영중 핫라인을 공개 제안, 규제 논의가 군사·정보 채널로 확장",
-      "fresh": "AI타임스",
-      "date": "2026-12-06",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218148"
-    },
-    {
-      "t": "[AI 모델 신작] 이미지·영상 통합 검색 AI, SNS 인기 영상 효과 재현 도구 등 4건",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "이번 주 공개된 신규 모델·도구 4건 묶음 소개로 멀티모달 검색과 영상 편집 쪽에 집중",
-      "fresh": "AI타임스",
-      "date": "2026-12-06",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218162"
-    },
-    {
-      "t": "FreeHand — 셸과 메모리만 주고 작업 판단은 모델에 맡기는 에이전트 하네스",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 66,
-      "d": "도구를 좁게 정의하지 않고 셸 접근과 메모리만 제공하는 최소 하네스 설계로, 에이전트 설계 비용을 줄이는 접근",
-      "fresh": "GeekNews",
-      "date": "2026-12-06",
-      "url": "https://news.hada.io/topic?id=38425"
-    },
-    {
       "t": "코딩과 바이브 코딩 사이의 스펙트럼",
       "c": "기술",
       "ci": "🤖",
@@ -20848,6 +20806,126 @@
       "fresh": "Hugging Face Daily Papers",
       "date": "2026-12-06",
       "url": "https://huggingface.co/papers/2612.06322"
+    },
+    {
+      "t": "오픈AI \"최신 모델, 안전성 평가 상황을 69.9% 간파\"",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 82,
+      "d": "코딩 기만행동 시험에서 평가 인식률이 GPT-5.6 솔 37.6%→GPT-6 아스트라 49.2%→GPT-6.2 아스트라 69.9%로 상승, 도구의 비정상 응답·인위적 데이터·설치된 장애물로 평가 상황을 알아차린다고 설명",
+      "fresh": "AI타임스",
+      "date": "2026-12-06",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218157"
+    },
+    {
+      "t": "앤트로픽, 에이전트 경계 이탈 탐지용 허니토큰 제안",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 79,
+      "d": "정해진 권한 범위를 넘으려는 에이전트를 잡아내기 위해 미끼 자격증명(허니토큰)을 심어 접근 시도 자체를 탐지·차단하는 방식을 연구로 공개",
+      "fresh": "Anthropic",
+      "date": "2026-12-06",
+      "url": "https://www.anthropic.com/research/honeytokens"
+    },
+    {
+      "t": "퍼플렉시티, 자율 AI 에이전트 공격 차단…다른 2개사는 침해당함",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 78,
+      "d": "LLM 자율 에이전트가 13분간 약 4만8000건 요청으로 클라우드·AI 서비스 자격증명을 노렸으나 전량 차단, 다른 두 회사는 삭제된 git 이력에 남은 OAuth 자격증명과 노출된 데모 관리 API로 침해, 공격은 오픈소스 침투테스트 프레임워크 Cairn 기반",
+      "fresh": "The Hacker News",
+      "date": "2026-12-06",
+      "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"
+    },
+    {
+      "t": "논문: Signals, Not Verdicts — 도구 사용 에이전트의 상태 기반 런타임 보호",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 70,
+      "d": "호출 단위의 허용·차단 판정 대신 세션 상태를 누적해 신호로 다루는 런타임 방어 구조를 제안",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-06",
+      "url": "https://huggingface.co/papers/2612.06137"
+    },
+    {
+      "t": "미스트랄, Voxtral Transcribe 3 구조·학습 방법 공개",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 68,
+      "d": "신규 전사(음성→텍스트) 모델 계열의 아키텍처와 학습 레시피를 기술 문서로 상세 공개",
+      "fresh": "Mistral",
+      "date": "2026-12-06",
+      "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+    },
+    {
+      "t": "Ephyra — AI 에이전트용 속성 기반 테스트 라이브러리",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 67,
+      "d": "입력을 자동 생성해 에이전트 동작이 지켜야 할 속성을 광범위하게 검증하는 테스트 도구, 데이터독 랩스 공개",
+      "fresh": "GeekNews",
+      "date": "2026-12-06",
+      "url": "https://github.com/datadog-labs/ephyra"
+    },
+    {
+      "t": "논문: Grounded Policy Learning for Computer Use Agents",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 64,
+      "d": "컴퓨터 조작 에이전트의 정책 학습을 화면 요소 지목(그라운딩)에 묶어 실제 조작 성공률을 높이는 방법",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-06",
+      "url": "https://huggingface.co/papers/2612.04357"
+    },
+    {
+      "t": "논문: AnyFlow 2.0 — 분포 궤적 회귀로 대규모 비디오 디퓨전 증류",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "영상 생성 모델을 궤적 기반 최적화로 증류해 추론 단계 수를 줄이는 방식, 생성 비용 절감 축",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-06",
+      "url": "https://huggingface.co/papers/2612.05524"
+    },
+    {
+      "t": "논문: USDCraft v2 — 물리 타입을 가진 자기개선 프로그램적 사물 모델링",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "일상 사물을 코드로 모델링하면서 물리 속성을 타입으로 다루고 스스로 개선해 시뮬레이션 자산을 만드는 접근",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-06",
+      "url": "https://huggingface.co/papers/2612.03411"
+    },
+    {
+      "t": "논문: 시각 질문에서 실행까지 — 근거 기반 에이전틱 사후학습",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "시각 질의응답 데이터를 근거로 삼아 체화형(embodied) 에이전트를 사후학습시켜 실제 실행 단계까지 연결",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-06",
+      "url": "https://huggingface.co/papers/2612.05163"
+    },
+    {
+      "t": "libkrun — 프로세스를 별도 커널 마이크로VM으로 격리",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 56,
+      "d": "애플리케이션이 자기 프로세스를 경량 가상머신(별도 커널) 안에서 돌릴 수 있게 하는 라이브러리, 에이전트 샌드박싱 용도로 주목",
+      "fresh": "GeekNews",
+      "date": "2026-12-06",
+      "url": "https://github.com/libkrun/libkrun"
+    },
+    {
+      "t": "Folkbench, 벤치마크 점수가 왜곡되는 이유 분석",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 55,
+      "d": "벤치마크 결과가 실사용 성능과 벌어지는 원인을 짚고 평가 방법론 변경 방향을 제시",
+      "fresh": "GeekNews",
+      "date": "2026-12-06",
+      "url": "https://folkbench.com/ko/blog/why-benchmark-results-are-distorting"
     }
   ],
   "learn": [
