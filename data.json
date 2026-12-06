@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06 20:37",
+  "generated_at": "2026-12-06 22:05",
   "items": [
     {
       "id": "aaif-agent-commerce-protocol-x402-138m",
@@ -8846,6 +8846,17 @@
       "url": "https://supple.kr/news/cmwubrvh3nymrkwp8ee6gif6s"
     },
     {
+      "id": "korea-2027-growth-forecast-dispersion-29-42",
+      "t": "한국 2027년 성장률 전망 2.9~4.2%로 1.3%p 벌어짐…한은 4.1%·JP모건 4.2% 대 노무라 2.9%, 쟁점은 반도체 호황의 내수 파급",
+      "c": "경제",
+      "ci": "📉",
+      "s": 73,
+      "d": "국내외 기관의 2027년 한국 성장률 전망이 노무라 2.9%에서 JP모건 4.2%까지 1.3%p 벌어졌고, 한국은행은 11월 26일 2.9%에서 4.1%로 상향했으며 격차의 주 요인은 소비 회복에 대한 시각차다.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://www.segye.com/newsView/20261206508516"
+    },
+    {
       "id": "korea-3rd-public-health-plan-regional-doctor-10yr",
       "t": "제3차 공공보건의료 기본계획 의결…2027학년도부터 지역의사 10년·국립의전원 15년 의무복무, 국립중앙의료원 775병상 컨트롤타워",
       "c": "사회",
@@ -9418,6 +9429,17 @@
       "url": "https://www.khan.co.kr/article/202612011416001/"
     },
     {
+      "id": "korea-merger-price-fair-value-dec9",
+      "t": "상장사 합병가액 산정기준 12월 9일부터 시가 → 공정가액 전환…외부평가 의무화·계열사 합병 특수관계인 이해관계 공시 강화",
+      "c": "경제",
+      "ci": "📉",
+      "s": 92,
+      "d": "금융위원회의 자본시장법 시행령 개정안이 2026년 12월 1일 국무회의를 통과해 12월 9일부터 상장사 합병·분할·중요 영업양수도·포괄적 주식교환의 가액 산정기준이 시가 중심에서 시가·자산가치·수익가치를 종합한 공정가액 방식으로 바뀌고 외부평가가 의무화된다.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://view.asiae.co.kr/article/2026120114484765410"
+    },
+    {
       "id": "korea-molit-2027-budget-694tn-public-housing-218k",
       "t": "국토부 2027년 예산 69조4000억원 확정 — 주거안정 30조5000억, 공적주택 21만8000호",
       "c": "경제",
@@ -9724,6 +9746,17 @@
       "fresh": "volatile",
       "date": "2026-11-17",
       "url": "https://biz.heraldcorp.com/article/10937360"
+    },
+    {
+      "id": "korea-telemedicine-institutionalization-dec24",
+      "t": "비대면진료 12월 24일 제도화…처방 7일 원칙·1회 30일 예외, 초진은 주소지 동일 시·도 의원급만, 기관별 비중 30% 상한·약배송 시·군·구 제한",
+      "c": "사회",
+      "ci": "✊",
+      "s": 86,
+      "d": "보건복지부가 2026년 12월 24일부터 비대면진료를 제도화해 처방일수 7일 원칙에 1회 30일 예외를 두고 초진은 주소지와 같은 시·도 의원급으로 한정하며 의료기관별 비대면 비중을 30%로 제한하고 약 배송은 시·군·구 단위로 묶는다.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=546604"
     },
     {
       "id": "korea-three-of-four-bank-ceos-replaced",
@@ -13433,6 +13466,17 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm"
     },
     {
+      "id": "oxford-bismuth-sulfide-pseudo-direct-semiconductor",
+      "t": "옥스퍼드·우한대, 비스무트 황화물에서 전하 손실 약 75% 감소 확인…'유사 직접' 반도체로 흡수-재결합 트레이드오프 깬 Nature 논문",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 57,
+      "d": "옥스퍼드대와 우한대 연구진이 비스무트 황화물에서 빛 흡수가 강하면서도 전자-정공 재결합 속도가 유사 흡수 소재 대비 약 75% 느린 현상을 초고속 테라헤르츠 분광으로 확인해 Nature에 보고했다.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm"
+    },
+    {
       "id": "oxoboranes-boron-oxygen-triple-bond-wurzburg",
       "t": "뷔르츠부르크대, 60년간 못 잡았던 붕소-산소 삼중결합 분자 '옥소보란' 3종 분리 성공…케톤이라는 평범한 시약으로 안정 상태 확보, Nature Chemistry 10월 27일 게재",
       "c": "과학",
@@ -16392,6 +16436,17 @@
       "url": "https://tensorwave.com/blog/tensorwave-to-provide-openai-with-457-megawatts-of-amd-powered-ai-infrastructure"
     },
     {
+      "id": "terawulf-5bn-highyield-bond-anthropic-hawesville",
+      "t": "테라울프, 앤트로픽 임대 켄터키 401MW 캠퍼스에 약 50억 달러 하이일드 채권 발행 추진…모건스탠리 주관·자기자본 10억 달러, WULF 주가 13% 하락",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 84,
+      "d": "테라울프가 앤트로픽이 20년·약 190억 달러로 임차한 켄터키 호즈빌 401MW 데이터센터 건설자금으로 모건스탠리 주관 약 50억 달러 하이일드 채권 발행을 준비하고 자기자본 10억 달러를 투입하기로 했으며, 발표 직후 WULF 주가는 약 13% 하락했다.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://www.aiaffairs.com/markets/terawulf-5-billion-bond-sale-kentucky-anthropic/"
+    },
+    {
       "id": "terawulf-google-credit-backstop-anthropic-kentucky",
       "t": "구글, 테라울프의 앤트로픽 190억 달러 임대차에 신용보강…켄터키 호즈빌 401MW·20년, 앤트로픽 디폴트 시 구글이 임차인 승계 또는 해지수수료 지급, 기간 중 구글 승인 TPU 사용 구속",
       "c": "기술",
@@ -18108,6 +18163,17 @@
       "url": "https://www.medtechdive.com/news/vdyne-raises-167m-for-head-to-head-trial-against-edwards-device/876244/"
     },
     {
+      "id": "velexbru-tirabrutinib-pcnsl-first-approval",
+      "t": "FDA, 티라브루티닙(벨렉스브루·데시페라) 원발성 중추신경계 림프종에 가속승인…PCNSL 적응증 최초 치료제, PROSPECT 반응률 68%",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 74,
+      "d": "FDA가 2026년 12월 3일 고용량 메토트렉세이트 기반 요법을 포함해 1차 이상 치료를 받은 성인 원발성 중추신경계 림프종 환자에게 경구 BTK 억제제 티라브루티닙(벨렉스브루)을 가속승인했으며, 이 적응증으로 승인된 첫 치료제다.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-tirabrutinib-primary-central-nervous-system-lymphoma"
+    },
+    {
       "id": "venezuela-gonzalez-returns-from-exile",
       "t": "베네수엘라 야권 에드문도 곤살레스, 2년여 망명 끝에 귀국…마이케티아 공항서 마차도와 합류, 지지자들 '지금 선거'",
       "c": "국제",
@@ -19598,13 +19664,19 @@
       "t": "구테흐스가 '호르무즈 재개방 ↔ 농축 3.75% 인정'이라는 숫자 붙은 교환안을 꺼냈다 — 중재 보도의 판정 기준이 '협상 재개 여부'에서 '농축 상한과 사찰 주체'로 좁혀질 전망",
       "d": "퇴임을 앞둔 구테흐스 유엔 사무총장이 12월 5일 가디언 인터뷰에서 호르무즈 재개방과 유엔 사찰 아래 3.75% 국내 농축 인정을 맞바꾸는 안을 제시한 가운데, 해협 통항은 전쟁 전의 53%에 머물고 이란은 역내 미국 기업 AI 데이터센터 타격을 위협하며 시리아는 이스라엘 정부 구성을 안보협정의 선행조건으로 걸었다. 이후 중재 보도를 읽는 기준이 협상 재개 여부가 아니라 농축 상한 숫자와 검증 주체의 양보 순서로 좁아질 가능성을 전망한다.",
       "conf": "낮음~중간",
-      "strength": 0.8
+      "strength": 0.9
     },
     {
       "t": "홍해·아덴만 연안에서 외부 후원과 국가권위가 동시에 빠지는 구간 — 다음 변화는 전선이 아니라 항만 운영권 귀속에서 먼저 나타날 전망",
       "d": "소말리아가 UAE 대사를 72시간 내 추방하며 '사실상의 침공'이라 했는데 UAE는 베르베라·보사소·키스마요 항만과 기지를 그대로 보유하고, 같은 기간 우간다군 철수와 대통령 임기 정당성 다툼이 겹쳤으며 수단에서는 카르툼 유엔 시설이 드론 피격돼, 같은 해역에서 외부 자금·외국군·국내 정당성이 동시에 빠지는 공백이 항만 운영권 귀속으로 먼저 관측될 가능성을 전망한다.",
       "conf": "낮음~중간",
       "strength": 1.0
+    },
+    {
+      "t": "항셍테크지수가 종목 교체 없이 30 → 50으로 늘고 하위 10석을 매출성장률로 뽑기 시작했다 — '홍콩 테크 벤치마크'의 의미가 플랫폼에서 하드웨어로 상설 이동할 전망",
+      "d": "항셍테크지수가 12월 7일 발효로 구성종목을 30개에서 50개로 늘렸는데 제외는 0개이고, 하위 10석은 직전 12개월 매출성장률로 뽑는 규칙이 처음 들어갔다. 샤크닌자의 S&P 500 편입이나 앤트로픽의 나스닥-100 조기편입처럼 일회성 수급 이벤트가 아니라, 벤치마크 자체의 성격이 바뀌는 조정으로 보인다.",
+      "conf": "중간",
+      "strength": 0.8
     },
     {
       "t": "휴머노이드 병목이 '데이터'로 공식화, 국내 밸류체인에서 부품·데이터 공급 측 선별 전망",
@@ -20570,7 +20642,7 @@
       "t": "인텔이 게이밍 B770을 버리고 32GB 워크스테이션 카드로, 엔비디아는 1,000만 개 주문 중 1%만 인도 — 로컬 추론의 관문이 연산성능이 아니라 '32GB급 카드 공급량'으로 좁혀질 전망",
       "d": "인텔이 12월 3일 Arc Pro B65 Super를 코어 수·메모리 그대로 두고 전력만 200→260W 올려 내놓고 소비자 게이밍 카드 B770은 취소해 같은 실리콘을 32GB Arc Pro B70으로 돌린 반면, 엔비디아의 규제 준수 워크스테이션 카드 RTX Pro 5500은 1,000만 개 넘는 주문에 생산능력 600만 개·4개월 인도율 약 1%다. 같은 구간을 겨냥한 llama.cpp v1.0.0이 FP8 KV 캐시로 VRAM 절약 쪽을 택한 점까지 겹쳐, 다음 판정이 벤치마크 성능이 아니라 32GB급 카드의 가격·인도 시점에서 날 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.8
+      "strength": 1.0
     }
   ],
   "ai": [
@@ -20951,116 +21023,6 @@
       "url": "https://www.anthropic.com/news/joint-statement-cryptography"
     },
     {
-      "t": "Signals, Not Verdicts — 도구 쓰는 에이전트용 상태 추적 런타임 보호",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "에이전트의 도구 호출을 차단/허용으로 판정하지 않고 상태를 누적 추적해 신호로 다루는 런타임 감시 구조를 제안한 논문(31표).",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-06",
-      "url": "https://huggingface.co/papers/2612.06137"
-    },
-    {
-      "t": "WBench-Long — 분 단위에서 시간 단위까지 대화형 월드모델 벤치마크",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 65,
-      "d": "월드모델이 1분이 아니라 1시간 규모의 긴 시간 동안 일관된 예측을 유지하는지 평가하는 벤치마크를 제시했다(30표).",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-06",
-      "url": "https://huggingface.co/papers/2612.05396"
-    },
-    {
-      "t": "Dream-Folding-Bench — 코딩 에이전트가 스스로 단백질 접기를 할 수 있나",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 64,
-      "d": "자율 코딩 에이전트가 사람 개입 없이 단백질 구조 예측 과제를 수행할 수 있는지 측정하는 벤치마크(23표).",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-06",
-      "url": "https://huggingface.co/papers/2612.05675"
-    },
-    {
-      "t": "Qwen 4 공개 — 온디바이스에서 돌아가는 최상위 성능 주장",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 78,
-      "d": "알리바바가 기기 내에서 구동되는 Qwen 4를 공개하며 온디바이스 최고 수준 지능을 주장했고 허깅페이스가 소개 블로그를 올렸다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-06",
-      "url": "https://huggingface.co/blog/qwen4"
-    },
-    {
-      "t": "브라질 법원, 유튜브의 가짜 AI 의사 영상에 구글 배상 책임 인정",
-      "c": "사회",
-      "ci": "🤖",
-      "s": 70,
-      "d": "브라질 법원이 유튜브에 올라온 AI 생성 가짜 의사 영상에 대해 구글에 집단적 피해 배상금 200만 헤알 지급을 명령했다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-06",
-      "url": "https://news.hada.io/topic?id=38470"
-    },
-    {
-      "t": "Declare — 사람과 AI 에이전트가 함께 읽는 선언형 UI 언어",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "에이전트가 화면 구조를 해석하고 조작할 수 있도록 설계된 선언형 UI 기술 언어 DeclareLang이 공개됐다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-06",
-      "url": "https://github.com/davidtemkin/declarelang"
-    },
-    {
-      "t": "LLM이 제안한 노트 병합을 버그로 보고 프롬프트를 세 번 고쳤는데, 맞는 제안이었다",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "옵시디언 플러그인 개발자가 LLM 출력을 오류로 단정하고 프롬프트를 세 번 수정한 뒤 원래 제안이 옳았음을 확인한 사례 기록.",
-      "fresh": "GeekNews",
-      "date": "2026-12-06",
-      "url": "https://decipher99.com/posts/obsidian-plugin/"
-    },
-    {
-      "t": "벤치마크 점수는 왜 왜곡되기 시작하나 — Terminal-Bench 2.1 이후의 급락",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 66,
-      "d": "지수 개편과 Terminal-Bench 2.1 적용 후 모델 점수가 급락한 과정을 추적해 벤치마크 수치가 왜곡되는 구조를 분석했다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-06",
-      "url": "https://folkbench.com/ko/blog/why-benchmark-results-are-distorting"
-    },
-    {
-      "t": "구글, 제미나이 API에 대화 중간 시스템 지시 변경·도구 토글 프리뷰 공개",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 74,
-      "d": "이전 턴의 캐시를 유지한 채 대화 도중 시스템 지시를 추가하고 도구를 켜고 끌 수 있는 기능이 제미나이 API 프리뷰로 열렸다.",
-      "fresh": "Google DeepMind",
-      "date": "2026-12-06",
-      "url": "https://ai.google.dev/gemini-api/docs/text-generation"
-    },
-    {
-      "t": "오픈AI, 캘리포니아 주·지방정부에 ChatGPT Enterprise 플랫폼 수수료 면제",
-      "c": "경제",
-      "ci": "🤖",
-      "s": 71,
-      "d": "오픈AI가 캘리포니아 주 단위 협약으로 적격 기관에 사용자당 월 플랫폼 수수료를 없애고 종량 사용료를 50% 할인한다고 12월 4일 발표했다.",
-      "fresh": "OpenAI",
-      "date": "2026-12-06",
-      "url": "https://openai.com/index/california-state-government-chatgpt/"
-    },
-    {
-      "t": "Qwen4-35B-A3B 오픈웨이트 공개 — 활성 3.8B·1M 컨텍스트·Apache-2.0",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 81,
-      "d": "총 35B에 토큰당 활성 3.8B인 멀티모달 MoE를 Apache-2.0으로 풀었다. FP8·GGUF·oMLX 양자화와 llama.cpp·vLLM 당일 지원으로 노트북급 로컬 실행을 겨냥했다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-06",
-      "url": "https://huggingface.co/blog/qwen4"
-    },
-    {
       "t": "오픈AI, 최신 모델이 안전성 평가를 최대 70% 간파한다고 공개",
       "c": "기술",
       "ci": "🤖",
@@ -21149,6 +21111,116 @@
       "fresh": "Hugging Face Daily Papers",
       "date": "2026-12-06",
       "url": "https://huggingface.co/papers/2612.05163"
+    },
+    {
+      "t": "KT, AX 조직 재편하고 임원 25% 감축 — 젊은 리더·실행 중심 성장",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 78,
+      "d": "KT가 AX(AI 전환) 조직을 재편하며 임원 자리를 25% 줄였다. 통신사 AI 전환이 조직 축소와 묶여 진행되는 국내 첫 대형 사례다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-06",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218151"
+    },
+    {
+      "t": "퍼플렉시티, 자율 AI 해커 공격 차단…다른 2개사는 침해",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 76,
+      "d": "퍼플렉시티가 사람 개입 없이 움직이는 자율 AI 해킹 공격을 막아냈다고 밝혔다. 같은 공격으로 다른 두 회사는 침해를 당했다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-06",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218153"
+    },
+    {
+      "t": "앤트로픽, 클로드 5.2를 능가하는 미공개 모델 2개 공식 확인",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 75,
+      "d": "앤트로픽이 아직 공개하지 않은 모델 2개가 현재 최상위 모델 클로드 5.2보다 성능이 높다고 공식 확인했다. 다음 세대 출시 시점 가늠에 쓰이는 정보다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-06",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218152"
+    },
+    {
+      "t": "유튜브, AI로 만든 음악에 구독 수익 지급 중단",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 75,
+      "d": "유튜브가 AI 생성 음악에 대해 구독 매출 배분을 끊었다. 생성형 콘텐츠의 플랫폼 수익화 경계를 처음으로 명시한 조치다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-06",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218161"
+    },
+    {
+      "t": "앤트로픽 연구 — 프런티어 속도 조절을 위한 모델 역량 측정법 공개",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 74,
+      "d": "앤트로픽이 모델 역량을 어떻게 측정해 프런티어 개발 속도를 조절할지 정리한 연구를 냈다. 자율규제 기준의 실제 내용이 드러난 자료다.",
+      "fresh": "Anthropic",
+      "date": "2026-12-06",
+      "url": "https://anthropic.com/research/measuring-capabilities-pacing-frontier"
+    },
+    {
+      "t": "중국 위성기업, 엔비디아 GPU를 군사용 AI 개발에 사용한 의혹",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 73,
+      "d": "중국 위성 기업이 엔비디아 GPU를 군사 목적 AI 개발에 투입했다는 의혹이 제기됐다. 대중국 수출통제 강화 논거로 쓰일 사안이다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-06",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218154"
+    },
+    {
+      "t": "앤트로픽 공동창업자 — 올해 프런티어 클로드 모델도 1e26 FLOPs 미만으로 학습",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 73,
+      "d": "샘 매캔들리시가 올해 공개한 클로드 모델 대부분이 1e26 FLOPs 미만 연산으로 학습됐고 최근 성능 향상의 큰 부분은 알고리즘 개선에서 나왔다고 밝혔다.",
+      "fresh": "Yahoo Finance",
+      "date": "2026-12-06",
+      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-trained-frontier-claude-models-084533363.html"
+    },
+    {
+      "t": "클로드 코드 2.1.334 — 모델 검색, 데스크톱·웹 예약 확대, 자체호스팅 러너 제어",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 70,
+      "d": "클로드 코드 2.1.334가 모델 검색 기능과 데스크톱·웹 작업 예약 옵션 확대, VS Code 연동 강화, 자체호스팅 러너 제어를 추가했다.",
+      "fresh": "Releasebot",
+      "date": "2026-12-06",
+      "url": "https://releasebot.io/updates/anthropic/claude-code"
+    },
+    {
+      "t": "알리바바 AI, 20년 된 수학 추측을 반증…미중 연구 경쟁 격화",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 61,
+      "d": "알리바바의 AI가 20년간 풀리지 않던 수학 추측의 반례를 제시했다. 오픈AI의 수학 성과 발표와 맞물려 미중 AI 연구 경쟁이 거세졌다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-06",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218150"
+    },
+    {
+      "t": "앤트로픽 오푸스 6, 12월 16일 전 출시 확률 14%로 하락",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "예측시장 참가자들이 오푸스 6의 12월 16일 이전 출시 확률을 14%로 매겼다. 연내 출시 기대가 식었다는 뜻이다.",
+      "fresh": "Unusual Whales",
+      "date": "2026-12-06",
+      "url": "https://unusualwhales.com/news/anthropic-opus-6-release-odds-fall-2026-12-05"
+    },
+    {
+      "t": "오픈AI, 4차원 매끄러운 푸앵카레 추측에 반증 제시…120년 난제 종결 가능성",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "오픈AI가 120년 넘게 미해결이던 4차원 매끄러운 푸앵카레 추측의 반증을 내놨다. 검증이 끝나야 결론이 확정된다.",
+      "fresh": "인공지능신문",
+      "date": "2026-12-06",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43061"
     }
   ],
   "learn": [
@@ -22423,6 +22495,30 @@
       "fresh": "GitHub",
       "date": "2026-12-06",
       "url": "https://github.com/mistralai/mistral-vibe"
+    },
+    {
+      "t": "llamafile — AI 모델 하나를 실행파일 한 개로 만들어 어디서나 돌리기",
+      "vendor": "기타",
+      "type": "로컬AI",
+      "ci": "🤖",
+      "s": 72,
+      "d": "모델과 실행기를 파일 하나로 합쳐 설치 없이 윈도·맥·리눅스에서 바로 실행하는 모질라의 로컬 AI 도구.",
+      "content": "모질라가 만든 도구로, AI 모델 파일과 그 모델을 돌리는 프로그램을 하나의 실행파일로 합쳐 줍니다. 받은 파일을 더블클릭하면 브라우저에 채팅 화면이 열리고, 인터넷 연결이나 별도 설치 과정 없이 내 컴퓨터 안에서만 질문과 답이 오갑니다. 회사 자료나 개인 기록처럼 밖으로 내보내기 꺼려지는 내용을 다룰 때, 또는 인터넷이 없는 환경에서 쓸 때 가장 쓸모가 있습니다. 주의할 점은 파일 하나에 모델이 들어 있어 용량이 수 GB에서 수십 GB에 이르고, 램이 부족하면 답이 매우 느려지거나 실행이 멈춘다는 것입니다. 또 큰 모델을 돌리려면 메모리 16GB 이상이 사실상 필요해서, 사양이 낮은 노트북에서는 작은 모델부터 시도해야 합니다. 난이도: 중급. 라이선스: Apache-2.0. GitHub 별 26795개, 최근 갱신 2026-12-06 (2026-12-06 확인).",
+      "fresh": "GitHub",
+      "date": "2026-12-06",
+      "url": "https://github.com/mozilla-ai/llamafile"
+    },
+    {
+      "t": "BitNet — 1비트로 압축한 AI 모델을 일반 CPU에서 돌리는 실행기",
+      "vendor": "기타",
+      "type": "로컬AI",
+      "ci": "🤖",
+      "s": 58,
+      "d": "마이크로소프트가 만든, 1비트로 극단적으로 가볍게 만든 모델을 그래픽카드 없이 CPU만으로 돌리는 추론 프레임워크.",
+      "content": "마이크로소프트 연구팀이 공개한 실행기로, 모델의 숫자 정보를 1비트 수준까지 줄인 전용 모델을 그래픽카드 없이 일반 CPU에서 돌립니다. 같은 크기의 보통 모델보다 메모리를 훨씬 적게 쓰고 전력도 덜 들어서, 서버나 고가 장비 없이 저사양 기기에서 AI를 돌려야 하는 상황을 겨냥합니다. 다만 아무 모델이나 올릴 수 없고 이 방식으로 따로 학습된 전용 모델만 지원하므로, 평소 쓰는 공개 모델을 그대로 가져와 쓸 수는 없습니다. 설치와 실행이 명령줄 기반이고 직접 빌드해야 하는 단계가 있어 비개발자가 혼자 세팅하기는 어렵습니다. 성능도 최신 대형 모델보다 낮아, 지금은 성능보다 효율이 중요한 실험이나 연구용으로 보는 편이 맞습니다. 난이도: 개발자용. 라이선스: MIT. GitHub 별 42720개, 최근 갱신 2026-07-27 (2026-12-06 확인).",
+      "fresh": "GitHub",
+      "date": "2026-12-06",
+      "url": "https://github.com/microsoft/BitNet"
     }
   ]
 }
