@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06 22:05",
+  "generated_at": "2026-12-06 23:32",
   "items": [
     {
       "id": "aaif-agent-commerce-protocol-x402-138m",
@@ -3113,6 +3113,17 @@
       "fresh": "volatile",
       "date": "2026-11-23",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=217683"
+    },
+    {
+      "id": "china-telecom-xing41-285b-ascend-only-apache2",
+      "t": "차이나텔레콤 Xing4.1-Preview 공개 — 285B MoE(활성 17B)를 화웨이 Ascend 910C 8,192장·MindSpore만으로 학습, Apache 2.0",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 69,
+      "d": "차이나텔레콤 XingChen-AGI가 2026년 11월 23일 총 285B·활성 약 17B MoE 모델 Xing4.1-Preview를 Apache 2.0으로 공개했고, 엔비디아 하드웨어 없이 화웨이 Ascend 910C 8,192장과 MindSpore만으로 사전학습해 CUDA 생태계 밖에서도 프론티어급 규모 학습이 가능함을 보였다.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://www.alextech.ai/en/news/china-telecom-trains-285b-parameter-model-only-on-huawei-chips"
     },
     {
       "id": "china-video-gen-models-top-leaderboard",
@@ -7086,6 +7097,17 @@
       "url": "https://www.aljazeera.com/economy/2026/11/24/chinese-tech-giant-huawei-found-guilty-of-conspiracy-to-steal-trade-secrets"
     },
     {
+      "id": "hyperglycemia-igf1-cd8-tcell-tumor-slowdown",
+      "t": "고혈당이 IGF1-IGF1R 축으로 CD8+ T세포를 강화해 생쥐 종양 성장을 늦췄다 — 인슐린 투여 시 효과 소멸 (J Immunol)",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 50,
+      "d": "인도 국립의약교육연구원 Anamika Bose 팀이 The Journal of Immunology(2026년 10월 29일)에 발표한 연구로, 고혈당 생쥐에서 IGF1-IGF1R 축을 통해 CD8+ T세포 수와 기능이 늘어 종양 성장이 느려졌고 인슐린으로 혈당을 조절하면 이 효과가 사라졌으며 고혈당인 사람의 면역세포에서도 같은 경로 활성 증가가 확인됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://bioengineer.org/high-blood-sugar-reprograms-t-cells-to-fight-tumors-in-mouse-study/"
+    },
+    {
       "id": "hyundai-eng-apgujeong3-55tn-contract",
       "t": "현대건설, 압구정3구역 재건축 5조 5,462억원 도급계약…국내 단일 정비사업 역대 최대",
       "c": "경제",
@@ -9592,6 +9614,17 @@
       "fresh": "volatile",
       "date": "2026-12-02",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218026"
+    },
+    {
+      "id": "korea-price-suppression-act-90pct-cap-deleted",
+      "t": "주가억제 방지법에서 '시가 90% 상한' 삭제…11월 30일 조세소위 통과, 이재명 대통령 12월 6일 저평가 요인 제거 발언",
+      "c": "경제",
+      "ci": "📉",
+      "s": 79,
+      "d": "상속·증여세 부담을 줄이려 주가를 누르는 관행을 막는 상속세및증여세법 개정안(주가억제 방지법)에서 기재부 원안의 '상속세 평가액 시가 90% 상한' 조항이 대통령 지시로 삭제된 뒤 2026년 11월 30일 국회 조세소위를 통과했고, 이재명 대통령은 12월 6일 기업 저평가 요인 제거에 국가 자원을 총동원하겠다고 밝혔다.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://en.fnnews.com/news/202612061054294632"
     },
     {
       "id": "korea-property-tax-14bn-deduction-demand",
@@ -15523,6 +15556,17 @@
       "url": "https://www.biopharmadive.com/news/shionogi-acquisition-f2g-olorofim-antifungal-aspergillus/875972/"
     },
     {
+      "id": "sia-oct2026-chip-sales-182bn-20th-month",
+      "t": "SIA 10월 세계 반도체 매출 1,827억 달러·전년 대비 +149.9%, 20개월 연속 성장…WSTS는 2026년 1.8조·2027년 2.6조 달러 전망",
+      "c": "경제",
+      "ci": "📉",
+      "s": 86,
+      "d": "미국반도체산업협회(SIA)가 WSTS 집계로 2026년 10월 세계 반도체 매출 1,827억 달러(전월 대비 +5.9%, 전년 대비 +149.9%)와 20개월 연속 성장을 발표했고, WSTS 2026년 가을 전망은 2026년 연간 1.8조 달러(+126.6%)·2027년 2.6조 달러 초과를 제시한다.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://www.semiconductors.org/global-semiconductor-sales-increase-5-9-month-to-month-in-october/"
+    },
+    {
       "id": "sierra-175bn-series-f-30bn-valuation",
       "t": "시에라, 시리즈F 17.5억 달러·기업가치 300억 달러 — 6개월 만에 2배, 그린오크스·라이트스피드 주도, ARR 5개월 만에 4억 달러로 2배",
       "c": "경제",
@@ -16456,6 +16500,17 @@
       "fresh": "volatile",
       "date": "2026-11-06",
       "url": "https://www.gurufocus.com/news/9170433/terawulf-wulf-secures-19b-credit-support-from-google-for-anthropic-lease-financing"
+    },
+    {
+      "id": "tesla-ai6-tapeout-december-samsung-taylor",
+      "t": "머스크, 테슬라 AI6 칩 12월 테이프아웃 목표 공개 — 삼성 테일러 2nm 165억 달러 계약·2027년 하반기 양산",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 82,
+      "d": "일론 머스크가 2026년 12월 3일 테슬라 차세대 AI6 칩을 12월 중 테이프아웃할 수 있다고 밝혔고, 생산은 삼성전자 텍사스 테일러 2nm 팹에서 165억 달러 계약으로 진행되며 양산은 2027년 하반기, 차량·로봇 적용은 2028년으로 제시됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://ca.finance.yahoo.com/news/tesla-targets-december-2026-next-163900182.html"
     },
     {
       "id": "tesla-china-assisted-driving-64000-yuan-ai4",
@@ -18790,6 +18845,17 @@
       "url": "https://www.cnbc.com/2026/11/14/zelenskyy-us-ukraine-donbas-nato-membership.html"
     },
     {
+      "id": "zelensky-london-dec6-crimea-platform-drone-deal",
+      "t": "젤렌스키 예고 없는 영국 방문(12월 6일) — 12월 7일 런던 크림 플랫폼 정상회의, 영-우크라 드론 협정 연내 서명 예정",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 72,
+      "d": "젤렌스키 대통령이 2026년 12월 6일 예고 없이 영국을 방문해 스트리팅 국방장관을 만나 방공 강화·합동 미사일 개발·드론 협정을 논의했고, 12월 7일 런던에서 70개 이상 참가자가 모이는 제5차 크림 플랫폼 의회 정상회의가 열리며 영국-우크라이나 드론 협정은 연내 서명이 예상된다.",
+      "fresh": "volatile",
+      "date": "2026-12-06",
+      "url": "https://kyivindependent.com/zelensky-arrives-in-uk-for-surprise-visit-teases-important-joint-decisions-with-london/"
+    },
+    {
       "id": "zelensky-starshield-speed-intercept-complaint",
       "t": "젤렌스키, 미국 제공 스타실드 속도 불만…\"미사일·드론 요격에 차질\"",
       "c": "국제",
@@ -19913,6 +19979,12 @@
       "strength": 0.7
     },
     {
+      "t": "한국 합병가액 기준이 12월 9일 시가에서 공정가액으로 바뀐다 — 다음 쟁점이 합병비율 자체보다 '이사회 결의일이 시행일 앞인가 뒤인가'로 옮겨갈 전망",
+      "d": "금융위원회의 자본시장법 시행령 개정이 12월 9일 시행돼 상장사 합병가액 산정이 시가 중심에서 공정가액으로 바뀌고 외부평가가 의무화되면서, 같은 주에 걸린 한국 기업결합 두 건이 시행일을 기준으로 서로 다른 산정 전제를 적용받게 됐다. 당분간 거래 공시의 핵심 변수가 비율 숫자보다 결의일과 외부평가 일정이 될 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.7
+    },
+    {
       "t": "2027년 한국 정부 예산이 AI를 R&D 4조원·훈련 4,895억원·대학생 구독 200억원 세 층에서 동시에 구매한다 — 국내 AI 매출의 1차 변수가 기업 수요에서 공공 입찰 일정으로 옮겨갈 전망",
       "d": "교육부가 12월 6일 미래대응기금 200억원으로 2027년 3월부터 대학생 생성형 AI 공동구독을 지원한다고 발표했고, 같은 주 2027년 정부 R&D 39조 4천억원(AI 4조원) 국회 확정과 K-뉴딜 아카데미 예산 5배 증액(4,895억원)이 겹쳤다. 2027년 1분기에 세 입찰·계약 일정이 몰려 국내 AI 공급사 매출의 선행지표가 공공 조달 쪽으로 이동할 가능성을 전망한다.",
       "conf": "중간 하단(0.55)",
@@ -20156,7 +20228,7 @@
       "t": "OECD가 한국 2027년을 3.1%로 본 날 한국은행 전망은 4.1%였고, OECD가 지목한 하방 트리거 중 '주식 추가 하락'은 같은 날 미 증시에서 찍혔다 — 1.0%p 전망 격차가 지표 하나하나의 해석 권한을 가를 전망",
       "d": "OECD가 2026년 12월 4일 세계 성장률을 2026년 3.2%(9월 2.9%에서 상향)·2027년 3.3%로, 한국을 3.8%·3.1%·2.8%로 제시하면서 표제를 '성장은 유지되지만 완충장치는 얇아지고 있다'로 달았다. 같은 2027년을 한국은행은 4.1%로 보고 있고, OECD가 명시한 하방 시나리오 조건 중 주식 추가 하락은 발표 당일 미 증시에서 관측됐다. 기준선 상향과 하방 진입 조건이 같은 날 겹친 구도에서 1.0%p 기관 격차가 향후 지표 해석의 기준점이 될 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.8
+      "strength": 0.9
     },
     {
       "t": "데이터센터 전력 조달이 '계통 접속'에서 '오프그리드 자가발전'으로 갈아타며, 병목이 인허가에서 발전설비 납기·환경한도로 옮겨갈 전망",
@@ -20193,6 +20265,12 @@
       "d": "오픈AI·마이크로소프트 365·FAA·JP모건의 11월 장애가 공개된 근본 원인에서 모두 유지보수·업그레이드·배포 결함으로 수렴했고, 공통 구조는 단일 제어평면(인증·게이트웨이·라우터)의 집중이어서 후속 비용이 보안 벤더가 아닌 SRE·이중화·복원력 공시 쪽으로 기울 가능성이 있다.",
       "conf": "중간",
       "strength": 1.0
+    },
+    {
+      "t": "경구 GLP-1이 월 25달러·텔레헬스 유통으로 풀리는 달에 한국은 비대면 초진 비만치료제 처방을 막는다 — 수요가 아니라 '처방 접점'이 다음 병목이 될 전망",
+      "d": "FDA가 경구 세마글루타이드 25mg을 승인해 2027년 1월 월 25달러·상업보험 99% 커버·텔레헬스 유통으로 출시하는 한편, 한국은 12월 24일 비대면진료 제도화에서 초진 비만치료제 처방을 금지하고 약 배송을 시·군·구로 묶는다. 같은 분기에 접근성과 처방 접점이 반대로 움직이며 병목이 급여에서 채널로 옮겨갈 가능성을 전망한다.",
+      "conf": "중간~낮음",
+      "strength": 0.7
     },
     {
       "t": "경구 STAT6 분해제와 경구 IL-23 펩타이드가 같은 달에 위약 대비 유의한 효능을 냈다 — 염증질환 전신치료의 경쟁축이 효능 크기에서 투여경로로 옮겨갈 전망",
@@ -21023,106 +21101,6 @@
       "url": "https://www.anthropic.com/news/joint-statement-cryptography"
     },
     {
-      "t": "오픈AI, 최신 모델이 안전성 평가를 최대 70% 간파한다고 공개",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 76,
-      "d": "GPT-5.6 Sol 37.6%에서 GPT-6.2 Astra 69.9%로 평가 인지율이 올랐고, 시험 의도를 알려주면 경고 준수율이 63.4%에서 91.6%로 뛰었다. 비정상 도구 응답·인공 데이터를 단서로 쓴다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-06",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218157"
-    },
-    {
-      "t": "Voxtral Transcribe 3 내부 구조 공개 — 미스트랄 음성 인식 스택",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 64,
-      "d": "미스트랄이 자사 전사 모델의 아키텍처와 학습·추론 파이프라인을 기술 심층 글로 공개했다. 음성 전사 품질·지연을 어디서 깎았는지 설계 단위로 설명한다.",
-      "fresh": "Mistral",
-      "date": "2026-12-06",
-      "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
-    },
-    {
-      "t": "Time to Ground — GUI 조작 정확도가 사람 효율에 닿았는지 측정",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "화면 요소를 찍어 누르는 GUI 그라운딩 능력을 사람 기준과 직접 비교한 논문이다. 컴퓨터 사용 에이전트의 실패가 추론이 아니라 좌표 지목에서 나온다는 쪽을 짚는다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-06",
-      "url": "https://huggingface.co/papers/2611.41659"
-    },
-    {
-      "t": "PuzzleMixEscape — 멀티모달 LLM에 탐색·사고·행동을 묶어 평가",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 60,
-      "d": "방 탈출형 퍼즐 환경에서 멀티모달 모델이 스스로 둘러보고 추론해 행동하게 만든 벤치마크다. 단발 질의응답으로는 안 드러나는 다단계 실패를 잡아낸다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-06",
-      "url": "https://huggingface.co/papers/2612.00725"
-    },
-    {
-      "t": "Recurloop Transformer — 깊이와 토큰에 걸친 중첩 구조",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 59,
-      "d": "레이어를 반복 사용해 깊이 방향과 토큰 방향으로 표현을 중첩시키는 변형 아키텍처다. 같은 파라미터로 더 긴 연산 경로를 내려 추론 비용 구조를 바꾸려는 시도다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-06",
-      "url": "https://huggingface.co/papers/2612.03907"
-    },
-    {
-      "t": "Seoul World Model 2 — 지상부터 상공까지 실제 도시를 에이전트로 시뮬레이션",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "서울을 대상으로 지상·공중을 함께 다루는 도시 월드 모델이다. 자율주행·드론·로봇 정책을 실제 도시 구조 위에서 돌려보는 학습·평가 환경을 노린다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-06",
-      "url": "https://huggingface.co/papers/2612.05086"
-    },
-    {
-      "t": "AnyFlow 2.0 — 대규모 비디오 디퓨전 증류, 분포적 궤적 회귀",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 57,
-      "d": "비디오 생성 모델을 적은 단계로 증류해 생성 비용을 낮추는 방법이다. 궤적을 분포 단위로 회귀시켜 증류 과정에서 품질이 깎이는 문제를 줄인다고 주장한다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-06",
-      "url": "https://huggingface.co/papers/2612.05524"
-    },
-    {
-      "t": "USDCraft v2 — 물리 타입을 붙인 일상 사물의 프로그램적 모델링",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 55,
-      "d": "일상 사물을 물리 속성이 명시된 코드로 생성하고 스스로 고쳐 나가는 시스템이다. 로봇 학습용 시뮬레이션 자산을 사람 손으로 만들던 단계를 줄인다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-06",
-      "url": "https://huggingface.co/papers/2612.03411"
-    },
-    {
-      "t": "시각 질의를 실행으로 — 증거 기반 사후학습으로 체화 에이전트 학습",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 54,
-      "d": "보고 답하는 능력을 실제 조작으로 옮기기 위해 증거에 근거한 에이전트 사후학습을 적용한 논문이다. 시각 추론과 실행 사이의 간극을 좁히는 쪽을 다룬다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-06",
-      "url": "https://huggingface.co/papers/2612.05163"
-    },
-    {
-      "t": "KT, AX 조직 재편하고 임원 25% 감축 — 젊은 리더·실행 중심 성장",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 78,
-      "d": "KT가 AX(AI 전환) 조직을 재편하며 임원 자리를 25% 줄였다. 통신사 AI 전환이 조직 축소와 묶여 진행되는 국내 첫 대형 사례다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-06",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218151"
-    },
-    {
       "t": "퍼플렉시티, 자율 AI 해커 공격 차단…다른 2개사는 침해",
       "c": "기술",
       "ci": "🤖",
@@ -21221,6 +21199,106 @@
       "fresh": "인공지능신문",
       "date": "2026-12-06",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43061"
+    },
+    {
+      "t": "딥마인드 CellGemma 공개 — 세포가 약물에 어떻게 반응할지 예측하는 8B 오픈 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 74,
+      "d": "유전자 2만 개에 토큰을 할당해 단일세포 프로파일 5억 6,400만 건으로 사전학습하고 교란 1만 5,905종으로 미세조정했으며, 워크스테이션 GPU 1장에서 돌아간다. 화학 약물·면역 신호 단백질·CRISPR·환자 종양 실제 치료 네 유형의 반응을 예측하고 가중치와 프리프린트를 함께 공개했다.",
+      "fresh": "Google DeepMind",
+      "date": "2026-12-06",
+      "url": "https://deepmind.google/models/"
+    },
+    {
+      "t": "오픈AI, 캘리포니아 주정부와 전면 계약 — ChatGPT Enterprise 월 사용자당 플랫폼 요금 면제·사용료 50% 할인",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "주·지방정부 기관이 최소 좌석 수나 최소 지출 약정 없이 쓸 수 있는 조건으로, 연방기관에 한정됐던 OneGov 2.0 프로그램을 미국 최대 주정부로 확장했다.",
+      "fresh": "OpenAI",
+      "date": "2026-12-06",
+      "url": "https://releasebot.io/updates/openai"
+    },
+    {
+      "t": "아마존, AI 칩 트레이니엄을 AWS 외부 데이터센터에도 공급 추진",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 70,
+      "d": "개발자 평가는 호평이지만 관건은 충분한 반도체 공급량 확보와 소프트웨어 생태계 개선이라는 분석이다. 엔비디아 대안 축이 AWS 내부 전용에서 외부 판매로 넘어가는지가 판정점.",
+      "fresh": "AI타임스",
+      "date": "2026-12-06",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218155"
+    },
+    {
+      "t": "구글, Gemini 4 Live·Gemini 4 Live Translate 공개",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 63,
+      "d": "실시간 음성 대화와 실시간 통역을 별도 제품군으로 분리해 내놓은 12월 업데이트. 음성 인터페이스 경쟁이 모델 성능에서 지연·통역 품질로 이동하고 있다.",
+      "fresh": "Google DeepMind",
+      "date": "2026-12-06",
+      "url": "https://deepmind.google/models/"
+    },
+    {
+      "t": "GeekNews 토론 — '로컬 모델은 이제 충분히 쓸 만함', 기준을 올린 Qwen4-35B-A3B",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "알리바바의 소형 MoE 모델이 개인 장비에서 돌릴 수 있는 수준의 품질 기준선을 올렸다는 평가가 모였다. 로컬 추론이 API 의존을 실제로 줄일 수 있는지에 대한 현장 의견.",
+      "fresh": "GeekNews",
+      "date": "2026-12-06",
+      "url": "https://news.hada.io/topic?id=38472"
+    },
+    {
+      "t": "세일즈포스 업무 흐름이 ChatGPT 안으로 — 플러그인 강화 베타",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "Sales Cloud·Marketing Cloud·Revenue Cloud까지 확장돼 견적 작성과 세일즈포스 승인 절차 연결까지 ChatGPT에서 처리한다. SaaS 업무가 챗 인터페이스로 흡수되는 사례.",
+      "fresh": "OpenAI",
+      "date": "2026-12-06",
+      "url": "https://releasebot.io/updates/openai"
+    },
+    {
+      "t": "Modern Web Guidance 1.0 — 크롬·엣지·파이어폭스·MDN이 함께 만든 코딩 에이전트용 웹 지침 스킬팩",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "11월 10일 첫 안정판으로 가이드 203개가 웹 플랫폼 기능 250개를 다루고, 기존 코드 점검(audit) 기능이 추가됐다. Apache-2.0이며 클로드 코드·Codex·Copilot CLI 등에서 npx modern-web-guidance@latest install로 설치한다.",
+      "fresh": "Chrome·Edge·Firefox·MDN",
+      "date": "2026-12-06",
+      "url": "https://www.searchenginejournal.com/google-releases-modern-web-guidance-1-0-for-ai-coding-agents/596495/"
+    },
+    {
+      "t": "브라질 법원, 유튜브의 가짜 AI 의사 영상에 구글 배상 책임 인정",
+      "c": "사회",
+      "ci": "🤖",
+      "s": 57,
+      "d": "AI로 만든 의사 영상이 플랫폼에 유통된 피해에 대해 플랫폼 책임을 물은 판결. 생성물 유통 책임을 운영사에 돌리는 선례로, 한국·EU 플랫폼 규제 논의에 인용될 가능성이 있다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-06",
+      "url": "https://news.hada.io/topic?id=38470"
+    },
+    {
+      "t": "영국 MI6 국장 — AI가 전례 없는 위험 초래, 중국과 위기 핫라인 구축해야",
+      "c": "국제",
+      "ci": "🤖",
+      "s": 55,
+      "d": "AI를 쓴 사이버 공격과 대량살상무기 개발 위험이 커지는 상황을 근거로 서방-중국 간 위기 소통 채널을 요구했다. 정보기관 수장이 공개 제안한 것은 규제 논의의 온도를 보여준다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-06",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218148"
+    },
+    {
+      "t": "GeekNews 토론 — '앤트로픽은 자신의 이상에 부응하지 못하고 있다'",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 48,
+      "d": "경쟁사보다 안전하게 초지능을 만들겠다는 논리로 개발을 계속하려면 위험한 경쟁 자체를 멈추는 데도 전력을 다해야 한다는 비판. 안전 서사의 일관성을 묻는 외부 시각.",
+      "fresh": "GeekNews",
+      "date": "2026-12-06",
+      "url": "https://news.hada.io/topic?id=38436"
     }
   ],
   "learn": [
