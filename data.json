@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07 09:37",
+  "generated_at": "2026-12-07 11:01",
   "items": [
     {
       "id": "aaif-agent-commerce-protocol-x402-138m",
@@ -1265,6 +1265,17 @@
       "fresh": "volatile",
       "date": "2026-11-07",
       "url": "https://www.pnas.org/doi/10.1073/pnas.2614248123"
+    },
+    {
+      "id": "arc-prize-2026-grand-prize-9125-symbolic-modeling",
+      "t": "ARC-AGI-2 그랜드 프라이즈 첫 수상 — 91.25%로 85% 선 넘긴 4개 팀, 1년 전 24.03%",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 75,
+      "d": "ARC Prize 재단이 12월 4일 2026년 결과를 공개했다. Yi-Chia Chen(Fields Model)이 비공개 ARC-AGI-2에서 91.25%로 27만 5,000달러 그랜드 프라이즈를 받았고, 85%를 넘긴 팀이 4개로 1년 전 우승 점수 24.03%에서 급등했다.",
+      "fresh": "volatile",
+      "date": "2026-12-07",
+      "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis"
     },
     {
       "id": "ariane6-amazon-leo-36-satellites-launch",
@@ -2543,6 +2554,17 @@
       "url": "https://www.globenewswire.com/news-release/2026/11/21/3407877/0/en/capricor-therapeutics-provides-regulatory-update-on-deramiocel-bla-for-duchenne-muscular-dystrophy.html"
     },
     {
+      "id": "caris-hedge-m3t-rxponder-cindex-069",
+      "t": "Caris HEDGE-M3T, H&E 이미지만으로 유방암 재발 예측 — C-index 0.69 대 21유전자 0.58",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 65,
+      "d": "Caris Life Sciences가 SABCS 2026(12월 8일 개막) 발표 예정 연구에서, H&E 슬라이드와 임상 변수만 쓰는 HEDGE-M3T가 원격재발 위험 판별에서 C-index 0.69로 측정 21유전자 점수(0.58)를 앞섰다고 밝혔다.",
+      "fresh": "volatile",
+      "date": "2026-12-07",
+      "url": "https://www.biospace.com/press-releases/caris-life-sciences-to-present-featured-research-at-the-2026-san-antonio-breast-cancer-symposium"
+    },
+    {
       "id": "cartagena-supermarket-25-hostages-2m-demand",
       "t": "콜롬비아 카르타헤나 슈퍼마켓 인질극 — 현금수송 장갑차 강도 실패 후 25명 억류, 200만 달러·장갑차 2대·바랑키야 도주로 요구",
       "c": "사회",
@@ -3091,6 +3113,17 @@
       "fresh": "volatile",
       "date": "2026-11-19",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=217521"
+    },
+    {
+      "id": "china-nov-exports-poll-305pct-surplus-122bn",
+      "t": "로이터 서베이, 중국 11월 수출 +30.5%·흑자 1,220억 달러 전망 — 공식 통계 12월 8일",
+      "c": "경제",
+      "ci": "📉",
+      "s": 75,
+      "d": "로이터 이코노미스트 서베이는 중국 11월 수출이 전년비 30.5%, 수입이 40% 늘고 무역흑자가 10월 1,052억 8,000만 달러에서 1,220억 달러로 확대될 것으로 봤다. AI 데이터센터 수요가 동력이며 해관총서 공식 통계는 12월 8일 나온다.",
+      "fresh": "volatile",
+      "date": "2026-12-07",
+      "url": "https://www.investing.com/news/economy-news/chinas-exports-seen-extending-solid-momentum-in-november-5070027"
     },
     {
       "id": "china-oct-activity-miss-across-board",
@@ -6028,6 +6061,17 @@
       "fresh": "volatile",
       "date": "2026-12-04",
       "url": "https://www.investing.com/news/earnings/gitlab-surges-25-on-earnings-beat-and-raised-outlook-5059755"
+    },
+    {
+      "id": "gladiolin-candida-glucose-hyphae-current-biology",
+      "t": "모내시·워릭대, 세균 분자 gladiolin이 칸디다 포도당 소진시켜 침습 균사 되돌림",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 49,
+      "d": "모내시대·워릭대 공동 연구가 천연 항생물질 gladiolin이 칸디다 알비칸스의 포도당 소비를 가속해 침습성 균사를 덜 위험한 효모 상태로 되돌린다는 기전을 Current Biology에 보고했다. 균을 죽이지 않고 무장해제하는 방식이다.",
+      "fresh": "volatile",
+      "date": "2026-12-07",
+      "url": "https://warwick.ac.uk/news/pressreleases/bacterial-molecule-disarms-fungal-infections/"
     },
     {
       "id": "global-crude-exports-record-4753-hormuz-closure",
@@ -13774,6 +13818,17 @@
       "url": "https://www.therundown.ai/news/openai-altman-brockman-ai-intelligence-caps"
     },
     {
+      "id": "openeurollm-prelude-9b-apache2-10t-tokens",
+      "t": "OpenEuroLLM, Prelude 9B 공개 — Leonardo GPU 1,024장·10조 토큰, 데이터·코드까지 Apache 2.0",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 73,
+      "d": "유럽 컨소시엄 OpenEuroLLM이 9B 베이스 모델 Prelude 9B를 공개했다. CINECA Leonardo GPU 1,024장에서 약 10조 토큰·35개 언어로 학습하고, 가중치뿐 아니라 학습 데이터·코드·로그·중간 체크포인트를 Apache 2.0으로 함께 열었다.",
+      "fresh": "volatile",
+      "date": "2026-12-07",
+      "url": "https://www.techzine.eu/news/analytics/146305/openeurollm-launches-fully-open-prelude-9b-model/"
+    },
+    {
       "id": "optical-time-reflection-mid-infrared-science",
       "t": "빛의 '시간 반사' 광학 주파수에서 첫 관측 — 사이언스 12월 3일, 중적외선 실험",
       "c": "과학",
@@ -19801,6 +19856,12 @@
       "strength": 0.8
     },
     {
+      "t": "수출통제 심사 지점이 '제3국 우회'에서 '대만 내 출하 단계'로 올라왔다 — 다음 판정은 벌금이나 제재가 아니라 엔비디아의 매출 인식 수정 여부와 대만 ODM 출하 일정에서 날 전망",
+      "d": "엔비디아가 10-Q 지연 신고서에서 대만 내 통제품목 선적의 미국법 준수를 재검토 중이며 회계·재무보고·내부통제 영향까지 따진다고 공시한 같은 주에, 대만 경제부는 미-대만 상호무역협정 약속을 근거로 선단 칩 수출통제 확대 협의에 들어갔고 싱가포르·말레이시아는 집행 대행을 거부했다. 통제가 우회 경로 단속에서 생산지 출하 심사로 옮겨가면 비용이 과징금보다 출하 일정과 매출 인식 쪽에서 먼저 나타날 가능성을 전망한다.",
+      "conf": "중간(0.70)",
+      "strength": 0.8
+    },
+    {
       "t": "COP31 최종 결정문에서 화석연료 문구가 빠진 자리에 숫자 붙은 CCUS 목표가 들어가, 정책 수요가 '감축 규제'에서 '포집 설비 발주'로 옮겨갈 전망",
       "d": "11월 19일 COP31 수정 초안이 화석연료 감축 문구를 삭제하고 2035년 연 5억 톤 CCUS 목표를 넣은 채 폐막 예정일을 넘겨 연장 협상에 들어갔다. 최종본이 이 구조로 채택되면 CCUS 밸류체인에 중기 발주 기대가 실리고 재생에너지 조기 전환 전제의 포지션은 불리해질 가능성을 전망한다.",
       "conf": "중간",
@@ -21073,6 +21134,12 @@
       "strength": 0.8
     },
     {
+      "t": "태양광 흡수층 연구가 '효율 기록'과 '트레이드오프 우회' 두 갈래로 동시에 쏟아졌다 — 다음 판정은 공인효율 숫자가 아니라 수명시험·모듈 면적 데이터의 동반 공개에서 날 전망",
+      "d": "사이언스에 나노다이아몬드로 페로브스카이트 탄성장을 재배치해 공인효율 27.6%·16.1cm² 미니모듈 24.3%를 얻은 결과가 실린 같은 기간에, 옥스퍼드·우한대는 비스무트 황화물에서 강한 흡수와 느린 재결합의 트레이드오프를 우회하는 물리를 Nature에 보고했다. 11~12월 공인효율 기록이 네 건 가까이 겹친 상황에서 투자 판단 분기점이 기록 경합이 아니라 수명·면적 데이터가 함께 붙는 시점으로 옮겨갈 가능성을 전망한다.",
+      "conf": "낮음~중간(0.55)",
+      "strength": 0.7
+    },
+    {
       "t": "노스롭이 여섯 번째 팰컨9을 사는 동안(7,400만 달러 발사를 NASA에 미션당 2억 6,300만 달러로 청구) 스페이스X는 513억 달러 GPU 리스와 테슬라 합병 특별위원회를 동시에 돌린다 — 발사 독점의 현금흐름이 컴퓨트·합병 자금 수요를 떠받치는 구조가 공시로 측정될 전망",
       "d": "노스롭그루먼이 안타레스 330 지연으로 ISS 화물용 팰컨9을 여섯 번째 발주하며 스페이스X 발사 독점이 2027년 12월 미션까지 연장된 가운데, 스페이스X는 아폴로 SPV와 최대 513억 달러 GPU 마스터리스를 체결하고 테슬라와 합병 특별위원회를 꾸리고 Cursor를 Grok Build로 재출시했다. 비상장 상태의 발사 독점 현금흐름이 컴퓨트·합병 자금 수요를 어디까지 떠받치는지가 테슬라 측 공시를 통해 간접 측정될 가능성을 전망한다.",
       "conf": "중간",
@@ -21673,106 +21740,6 @@
       "url": "https://www.anthropic.com/news/joint-statement-cryptography"
     },
     {
-      "t": "MobileWorld-Safety — 모바일 조작 에이전트의 안전·규정 준수 벤치마크, 4표",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 57,
-      "d": "휴대폰을 직접 조작하는 에이전트가 위험한 행동을 하는지 측정하는 평가셋이다. 에이전트 배포 전 점검 항목을 만드는 쪽에 쓸모.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-07",
-      "url": "https://arxiv.org/abs/2612.07271"
-    },
-    {
-      "t": "Inverse VFX — 텍스트와 영상에서 실행 가능한 효과 트리를 복원, 14표",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 52,
-      "d": "완성된 영상에서 어떤 효과를 어떤 순서로 넣었는지를 코드 형태로 되돌리는 연구다. 영상 제작 파이프라인 자동화 쪽 시도.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-07",
-      "url": "https://arxiv.org/abs/2612.03822"
-    },
-    {
-      "t": "The True Teacher Is Data — 디퓨전 롤아웃을 데이터 분포에 맞추는 증류, 2표",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 51,
-      "d": "교사 모델 대신 데이터 분포 자체를 기준으로 생성 모델을 압축하자는 제안이다. 증류 비용 구조를 건드리는 방향.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-07",
-      "url": "https://arxiv.org/abs/2612.05783"
-    },
-    {
-      "t": "MS, 12월 1일부터 Copilot Cowork·Code에 주간 사용량 상한 — 미국·캐나다 365 Premium·Pro 대상, 작업 복잡도로 측정",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 71,
-      "d": "프롬프트 수가 아니라 작업 복잡도로 차감하고 7일마다 리셋. Pro가 Premium보다 많지만 정확한 한도는 비공개. 소진 시 리셋 대기·Pro 업그레이드·Copilot 크레딧 구매(미국 한정, 합산 400달러 상한, 자동갱신 없음) 중 선택. 일반 Copilot 사용은 영향 없음.",
-      "fresh": "Neowin·Microsoft 지원문서",
-      "date": "2026-12-07",
-      "url": "https://www.neowin.net/news/after-google-anthropic-openai-microsoft-365-subscribers-get-weekly-copilot-usage-limit/"
-    },
-    {
-      "t": "캐릭터AI 플랫폼, 파산 경매서 3,265만 달러에 낙찰 — 디즈니는 IP 라이선스 2,000만 달러",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 68,
-      "d": "브랜드·앱·AI 모델을 포함한 소비자 플랫폼이 현금 2,470만 달러 포함 총 약 3,265만 달러에 신설 법인 스머크스앤팽스로 넘어갔다. 승인 심리 12월 7~8일, 종결은 12월 31일 전후.",
-      "fresh": "Character.ai 공식발표",
-      "date": "2026-12-07",
-      "url": "https://finance.yahoo.com/technology/ai/articles/character-ai-announces-successful-completion-200000726.html"
-    },
-    {
-      "t": "CodeV — 에이전트가 코드를 써서 영상 생성을 통제, 텐센트 논문 29표",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 60,
-      "d": "시공간 제약을 코드로 먼저 모델링한 뒤 디퓨전으로 합성하는 2단계 구조로, 오픈소스 영상 모델을 크게 앞서고 상용 모델에 근접했다고 주장한다. 모든 에이전트에 Claude Opus 5.5를 썼다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-07",
-      "url": "https://arxiv.org/abs/2612.07890"
-    },
-    {
-      "t": "오픈AI·세일즈포스 'ChatGPTforce' 베타 — 영업·마케팅·견적 업무를 ChatGPT 안에서 처리",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 79,
-      "d": "12월 2일 공개. Sales Cloud로 파이프라인 리스크 점검·후속메일 초안, Marketing Cloud로 타깃 캠페인 작성, Revenue Cloud 가격 데이터로 견적을 만들어 세일즈포스 결재선으로 보낸다. 연결된 계정의 권한·업무규칙·필수 승인이 그대로 적용되고 레코드 변경은 사용자가 화면에서 확인·승인한다. ChatGPT Business·Enterprise 관리자가 Admin Console 플러그인 메뉴에서 배포.",
-      "fresh": "Data Phoenix·Salesforce",
-      "date": "2026-12-07",
-      "url": "https://dataphoenix.info/news/openai-salesforce-partnership-expansion"
-    },
-    {
-      "t": "구글 딥마인드 CellGemma 공개 — 세포가 약물·유전자 편집에 어떻게 반응할지 예측, Apache 2.0",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 75,
-      "d": "12월 1일 아파치 2.0으로 공개. 5억 6,400만 개 세포 상태로 학습해 네 가지 생물학적 개입에 대한 세포 반응을 예측하고, 워크스테이션 GPU 1장에서 돌아간다. 홀드아웃 32개 설정 전부에서 평균반응 기준선을 넘은 유일한 방법으로, 차등발현 신호 회복률 49%(평균 기준선 33%, 기존 최강 범용 모델 31%). CAR T 표적 항원이 적은 갑상선암 세포주 실험으로 예측을 검증했으나 기술보고서 단계이며 아직 동료심사 전.",
-      "fresh": "Google DeepMind",
-      "date": "2026-12-07",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
-    },
-    {
-      "t": "구글 안티그래비티에 데이터셋 큐레이터·인용 검증기 추가 — 문제 인용 적발 정밀도 90.2%",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 67,
-      "d": "12월 1일 과학문헌 플러그인 업데이트. 데이터셋 큐레이터가 논문 데이터 정리를 맡고, 인용 검증기는 Gemini 4 Argon으로 문제 있는 참고문헌을 골라내며 정밀도 90.2%를 기록했다고 밝혔다. 재현율이나 오탐 비용은 함께 공개되지 않았다.",
-      "fresh": "Google DeepMind",
-      "date": "2026-12-07",
-      "url": "https://pro.edgex.exchange/en-US/news/article/google-antigravity-dataset-curator-citation-checker"
-    },
-    {
-      "t": "오픈AI 미공개 모델, 행렬곱 논문 증명 안에서 1970년대 미해결 문제 해결 주장 — 초선형 불리언 회로 하한",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 57,
-      "d": "미공개 모델이 작성한 행렬 곱셈 논문의 증명 과정에서 1970년대부터 열려 있던 초선형 불리언 회로 하한 문제를 풀었다는 주장. 같은 주 발표된 4차원 매끄러운 푸앵카레 추측 반증 주장과 함께 나왔다. 집계 매체 보도이며 독립 검증 결과는 아직 없다.",
-      "fresh": "aiweekly.co 집계",
-      "date": "2026-12-07",
-      "url": "https://aiweekly.co/ai-news-today/edition/2026-12-05"
-    },
-    {
       "t": "애플, AI 에이전트용 앱스토어 검토 — 시리 연동 앱 제출 2027년 봄부터",
       "c": "기술",
       "ci": "🤖",
@@ -21871,6 +21838,106 @@
       "fresh": "GeekNews",
       "date": "2026-12-07",
       "url": "https://news.hada.io/topic?id=38517"
+    },
+    {
+      "t": "ARC-AGI-2 그랜드 프라이즈 첫 수상 — 91.25%, 1년 전 24.03%에서 급등",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 78,
+      "d": "Yi-Chia Chen(Fields Model)이 비공개 평가 91.25%로 27만 5,000달러 수령, 85% 넘긴 팀 4개. 재단은 '학습이 가중치 외부에서 일어난다'며 심볼릭 모델링을 지목",
+      "fresh": "ARC Prize 재단",
+      "date": "2026-12-07",
+      "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis"
+    },
+    {
+      "t": "아마존 Chronos-3 공개 — 평문 메모로 수요예측을 조종, 오차 평균 30% 감소",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 74,
+      "d": "12월 4일 Apache 2.0으로 2,500만~15억 파라미터 5종 공개. '다음 월요일은 부활절 월요일' 같은 한 줄 메모가 오스트리아 전력수요 오차를 53%, 매장 오픈 종료 메모가 79% 줄였다",
+      "fresh": "Amazon Science",
+      "date": "2026-12-07",
+      "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language"
+    },
+    {
+      "t": "구글 딥마인드, 논문 27,939편을 Lean 4로 옮겨 조용히 공개 — 1,109편에 '반증' 표시",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 69,
+      "d": "제미나이 4가 사람 검수 없이 생성, 12월 2~4일 저장소만 올라옴(블로그·논문 없음). 공유 라이브러리 PaperLib 85,809파일·연도별 42개 저장소 23만 7,000파일. Lean은 번역 충실도가 아니라 코드 내부 일관성만 검증하며, 딥마인드도 반증 표시를 오류 판정으로 읽지 말라고 명시",
+      "fresh": "i10x 집계·딥마인드 저장소 README",
+      "date": "2026-12-07",
+      "url": "https://i10x.ai/news/deepmind-formal-papers-lean-4-gemini-4-27939-papers-refuted-results"
+    },
+    {
+      "t": "텐센트, 미해결 수학문제 140개 중 52개를 Hy4로 풀었다며 실패 포함 416회 추론기록 전부 공개",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 66,
+      "d": "12월 4일 발표. 전문가와 함께 기하·해석·대수·정수론·조합·그래프·이론컴퓨터과학에서 HYM140 벤치마크 구성, 에이전트군 HyProver가 13개 추가 해결. 주장 증명 중 오류 9.5%, 미완성 시 95.7%는 스스로 미완성이라 밝힘",
+      "fresh": "i10x 집계·텐센트 훈위안",
+      "date": "2026-12-07",
+      "url": "https://i10x.ai/news/tencent-hy4-open-math-problems-hym140-gpt-6-1-sol-cost-checked"
+    },
+    {
+      "t": "MiniMax Sparse Attention 2 — 프런티어 규모에서 하드웨어 효율적 장문 처리, 39표",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 64,
+      "d": "희소 어텐션을 프런티어급 모델 규모까지 끌어올려 긴 컨텍스트 비용을 낮추는 설계. 12월 7일 Hugging Face Daily Papers 2위",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.07395"
+    },
+    {
+      "t": "VideoPkg — 작은 영상 에이전트에 '코드를 행동으로' 방식을 이식, 15표",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "대형 모델 없이도 소형 영상 에이전트가 코드 실행으로 편집·생성 작업을 제어하게 만드는 패키지 접근",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.06392"
+    },
+    {
+      "t": "AWS, AI 에이전트용 로컬 자격 증명 데몬 공개",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 68,
+      "d": "에이전트에 장기 키를 직접 쥐여주지 않고 로컬 데몬이 단기 자격 증명을 중개하는 구조. 에이전트 운영의 키 유출 노출면을 줄이는 쪽",
+      "fresh": "GeekNews",
+      "date": "2026-12-07",
+      "url": "https://news.hada.io/topic?id=38502"
+    },
+    {
+      "t": "허니토큰으로 AI 에이전트를 작업 범위 안에 가두기",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 56,
+      "d": "건드리면 안 되는 자원에 가짜 자격 증명·파일을 심어두고 접근 시도 자체를 탐지 신호로 쓰는 에이전트 통제 기법",
+      "fresh": "GeekNews",
+      "date": "2026-12-07",
+      "url": "https://news.hada.io/topic?id=38417"
+    },
+    {
+      "t": "클로드, 애플워치에서 이용 가능",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 54,
+      "d": "손목에서 바로 클로드를 호출하는 경로가 열렸다. GeekNews 추천 6점",
+      "fresh": "GeekNews",
+      "date": "2026-12-07",
+      "url": "https://news.hada.io/topic?id=38497"
+    },
+    {
+      "t": "Declare — 사람과 AI 에이전트가 함께 쓰는 선언형 UI 언어",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 52,
+      "d": "에이전트가 생성·수정하기 쉬운 형태로 화면을 선언하는 언어. 사람이 읽는 코드와 에이전트가 쓰는 코드를 한 포맷으로 합치려는 시도",
+      "fresh": "GeekNews",
+      "date": "2026-12-07",
+      "url": "https://news.hada.io/topic?id=38335"
     }
   ],
   "learn": [
