@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07 20:47",
+  "generated_at": "2026-12-07 22:10",
   "items": [
     {
       "id": "aaif-agent-commerce-protocol-x402-138m",
@@ -1212,6 +1212,17 @@
       "url": "https://www.implicator.ai/apple-siri-ai-daily-limits-icloud-plus/"
     },
     {
+      "id": "applied-digital-149bn-notes-delta-forge-meta",
+      "t": "애플라이드디지털, 메타가 임차한 루이지애나 150MW 데이터센터에 14억 9천만 달러 담보채 발행 추진",
+      "c": "경제",
+      "ci": "📉",
+      "s": 75,
+      "d": "애플라이드디지털 자회사가 2031년 만기 선순위 담보채 14억 9천만 달러 발행을 2026년 12월 7일 제안했다. 자금은 메타 자회사가 임차한 루이지애나 보이스의 150MW 데이터센터 건설과 11월 20일 체결한 브리지론 상환에 쓰인다.",
+      "fresh": "volatile",
+      "date": "2026-12-07",
+      "url": "https://stockhouse.com/news/press-releases/2026/12/07/applied-digital-announces-proposed-offering-of-1-49-billion-of-senior-secured"
+    },
+    {
       "id": "applovin-q3-2026-ai-adtech-rerating",
       "t": "애플로빈 3분기 매출 21.9억 달러(+55%)·EPS 4.30달러로 쌍끌이 상회…AI 조정 세션에 주가 +30.7%, 'AI 비용'이 아니라 'AI 매출'인 쪽의 재평가",
       "c": "기술",
@@ -2156,6 +2167,17 @@
       "fresh": "volatile",
       "date": "2026-11-18",
       "url": "https://news.hada.io/articles"
+    },
+    {
+      "id": "blue-origin-10bn-series-a-140bn-valuation",
+      "t": "블루오리진, 창업 26년 만의 첫 외부 투자 100억 달러 유치…기업가치 1,400억 달러, 아마존·엔비디아·오픈AI 참여",
+      "c": "경제",
+      "ci": "📉",
+      "s": 88,
+      "d": "블루오리진이 2026년 12월 7일 창업 이후 첫 외부 투자 라운드로 100억 달러 이상을 조달해 기업가치 1,400억 달러를 인정받았다. 코투가 공동 주도하고 아마존·엔비디아·오픈AI가 참여했으며, 자금은 뉴글렌 발사 빈도 확대와 궤도 데이터센터 '프로젝트 선라이즈'에 들어간다.",
+      "fresh": "volatile",
+      "date": "2026-12-07",
+      "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/"
     },
     {
       "id": "bmi-alone-misses-obesity-844k-adults",
@@ -11904,6 +11926,17 @@
       "url": "https://www.investing.com/news/stock-market-news/oracle-falls-4-as-microsoft-reportedly-winds-down-ai-cloud-capacity-deal-5008936"
     },
     {
+      "id": "midocean-santos-1305pct-stake-293bn",
+      "t": "아람코가 지분 24% 보유한 미드오션에너지, 산토스 13.05% 29억 달러 매집해 최대주주…직접 보유는 8.06%로 FIRB 심사 회피",
+      "c": "경제",
+      "ci": "📉",
+      "s": 81,
+      "d": "미드오션에너지가 호주 가스업체 산토스 지분 13.05%를 약 44억 호주달러(29억 3천만 달러)에 사들여 최대주주가 됐다. 직접 보유는 8.06%로 호주 FIRB 심사 기준 10% 아래이며, 아부다비 XRG와 공동 인수 논의가 초기 단계로 전해졌다.",
+      "fresh": "volatile",
+      "date": "2026-12-07",
+      "url": "https://kfgo.com/2026/12/02/us-lng-investor-midocean-spends-almost-3-billion-in-santos-share-buying/"
+    },
+    {
       "id": "mineralys-lorundrostat-48week-pdufa-dec22",
       "t": "미네랄리스 로룬드로스타트 48주 연장시험 수축기혈압 −17.8mmHg·목표도달 56.0%…FDA 허가 판정일(PDUFA)이 12월 22일로 6주 앞에 있고, 수치의 성격은 대조군 없는 단일군 공개연장시험이다",
       "c": "과학",
@@ -13530,6 +13563,17 @@
       "fresh": "volatile",
       "date": "2026-11-18",
       "url": "https://finance.yahoo.com/technology/live/nvidia-live-updates-interim-ceo-kress-prepares-for-q3-earnings-with-huang-reportedly-planning-comeback-153114076.html"
+    },
+    {
+      "id": "nvidia-rubin-ultra-hbm4e-12hi-768gb",
+      "t": "엔비디아, 베라 루빈 울트라 HBM4E를 16단 1TB에서 12단 768GB로 하향…하이브리드 본딩 수율과 2027년 D램 공급난",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 84,
+      "d": "엔비디아가 베라 루빈 울트라의 HBM4E 구성을 16단 1TB에서 12단 768GB로 25% 낮춘 것으로 보도됐다. 16단 하이브리드 본딩 수율과 2027년 D램 웨이퍼 배분 제약이 이유로 지목됐고, 카이버 랙 플랫폼 일정은 2027년 유지로 전해졌다.",
+      "fresh": "volatile",
+      "date": "2026-12-07",
+      "url": "https://cryptobriefing.com/nvidia-rubin-ultra-hbm4e-kyber-2027/"
     },
     {
       "id": "nvidia-sec-accounting-probe-25tn-rout",
@@ -16381,6 +16425,17 @@
       "url": "https://newsroom.stockplus.com/breaking-news/44697"
     },
     {
+      "id": "skhynix-drops-24gb-lpddr5x-2027",
+      "t": "SK하이닉스, 세계 최초 양산한 24GB LPDDR5X를 2027년 생산 건너뛴다…고객사가 24GB 스마트폰 계획 철회",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 79,
+      "d": "SK하이닉스가 2023년 세계 최초로 양산한 24GB LPDDR5X 모바일 D램을 2027년에는 생산하지 않기로 한 것으로 보도됐다. D램 가격 상승에 고객사가 24GB 스마트폰 기획을 접었고, 회사는 마진 높은 서버·AI 메모리에 2029년까지 용량을 배정한다.",
+      "fresh": "volatile",
+      "date": "2026-12-07",
+      "url": "https://www.gizmochina.com/2026/12/07/sk-hynix-reportedly-plans-to-stop-making-24gb-lpddr5x-mobile-memory-in-2027/"
+    },
+    {
       "id": "skhynix-mars-memory-centric-rack-sc26",
       "t": "SK하이닉스, SC26에서 메모리 중심 AI 랙 'MARS' 공개 — 프로세서 대신 메모리를 시스템 중앙에",
       "c": "기술",
@@ -18977,6 +19032,17 @@
       "url": "https://www.nbcnews.com/politics/national-security/agriculture-department-breached-hackers-sources-say-rcna610497"
     },
     {
+      "id": "usdkrw-13144-26month-low-dec7",
+      "t": "원·달러 환율 1314.4원 마감, 장중 1312.8원으로 2년 2개월 만의 최저…미 고용 부진에 반도체 수출업체 네고 겹침",
+      "c": "경제",
+      "ci": "📉",
+      "s": 71,
+      "d": "2026년 12월 7일 원·달러 환율이 8.3원 내린 1314.4원에 마감하고 장중 1312.8원까지 떨어져 2년 2개월 만의 최저를 기록했다. 미 고용지표 부진과 반도체 수출업체의 달러 매도가 이유로 꼽혔고, 같은 날 코스피는 0.34% 내린 5,223.94로 마감했다.",
+      "fresh": "volatile",
+      "date": "2026-12-07",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/07/2026120750307.html"
+    },
+    {
       "id": "usfk-brunson-third-party-intervention-cell",
       "t": "브런슨 주한미군사령관 \"한반도 유사시 중·러 개입 차단 논의\"…연합연습서 '제3자 개입 대응 셀' 운용 확인",
       "c": "국제",
@@ -19836,13 +19902,13 @@
       "t": "같은 달 비아밀로이드 알츠하이머 3상 2건이 모두 전체군에서 실패하고 하위집단으로 허가를 노린다 — 사전 지정 여부가 심사 결과를 가르는 유일한 선이 될 전망",
       "d": "2026년 11월 CTAD에서 아리바이오 AR1001은 사전 지정된 단독요법군에서 1차 지표를 충족하고 전체군에서는 실패했으며, 코그니토 Spectris AD는 전체군 실패 후 사전 지정되지 않은 경증 하위군의 명목 수치로 FDA 제출을 추진한다. 두 건의 유일한 구조적 차이인 하위집단 사전 지정 여부가 허가 경로를 가를 가능성을 전망한다.",
       "conf": "중간(0.55)",
-      "strength": 0.6
+      "strength": 0.7
     },
     {
       "t": "인텔이 HBM 3사 인증을 끝내고 레티클 9배 패키지 초기 양산에 들어간 날 TSMC는 2,650억 달러 애리조나 5단계를 착공했다 — AI 패키징 병목의 다음 판정이 용량 숫자가 아니라 '2027년 고객 테이프아웃 수'에서 날 전망",
       "d": "인텔 파운드리가 2026년 12월 4일 삼성·SK하이닉스·마이크론 3사 HBM 인증 완료와 레티클 9배(120×120mm) 패키지 초기 양산을 밝힌 같은 날 TSMC가 애리조나 5단계를 착공하고(누적 2,650억 달러, 2팹 2027년 3분기 양산) SEMI 3분기 장비 매출이 488억 4,000만 달러로 3개 분기 연속 최대를 기록해, CoWoS 단일 공급으로 운영돼 온 선단 패키징 병목의 해소 여부가 2027년 고객 수용 지표에서 갈릴 가능성을 전망한다.",
       "conf": "중간보다 낮음",
-      "strength": 0.7
+      "strength": 0.8
     },
     {
       "t": "북미 대형 농기계 사이클 바닥이 처음 가이던스 숫자로 선언됐으나 그 숫자를 받치는 관세 환급 3억 8,300만 달러와 농업법이 모두 12월 정책 일정에 걸린 국면, 다음 신호는 딜러 재고·선행 주문 쪽에서 먼저 나올 전망",
@@ -20355,6 +20421,12 @@
       "strength": 0.9
     },
     {
+      "t": "글렌코어는 교란을 근거로 트레이딩 이익 가이던스를 29억 → 55억 달러 초과로 올렸고 카타르에너지는 같은 교란으로 '수십억 달러씩' 손실을 적었다 — 중동·운임 교란의 이익이 생산자가 아니라 중개 계층에 남는지가 4분기 숫자에서 갈릴 전망",
+      "d": "12월 7일 글렌코어가 2026년 마케팅 조정 EBIT 가이던스를 55억 달러 초과로 올리며 사유를 '교란된 에너지·운임 시장의 가격 왜곡'으로 명시한 반면, 카타르에너지는 같은 호르무즈 물류 차질로 노스필드 증산을 지연하고 손실을 '수십억 달러씩'으로 제시했으며 IRGC는 기뢰·AIS 차단 선박을 근거로 통항 통제를 이어갔다. 교란의 가격이 유가가 아니라 중개 계층(트레이딩·운임·보험)의 마진으로 귀속되는 구조가 4분기 실적과 war risk 요율에서 측정될 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.7
+    },
+    {
       "t": "DL이앤씨가 선급금 없는 9,884억 원 재개발 수주를 공시한 지 사흘 만에 기획근로감독 면담이 시작됐다 — 재무 영향은 수주 취소보다 분양 일정·조달 조건 쪽에서 먼저 측정될 전망",
       "d": "DL이앤씨가 12월 3일 부산 광안A구역 9,884억 원(매출의 13.3%)을 선급금 없이 분양 수입금 연동으로 수주한 직후, 12월 1일 착수된 고용노동부 기획근로감독이 12월 7일 직원 면담·설문에 들어갔고 이해욱 회장에게 근로기준법 위반·강요·모욕 혐의가 제기됐다. 감독 결과가 과태료보다 분양·조달 신뢰도 경로로 먼저 작용할 가능성을 전망한다.",
       "conf": "낮음",
@@ -20466,7 +20538,7 @@
       "t": "독일 외교장관이 12월 7일 베이징에서 희토류를 꺼내고 폴란드 총리가 기업인 40명과 같은 주에 방중하는데 EU 집행위는 12월 9일 ReadyEU를 공개한다 — 회원국 양자 창구와 집단 차단수단이 같은 72시간에 겹칠 전망",
       "d": "바데풀 독일 외교장관이 12월 7일 왕이와 제9차 전략대화에서 무역 불균형·희토류를 다루고 상무부장을 따로 만나는 동안, EU 집행위는 12월 9일 역내 4억 5,000만 시장을 신속 차단하는 ReadyEU를 공개할 예정이다. 정련 능력 90% 이상이 한 나라에 몰린 구조에서 완화는 EU 차원 합의보다 회원국 양자 거래에서 먼저 나올 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.8
+      "strength": 0.9
     },
     {
       "t": "EU가 방위·핵심광물 통합을 경쟁법 심사 기준 안으로 끌어들인 같은 주에 사프란-테온 37억 유로와 DSRB 출범이 겹쳤다 — 유럽 방산 통합의 병목이 '심사 승인'에서 '선납자본 160억 유로 공백'으로 옮겨갈 전망",
@@ -21150,7 +21222,7 @@
       "t": "장비 매출 3개 분기 연속 최대·한국 수출 1조 달러인데 낸드 전업사는 발행주식 25%를 사고 르네사스는 신규 팹 대신 유휴 LCD 공장을 샀다 — 사이클 현금이 그린필드 증설이 아니라 '환매와 설비 전환'으로 갈릴 전망",
       "d": "2026년 12월 4일 하루에 SEMI 3분기 장비 매출 488.4억 달러(3개 분기 연속 최대, 한국 +96%), 한국 연간 수출 1조 달러·삼성전자 2000억 달러 수출의 탑, 키오시아의 2.2조 엔(발행주식 25%) 자사주 매입과 ADS 상장 서류 제출, 르네사스의 샤프 가메야마 제2공장 700억 엔 인수가 함께 나왔다. 호황 현금의 사용처가 신규 그린필드 팹이 아니라 주주환원과 유휴 설비 전환으로 갈리는 국면으로 보이며, 그 구분이 2027~2028년 메모리 공급 증가율과 한국 메모리주의 주주환원 기준선을 가를 전망이다.",
       "conf": "중간",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "메모리 가격 상승이 '사는 쪽' 마진으로 전가됐는지가 11월 5일 아침 퀄컴 분기 숫자에서 처음 측정될 전망",
@@ -22209,126 +22281,6 @@
       "url": "https://www.anthropic.com/news/joint-statement-cryptography"
     },
     {
-      "t": "AWS, AI 에이전트용 로컬 자격 증명 데몬 오픈소스 공개",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 70,
-      "d": "에이전트가 키를 직접 들고 있지 않고 로컬 소켓을 통해 AWS API를 호출하게 하는 데몬(Apache-2.0)",
-      "fresh": "GeekNews",
-      "date": "2026-12-07",
-      "url": "https://github.com/aws/credential-daemon"
-    },
-    {
-      "t": "ORGWorld — AI 에이전트를 실제 회사 환경의 동료로 놓고 측정하는 벤치마크",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 68,
-      "d": "협업·보고·의사결정이 섞인 현실 조직 환경에서 에이전트가 동료로 기능하는지 평가, 70표로 당일 1위",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-07",
-      "url": "https://huggingface.co/papers/2612.04464"
-    },
-    {
-      "t": "AI에 GPU 16개와 24시간을 주고 사전학습을 맡기자 일부 인간 개발 모델을 앞섬",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 66,
-      "d": "제한된 연산·시간 안에서 에이전트가 직접 설계·학습한 언어모델이 사람이 만든 일부 모델보다 나은 결과를 냄",
-      "fresh": "AI타임스",
-      "date": "2026-12-07",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218183"
-    },
-    {
-      "t": "LG유플러스, AWS에서 '익시 심플로우' 공개 — AI 개발~배포 60% 단축",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "데이터 준비부터 배포까지 묶은 통합 플랫폼으로 사내 AI 개발 기간을 60% 이상 줄였다고 발표",
-      "fresh": "AI타임스",
-      "date": "2026-12-07",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218186"
-    },
-    {
-      "t": "구글 딥마인드 이코노미스트 \"AI 시대 핵심은 성장 아닌 분배…'집사 경제' 올 수도\"",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "AI 부가 소수에 몰리면 다수가 부유층을 시중드는 '집사 경제'로 갈 수 있다는 경고",
-      "fresh": "AI타임스",
-      "date": "2026-12-07",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218188"
-    },
-    {
-      "t": "PokéWorld — 수 시간짜리 롤플레잉 게임을 학습한 영상 월드모델",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 55,
-      "d": "짧은 장면이 아니라 수 시간 분량 게임 플레이를 이어서 예측·시뮬레이션하는 영상 월드모델, 28표",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-07",
-      "url": "https://huggingface.co/papers/2612.07628"
-    },
-    {
-      "t": "인텔, 9레티클 AI 패키지 양산 — 삼성·SK하이닉스·마이크론 HBM 3사 전부 인증",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 83,
-      "d": "레티클 9배 크기 패키지를 파운드리 최초로 양산한다고 발표하고 HBM 3사를 모두 퀄 완료해, CoWoS 5.5레티클 캐파에 묶여 있던 AI 칩 설계사에 대체 경로가 생겼다.",
-      "fresh": "SemiWiki",
-      "date": "2026-12-07",
-      "url": "https://semiwiki.com/semiconductor-manufacturers/intel/377167-intel-claims-a-foundry-first-with-its-nine-reticle-ai-chip-package/"
-    },
-    {
-      "t": "에이전트 메모리의 쓰라린 교훈 — SQL 이벤트 로그 조회가 전용 메모리 시스템을 앞질렀다",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "복잡한 전용 메모리 구조 대신 사건 기록을 SQL과 의미 검색으로 그냥 훑는 방식이 주요 벤치마크에서 같거나 더 좋은 점수를 냈다는 분석.",
-      "fresh": "GeekNews",
-      "date": "2026-12-07",
-      "url": "https://news.hada.io/topic?id=38448"
-    },
-    {
-      "t": "MS MAI Transcribe 2.5 — 1시간 음성을 6초 미만에 받아쓰기",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 70,
-      "d": "마이크로소프트의 음성 인식 모델이 1시간 분량 음성을 6초 안에 처리하고 화자 구분과 전문용어 처리도 개선했다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-07",
-      "url": "https://news.hada.io/topic?id=38455"
-    },
-    {
-      "t": "재귀적 자기개선은 승자독식으로 간다 — 전문가들 경고",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 66,
-      "d": "AI가 스스로를 개선하는 고리가 돌기 시작하면 선두 업체의 격차가 되돌릴 수 없게 벌어져 경쟁 자체가 멈추기 어렵다는 지적.",
-      "fresh": "AI타임스",
-      "date": "2026-12-07",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218185"
-    },
-    {
-      "t": "오픈AI, 정렬을 어떻게 측정하는지 공개",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 69,
-      "d": "모델이 의도대로 행동하는지 판정하는 자체 측정 체계와 지표를 문서로 정리해 공개했다.",
-      "fresh": "OpenAI",
-      "date": "2026-12-07",
-      "url": "https://openai.com/index/how-we-measure-alignment/"
-    },
-    {
-      "t": "FreeHand — 셸과 메모리만 주고 판단은 모델에 맡기는 에이전트 하네스",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 64,
-      "d": "작업 방법·도구 사용·메모리 관리를 전부 모델이 정하게 두는 범용 하네스가 공식 벤치마크 점수를 넘겼다는 보고.",
-      "fresh": "GeekNews",
-      "date": "2026-12-07",
-      "url": "https://news.hada.io/topic?id=38425"
-    },
-    {
       "t": "클로드, 애플워치에서 사용 가능",
       "c": "기술",
       "ci": "🤖",
@@ -22407,6 +22359,126 @@
       "fresh": "AI타임스",
       "date": "2026-12-07",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218192"
+    },
+    {
+      "t": "1년간 깎아온 에이전트 하네스를 버리며 알게 된 것",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 66,
+      "d": "모델이 좋아질수록 하네스는 더 단순해져야 한다는 1년치 회고",
+      "fresh": "GeekNews",
+      "date": "2026-12-07",
+      "url": "https://news.hada.io/topic?id=38526"
+    },
+    {
+      "t": "AWS, AI 에이전트용 로컬 자격증명 데몬 공개",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 74,
+      "d": "비밀키를 암호화해 두고 로컬 소켓으로 단기 자격증명만 CLI·SDK·에이전트에 넘기는 오픈소스 데몬",
+      "fresh": "GeekNews",
+      "date": "2026-12-07",
+      "url": "https://news.hada.io/topic?id=38502"
+    },
+    {
+      "t": "앤스로픽, 허니토큰으로 AI 에이전트를 작업 범위 안에 가두는 방법 제시",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 78,
+      "d": "에이전트가 범위를 벗어나 접근하면 걸리는 가짜 자격증명을 심어 탐지·차단하는 연구",
+      "fresh": "GeekNews",
+      "date": "2026-12-07",
+      "url": "https://news.hada.io/topic?id=38417"
+    },
+    {
+      "t": "Qwen 4 공개 — 온디바이스용 35B MoE",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 80,
+      "d": "기기에서 돌리는 것을 목표로 설계된 전문가 혼합(MoE) 구조의 Qwen4-35B 출시",
+      "fresh": "GeekNews",
+      "date": "2026-12-07",
+      "url": "https://news.hada.io/topic?id=38356"
+    },
+    {
+      "t": "Declare — 사람과 AI 에이전트가 함께 쓰는 선언형 UI 언어",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "에이전트가 화면을 만들 수 있게 UI를 선언형 문법으로 기술하는 언어",
+      "fresh": "GeekNews",
+      "date": "2026-12-07",
+      "url": "https://news.hada.io/topic?id=38335"
+    },
+    {
+      "t": "Cursor가 Grok Build로 바뀐다 — 스페이스X 인수 후 통합",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "스페이스X가 8월 약 600억 달러에 인수한 Cursor를 11월 30일 Grok Build로 개편, 12월 7일부터 멘션 표기도 @Build로 변경",
+      "fresh": "GeekNews",
+      "date": "2026-12-07",
+      "url": "https://news.hada.io/topic?id=38215"
+    },
+    {
+      "t": "Voxtral Transcribe 3 내부 구조 — 미스트랄이 직접 설명",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 64,
+      "d": "미스트랄이 음성인식 모델의 구조와 학습 방법을 공개",
+      "fresh": "Mistral",
+      "date": "2026-12-07",
+      "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+    },
+    {
+      "t": "MiniMax Sparse Attention 2 — 하드웨어에 맞춘 희소 어텐션으로 긴 문맥 처리",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 71,
+      "d": "대규모 긴 문맥 추론 비용을 낮추는 하드웨어 최적화 어텐션 기법",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-07",
+      "url": "https://huggingface.co/papers/2612.07395"
+    },
+    {
+      "t": "MobileWorld-Safety — 휴대폰을 조작하는 에이전트의 안전성 평가",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 69,
+      "d": "스마트폰을 직접 조작하는 에이전트가 안전 규칙을 지키는지 측정하는 벤치마크",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-07",
+      "url": "https://huggingface.co/papers/2612.07271"
+    },
+    {
+      "t": "AutoformBench — 고등 수학 문제의 형식화 능력 벤치마크",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "자연어 수학 명제를 기계검증 가능한 형식으로 옮기는 능력을 재는 평가셋",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-07",
+      "url": "https://huggingface.co/papers/2611.33165"
+    },
+    {
+      "t": "Inverse VFX — 글과 영상에서 실행 가능한 효과 트리를 역추출",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 55,
+      "d": "완성된 영상에서 어떤 시각효과를 어떤 순서로 적용했는지 코드처럼 복원",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-07",
+      "url": "https://huggingface.co/papers/2612.03822"
+    },
+    {
+      "t": "VideoPkg — 행동을 코드로 표현해 작은 영상 에이전트를 돌린다",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 54,
+      "d": "영상 편집 행동을 코드 형태로 바꿔 작은 모델로도 에이전트를 구성하는 방법",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-07",
+      "url": "https://huggingface.co/papers/2612.06392"
     }
   ],
   "learn": [
