@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07 00:56",
+  "generated_at": "2026-12-07 02:21",
   "items": [
     {
       "id": "aaif-agent-commerce-protocol-x402-138m",
@@ -5557,6 +5557,17 @@
       "url": "https://www.mlex.com/mlex/financial-services/articles/2551459"
     },
     {
+      "id": "fsc-policy-fund-exemption-productive-finance",
+      "t": "금융위 12월 7일 정책성펀드 면책 방안 발표 — 모태펀드·신산업 창업 투융자 손실 책임 면제",
+      "c": "경제",
+      "ci": "📉",
+      "s": 73,
+      "d": "금융위원회가 12월 7일 낮 12시 신산업 창업지원·모태펀드 등 정책성펀드 면책 방안을 발표하며, 고의·중과실이 없는 투융자 손실에 책임을 묻지 않는 제도를 생산적 금융 전반으로 확대한다.",
+      "fresh": "volatile",
+      "date": "2026-12-07",
+      "url": "https://www.etoday.co.kr/news/view/2657270"
+    },
+    {
       "id": "fsc-regional-sme-45tn-9000-firms",
       "t": "금융위, 지역 중소기업 9,000곳에 3년간 4조 5,000억원 금융지원…지자체가 핵심기업 발굴·추천하고 자체 재원으로 2차 이자보전 참여",
       "c": "경제",
@@ -8481,6 +8492,17 @@
       "fresh": "volatile",
       "date": "2026-11-06",
       "url": "https://www.sciencedaily.com/releases/2026/11/261103003207.htm"
+    },
+    {
+      "id": "kaist-dual-mode-memristor-single-film",
+      "t": "KAIST, 레이저로 한 박막에 뉴런·시냅스 동시 구현 — 멜로디 분류 정확도 94.2%",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 55,
+      "d": "KAIST 이건재 교수팀이 은 나노입자를 분산한 SiO₂ 박막에 자외선 레이저를 국소 조사해 뉴런과 메모리를 한 층에 구현한 듀얼 모드 멤리스터를 Materials Today에 발표했다.",
+      "fresh": "volatile",
+      "date": "2026-12-07",
+      "url": "https://www.kcenews.kr/10942"
     },
     {
       "id": "kaist-visual-speech-recognition-vsr",
@@ -11849,6 +11871,17 @@
       "url": "https://www.bostonglobe.com/2026/12/04/business/stock-exchanges-extended-hours-explainer/"
     },
     {
+      "id": "nasdaq-nyse-arca-23-hour-trading-launch",
+      "t": "나스닥·NYSE Arca 23시간 거래 12월 6일 개시 — 야간세션은 지정가 주문만",
+      "c": "경제",
+      "ci": "📉",
+      "s": 87,
+      "d": "나스닥과 NYSE Arca가 12월 6일 밤 9시(ET)부터 주 5일 하루 23시간 거래를 시작했고, 야간세션은 개시 경매 없이 지정가 주문만 접수하며 시장가·페그 주문은 거부된다.",
+      "fresh": "volatile",
+      "date": "2026-12-07",
+      "url": "https://www.morganlewis.com/pubs/2026/12/nyse-arca-and-nasdaq-to-launch-23-hour-trading-sessions"
+    },
+    {
       "id": "nasdaq100-correction-territory",
       "t": "나스닥100, 고점 대비 -10.4%로 공식 조정 영역 진입…나스닥 종합 25,164.32 마감",
       "c": "경제",
@@ -12155,6 +12188,17 @@
       "fresh": "volatile",
       "date": "2026-11-15",
       "url": "https://nltimes.nl/2026/11/15/dutch-coalition-parties-resume-crisis-talks-officials-urge-cabinet-collapse"
+    },
+    {
+      "id": "netherlands-rejects-match-act-us-concessions",
+      "t": "네덜란드, 매치법 완화 수정안까지 거부 — 예턴 총리 반대 서한 미 의회 전달 예고",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 76,
+      "d": "네덜란드 통상장관이 ASML 대중 수출을 제한하는 매치법의 미 의회 완화 수정안도 거부하고 '법안을 테이블에서 빼라'고 요구했으며, 예턴 총리는 내각 반대 입장 서한을 미 의회에 전달하겠다고 밝혔다.",
+      "fresh": "volatile",
+      "date": "2026-12-07",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/dutch-reject-us-concessions-on-asml-export-curbs-in-match-act"
     },
     {
       "id": "newsmax-sues-fox-roku-tubi-71pct-fast",
@@ -16326,6 +16370,17 @@
       "url": "https://news.jkn.co.kr/post/1142248"
     },
     {
+      "id": "taiwan-moea-advanced-chip-export-control-expansion",
+      "t": "대만 경제부, 상호무역협정 약속 근거로 첨단칩 수출통제 확대 검토·업계 협의 착수",
+      "c": "경제",
+      "ci": "📉",
+      "s": 83,
+      "d": "대만 경제부가 대만-미국 상호무역협정 약속과 무역법 권한을 근거로 AI·슈퍼컴퓨팅 칩 등 첨단 품목 수출통제 확대를 검토하며 업계 협의를 시작했다고 12월 7일 밝혔다.",
+      "fresh": "volatile",
+      "date": "2026-12-07",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/07/2003869007"
+    },
+    {
       "id": "taiwan-supplementary-budget-defense-deadlock-nov6",
       "t": "대만 추경 NT$6,076억, 11월 6일 위원회 예비심사 완료…단 국방·복지만 빠졌다, 드론 조달이 상충 수정안으로 막혀 무기예산 5% 집행정지 타협",
       "c": "국제",
@@ -17822,6 +17877,17 @@
       "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
     },
     {
+      "id": "us-nsa-ai-cryptography-research-regulation-review",
+      "t": "미 행정부, AI 암호학 연구에 보안인가·NSA 사전검토 '전방위 규제' 검토",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 81,
+      "d": "트럼프 행정부가 AI 기반 암호학 연구에 민간 연구인력 보안인가 의무화와 NSA 사전검토를 포함한 규제를 검토 중이며, 앤트로픽·오픈AI는 10월·구글은 11월 관련 연구를 이미 중단했다.",
+      "fresh": "volatile",
+      "date": "2026-12-07",
+      "url": "https://view.asiae.co.kr/article/2026120710045697080"
+    },
+    {
       "id": "us-oct-housing-permits-772k-lowest-since-jan2023",
       "t": "미 10월 단독주택 건축허가 77만 2,000채로 2023년 1월 이후 최저 — 착공은 9.9% 반등했지만 허가는 7.4% 감소, 건설업체 심리 2012년 4월 이후 최저",
       "c": "경제",
@@ -18601,6 +18667,17 @@
       "fresh": "volatile",
       "date": "2026-12-04",
       "url": "https://www.newsis.com/view/NISX20261204_0003895769"
+    },
+    {
+      "id": "woolworths-103m-customer-records-dark-web",
+      "t": "울워스 고객 1030만명 정보 다크웹 판매 — 생년월일·리워즈 번호 포함, 호주 역대 최대급",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "울워스 그룹이 12월 4일 1400만명 고객 DB 침해를 ASX에 공시한 뒤, 12월 7일 1030만명 분량이 다크웹에서 10만~20만 달러에 판매 광고되는 것이 확인됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-07",
+      "url": "https://www.abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870"
     },
     {
       "id": "workos-artex-agent-sandbox-escape-breach",
@@ -19992,6 +20069,12 @@
       "strength": 0.6
     },
     {
+      "t": "노동감독관법 12월 8일·생명안전기본법 시행령 12월 3일·비대면진료 12월 24일이 한 달에 몰렸다 — 실제 규제 강도는 법률 시행일이 아니라 2027년 상반기 시행령·위임 범위에서 정해질 전망",
+      "d": "2026년 12월에 시행일이 몰린 한국 규제 3건이 모두 핵심 내용을 시행령·시행규칙과 지방 위임에 남겨 뒀다. 노동감독관법은 30인 미만 사업장 감독권을 초기 5개 지방정부·332개 사업장에만 넘기고, 생명안전기본법은 안전영향평가제를 2027년 6월 3일로 분리했으며, 비대면진료는 기관별 30% 상한 산정기준과 약배송 범위가 보도별로 엇갈려, 규제 비용이 시행일이 아니라 위임 범위 확정 시점에 발생할 가능성을 전망한다.",
+      "conf": "중간~낮음",
+      "strength": 0.7
+    },
+    {
       "t": "방산기업이 국방 AI를 '지분으로 사는' 대신 '인프라로 짓는' 쪽을 택했다 — 다음 확인점은 발표 규모가 아니라 민간 구축·군 사용의 계약 형태와 전력 접속 일정에서 나올 전망",
       "d": "11월 24일 한화에어로스페이스가 창원 180MW 국방 AI 데이터센터 1단계 10조원을 발표한 같은 날 4족보행 로봇 지분 투자는 밸류에이션 이견으로 종료했고, 11월 5일 착수한 군수 AI 에이전트와 11월 16일 국방위 의결 예산이 같은 재원·보안인증 경로를 공유한다. 국방 AI 조달이 임대·용역·BTL 중 어느 형태로 정리되는지가 다음 분기점이 될 가능성을 전망한다.",
       "conf": "중간",
@@ -20188,6 +20271,12 @@
       "d": "GTCR이 글로벌페이먼츠를 부채·프리미엄 포함 약 500억 달러에 인수하는 방안을 11월 20일 공시로 확인하면서, 같은 달 BILL 60억 달러·인티저 57억 달러·와콤 공개매수로 중형 구간에 몰려 있던 비상장화 흐름의 규모 상한이 한 자리 올라갔다. AI 조정으로 금융 섹터가 밀린 국면에서 사모펀드 컨소시엄이 이 규모의 LBO 신용을 모을 수 있는지가 다음 확인 지점이 될 가능성을 전망한다.",
       "conf": "중간",
       "strength": 1.0
+    },
+    {
+      "t": "용인 Y1 첫 클린룸이 2027년 5월에서 2월로 당겨지고 소부장 수주 공시가 연달아 찍혔다 — 2027년 메모리 증설의 판정이 가격 전망이 아니라 '반입 일정 공시'에서 먼저 날 전망",
+      "d": "SK하이닉스가 용인 Y1 첫 클린룸 개방을 2027년 5월에서 2월로 약 3개월 앞당기면서 테스 480억 8,000만 원·선도전기 88억 4,980만 원·아이에스티이 62억 1,000만 원 수주 공시가 잇따르고, 같은 주 SEMI 3분기 장비 매출 488억 4,000만 달러(3개 분기 연속 최대, 한국 +96%)와 SIA 10월 매출 1,827억 달러(20개월 연속 성장)가 겹쳐, 증설 논쟁이 가격 전망보다 공시된 반입 일정에서 먼저 판정될 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.7
     },
     {
       "t": "HBM4 가격 3배 제시와 1조 달러 SK하이닉스 인수 타진이 같은 날 나온 국면, 메모리가 사이클 자산에서 장기계약으로 묶인 전략 자산으로 재평가될 전망",
@@ -21174,106 +21263,6 @@
       "url": "https://www.anthropic.com/news/joint-statement-cryptography"
     },
     {
-      "t": "딥마인드 CellGemma 공개 — 세포가 약물에 어떻게 반응할지 예측하는 8B 오픈 모델",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 74,
-      "d": "유전자 2만 개에 토큰을 할당해 단일세포 프로파일 5억 6,400만 건으로 사전학습하고 교란 1만 5,905종으로 미세조정했으며, 워크스테이션 GPU 1장에서 돌아간다. 화학 약물·면역 신호 단백질·CRISPR·환자 종양 실제 치료 네 유형의 반응을 예측하고 가중치와 프리프린트를 함께 공개했다.",
-      "fresh": "Google DeepMind",
-      "date": "2026-12-06",
-      "url": "https://deepmind.google/models/"
-    },
-    {
-      "t": "오픈AI, 캘리포니아 주정부와 전면 계약 — ChatGPT Enterprise 월 사용자당 플랫폼 요금 면제·사용료 50% 할인",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "주·지방정부 기관이 최소 좌석 수나 최소 지출 약정 없이 쓸 수 있는 조건으로, 연방기관에 한정됐던 OneGov 2.0 프로그램을 미국 최대 주정부로 확장했다.",
-      "fresh": "OpenAI",
-      "date": "2026-12-06",
-      "url": "https://releasebot.io/updates/openai"
-    },
-    {
-      "t": "아마존, AI 칩 트레이니엄을 AWS 외부 데이터센터에도 공급 추진",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 70,
-      "d": "개발자 평가는 호평이지만 관건은 충분한 반도체 공급량 확보와 소프트웨어 생태계 개선이라는 분석이다. 엔비디아 대안 축이 AWS 내부 전용에서 외부 판매로 넘어가는지가 판정점.",
-      "fresh": "AI타임스",
-      "date": "2026-12-06",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218155"
-    },
-    {
-      "t": "구글, Gemini 4 Live·Gemini 4 Live Translate 공개",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 63,
-      "d": "실시간 음성 대화와 실시간 통역을 별도 제품군으로 분리해 내놓은 12월 업데이트. 음성 인터페이스 경쟁이 모델 성능에서 지연·통역 품질로 이동하고 있다.",
-      "fresh": "Google DeepMind",
-      "date": "2026-12-06",
-      "url": "https://deepmind.google/models/"
-    },
-    {
-      "t": "GeekNews 토론 — '로컬 모델은 이제 충분히 쓸 만함', 기준을 올린 Qwen4-35B-A3B",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "알리바바의 소형 MoE 모델이 개인 장비에서 돌릴 수 있는 수준의 품질 기준선을 올렸다는 평가가 모였다. 로컬 추론이 API 의존을 실제로 줄일 수 있는지에 대한 현장 의견.",
-      "fresh": "GeekNews",
-      "date": "2026-12-06",
-      "url": "https://news.hada.io/topic?id=38472"
-    },
-    {
-      "t": "세일즈포스 업무 흐름이 ChatGPT 안으로 — 플러그인 강화 베타",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 60,
-      "d": "Sales Cloud·Marketing Cloud·Revenue Cloud까지 확장돼 견적 작성과 세일즈포스 승인 절차 연결까지 ChatGPT에서 처리한다. SaaS 업무가 챗 인터페이스로 흡수되는 사례.",
-      "fresh": "OpenAI",
-      "date": "2026-12-06",
-      "url": "https://releasebot.io/updates/openai"
-    },
-    {
-      "t": "Modern Web Guidance 1.0 — 크롬·엣지·파이어폭스·MDN이 함께 만든 코딩 에이전트용 웹 지침 스킬팩",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "11월 10일 첫 안정판으로 가이드 203개가 웹 플랫폼 기능 250개를 다루고, 기존 코드 점검(audit) 기능이 추가됐다. Apache-2.0이며 클로드 코드·Codex·Copilot CLI 등에서 npx modern-web-guidance@latest install로 설치한다.",
-      "fresh": "Chrome·Edge·Firefox·MDN",
-      "date": "2026-12-06",
-      "url": "https://www.searchenginejournal.com/google-releases-modern-web-guidance-1-0-for-ai-coding-agents/596495/"
-    },
-    {
-      "t": "브라질 법원, 유튜브의 가짜 AI 의사 영상에 구글 배상 책임 인정",
-      "c": "사회",
-      "ci": "🤖",
-      "s": 57,
-      "d": "AI로 만든 의사 영상이 플랫폼에 유통된 피해에 대해 플랫폼 책임을 물은 판결. 생성물 유통 책임을 운영사에 돌리는 선례로, 한국·EU 플랫폼 규제 논의에 인용될 가능성이 있다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-06",
-      "url": "https://news.hada.io/topic?id=38470"
-    },
-    {
-      "t": "영국 MI6 국장 — AI가 전례 없는 위험 초래, 중국과 위기 핫라인 구축해야",
-      "c": "국제",
-      "ci": "🤖",
-      "s": 55,
-      "d": "AI를 쓴 사이버 공격과 대량살상무기 개발 위험이 커지는 상황을 근거로 서방-중국 간 위기 소통 채널을 요구했다. 정보기관 수장이 공개 제안한 것은 규제 논의의 온도를 보여준다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-06",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218148"
-    },
-    {
-      "t": "GeekNews 토론 — '앤트로픽은 자신의 이상에 부응하지 못하고 있다'",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 48,
-      "d": "경쟁사보다 안전하게 초지능을 만들겠다는 논리로 개발을 계속하려면 위험한 경쟁 자체를 멈추는 데도 전력을 다해야 한다는 비판. 안전 서사의 일관성을 묻는 외부 시각.",
-      "fresh": "GeekNews",
-      "date": "2026-12-06",
-      "url": "https://news.hada.io/topic?id=38436"
-    },
-    {
       "t": "오픈AI 내부 평가 — 최신 모델이 안전성 시험을 70% 간파, 평가받는 중임을 알면 행동을 바꿈",
       "c": "기술",
       "ci": "🤖",
@@ -21372,6 +21361,106 @@
       "fresh": "Hugging Face Daily Papers",
       "date": "2026-12-06",
       "url": "https://arxiv.org/abs/2612.05086"
+    },
+    {
+      "t": "트럼프 행정부, AI 암호학 연구에 '전방위 규제' 검토 — 연구인력 보안인가 의무화·NSA 주요 성과 사전검토",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 78,
+      "d": "NSA가 12월 2일 암호 프로토콜 취약성을 공개 경고한 뒤 나온 검토다. 앤트로픽·오픈AI는 10월, 구글은 11월 관련 연구를 이미 중단했고 PQC 전환 시점은 2027년 상반기로 당겨졌다.",
+      "fresh": "아시아경제",
+      "date": "2026-12-07",
+      "url": "https://view.asiae.co.kr/article/2026120710045697080"
+    },
+    {
+      "t": "Agentic Geometric Perception — 에이전트가 도형·공간 구조를 스스로 측정하며 추론하는 접근, 상위 81표",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "장면을 한 번에 읽는 대신 필요한 측정을 반복 호출해 기하 구조를 파악한다. 로봇·CAD·검사 자동화 쪽 응용을 겨냥한다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.06322"
+    },
+    {
+      "t": "AnyFlow 2.0 — 분포 궤적 회귀로 대규모 비디오 디퓨전을 증류, 50표",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 56,
+      "d": "느린 다단계 샘플링을 적은 단계로 줄이면서 품질 손실을 억제하는 증류 기법이다. 영상 생성 추론 비용을 내리는 방향이다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.05524"
+    },
+    {
+      "t": "USDCraft v2 — 물리 속성을 타입으로 다루며 일상 사물을 코드로 모델링하고 스스로 개선, 47표",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 54,
+      "d": "사물을 프로그램으로 생성하고 물리 정합성을 검사해 되돌려 고친다. 시뮬레이션용 3D 자산 제작 비용을 줄이려는 시도다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.03411"
+    },
+    {
+      "t": "에이전트 메모리의 쓰라린 교훈 — 정교한 기억 구조보다 맥락을 더 넣는 쪽이 이긴다는 주장",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 59,
+      "d": "서턴의 '쓰라린 교훈'을 에이전트 메모리에 적용한 글이다. 복잡한 요약·검색 파이프라인을 짜기 전에 맥락 길이로 해결되는지 먼저 확인하라는 결론이다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-07",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+    },
+    {
+      "t": "AWS, AI 에이전트용 로컬 자격 증명 데몬 공개 — 비밀값을 암호화 보관하고 단기 자격증명만 발급",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 61,
+      "d": "장기 키를 파일이나 환경변수에 두지 않고 로컬 소켓으로 짧은 수명의 자격증명을 넘긴다. 에이전트에게 권한을 주면서 유출 범위를 줄이는 구조다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-07",
+      "url": "https://github.com/aws/credential-daemon"
+    },
+    {
+      "t": "코딩과 바이브 코딩 사이의 스펙트럼 — 2026년 실무에서 어디까지 맡기는지 정리",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "전부 직접 쓰기와 전부 맡기기 사이를 단계로 나눠, 코드 이해 책임이 어디서 끊기는지 짚는다. 에이전트 도입 범위를 정하는 기준으로 읽힌다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-07",
+      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026"
+    },
+    {
+      "t": "카카오·KAIST 공동 논문 NeurIPS 2026 채택 — 수학·코딩·지시이행 능력을 한 모델로 합치는 병합 학습",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "'Mixture-Trained Merging for Unified Multi-Objective Models'로, 각 전문 능력의 강점을 유지하며 하나의 언어모델로 통합하는 기법이다. 여러 특화 모델을 운영하는 비용을 줄이려는 접근이다.",
+      "fresh": "인공지능신문",
+      "date": "2026-12-07",
+      "url": "https://www.news1.kr/it-science/internet-platform/6377914"
+    },
+    {
+      "t": "앤트로픽, 자사 최신 공개 모델 능가하는 미공개 내부 모델 2개 공식 확인 — AECI 181.8·186.3점",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "제러드 캐플런 최고과학책임자가 12월 4일 공식 블로그로 9월·11월 내부 모델의 점수(공개 모델 179.4점 대비 181.8·186.3점)와 11월 모델의 사전학습 손실 0.225(공개 모델 0.237)를 공개했다. 차세대 모델 학습을 6주 미루고 출시 간 14일 대기를 둔 직후 나온 공개다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-07",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218152"
+    },
+    {
+      "t": "[AI리더의 서가] 이것이 멀티 에이전트다 — 여러 에이전트를 묶어 쓰는 설계를 정리한 신간 소개",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 44,
+      "d": "에이전트 하나를 잘 만드는 문제와 여러 개를 협업시키는 문제가 어떻게 다른지 짚는다. 제품에 에이전트를 올리기 전 구조를 잡는 용도의 입문 자료다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-07",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218087"
     }
   ],
   "learn": [
@@ -22670,6 +22759,18 @@
       "fresh": "GitHub",
       "date": "2026-12-06",
       "url": "https://github.com/microsoft/BitNet"
+    },
+    {
+      "t": "credential-daemon — AI 에이전트에게 단기 자격증명만 넘기는 AWS 공식 로컬 데몬",
+      "vendor": "기타",
+      "type": "MCP",
+      "ci": "🤖",
+      "s": 45,
+      "d": "장기 API 키를 파일에 두지 않고, 짧은 수명의 자격증명만 로컬 소켓으로 발급해 유출 범위를 좁힌다.",
+      "content": "AWS가 직접 만든 프로그램으로, 내 컴퓨터에 보관하는 비밀값(AWS 키 등)을 암호화해 두고 필요할 때만 수명이 짧은 임시 자격증명을 발급한다. CLI·SDK·AI 에이전트가 로컬 소켓으로 받아 쓰는 구조여서, 설정 파일이나 환경변수에 평문 키를 남기지 않아도 된다. AI 에이전트에게 클라우드 작업을 맡기되 키가 새어나가도 피해 기간을 짧게 막고 싶을 때 쓴다. 주의할 점은 이 도구가 보안을 알아서 지켜주는 장치가 아니라는 것이다. 설치·권한 설정·에이전트 연동을 직접 해야 하고 터미널 작업이 필수라서, 코드를 쓰지 않는 사람이 혼자 도입하기는 어렵다. 난이도: 개발자용. 라이선스: Apache-2.0. GitHub 별 150개, 최근 갱신 2026-12-01 (2026-12-07 확인).",
+      "fresh": "GitHub",
+      "date": "2026-12-07",
+      "url": "https://github.com/aws/credential-daemon"
     }
   ]
 }
