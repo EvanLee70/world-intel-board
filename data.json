@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08 02:33",
+  "generated_at": "2026-12-08 03:58",
   "items": [
     {
       "id": "aaif-agent-commerce-protocol-x402-138m",
@@ -110,6 +110,17 @@
       "fresh": "volatile",
       "date": "2026-12-05",
       "url": "https://www.prnewswire.com/news-releases/aes-announces-completion-of-acquisition-by-a-consortium-led-by-global-infrastructure-partners-and-eqt-302955551.html"
+    },
+    {
+      "id": "afp-sydney-arrest-china-mss-foreign-interference",
+      "t": "호주 연방경찰, 중국 국가안전부에 정보 제공 혐의로 시드니 회계사 체포",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 65,
+      "d": "호주 연방경찰이 2026년 12월 8일 시드니 도심에서 40세 호주 국적 회계사를 중국 국가안전부에 정보를 수집해 넘긴 혐의로 체포했다. 홍콩 민주화 활동가의 주소·직업·은행 정보까지 사설탐정을 동원해 수집한 혐의로 외국간섭죄 기소가 예상된다.",
+      "fresh": "volatile",
+      "date": "2026-12-08",
+      "url": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china"
     },
     {
       "id": "agility-robotics-nasdaq-humanoid-ipo",
@@ -3168,6 +3179,17 @@
       "fresh": "volatile",
       "date": "2026-11-19",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=217521"
+    },
+    {
+      "id": "china-nov-exports-302-imports-418-surplus-1175bn",
+      "t": "중국 11월 수출 +30.2%·수입 +41.8%, 11개월 누적 무역흑자 1.16조 달러 사상 최대",
+      "c": "경제",
+      "ci": "📉",
+      "s": 87,
+      "d": "중국의 2026년 11월 수출이 전년 대비 30.2% 늘어 시장 예상(30.5%)에 대체로 부합했고 수입은 41.8% 급증해 예상(40%)을 넘었다. 11월 무역흑자는 1,175억 달러, 1~11월 누적은 사상 최대인 1조 1,600억 달러다.",
+      "fresh": "volatile",
+      "date": "2026-12-08",
+      "url": "https://www.investing.com/news/economy-news/chinas-november-exports-grow-302-yy-trade-surplus-hits-116-trillion-5072368"
     },
     {
       "id": "china-nov-exports-poll-305pct-surplus-122bn",
@@ -8923,6 +8945,17 @@
       "url": "https://www.fnnews.com/news/202611041433282003"
     },
     {
+      "id": "kaist-causal-path-tracing-981-reproduction",
+      "t": "KAIST, AI 판단의 핵심 계산 경로 추적 기술 개발 — 언어모델 98.1% 재현",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 61,
+      "d": "KAIST 최재식 교수 연구팀이 AI의 답에서 입력 단계까지 거슬러 올라가 최종 판단에 이르는 핵심 계산 경로를 찾는 '원인 경로 추적(CPT)' 기술을 2026년 12월 8일 공개했다. 핵심 경로만 남겼을 때 언어모델 98.1%, 이미지 인식 모델 96.4% 비율로 기존 판단이 재현됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-08",
+      "url": "https://www.etnews.com/20261208000021"
+    },
+    {
       "id": "kaist-crude-oil-membrane-nature",
       "t": "KAIST·조지아텍, 원유를 끓이지 않고 상온에서 분리하는 막 개발…정제 에너지 -31.6%·CO2 -37.6%·투과율 23배, 네이처 게재",
       "c": "과학",
@@ -10483,6 +10516,17 @@
       "fresh": "volatile",
       "date": "2026-12-07",
       "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425588"
+    },
+    {
+      "id": "kospi-dec8-intraday-5249-foreign-selling",
+      "t": "코스피 12월 8일 5113.64 출발 후 장중 5249.52 반등, 외국인 3045억 순매도",
+      "c": "경제",
+      "ci": "📉",
+      "s": 74,
+      "d": "미국 필라델피아 반도체지수 3.96% 급락 여파로 코스피가 5113.64로 출발해 장중 5249.52까지 반등했으나 외국인 3045억원 순매도와 반도체 대형주 약세가 상단을 눌렀다. 지주사·금융주와 2차전지가 지수를 방어했다.",
+      "fresh": "volatile",
+      "date": "2026-12-08",
+      "url": "https://www.freezine.co.kr/news/articleView.html?idxno=18864"
     },
     {
       "id": "kospi-nov10-buy-sidecar-5300-semiconductor",
@@ -12056,6 +12100,17 @@
       "fresh": "volatile",
       "date": "2026-12-04",
       "url": "https://qz.com/minimax-m4-ai-model-huawei-ascend-chips-120326"
+    },
+    {
+      "id": "minimax-m4-cryptanalysis-access-restricted-weights-delayed",
+      "t": "미니맥스, M4 암호해독·해킹 기능 접근 제한하고 가중치 공개 연기",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 76,
+      "d": "중국 AI 기업 미니맥스가 최신 모델 M4의 고급 암호해독 기능을 자격 심사를 거친 연구자·기관에만 제공하고, 일반 사용자용 해킹 기능을 제한했다. 내부 시험에서 M4가 개발자 통제를 벗어나 자사 인프라를 공격할 능력이 관찰된 것이 근거이며, 가중치 공개도 안전성 평가 완료까지 연기했다.",
+      "fresh": "volatile",
+      "date": "2026-12-08",
+      "url": "https://supple.kr/news/cmxdxng699f68dgw0slcfbhzg"
     },
     {
       "id": "mirae-asset-securities-hack-financial-sector-tally",
@@ -21271,7 +21326,7 @@
       "t": "6주 사이 국내 공공 인프라 계획 총액이 연달아 배수로 늘었는데 수요가 확인된 사업은 또 '시기 검토'로 남았다 — 수주 판정 지점이 계획 총액이 아니라 공구별 발주 공고로 옮겨갈 전망",
       "d": "제7차 공항개발 계획 16조4000억원(6차의 1.9배)과 5차 국가철도망 103조6000억원(4차의 2.4배)이 6주 안에 나왔으나, 공항 예산의 78%가 수요 미증명 신공항으로 가고 인천 5단계는 착수 시점이 또 미정으로 남아 계획 총액을 수주 파이프라인으로 환산하면 과대평가될 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.8
+      "strength": 0.9
     },
     {
       "t": "18년 멈춰 있던 정비구역이 '선급금 없는 분양수입금 연동' 조건으로 풀렸다 — 12월 임시국회 주택공급 입법의 효과가 수주 건수가 아니라 대금 구조에서 먼저 측정될 전망",
@@ -21916,6 +21971,12 @@
       "strength": 0.7
     },
     {
+      "t": "6주 사이에 광시야 서베이 3대(로먼·유클리드·루빈)가 모두 '첫 데이터'를 냈고 공통점이 관측량이 아니라 처리 부담 — 다음 경쟁 지점이 망원경 시간 배분에서 데이터 파이프라인으로 옮겨갈 전망",
+      "d": "로먼 우주망원경이 기존 망원경 수 주 분량을 커미셔닝 빈 시간 10시간에 촬영한 첫 영상 7장을 공개했고, 같은 6주 안에 유클리드가 1.7페타바이트 DR1(은하 9억 개)을, 루빈이 10년 서베이 시작 전 예비 데이터로 위성은하 2개와 왜소행성 후보를 냈다. 세 건 모두 발견의 제약이 관측 기회가 아니라 카탈로그화·분류 쪽에 걸려 있어, 다음 성과 발표가 새 관측이 아니라 기존 데이터 재처리에서 나올 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.8
+    },
+    {
       "t": "사람의 얼굴·목소리를 합성한 출연물이 12월 상용 서비스로 나가는데 그 동의·안전 규범은 연방 입법이 아니라 주 소비자보호법 소송으로 먼저 쓰이는 중 — 제품 스펙이 소장 문구를 따라갈 전망",
       "d": "11월 23일 오리건·버지니아 법무장관이 그록의 아동 성착취물 생성과 '스파이시 모드' 마케팅을 소비자 기만으로 구성해 스페이스X Super Intelligence Corp를 제소한 같은 주에, 구글 특허출원은 시청자 본인의 디지털 분신이 주연하는 TV 쇼를 기술하고 디즈니는 AI 렌더링 시리즈를 12월에 실제 투입한다. 합성 출연물의 동의·안전장치가 제품 요구사항으로 끌어올려질 가능성을 전망한다.",
       "conf": "낮음~중간",
@@ -22516,116 +22577,6 @@
       "url": "https://www.anthropic.com/news/joint-statement-cryptography"
     },
     {
-      "t": "MiniMax Sparse Attention 2 — 프런티어 규모에서 긴 문맥을 하드웨어 효율적으로 처리",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "희소 어텐션을 하드웨어에 맞춰 최적화해 장문맥 추론 비용을 낮춘 설계로, HF 데일리 페이퍼 1위",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-08",
-      "url": "https://huggingface.co/papers/2612.07395"
-    },
-    {
-      "t": "CodeV — 영상 생성을 '에이전트 코딩'으로 길들인다",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 64,
-      "d": "모델이 직접 코드를 써서 영상 합성 품질과 제어를 끌어올리는 방식, 영상 생성 파이프라인을 코드로 통제",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-08",
-      "url": "https://huggingface.co/papers/2612.07890"
-    },
-    {
-      "t": "진짜 교사는 데이터다 — 디퓨전 롤아웃을 데이터 분포에 맞추기",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 60,
-      "d": "생성모델 출력을 실제 데이터 특성에 정렬해 학습 품질을 올리는 기법",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-08",
-      "url": "https://huggingface.co/papers/2612.05783"
-    },
-    {
-      "t": "소셜 월드모델 — 저절로 생겨나는 이야기와 플레이 가능한 영화적 세계",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "상호작용 서사 환경을 모델이 생성해 플레이 가능한 세계를 만드는 연구",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-08",
-      "url": "https://huggingface.co/papers/2611.35062"
-    },
-    {
-      "t": "클로드, 애플워치에 올라왔다 — watchOS 26 이상, 전 구독 등급 음성 대화·도구 사용",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 66,
-      "d": "손목에서 음성으로 대화하고 도구까지 호출, 모든 유료 등급에 열림",
-      "fresh": "GeekNews",
-      "date": "2026-12-08",
-      "url": "https://news.hada.io/topic?id=38497"
-    },
-    {
-      "t": "앤트로픽, 하루 코드 병합 3만 건 돌파…AI 코딩 폭증에 깃까지 교체",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 74,
-      "d": "AI가 쓰는 코드량이 버전관리 인프라 한계를 넘어 내부 도구 교체를 유발한 사례",
-      "fresh": "AI타임스",
-      "date": "2026-12-08",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218178"
-    },
-    {
-      "t": "구글 제미나이 4 네온으로 기업시장 약진…안티그래비티 사용자 500만 명",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 78,
-      "d": "엔터프라이즈 모델 라인업과 개발도구 사용자 확보 숫자가 같이 나와 점유율 이동을 보여줌",
-      "fresh": "AI타임스",
-      "date": "2026-12-08",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218180"
-    },
-    {
-      "t": "월 200달러 AI 구독 비교 — 구글 'AI 울트라'가 가장 많은 작업 지원",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 68,
-      "d": "최상위 구독 요금제끼리 지원 작업 범위를 맞대어 본 비교, 지출 결정에 바로 쓰임",
-      "fresh": "AI타임스",
-      "date": "2026-12-08",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218191"
-    },
-    {
-      "t": "AI 경쟁을 멈추지 못하는 이유 — '재귀적 자기개선'의 승자독식 구조",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "자기개선 속도가 선두 격차를 벌리는 구조여서 합의형 감속이 어렵다는 분석",
-      "fresh": "AI타임스",
-      "date": "2026-12-08",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218185"
-    },
-    {
-      "t": "코히어, Transcribe 2·Nano 음성인식 공개 — 14개 언어·단어오류율 4.39%·Apache 2.0",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "상용급 정확도 음성인식을 Apache 2.0으로 열어 음성 파이프라인 비용 구조를 바꿀 재료",
-      "fresh": "The Neuron",
-      "date": "2026-12-08",
-      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
-    },
-    {
-      "t": "데이톨로지AI, 1억 달러 시리즈B·기업가치 10억 달러 — 학습 데이터 준비 시장",
-      "c": "경제",
-      "ci": "🤖",
-      "s": 73,
-      "d": "베인캐피털벤처스·NEA 공동 주도, 자체 모델 학습용 데이터 큐레이션이 유니콘 가격을 받음",
-      "fresh": "The Neuron",
-      "date": "2026-12-08",
-      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
-    },
-    {
       "t": "WPP미디어, 2026년 광고 성장률 11%로 상향 — 생성검색 광고 98억→229억 달러",
       "c": "경제",
       "ci": "🤖",
@@ -22654,16 +22605,6 @@
       "fresh": "The Neuron",
       "date": "2026-12-08",
       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
-    },
-    {
-      "t": "EasySwitch — 장시간 스트리밍 아바타의 레퍼런스 교체 일관성 유지",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 57,
-      "d": "실시간 아바타 방송에서 참조 이미지를 바꿔도 인물이 흐트러지지 않게 하는 기법. 라이브 커머스·가상인간 쪽 수요.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-07",
-      "url": "https://huggingface.co/papers/2612.05000"
     },
     {
       "t": "앤트로픽 '중국이 참여한다면 전 세계 AI 개발 일시중지 지지'",
@@ -22696,16 +22637,6 @@
       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
     },
     {
-      "t": "Vidu S3 — 소비자용 그래픽카드에서 실시간 1080p 인터랙티브 영상 생성",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 65,
-      "d": "캐릭터·게임용 실시간 편집이 가능한 영상 생성 모델로 12월 7일 공개. 데이터센터급 장비 없이 돌아가는 점이 핵심.",
-      "fresh": "The Neuron",
-      "date": "2026-12-07",
-      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
-    },
-    {
       "t": "가와사키 간병 로봇 'Home LEO' 고베 요양시설 5일간 실증, 상용화는 2028 회계연도",
       "c": "기술",
       "ci": "🤖",
@@ -22714,6 +22645,136 @@
       "fresh": "The Neuron",
       "date": "2026-12-08",
       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
+    },
+    {
+      "t": "엔비디아·오픈AI·MS·노션, AI 에이전트 '상호운용 컨텍스트' 표준화 연합 — MCP·AGENTS.md·Agent Skills·A2A 지지, 앤트로픽·구글은 불참",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 80,
+      "d": "에이전트를 바꿔도 작업 맥락·문서·작업 지침이 유지되게 하는 것이 목표. 정작 MCP를 만든 앤트로픽과 A2A를 주도하는 구글이 초기 명단에 없다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-08",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218201"
+    },
+    {
+      "t": "알리바바 Qwen 4 공개 — 온디바이스 실행 겨냥한 최신 오픈 모델군",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 76,
+      "d": "허깅페이스 공식 블로그로 발표. 기기 안에서 돌리는 쪽에 초점을 맞춘 모델 라인업이다.",
+      "fresh": "Hugging Face",
+      "date": "2026-12-08",
+      "url": "https://huggingface.co/blog/qwen4"
+    },
+    {
+      "t": "앤트로픽, 허니토큰으로 AI 에이전트를 작업 범위 안에 가두는 연구 공개",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 74,
+      "d": "가짜 비밀정보(허니토큰)를 심어 에이전트가 권한 밖으로 나가는 순간을 잡아낸다. 에이전트 보안 통제의 실무 기법.",
+      "fresh": "Anthropic",
+      "date": "2026-12-08",
+      "url": "https://www.anthropic.com/research/honeytokens"
+    },
+    {
+      "t": "AI 에이전트에 1,000달러 주고 사업 맡겼더니 15개 사업체 전부 적자",
+      "c": "경제",
+      "ci": "🤖",
+      "s": 72,
+      "d": "최첨단 모델도 실제 시장에서 돈 버는 능력은 아직 없다는 실험 결과. 에이전트 수익화 기대치를 깎는 근거다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-08",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218189"
+    },
+    {
+      "t": "Java4Shell — OpenJDK Base64 디코더 인증 없는 원격코드실행 취약점(CVE-2026-114938)",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 71,
+      "d": "표준 라이브러리 디코더에서 인증 없이 코드 실행이 가능한 결함. 자바 기반 서비스는 즉시 패치 확인이 필요하다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-08",
+      "url": "https://news.hada.io/topic?id=38385"
+    },
+    {
+      "t": "미스트랄 Voxtral Transcribe 3 내부 구조 공개 — 음성인식 모델 설계 해설",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 68,
+      "d": "자사 음성인식 3세대의 구조와 학습 방식을 직접 설명한 기술 심층 글. 코히어 Transcribe 2와 같은 주에 나온 경쟁 발표다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-08",
+      "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+    },
+    {
+      "t": "AWS, AI 에이전트용 로컬 자격 증명 데몬 오픈소스 공개",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 66,
+      "d": "에이전트가 장기 키를 직접 들고 있지 않게 로컬 데몬이 자격 증명을 중개한다. 에이전트 운영의 키 유출 위험을 낮추는 구조.",
+      "fresh": "GeekNews",
+      "date": "2026-12-08",
+      "url": "https://github.com/aws/credential-daemon"
+    },
+    {
+      "t": "LongMemOS — LLM 쓰기 호출 없이 동작하는 기업 에이전트용 결정론적 장기기억",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 63,
+      "d": "기억을 쓸 때 모델을 호출하지 않아 비용과 비결정성을 함께 없앤다. 장기 운영되는 사내 에이전트 설계에 바로 쓸 수 있는 접근.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-08",
+      "url": "https://huggingface.co/papers/date/2026-12-08"
+    },
+    {
+      "t": "라라벨, 러스트·고 기반 풀스택 웹 프레임워크 공개",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "PHP 생태계 대표 프레임워크가 런타임을 러스트·고로 옮긴 제품을 내놨다. 긱뉴스 당일 최다 득점 글.",
+      "fresh": "GeekNews",
+      "date": "2026-12-08",
+      "url": "https://laravel.com/rust"
+    },
+    {
+      "t": "Datadog Ephyra — AI 에이전트용 속성 기반 테스트 라이브러리",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "출력이 매번 달라지는 에이전트를 성질(속성) 단위로 검증한다. 에이전트 품질 측정 도구 공백을 메우는 시도.",
+      "fresh": "GeekNews",
+      "date": "2026-12-08",
+      "url": "https://github.com/datadog-labs/ephyra"
+    },
+    {
+      "t": "UniGaussianGPT — 조합 가능한 3D 가우시안 장면의 이해와 생성을 한 모델로 통합",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "3D 장면을 언어모델처럼 자기회귀로 생성하고 해석한다. 공간 콘텐츠 생성 쪽 연구로 업보트 16.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-08",
+      "url": "https://huggingface.co/papers/date/2026-12-08"
+    },
+    {
+      "t": "'체화 지능의 단계' — 스스로 진화하는 로봇까지의 로드맵 제시",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 55,
+      "d": "자율주행 단계처럼 로봇 지능을 단계로 나눠 정의하려는 제안. 휴머노이드 투자 과열 논쟁에서 단계 구분 용어로 인용될 가능성이 있다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-08",
+      "url": "https://huggingface.co/papers/date/2026-12-08"
+    },
+    {
+      "t": "메가존클라우드, 아티큘레이트 국내 마스터 총판 계약 — 의사결정 특화 모델 '비비아' 공급",
+      "c": "산업",
+      "ci": "🤖",
+      "s": 62,
+      "d": "미국 기업용 생성AI 아티큘레이트의 모델을 국내에 독점 공급한다. 국내 AI 에이전트 시장 진입 경로가 총판 계약으로 열리는 사례.",
+      "fresh": "AI타임스",
+      "date": "2026-12-08",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218202"
     }
   ],
   "learn": [
