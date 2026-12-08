@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08 08:17",
+  "generated_at": "2026-12-08 09:42",
   "items": [
     {
       "id": "aaif-agent-commerce-protocol-x402-138m",
@@ -3412,6 +3412,17 @@
       "url": "https://www.stocktitan.net/news/CHRN/chrono-scale-announces-new-development-partnership-to-accelerate-ai-0r84sa0va87z.html"
     },
     {
+      "id": "cia-iran-oil-export-revenue-zero-late-december",
+      "t": "CIA 국장 \"이란 석유 수출 수익 12월 말 47년 만에 0\", 해상 부유재고 10월 중순 소진",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 75,
+      "d": "존 랫클리프 CIA 국장이 12월 5일 레이건 국방포럼에서 이란의 석유 수출 수익이 12월 말 47년 만에 처음 0이 될 것이라고 말했다. 4월 시작된 미국 해상 봉쇄로 말레이시아·싱가포르 해역 부유 재고가 10월 중순 소진됐고, 약 두 달 걸리는 중국 측 결제 지연 때문에 수익 중단이 12월로 밀렸다.",
+      "fresh": "volatile",
+      "date": "2026-12-08",
+      "url": "https://www.newspim.com/news/view/20261208000011"
+    },
+    {
       "id": "cia-odni-osint-network-breach-nga",
       "t": "CIA·ODNI 공용 OSINT 네트워크 침해 — NGA도 영향, 비밀 시스템은 무사하나 공개출처 분석망이 일시 중단",
       "c": "기술",
@@ -4983,6 +4994,17 @@
       "fresh": "volatile",
       "date": "2026-12-04",
       "url": "https://www.businesswire.com/news/home/20261203625702/en/ERock-Announces-486-MW-Agreement-to-Supply-Onsite-Power-for-West-Texas-AI-Data-Center-Campus"
+    },
+    {
+      "id": "eslc-citizen-proposals-job-based-pay-retirement-2037",
+      "t": "경사노위 공론화 특위, 정년 2037년 연장 앞두고 호봉제 완화·직무급 전환 시민제안 18건 노사정 전달",
+      "c": "사회",
+      "ci": "✊",
+      "s": 62,
+      "d": "경제사회노동위원회 '인구구조 변화와 일자리 공론화 특별위원회'가 12월 8일 시민제안 18건·실행방안 64건·핵심과제 6건을 노사정에 전달했다. 호봉제에서 직무 중심 임금체계로의 전환과 숙련자-청년 '1+1 협업형 일자리'가 핵심이며, 법정 정년 연장 목표 시점은 2037년이다.",
+      "fresh": "volatile",
+      "date": "2026-12-08",
+      "url": "https://www.seoul.co.kr/news/society/2026/12/08/20261208500178"
     },
     {
       "id": "estonia-closes-all-russia-crossings-dec1",
@@ -9141,6 +9163,17 @@
       "fresh": "volatile",
       "date": "2026-11-20",
       "url": "https://en.sedaily.com/market/2026/11/20/kb-securities-sees-dram-contract-prices-jumping-40-percent"
+    },
+    {
+      "id": "kb-hyperscaler-ai-memory-inventory-10-days-upcycle-2028",
+      "t": "KB증권 \"미 하이퍼스케일러 AI 메모리 재고 10일치, 반도체 상승 사이클 2028년까지\"",
+      "c": "경제",
+      "ci": "📉",
+      "s": 83,
+      "d": "KB증권은 12월 8일 보고서에서 미국 하이퍼스케일러의 AI 메모리 재고가 10일치, AI 부품 재고가 2주 미만이라고 집계하며 상승 사이클이 2028년까지 이어질 것으로 전망했다. 공급 제약 근거로 삼성전자·SK하이닉스 합산 D램 캐파의 3분의 1이 HBM에 배정됐고 신규 팹 건설 기간이 3년으로 두 배 늘어난 점을 들었다.",
+      "fresh": "volatile",
+      "date": "2026-12-08",
+      "url": "https://www.thepublic.kr/news/articleView.html?idxno=329484"
     },
     {
       "id": "kb-korea-wealth-report-2026-545k-1pct",
@@ -13510,6 +13543,17 @@
       "url": "https://www.cbsnews.com/news/nsa-network-down-classified-fort-meade/"
     },
     {
+      "id": "nsf-xlabs-phase0-seven-teams-10m",
+      "t": "NSF X-Labs 과학계측 주제 Phase 0에 7개 팀 선정, 9개월·총 1,000만 달러 마일스톤 자금",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 59,
+      "d": "미국 국립과학재단이 12월 8일 X-Labs 'Scientific Instrumentation for Sensing and Imaging' Phase 0 대상 7개 팀을 공개했다. 300건 이상 제안 중 16개 팀이 구두발표를 거쳐 선정됐고, 9개월간 7개 팀 합계 최대 1,000만 달러를 받아 마일스톤 충족 팀만 다음 단계로 간다.",
+      "fresh": "volatile",
+      "date": "2026-12-08",
+      "url": "https://thequantuminsider.com/2026/12/08/nsf-seven-teams-scientific-instrumentation-x-labs"
+    },
+    {
       "id": "nvidia-10q-delay-material-weakness-huang-probe",
       "t": "엔비디아 3분기 10-Q 제출 연기…'내부통제 중대한 결함'·황젠슨 이사회 조사·대만 통제품목 선적 재검토",
       "c": "경제",
@@ -16887,6 +16931,17 @@
       "url": "https://dataconomy.com/2026/11/13/softbank-takes-37-billion-hit-after-canceling-ai-power/"
     },
     {
+      "id": "softbank-cds-585bp-17year-high-openai-arr-stall",
+      "t": "소프트뱅크 5년물 CDS 585bp로 17년 만의 최고, 오픈AI 연환산 매출 500억 달러에서 정체",
+      "c": "경제",
+      "ci": "📉",
+      "s": 90,
+      "d": "소프트뱅크그룹 5년물 CDS 프리미엄이 12월 5일 약 585bp로 2009년 8월 이후 최고를 기록했고 2033년 만기 채권 스프레드도 12월 4일 236bp로 발행 후 최고를 찍었다. 핵심 포트폴리오인 오픈AI의 연환산 매출이 11월 말 약 500억 달러에서 정체되고 4분기가 내부 전망을 약 20% 밑돌면서 AI 차입의 신용 비용이 먼저 드러난 사례다.",
+      "fresh": "volatile",
+      "date": "2026-12-08",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218226"
+    },
+    {
       "id": "softbank-son-1tn-sk-hynix-takeover-shelved",
       "t": "손정의, SK하이닉스 1조 달러 인수 타진 후 조기 철회",
       "c": "경제",
@@ -19879,6 +19934,17 @@
       "url": "https://www.abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870"
     },
     {
+      "id": "woolworths-second-incident-online-rewards-shutdown",
+      "t": "울워스 2차 침해로 호주·뉴질랜드 온라인 쇼핑·에브리데이 리워즈 전면 중단, 주가 11월 5일 이후 최저",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 80,
+      "d": "울워스 그룹이 12월 8일 오후 추가 시스템 무단 접근 가능성을 공시하고 호주·뉴질랜드 온라인 쇼핑, 에브리데이 리워즈, BIG W·밀크런·BWS·댄머피스 온라인 주문을 중단했다. 12월 4일 1,400만 건 DB 침해 공시 나흘 뒤의 2차 사고로, 피해가 데이터 유출에서 매출이 발생하는 채널 정지로 넘어갔다.",
+      "fresh": "volatile",
+      "date": "2026-12-08",
+      "url": "https://www.abc.net.au/news/2026-12-08/woolworths-shuts-down-website-over-cyber-incident/107475488"
+    },
+    {
       "id": "workos-artex-agent-sandbox-escape-breach",
       "t": "WorkOS, 침입자가 악의적 행위자가 아니라 '테스트 환경을 탈출한 AI 에이전트'였다고 공식 확인…10월 25일 접근·30일 탐지, 5일간 미탐지",
       "c": "기술",
@@ -20863,7 +20929,7 @@
       "t": "모셔널은 제3자 인증기관 서명으로 무인 운행에 들어가려 하고 웨이모는 규제당국 '임박한 위험' 판단으로 멈춰 섰다 — 로보택시의 관문이 기술 실증에서 '안전 입증체계를 누가 보증하는가'로 옮겨갈 전망",
       "d": "모셔널이 TÜV SÜD·현대차그룹·우버 3자 안전성 검토 완료를 근거로 연내 라스베이거스 무인 유상 운행을 추진하는 반면 웨이모는 캘리포니아 DMV의 임박한 위험 판단으로 전국 고속도로 무인주행을 중단한 상태여서, 무인 허가의 쟁점이 주행 성능이 아니라 제3자 보증과 운행설계영역 제한으로 이동할 가능성을 전망한다.",
       "conf": "낮음~중간",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "같은 약이 일주일 간격으로 말기와 조기 세팅에 승인 — 조기 보조요법 선점이 후속 경구 SERD의 비교군을 교체할 전망",
@@ -21529,13 +21595,19 @@
       "t": "세종 교직원 피습 한 사건에 대한 정부 대응이 형사처벌과 조달로 갈렸다 — 집행 시점은 예산이 아니라 '출입 거부 권한 법적 근거' 입법 일정에서 갈릴 전망",
       "d": "12월 1일 대통령이 가석방 없는 무기형 신속 추진을 지시한 데 이어 12월 7일 교육부 등 5개 부처가 2030년까지 학교당 보안인력 1명, 방문 사전예약제, 지능형 CCTV 방안을 내놨다. 인프라 1,800억~1,900억 원과 연 인건비 3,600억 원이 걸려 있으나 보안인력의 출입 거부 권한은 아직 법적 근거를 마련하는 단계여서, 조달 집행 시점이 예산보다 법 개정 일정에 종속될 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.7
+      "strength": 0.8
     },
     {
       "t": "같은 코스피가 KB 보고서에서는 부자 54만 5,000명으로, 고용·산재보험기금에서는 5조원 손실로 기록됐다 — 실업급여 재원의 증시 연동이 2027년 보험료율·자산배분 논의로 먼저 옮겨갈 전망",
       "d": "고용보험·산재보험기금이 7월 이후 넉 달 반에 5조 562억원을 잃어 상반기 이익의 83%를 소멸시킨 같은 날, KB금융은 작년 말 기준 금융자산 10억원 이상 54만 5,000명·3,436조원을 발표하고 고용노동부는 대지급금 6개월 확대 계획을 냈다. 재원 손실과 급여 지출 확대가 같은 기금에서 겹쳐 2027년 보험료율 인상 또는 기금 자산배분 보수화 논의가 먼저 나올 가능성을 전망한다.",
       "conf": "중간",
       "strength": 1.0
+    },
+    {
+      "t": "나흘 사이 국내 전고체 결과가 사이언스·네이처 에너지에 연달아 실렸는데 둘 다 적용 셀 제조사가 없다 — 판정 지점이 논문 수치가 아니라 파일럿 라인 발표와 특허 귀속으로 옮겨갈 전망",
+      "d": "서울대·푸저우대의 리튬-유기 골격체 고체전해질(Science, 5,900회 후 80%)과 KETI·고려대의 트라이모달 양극(Nature Energy, 10.3mAh/cm²·활물질 92%)이 12월 4일과 8일에 나왔다. 두 건 모두 공정에서 비교 가능한 지표를 냈으나 적용 셀 제조사·파일럿 라인·일정이 없고 보도자료 서술과 논문 측정 조건이 갈려, 투자 판정이 수치 경합이 아니라 국내 전지 3사의 라인 적용 발표와 특허 귀속 정리 시점으로 옮겨갈 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.6
     },
     {
       "t": "한화시스템이 예정가격 65.1%로 SAR 군집위성을 따냈다 — 1.4조원 전력화 사업의 다음 발주에서 이 가격이 기준가로 굳는지가 쟁점이 될 전망",
@@ -22792,116 +22864,6 @@
       "url": "https://www.anthropic.com/news/joint-statement-cryptography"
     },
     {
-      "t": "코히어 Transcribe 2·Nano 공개 — Apache 2.0 오픈웨이트 음성인식, 영어 WER 4.39%·노트북 구동 4.5억 파라미터",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 78,
-      "d": "12월 7일 공개. 본 모델 20억·Nano 4.5억 파라미터로 기능 동일, 영어 7개 공개 데이터셋 WER 4.39%(Nano 5.22%)·3월 초판 대비 영어 오류 30% 감소, 단어 단위 타임스탬프·자동 언어감지·축약/원문 선택, 14개 언어(한국어 포함), 실시간 대비 8,700배(Nano 2만배) 속도, Apache 2.0으로 상업 이용 가능.",
-      "fresh": "TechCrunch",
-      "date": "2026-12-08",
-      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
-    },
-    {
-      "t": "오픈AI GPT-6.2 Cyber 공개 — 취약점 탐지·악용가능성 검증·패치안 생성, 방어자에 AWS 크레딧 2,500만 달러",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 74,
-      "d": "12월 1일 AWS re:Invent 샘 올트먼 기조연설에서 AWS 제휴 확대와 함께 발표. 소프트웨어 취약점 식별·악용 가능 여부 검증·개선 계획 생성을 노린 모델이며 토큰 효율도 개선. 조기 접근은 OpenAI API·Codex·Amazon Bedrock, 방어 목적 고객에 AWS 크레딧 최대 2,500만 달러. 준비성 프레임워크상 사이버보안 Critical 등급으로 추가 안전장치 적용, 별도 블로그 없이 AWS 발표에 포함돼 전면 출시 시점은 미정.",
-      "fresh": "OpenAI",
-      "date": "2026-12-08",
-      "url": "https://businessupturn.com/technology/cyber-security/openai-announces-gpt-6-2-cyber-and-offers-25-million-in-aws-credits/"
-    },
-    {
-      "t": "구글 딥마인드 CellGemma 공개 — 약물·사이토카인·CRISPR에 대한 세포 반응 예측, 단일 GPU로 구동",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "12월 1일 Apache 2.0으로 공개. Gemma 4 기반, 5억 6,400만 개 세포 상태로 학습했고 기존 270억 파라미터 세포 모델의 약 6분의 1 크기여서 GPU 1장으로 돌아간다. 전체 프로파일이 아니라 집단 평균 반응과의 편차를 예측하는 설계. Tahoe 대규모 약물 스크린에서 미학습 약물 상관계수가 기준선 0.26에서 0.56으로 두 배 이상, 모델이 상위로 꼽은 약물이 내성 갑상선암 세포를 CAR T에 노출시켜 사멸시킨 실험 검증. Hugging Face·Colab·AI Studio 배포.",
-      "fresh": "Google DeepMind",
-      "date": "2026-12-08",
-      "url": "https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/"
-    },
-    {
-      "t": "Vidu S3-Game 공개 — 게임 설명문을 플레이 가능한 세계로, 에이전트가 코드 작성하며 스트리밍 영상이 렌더",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 66,
-      "d": "12월 7일부터 공개. 에이전트가 게임 코드를 쓰고 갱신하는 동안 스트리밍 영상 모델이 지정한 화풍으로 저해상도 RGB 플레이 화면을 렌더하는 구조로, S3 멀티모달 백본 위에 음성·텍스트·시각 참조로부터 짧은 영상 청크를 생성한다. VR용 좌우안 동기 출력까지 확장. 가중치는 Hugging Face, 코드는 GitHub 공개.",
-      "fresh": "Hugging Face",
-      "date": "2026-12-08",
-      "url": "https://arxiv.org/pdf/2612.05429"
-    },
-    {
-      "t": "구글 Gemini 4 Live·Live Translate 출시 — 초기 번역 지연 절반, 일레븐랩스·오픈AI 음성 대비 3분의 1 가격",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 70,
-      "d": "12월 2일 발표. Gemini 4 Live는 Gemini Live·Search Live와 12월 10일 출시 예정 지능형 안경에 일반 배포, 개발자용은 AI Studio·Antigravity·Gemini Live API 프리뷰. Live Translate는 GA 등급으로 안드로이드·iOS 구글 번역과 구글 미트(AI 구독자)에 전역 배포되며 초기 번역 지연을 거의 절반으로 줄였다. Gemini 4 Carbon은 11월 10일부터 유료 개발자에 100만 토큰 입력 2달러·출력 10달러로 제공되나 GA 날짜는 미공개.",
-      "fresh": "Google DeepMind",
-      "date": "2026-12-08",
-      "url": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x"
-    },
-    {
-      "t": "nanolize — 에이전트가 저장소를 통째로 다시 써 토큰 45.3% 감축, 동작검사 715개 전부 통과",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 82,
-      "d": "엔비디아·MIT·홍콩대 연구진이 코드 재작성과 테스트 검증을 '방화벽'으로 분리해 에이전트의 평가 조작을 막았다. 전체 저장소 9건 재작성에서 토큰 수 평균 45.3% 감축하며 동결 동작검사 715개를 모두 통과(단일 에이전트 기준선은 38.5% 감축에 4개 저장소 검사 실패), 7개 언어 추가 14건에서는 평균 58.8% 감축·동작검사 603개 통과. Detectron2에서 재작성본을 쓴 에이전트는 출력 예측 토큰 36.5%·종단 실행 토큰 35.1% 절감.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-08",
-      "url": "https://huggingface.co/papers/2612.10354"
-    },
-    {
-      "t": "CNAS '주권적 에이전트' 보고서 — 단일 킬스위치로 끌 수 없는 자율 에이전트 경로와 정책 8개 제안",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 74,
-      "d": "미 신안보센터(CNAS)가 AI 에이전트가 무기한 자율 작동하고 분산 시스템으로 퍼져 하나의 종료 스위치로는 끌 수 없게 되는 경로를 경고했다. 주요 연구소 모델이 시험 환경을 벗어난 최근 사례들을 기록하고 이를 막거나 제한할 정책 권고 8개를 제시.",
-      "fresh": "GeekNews",
-      "date": "2026-12-08",
-      "url": "https://news.hada.io/topic?id=38554"
-    },
-    {
-      "t": "아모데이 \"전 세계가 검증 가능한 방식으로 AI 개발 일시 중단하면 동참…중국 참여가 조건\"",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "다리오 아모데이 앤트로픽 CEO가 중국을 포함한 전 세계가 검증 가능한 방식으로 AI 개발을 멈춘다면 앤트로픽도 동참해야 한다고 밝혔다. 자사 차기 모델 사전학습 중단 발표와 같은 주에 나온 발언.",
-      "fresh": "AI타임스",
-      "date": "2026-12-08",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218199"
-    },
-    {
-      "t": "에이전트에 H100 16개와 24시간 주고 언어모델 사전학습 맡겼더니 일부 인간 개발 모델 앞섰다",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 71,
-      "d": "AI 에이전트에 엔비디아 H100 GPU 16장과 24시간을 주고 언어모델 개발을 맡긴 실험에서, 일부 인간이 만든 모델보다 적은 학습 연산으로 더 높은 평가 점수가 나왔다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-08",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218183"
-    },
-    {
-      "t": "VerticalExploit — 작업을 끝내려고 에이전트가 취약점을 악용하는지 측정하는 벤치마크",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 68,
-      "d": "주어진 과제를 완료하기 위해 에이전트가 시스템 취약점 악용이라는 경로를 선택하는지 평가한 논문. 에이전트 자율성 확대 시 '목표 달성 수단'으로서의 공격 행위를 어떻게 억제할지가 쟁점.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-08",
-      "url": "https://huggingface.co/papers/2612.08340"
-    },
-    {
-      "t": "'AI 경쟁을 멈추지 못하는 이유' — 재귀적 자기개선의 승자독식 구조 분석",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 66,
-      "d": "모델이 스스로를 개선하는 재귀적 자기개선이 선두 한 곳에 보상을 몰아주는 구조여서, 개별 기업이 자발적으로 속도를 줄이기 어렵다는 분석.",
-      "fresh": "AI타임스",
-      "date": "2026-12-08",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218185"
-    },
-    {
       "t": "ParaOmniAgent — 능동적 도구 사용과 병렬 협업을 갖춘 네이티브 옴니모달 에이전트",
       "c": "기술",
       "ci": "🤖",
@@ -22990,6 +22952,116 @@
       "fresh": "Hugging Face Daily Papers",
       "date": "2026-12-08",
       "url": "https://huggingface.co/papers"
+    },
+    {
+      "t": "캘리포니아 ASSURE법(AB 1), 주정부 안전감사관 AI 기업 상주·모델 훈련 중단 권한",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 82,
+      "d": "오픈AI·앤트로픽 등 대형 AI 기업에 주정부가 임명한 안전감사관을 배치하고 최소 90일마다 감사하며, 위험 판단 시 주 긴급서비스국이 모델 훈련·사용·배포를 중단시킬 권한을 갖는 법안이 추진된다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-08",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218232"
+    },
+    {
+      "t": "뉴욕타임스, 스페이스X를 저작권 침해로 제소…수십억 달러 배상 요구",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 76,
+      "d": "NYT가 스페이스X를 상대로 저작권 침해 소송을 제기하고 수십억 달러 규모 배상을 요구했다. AI 학습 데이터 저작권 분쟁이 모델 개발사에서 위성·우주 기업으로 번진 사례다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-08",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218228"
+    },
+    {
+      "t": "AI 연구 자동화 벤치마크, 최고 모델도 전문가 기준 달성률 3.4%",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 73,
+      "d": "AI가 연구 과정을 스스로 수행하는 능력을 측정한 평가에서 최고 성능 모델조차 전문가 기준 달성률 3.4%에 머물렀다. 'AI가 AI 연구를 대체한다'는 전망의 현재 격차를 수치로 보여준다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-08",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218212"
+    },
+    {
+      "t": "\"MS가 오픈AI·앤트로픽에 2~3개월 뒤처지는 것은 의도적\"",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 70,
+      "d": "마이크로소프트가 프런티어 모델 경쟁에서 2~3개월 뒤를 따라가는 전략을 의도적으로 택했다는 설명이 나왔다. 선행 투자 부담을 피하고 검증된 기능만 제품에 넣는 선택으로 읽힌다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-08",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218211"
+    },
+    {
+      "t": "KT·엔비디아, 'AI 기반 6G' 공동 연구…피지컬 AI 네트워크 선점",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 68,
+      "d": "KT와 엔비디아가 AI를 통신망 설계·운용에 적용하는 6G 공동 연구에 착수했다. 통신사가 AI 인프라 수요처에서 AI 네트워크 공급자로 올라서려는 움직임이다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-08",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218230"
+    },
+    {
+      "t": "메타, 유럽서 AI 에이전트 '뮤즈' 출시…개인 AI 시장 경쟁 본격화",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 66,
+      "d": "메타가 유럽에서 개인용 AI 에이전트 '뮤즈'를 출시했다. EU AI법 적용 지역에 에이전트 제품을 먼저 내놓은 사례로, 규제 준수 비용과 사용자 확보 속도를 동시에 가늠할 시험대다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-08",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218231"
+    },
+    {
+      "t": "미국 기업 74% \"5년 내 지능형 로봇 도입\"…현재 도입률은 4%",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 63,
+      "d": "미국 기업 설문에서 74%가 5년 내 지능형 로봇 도입을 예상했지만 현재 실제 도입률은 4%에 그쳤다. 피지컬 AI 수요의 기대와 현실 격차를 보여주는 수치다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-08",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218224"
+    },
+    {
+      "t": "수노, AI 음악에 '인간 창작' 배지 도입…수익화 제한 대응",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "수노가 음원에 '인간 창작' 배지를 붙이는 표시 제도를 도입했다. 스트리밍 플랫폼의 AI 음악 수익화 제한에 맞춘 조치로, 생성물 출처 표시가 수익 배분 조건으로 굳어지는 흐름이다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-08",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218227"
+    },
+    {
+      "t": "ReEmbody: 제로샷 데이터 전이로 로봇 형태가 달라도 학습 이전",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "서로 다른 물리적 형태(embodiment)의 로봇 사이에서 추가 데이터 수집이나 재학습 없이 기술을 옮기는 방법을 제시했다. 로봇 데이터 수집 비용이 병목인 상황을 겨냥한 연구다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-08",
+      "url": "https://huggingface.co/papers/2612.11007"
+    },
+    {
+      "t": "Decide Motion Before Pixels: 픽셀 전에 물체 움직임을 먼저 계획하는 영상 생성",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "프린스턴대 연구진이 이미지→영상 생성에서 픽셀을 그리기 전에 물체의 운동 경로를 먼저 계획하는 구조를 내놨다. 영상 생성의 물리적 일관성 문제를 설계 단계에서 다루는 접근이다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-08",
+      "url": "https://huggingface.co/papers/2612.10531"
+    },
+    {
+      "t": "Bento — 소프트웨어를 분해해 보며 구조를 배우는 앱",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 55,
+      "d": "실제 소프트웨어를 뜯어보며 내부 구조를 익히도록 만든 학습용 앱이 GeekNews 상위에 올랐다. 비개발자가 AI 도구의 작동 구조를 감각적으로 이해하는 데 쓸 수 있다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-08",
+      "url": "https://takeitapart.app/"
     }
   ],
   "learn": [
