@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08 01:09",
+  "generated_at": "2026-12-08 02:33",
   "items": [
     {
       "id": "aaif-agent-commerce-protocol-x402-138m",
@@ -3267,6 +3267,17 @@
       "fresh": "volatile",
       "date": "2026-11-23",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=217683"
+    },
+    {
+      "id": "china-telecom-hongkong-ai-datacenter-three-hubs",
+      "t": "차이나텔레콤, 본토 밖 첫 대규모 AI 데이터센터 홍콩 개소 — 100MW급·싱첸 토큰허브 인터내셔널 동시 출시",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 66,
+      "d": "차이나텔레콤이 2026년 12월 7일 홍콩에서 중국 본토 밖 첫 대규모 자체 구축 AI 데이터센터를 개소했다. 계획 용량은 100MW 이상이며, 해외 시장용 모델 서비스 게이트웨이 '싱첸 토큰허브 인터내셔널'과 아시아링크케이블·중험각 육양국을 함께 발표해 컴퓨팅·해저케이블·디지털지능 3대 허브 전략을 내세웠다.",
+      "fresh": "volatile",
+      "date": "2026-12-08",
+      "url": "https://www.financialcontent.com/article/mediaoutreach-2026-12-7-china-telecom-hong-kong-ai-data-center-launches-with-three-hubs-powering-next-gen-digital-infrastructure"
     },
     {
       "id": "china-telecom-xing41-285b-ascend-only-apache2",
@@ -8582,6 +8593,17 @@
       "url": "https://english.news.cn/20261116/0c28de96af58410caa740fd0f0001fe6/c.html"
     },
     {
+      "id": "japan-q3-gdp-revised-minus-08-annualized",
+      "t": "일본 3분기 GDP 2차 추계 연율 -0.8%로 하향 — 수출 -0.9%, 설비투자만 +1.8%",
+      "c": "경제",
+      "ci": "📉",
+      "s": 90,
+      "d": "일본 내각부가 2026년 12월 8일 발표한 7~9월기 2차 추계에서 실질 GDP가 전기비 -0.2%, 연율 -0.8%로 나왔다. 1차 추계 연율 -0.1%와 시장 전망(보합)을 모두 크게 밑돌았고, 하향의 주원인은 수출(-0.2%→-0.9%)과 민간소비(-0.2%)였다.",
+      "fresh": "volatile",
+      "date": "2026-12-08",
+      "url": "https://thecompanychronicle.com/story/japan-q3-gdp-revised-minus-0-8-percent-annualized-public-inventories-yen-160-december-7-2026"
+    },
+    {
       "id": "japan-shizuoka-m57-earthquake-nov8",
       "t": "일본 중부 규모 5.7 지진…11월 8일 새벽 1시 4분 시즈오카 진원, 아이치서 경상 16건 접수·열차 운행 지장, 쓰나미 경보는 없었다",
       "c": "사회",
@@ -9856,6 +9878,17 @@
       "fresh": "volatile",
       "date": "2026-11-04",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=216973"
+    },
+    {
+      "id": "korea-inbound-30m-target-2028-local-airports",
+      "t": "정부, 방한객 3,000만 명 목표 2028년으로 2년 앞당김 — 지방 직접 입국 1,000만 명, 청주·김해 슬롯 확대",
+      "c": "사회",
+      "ci": "✊",
+      "s": 78,
+      "d": "2026년 12월 7일 제12차 국가관광전략회의에서 정부가 연간 방한 외국인 3,000만 명 달성 시점을 2030년에서 2028년으로 앞당기고 그 중 1,000만 명을 지방 공항·항만으로 직접 들이겠다고 발표했다. 2027년 1분기 청주 948→1,105회·김해 2,742→2,930회 슬롯 확대와 중국·인도네시아 단체 무비자 연장이 함께 제시됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-08",
+      "url": "https://www.etoday.co.kr/news/view/2657882"
     },
     {
       "id": "korea-influenza-hospitalization-926-surge",
@@ -15215,6 +15248,17 @@
       "url": "https://www.pharmaceutical-technology.com/news/fda-regenerons-livsayis-generalised-myasthenia-gravis/"
     },
     {
+      "id": "reko-diq-attack-barrick-suspension",
+      "t": "파키스탄 레코딕 구리광산 무장 공격으로 16명 사망, 바릭마이닝 조업 전면 중단",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 79,
+      "d": "2026년 12월 4일 파키스탄 발루치스탄 레코딕 구리·금 프로젝트 캠프가 BLF 무장 공격을 받아 공격자 7명을 포함해 16명이 사망했고, 외국인이 인질로 붙잡혔다. 바릭마이닝은 모든 조업을 중단했으며 이미 2027년 중반까지 늦춰둔 개발 일정이 더 밀릴 가능성이 있다.",
+      "fresh": "volatile",
+      "date": "2026-12-08",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet"
+    },
+    {
       "id": "renesas-sharp-kameyama-70bn-ai-server-pmic-fab",
       "t": "르네사스, 샤프 가메야마 제2공장 700억 엔에 인수 방침…300mm 전공정 팹으로 AI 서버용 PMIC 생산 검토",
       "c": "기술",
@@ -15422,6 +15466,17 @@
       "fresh": "volatile",
       "date": "2026-11-17",
       "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-giredestrant-combination-everolimus-er-positive-her2-negative-esr1-mutated-locally"
+    },
+    {
+      "id": "roman-telescope-first-seven-images",
+      "t": "NASA 로먼 우주망원경 첫 영상 7장 공개 — 기존 망원경 수 주 분량을 10시간에 촬영",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 67,
+      "d": "NASA가 2026년 12월 7일 AGU 연례회의에서 낸시 그레이스 로먼 우주망원경의 첫 영상 7장을 공개했다. 2.4m 주경과 2억 8,800만 화소 근적외선 광시야 장비로, 기존 망원경이 수 주 걸릴 영역을 커미셔닝 빈 시간 10시간에 촬영했다.",
+      "fresh": "volatile",
+      "date": "2026-12-08",
+      "url": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images"
     },
     {
       "id": "ross-stores-q3-beat-gap-guidance-cut-nov19",
@@ -20872,9 +20927,9 @@
     },
     {
       "t": "호르무즈 차질이 운임·보험료를 넘어 '장기납기 장비 통과 불가'로 2029년까지의 LNG 신규 캐파를 깎았다 — 다음 판정은 가격이 아니라 불가항력 연장 주기에서 날 전망",
-      "d": "카타르에너지 장관이 12월 5일 도하포럼에서 노스필드 남부·서부 증산 지연 사유를 가격·수요가 아니라 장기납기 장비의 호르무즈 통과 불가로 특정하고, 피격 LNG 트레인 수리 3년·완전 회복 2029년 중후반·불가항력 주기적 연장을 제시했다. 중동 위험의 가격화 경로가 현재 운임·전쟁보험료에서 2027~2029년 공급곡선 이연으로 옮겨가고, 관측 지표가 유가 아니라 불가항력 갱신 주기와 LNG선 발주 시점이 될 가능성을 전망한다.",
+      "d": "카타르에너지 장관이 12월 5일 도하포럼에서 노스필드 남부·서부 증산 지연 사유를 가격·수요가 아니라 장기납기 장비의 호르무즈 통과 불가로 특정하고, 피격 LNG 트레인 수리 3년·완전 회복 2029년 중후반·불가항력 주기적 연장을 제시했다. 중동 위험의 가격화 경로가 현재 운임·전쟁보험료에서 2027~2029년 공급곡선 이연으로 옮겨가고, 관측 지표가 유가 아니라 불가항력 갱신 주기와 LNG선 발주 시점이 될 가능성을 전망한다. 2026-12-08T01:15Z 갱신: 피격 선종이 가스 체인으로 번져 1주일 내 LNG선 2척이 맞았고, 이연 경로에 '장비 반입 지연'에 이어 '완성 물량의 운송 중단' 축이 추가돼 강도를 0.60→0.72로 올렸다.",
       "conf": "중간",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "호르무즈 기뢰 피격 18건에도 브렌트는 92달러대 — 중동 위험이 유가 아니라 운임·보험 경로로만 가격화될 전망",
@@ -21153,6 +21208,12 @@
       "strength": 1.0
     },
     {
+      "t": "SK텔레콤이 국산 NPU 서버 40대 도입 용처로 '모두의 AI'를 지목했다 — 12월 15일 전 국민 무료 배포가 국산 추론 칩 조달의 첫 수요 실측 구간이 될 전망",
+      "d": "SK텔레콤이 12월 8일 리벨리온 리벨100 8장을 꽂은 리벨서버 40대를 AI 데이터센터에 도입하고 용처로 '모두의 AI'를 지목했으며, 그 서비스는 12월 15일 에이닷올·톡톡박사·이음큐브로 전 국민 무료 동시 출시된다. 11월에 갈린 엔비디아·리벨리온 진영과 AMD·퓨리오사AI 진영의 조달 경쟁이 무료 배포 트래픽에서 처음 수요량으로 측정될 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.8
+    },
+    {
       "t": "코스피가 서킷브레이커를 맞은 주간에 한국 개인이 미국 주식을 2조 9,820억 원 순매수하고 그 74%를 3배 레버리지 ETF 한 종목에 넣은 국면, 가계 손실이 환율 경로로 되돌아올 전망",
       "d": "코스피가 이틀간 11% 넘게 빠진 주간에 개인이 미국 주식 2조 9,820억 원을 순매수하고 74%를 SOXL에 집중한 반면 당국은 담보비율 면제·망분리 해제·가상자산 과세유예로 레버리지를 유지하는 쪽을 선택해, 가계 레버리지 손실이 환율과 정책으로 전이될 가능성을 전망한다.",
       "conf": "중간",
@@ -21385,6 +21446,12 @@
       "d": "메모리 공급부족이 2028년까지 지속된다는 공급 측 서술이 쌓인 상태에서 퀄컴이 메모리 원가를 역풍으로 지목한 채 분기 실적을 발표하게 되어, 가격 상승의 마진 전가 여부가 수요자 숫자로 확인되는 첫 분기점이 될 가능성을 전망한다.",
       "conf": "중간~낮음",
       "strength": 1.0
+    },
+    {
+      "t": "번스타인이 마이크론만 등급 강등하고 삼성·SK하이닉스는 매수를 유지했다 — 메모리 디레이팅이 섹터 일괄에서 'HBM 비중별 분화'로 갈라질 전망",
+      "d": "번스타인이 12월 7일 마이크론 목표가를 1,300→760달러로 내리며 등급을 강등하고 삼성전자 44만→23만 원·SK하이닉스 270만→160만 원은 매수 의견을 유지했다. 앞선 BNP파리바(마이크론 1,700→775달러, 중립 강등)·골드만삭스(2028년 D램 -19%, SK하이닉스 350만→200만 원, 매수 유지)와 같은 패턴이며, 분기선은 HBM 대 범용 D램 비중이다. 다음 국면의 가격 차별화가 섹터 지수가 아니라 제품 믹스에서 측정될 가능성을 전망한다.",
+      "conf": "중간~높음",
+      "strength": 0.9
     },
     {
       "t": "메모리 현물가는 한 달 20% 빠지는데 계약가 전망은 +40% — 이 괴리가 좁혀지는 방향이 한국 성장률 전망까지 되돌릴 전망",
@@ -22449,66 +22516,6 @@
       "url": "https://www.anthropic.com/news/joint-statement-cryptography"
     },
     {
-      "t": "구글 딥마인드 이코노미스트 'AI 시대 핵심은 성장이 아니라 분배 — 집사 경제 올 수 있다'",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 45,
-      "d": "AI가 성장을 만들어도 부가 집중되면 다수가 서비스직으로 밀린다는 경고. 투자 판단보다 장기 수요 구조를 보는 틀로 유용하다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-07",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218188"
-    },
-    {
-      "t": "오픈AI '프런티어 지능 수요' — 수요가 공급을 계속 앞지른다는 자체 분석",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 69,
-      "d": "오픈AI가 최상위 모델 수요 곡선을 직접 설명한 글. 데이터센터 증설과 가격 정책의 근거로 제시돼, AI 인프라 투자 판단과 직결된다.",
-      "fresh": "OpenAI",
-      "date": "2026-12-07",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence/"
-    },
-    {
-      "t": "오픈AI·세일즈포스 파트너십 확대",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 63,
-      "d": "엔터프라이즈 SaaS 최대 사업자와의 결합을 넓혔다. 기업용 에이전트 유통 경로를 누가 쥐는지 가르는 계약.",
-      "fresh": "OpenAI",
-      "date": "2026-12-07",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership/"
-    },
-    {
-      "t": "앤트로픽, 사전학습 손실 곡선으로 프런티어 속도를 재는 방법 공개 (저자 재러드 카플란)",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 67,
-      "d": "모델 역량 진전을 손실 곡선으로 계량해 '프런티어 페이싱'을 정의했다. 차세대 모델 출시 간격을 예측하는 공개 근거가 된다.",
-      "fresh": "Anthropic",
-      "date": "2026-12-07",
-      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
-    },
-    {
-      "t": "CellGemma — 세포의 약물·자극 반응을 예측해 암 연구를 앞당기는 모델",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "구글 딥마인드가 세포 반응 예측 모델을 공개했다. 실험 횟수를 줄이는 쪽이라 신약 전임상 단계 비용 구조에 영향을 준다.",
-      "fresh": "Google DeepMind",
-      "date": "2026-12-07",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
-    },
-    {
-      "t": "제미나이 4 라이브·라이브 번역 공개",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 61,
-      "d": "실시간 음성 대화와 동시통역을 제품화했다. 통역·콜센터 SaaS가 직접 대체 압력을 받는 구간.",
-      "fresh": "Google DeepMind",
-      "date": "2026-12-07",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
-    },
-    {
       "t": "MiniMax Sparse Attention 2 — 프런티어 규모에서 긴 문맥을 하드웨어 효율적으로 처리",
       "c": "기술",
       "ci": "🤖",
@@ -22644,6 +22651,66 @@
       "ci": "🤖",
       "s": 62,
       "d": "적은 학습 데이터로 물리 기술을 익히는 로봇 모델을 공개, 미숙 과제 성공률을 함께 제시",
+      "fresh": "The Neuron",
+      "date": "2026-12-08",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
+    },
+    {
+      "t": "EasySwitch — 장시간 스트리밍 아바타의 레퍼런스 교체 일관성 유지",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "실시간 아바타 방송에서 참조 이미지를 바꿔도 인물이 흐트러지지 않게 하는 기법. 라이브 커머스·가상인간 쪽 수요.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-07",
+      "url": "https://huggingface.co/papers/2612.05000"
+    },
+    {
+      "t": "앤트로픽 '중국이 참여한다면 전 세계 AI 개발 일시중지 지지'",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 71,
+      "d": "조건부 중단 지지라는 입장 표명. 규제 논의의 전선이 '멈출 수 있는가'에서 '누가 함께 멈추는가'로 옮겨간 신호.",
+      "fresh": "AI타임스",
+      "date": "2026-12-08",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218199"
+    },
+    {
+      "t": "GPU 16장·24시간 사전학습을 스스로 설계한 AI가 일부 사람이 만든 모델 능가",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 73,
+      "d": "자기개선 AI가 제한된 연산 예산 안에서 사람 설계 모델보다 나은 벤치마크 점수를 냈다는 결과. 연구 자동화의 실측 사례.",
+      "fresh": "AI타임스",
+      "date": "2026-12-08",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218183"
+    },
+    {
+      "t": "일레븐랩스 Flows — 멀티트랙 타임라인 영상 편집과 지시문 기반 자동 편집",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 64,
+      "d": "글로 쓴 지시대로 에이전트가 편집본을 조립하고, 보이스 디자인 기능도 함께 공개했다. 음성에서 영상 편집으로 영역 확장.",
+      "fresh": "The Neuron",
+      "date": "2026-12-08",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
+    },
+    {
+      "t": "Vidu S3 — 소비자용 그래픽카드에서 실시간 1080p 인터랙티브 영상 생성",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 65,
+      "d": "캐릭터·게임용 실시간 편집이 가능한 영상 생성 모델로 12월 7일 공개. 데이터센터급 장비 없이 돌아가는 점이 핵심.",
+      "fresh": "The Neuron",
+      "date": "2026-12-07",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
+    },
+    {
+      "t": "가와사키 간병 로봇 'Home LEO' 고베 요양시설 5일간 실증, 상용화는 2028 회계연도",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 59,
+      "d": "휴머노이드 과열 논의 속에서 실제 돌봄 현장 실증과 상용 시점을 함께 밝힌 사례. 일본 간병 인력 부족이 수요 축.",
       "fresh": "The Neuron",
       "date": "2026-12-08",
       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
