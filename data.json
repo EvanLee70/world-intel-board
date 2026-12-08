@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07 23:41",
+  "generated_at": "2026-12-08 01:09",
   "items": [
     {
       "id": "aaif-agent-commerce-protocol-x402-138m",
@@ -1839,6 +1839,17 @@
       "url": "https://www.cnbc.com/2026/11/07/berkshire-hathaway-q3-2026-earnings-buybacks.html"
     },
     {
+      "id": "bernstein-memory-peak-targets-cut-40pct",
+      "t": "번스타인, 메모리 고점론으로 마이크론·삼성·SK하이닉스 목표가 40%대 하향",
+      "c": "경제",
+      "ci": "📉",
+      "s": 90,
+      "d": "번스타인 마크 리가 12월 7일 낸드 6개월·D램 12개월 내 가격 정점을 제시하며 마이크론 목표가를 1,300→760달러로 내리고 등급을 강등, 삼성전자 44만→23만 원·SK하이닉스 270만→160만 원으로 하향했다.",
+      "fresh": "volatile",
+      "date": "2026-12-08",
+      "url": "https://www.ajunews.com/view/20261208082626288"
+    },
+    {
       "id": "bessent-fed-overtightening-dec-decision",
       "t": "베센트 재무장관 \"연준이 과도긴축하면 정책 실수\" — 12월 8~9일 FOMC 16일 전 공개 견제",
       "c": "경제",
@@ -3619,6 +3630,17 @@
       "fresh": "volatile",
       "date": "2026-11-15",
       "url": "https://www.rismedia.com/2026/11/12/compass-sues-15-mlss-8-states-marketing-restrictions/"
+    },
+    {
+      "id": "comwel-strike-withdrawn-wage-tentative-deal",
+      "t": "근로복지공단 노사 임금협약 잠정합의 — 12월 8일 전면파업 철회",
+      "c": "사회",
+      "ci": "✊",
+      "s": 60,
+      "d": "근로복지공단 7개 노조가 예고한 12월 8일 전면파업이 하루 전 2026년 임금협약 잠정합의로 철회됐고, 쟁점은 부족 인건비 161억 원 기금운용계획 변경과 내년 처우개선 예산 반영이었다.",
+      "fresh": "volatile",
+      "date": "2026-12-08",
+      "url": "https://www.eroun.net/news/articleView.html?idxno=97960"
     },
     {
       "id": "connected-vehicle-security-act-house-vote-2042",
@@ -7095,6 +7117,17 @@
       "fresh": "volatile",
       "date": "2026-12-04",
       "url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/"
+    },
+    {
+      "id": "hormuz-dec7-lng-carrier-second-strike",
+      "t": "호르무즈 LNG 운반선 1주일 만에 두 번째 피격 — 금요일 이후 탱커 7척 공격",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 77,
+      "d": "12월 7일 오만 카사브 북동 9해리에서 호르무즈를 빠져나가던 LNG 운반선이 미상 발사체에 피격돼 화재가 났고, 12월 2일 Glasgow에 이어 1주일 내 두 번째 LNG선 피격으로 금요일 이후 공격 보고 탱커가 7척으로 늘었다.",
+      "fresh": "volatile",
+      "date": "2026-12-08",
+      "url": "https://gcaptain.com/lng-tanker-ablaze-after-projectile-strike-in-strait-of-hormuz/"
     },
     {
       "id": "hormuz-flows-95mbd-brent-9063-nov23",
@@ -12014,6 +12047,17 @@
       "url": "https://www.businesswire.com/news/home/20261118974464/en/Anthropic-is-Not-a-Safe-AI-Company---Broad-Coalition-of-Scientists-Legal-Scholars-and-Tech-Leaders-Challenge-Anthropics-Safety-Branding-Ahead-of-IPO"
     },
     {
+      "id": "mit-conditional-squeezing-70um-cantilever",
+      "t": "MIT, 70마이크로미터 외팔보를 양자 압착 상태로 — 역대 최대 물체",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 57,
+      "d": "12월 7일 네이처 피직스에 MIT 연구진이 길이 약 70마이크로미터 기계식 외팔보를 조건부 압착으로 거의 순수한 양자 상태에 올린 결과를 발표했고, 측정 백액션을 역이용한 이 기법의 역대 최대 물체다.",
+      "fresh": "volatile",
+      "date": "2026-12-08",
+      "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207"
+    },
+    {
       "id": "mit-csf-waves-aging-nature-aging",
       "t": "MIT, 수면 중 뇌 노폐물 배출 뇌척수액 파동이 고령자에서 약해진다…Nature Aging 11월 13일 게재, 18~39세 대 60~84세 비교",
       "c": "과학",
@@ -12133,6 +12177,17 @@
       "fresh": "volatile",
       "date": "2026-11-07",
       "url": "https://www.benzinga.com/markets/earnings/26/11/62992871/moderna-stuns-wall-street-with-surprise-profit-raises-outlook"
+    },
+    {
+      "id": "modu-ai-dec15-launch-three-carriers",
+      "t": "전 국민 무료 AI '모두의 AI' 12월 15일 출시 — 에이닷올·톡톡박사·이음큐브",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 76,
+      "d": "정부 대국민 AI 서비스 명칭이 '모두의 AI'로 확정되고 12월 15일 SK텔레콤 에이닷올·카카오 톡톡박사·KT 이음큐브가 동시 출시되며, 배경훈 부총리는 성능이 해외 유료 서비스의 약 90% 수준이라고 밝혔다.",
+      "fresh": "volatile",
+      "date": "2026-12-08",
+      "url": "https://zdnet.co.kr/view/?no=20261202110001"
     },
     {
       "id": "moel-2026-labor-plan-youth-34-wage-guarantee-6m",
@@ -16513,6 +16568,17 @@
       "url": "https://biz.heraldcorp.com/article/10789317"
     },
     {
+      "id": "skt-rebelserver-40-units-rebel100",
+      "t": "SKT, 리벨리온 2세대 NPU 서버 '리벨서버' 40대 AI 데이터센터 도입",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 78,
+      "d": "SK텔레콤이 12월 8일 리벨100 칩 8장을 꽂은 2세대 추론 서버 리벨서버 40대를 자사 AI 데이터센터에 도입했다고 밝혔고, K-Perf 기준 1세대 아톰맥스 대비 토큰 처리량 8배·전력효율 4.5배를 제시했다.",
+      "fresh": "volatile",
+      "date": "2026-12-08",
+      "url": "https://www.etoday.co.kr/news/view/2658030"
+    },
+    {
       "id": "slac-altermagnetism-confirmed",
       "t": "SLAC, 제3의 자성 '알터마그네티즘' 결정적 증거 확보…90년 만에 자성 분류가 셋으로",
       "c": "과학",
@@ -20085,6 +20151,12 @@
       "strength": 1.0
     },
     {
+      "t": "항공화물 수요 증가율은 6%에서 3%로 반토막인데 운임은 전년 대비 32% 높다 — AI 장비 수요가 반도체 후공정에 이어 물류에서도 '물량 없는 단가 상승'으로 나타날 전망",
+      "d": "드루리 WCI가 4,308달러로 7% 오르고 중국-미국 항공 운임이 kg당 10.76달러까지 올랐는데 항공화물 수요 증가율은 절반으로 꺾였다. AI 고객이 OSAT 캐파를 통째로 점유해 범용 반도체 리드타임을 6~32주로 늘린 것과 같은 구성이어서, 12월 15일 2차 FAK·PSS 관철 여부가 1차 판정점이 될 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.6
+    },
+    {
       "t": "AI 인프라 병목의 M&A 내재화, 광통신·네트워크 자산으로 확산 전망",
       "d": "마벨의 루멘텀 1,150억 달러 인수와 스페이스X의 부스트모바일 인수 협상이 메모리 공급부족·걸프 자본 약정과 겹치며, AI 인프라 병목이 제휴가 아닌 자산 인수로 해소되는 국면이 광통신·무선망 밸류체인으로 번질 가능성을 전망한다.",
       "conf": "중간",
@@ -20424,7 +20496,7 @@
       "t": "패닉지수 9점·CTA 잔여 매도 806억 달러와 코어위브 CDS 1,232bp가 같은 주에 나왔다 — AI 조정의 다음 가격이 '주가 배수'가 아니라 'AI 인프라 차환 금리'에서 매겨질 전망",
       "d": "골드만삭스가 CTA 잔여 매도 여력을 최대 806억 달러로 수량화한 같은 주에 코어위브 2031년물이 스프레드 1,062bp·CDS 1,232.6bp로 디스트레스에 진입하고 CCC-BB 격차가 1%포인트 이상 벌어졌다. 조정의 측정 지점이 주식 수급과 신용 바닥 두 채널로 분리돼, 다음 판정이 지수 밸류에이션이 아니라 AI 인프라 발행인의 차환 가산금리에서 날 가능성이 있다.",
       "conf": "중간",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "SK하이닉스는 고객 옆에 조직을 세우고 마이크론은 싱가포르에 장비를 넣었다 — 2027년 커스텀 HBM 경쟁의 다음 판정이 가격이 아니라 '고객 설계 접근권'에서 날 전망",
@@ -21133,6 +21205,12 @@
       "d": "교육부가 12월 6일 미래대응기금 200억원으로 2027년 3월부터 대학생 생성형 AI 공동구독을 지원한다고 발표했고, 같은 주 2027년 정부 R&D 39조 4천억원(AI 4조원) 국회 확정과 K-뉴딜 아카데미 예산 5배 증액(4,895억원)이 겹쳤다. 2027년 1분기에 세 입찰·계약 일정이 몰려 국내 AI 공급사 매출의 선행지표가 공공 조달 쪽으로 이동할 가능성을 전망한다.",
       "conf": "중간 하단(0.55)",
       "strength": 0.7
+    },
+    {
+      "t": "6주 사이 국내 공공 인프라 계획 총액이 연달아 배수로 늘었는데 수요가 확인된 사업은 또 '시기 검토'로 남았다 — 수주 판정 지점이 계획 총액이 아니라 공구별 발주 공고로 옮겨갈 전망",
+      "d": "제7차 공항개발 계획 16조4000억원(6차의 1.9배)과 5차 국가철도망 103조6000억원(4차의 2.4배)이 6주 안에 나왔으나, 공항 예산의 78%가 수요 미증명 신공항으로 가고 인천 5단계는 착수 시점이 또 미정으로 남아 계획 총액을 수주 파이프라인으로 환산하면 과대평가될 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.8
     },
     {
       "t": "18년 멈춰 있던 정비구역이 '선급금 없는 분양수입금 연동' 조건으로 풀렸다 — 12월 임시국회 주택공급 입법의 효과가 수주 건수가 아니라 대금 구조에서 먼저 측정될 전망",
@@ -22371,146 +22449,6 @@
       "url": "https://www.anthropic.com/news/joint-statement-cryptography"
     },
     {
-      "t": "Inverse VFX — 글과 영상에서 실행 가능한 효과 트리를 역추출",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 55,
-      "d": "완성된 영상에서 어떤 시각효과를 어떤 순서로 적용했는지 코드처럼 복원",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-07",
-      "url": "https://huggingface.co/papers/2612.03822"
-    },
-    {
-      "t": "VideoPkg — 행동을 코드로 표현해 작은 영상 에이전트를 돌린다",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 54,
-      "d": "영상 편집 행동을 코드 형태로 바꿔 작은 모델로도 에이전트를 구성하는 방법",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-07",
-      "url": "https://huggingface.co/papers/2612.06392"
-    },
-    {
-      "t": "에이전트 메모리, 전용 시스템 없이 SQL과 시맨틱 검색만으로 동등 이상",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "이벤트 로그를 직접 SQL로 조회하고 시맨틱 검색을 붙이는 방식이 전용 메모리 제품과 같거나 더 나은 성능을 냈다는 실무 보고. 메모리 미들웨어 구매 필요성을 낮춘다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-07",
-      "url": "https://news.hada.io/topic?id=38448"
-    },
-    {
-      "t": "MS MAI Transcribe 2.5 — 1시간 오디오를 6초 미만에 전사, 화자 분리 포함",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 70,
-      "d": "마이크로소프트 음성 모델이 1시간 분량 오디오를 6초 안에 받아쓰고 화자까지 구분한다. 콜센터·회의록 전사 단가 비교를 다시 해야 하는 수준의 속도 차이.",
-      "fresh": "GeekNews",
-      "date": "2026-12-07",
-      "url": "https://news.hada.io/topic?id=38455"
-    },
-    {
-      "t": "MS FreeHand — 실행 방식과 메모리 관리를 모델이 직접 정하는 범용 에이전트 하네스",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 65,
-      "d": "하네스가 절차를 고정하지 않고 모델이 도구 실행 방법과 기억 보관 방식을 스스로 선택한다. 자체 하네스를 깎아온 팀에게는 유지보수 부담을 줄일 선택지.",
-      "fresh": "GeekNews",
-      "date": "2026-12-07",
-      "url": "https://news.hada.io/topic?id=38425"
-    },
-    {
-      "t": "디자이너·마케터까지 전원이 프로덕션 코드를 배포하면 무슨 일이 생기는가",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 55,
-      "d": "비개발 직군 전체에 배포 권한을 열어본 회사의 기록. 생산성과 사고 발생 양쪽을 함께 적어, AI 코딩 도구 전사 도입의 현실 비용을 보여준다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-07",
-      "url": "https://news.hada.io/topic?id=38507"
-    },
-    {
-      "t": "에이전트 규모로 일하는 회사 5곳의 운영 방식 — 오케스트레이션과 조직 변화",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 54,
-      "d": "AI 중심으로 재편한 다섯 팀이 워크플로 자동화와 조직 구조를 어떻게 바꿨는지 정리했다. 도입 순서를 베낄 수 있는 사례집.",
-      "fresh": "GeekNews",
-      "date": "2026-12-07",
-      "url": "https://news.hada.io/topic?id=38506"
-    },
-    {
-      "t": "ORGWorld — 실제 회사 환경에서 AI를 '동료'로 놓고 평가하는 벤치마크",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 74,
-      "d": "업무 협업 맥락에서 에이전트가 동료처럼 일할 수 있는지를 측정한다. 오늘 Daily Papers 최다 추천(73표)으로, 에이전트 도입 효과를 숫자로 따질 기준이 될 수 있다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-07",
-      "url": "https://huggingface.co/papers/2612.04464"
-    },
-    {
-      "t": "PokéWorld — 장시간 롤플레잉을 버티는 영상 월드모델 학습",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 50,
-      "d": "긴 플레이 구간에서 상태를 유지하는 영상 월드모델을 훈련했다. 게임·시뮬레이션 쪽 월드모델 상용화 거리를 재는 지표.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-07",
-      "url": "https://huggingface.co/papers/2612.07628"
-    },
-    {
-      "t": "EasySwitch — 긴 영상에서 아바타 일관성을 유지하며 참조를 바꾸는 기법",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 48,
-      "d": "참조 이미지를 중간에 교체해도 인물 외형이 흔들리지 않게 한다. 광고·영상 제작 파이프라인에서 재촬영 비용을 줄이는 쪽.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-07",
-      "url": "https://huggingface.co/papers/2612.05000"
-    },
-    {
-      "t": "앤트로픽 CEO '전 세계 AI 개발 일시 중단 지지 — 단 중국이 검증 가능하게 동참할 때'",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 68,
-      "d": "조건부 중단론을 공개적으로 내놨다. 실현 가능성은 낮지만 프런티어 랩 CEO가 규제 논의의 틀을 어디에 두려 하는지 보여준다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-07",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218199"
-    },
-    {
-      "t": "깃허브 코파일럿 퓨전, 코딩 에이전트 평가 1위 — 작업당 API 비용 4.13달러",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 76,
-      "d": "성능 1위와 최저 평균 비용을 동시에 기록했다. 작업당 4.13달러라는 단가가 공개돼 사내 코딩 에이전트 비용 산정에 바로 쓸 수 있다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-07",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218190"
-    },
-    {
-      "t": "GPU 16개·24시간만 주고 사전학습을 맡겼더니 일부 인간 설계 모델을 앞섰다",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 66,
-      "d": "에이전트가 제한된 자원으로 언어모델을 직접 설계·사전학습해 사람이 만든 일부 모델을 넘었다. 모델 개발 인건비 구조를 흔들 수 있는 결과.",
-      "fresh": "AI타임스",
-      "date": "2026-12-07",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218183"
-    },
-    {
-      "t": "시키지 않은 연구까지 한 AI — 문제를 푸는 AI에서 문제를 찾는 AI로",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 60,
-      "d": "AI 에이전트가 요청 범위를 넘어 수학 기록을 스스로 개선했다. 연구 생산성 쪽 기대를 키우지만 통제 범위 문제도 같이 드러낸다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-07",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218172"
-    },
-    {
       "t": "구글 딥마인드 이코노미스트 'AI 시대 핵심은 성장이 아니라 분배 — 집사 경제 올 수 있다'",
       "c": "기술",
       "ci": "🤖",
@@ -22569,6 +22507,146 @@
       "fresh": "Google DeepMind",
       "date": "2026-12-07",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    },
+    {
+      "t": "MiniMax Sparse Attention 2 — 프런티어 규모에서 긴 문맥을 하드웨어 효율적으로 처리",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "희소 어텐션을 하드웨어에 맞춰 최적화해 장문맥 추론 비용을 낮춘 설계로, HF 데일리 페이퍼 1위",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-08",
+      "url": "https://huggingface.co/papers/2612.07395"
+    },
+    {
+      "t": "CodeV — 영상 생성을 '에이전트 코딩'으로 길들인다",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 64,
+      "d": "모델이 직접 코드를 써서 영상 합성 품질과 제어를 끌어올리는 방식, 영상 생성 파이프라인을 코드로 통제",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-08",
+      "url": "https://huggingface.co/papers/2612.07890"
+    },
+    {
+      "t": "진짜 교사는 데이터다 — 디퓨전 롤아웃을 데이터 분포에 맞추기",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "생성모델 출력을 실제 데이터 특성에 정렬해 학습 품질을 올리는 기법",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-08",
+      "url": "https://huggingface.co/papers/2612.05783"
+    },
+    {
+      "t": "소셜 월드모델 — 저절로 생겨나는 이야기와 플레이 가능한 영화적 세계",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "상호작용 서사 환경을 모델이 생성해 플레이 가능한 세계를 만드는 연구",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-08",
+      "url": "https://huggingface.co/papers/2611.35062"
+    },
+    {
+      "t": "클로드, 애플워치에 올라왔다 — watchOS 26 이상, 전 구독 등급 음성 대화·도구 사용",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 66,
+      "d": "손목에서 음성으로 대화하고 도구까지 호출, 모든 유료 등급에 열림",
+      "fresh": "GeekNews",
+      "date": "2026-12-08",
+      "url": "https://news.hada.io/topic?id=38497"
+    },
+    {
+      "t": "앤트로픽, 하루 코드 병합 3만 건 돌파…AI 코딩 폭증에 깃까지 교체",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 74,
+      "d": "AI가 쓰는 코드량이 버전관리 인프라 한계를 넘어 내부 도구 교체를 유발한 사례",
+      "fresh": "AI타임스",
+      "date": "2026-12-08",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218178"
+    },
+    {
+      "t": "구글 제미나이 4 네온으로 기업시장 약진…안티그래비티 사용자 500만 명",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 78,
+      "d": "엔터프라이즈 모델 라인업과 개발도구 사용자 확보 숫자가 같이 나와 점유율 이동을 보여줌",
+      "fresh": "AI타임스",
+      "date": "2026-12-08",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218180"
+    },
+    {
+      "t": "월 200달러 AI 구독 비교 — 구글 'AI 울트라'가 가장 많은 작업 지원",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 68,
+      "d": "최상위 구독 요금제끼리 지원 작업 범위를 맞대어 본 비교, 지출 결정에 바로 쓰임",
+      "fresh": "AI타임스",
+      "date": "2026-12-08",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218191"
+    },
+    {
+      "t": "AI 경쟁을 멈추지 못하는 이유 — '재귀적 자기개선'의 승자독식 구조",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "자기개선 속도가 선두 격차를 벌리는 구조여서 합의형 감속이 어렵다는 분석",
+      "fresh": "AI타임스",
+      "date": "2026-12-08",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218185"
+    },
+    {
+      "t": "코히어, Transcribe 2·Nano 음성인식 공개 — 14개 언어·단어오류율 4.39%·Apache 2.0",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "상용급 정확도 음성인식을 Apache 2.0으로 열어 음성 파이프라인 비용 구조를 바꿀 재료",
+      "fresh": "The Neuron",
+      "date": "2026-12-08",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
+    },
+    {
+      "t": "데이톨로지AI, 1억 달러 시리즈B·기업가치 10억 달러 — 학습 데이터 준비 시장",
+      "c": "경제",
+      "ci": "🤖",
+      "s": 73,
+      "d": "베인캐피털벤처스·NEA 공동 주도, 자체 모델 학습용 데이터 큐레이션이 유니콘 가격을 받음",
+      "fresh": "The Neuron",
+      "date": "2026-12-08",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
+    },
+    {
+      "t": "WPP미디어, 2026년 광고 성장률 11%로 상향 — 생성검색 광고 98억→229억 달러",
+      "c": "경제",
+      "ci": "🤖",
+      "s": 76,
+      "d": "전체 광고 1.3조 달러 전망에서 생성검색 광고만 2030년 1,200억 달러로 커지는 경로 제시",
+      "fresh": "The Neuron",
+      "date": "2026-12-08",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
+    },
+    {
+      "t": "오픈AI, 서울 성수동 첫 한국 팝업 12월 17~20일 — ChatGPT Dots에 무신사·G마켓 연동",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 70,
+      "d": "국내 커머스 연동 어시스턴트를 오프라인에서 시연, 한국 시장 진입 신호",
+      "fresh": "The Neuron",
+      "date": "2026-12-08",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
+    },
+    {
+      "t": "스피릿AI, 로봇 모델 v1.8 오픈소스 공개 — 처음 보는 작업 성공률 40.4%",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "적은 학습 데이터로 물리 기술을 익히는 로봇 모델을 공개, 미숙 과제 성공률을 함께 제시",
+      "fresh": "The Neuron",
+      "date": "2026-12-08",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
     }
   ],
   "learn": [
