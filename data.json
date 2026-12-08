@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08 12:40",
+  "generated_at": "2026-12-08 14:03",
   "items": [
     {
       "id": "aaif-agent-commerce-protocol-x402-138m",
@@ -55,6 +55,17 @@
       "fresh": "volatile",
       "date": "2026-12-05",
       "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+    },
+    {
+      "id": "adani-108bn-telangana-15gw-datacenters",
+      "t": "아다니그룹, 인도 텔랑가나주에 5년간 108억 달러·1.5GW 규모 AI 데이터센터 투자 발표",
+      "c": "경제",
+      "ci": "📉",
+      "s": 74,
+      "d": "인도 아다니그룹이 12월 8일 텔랑가나주에 5년간 108억 달러를 투입해 약 1.5GW 용량의 데이터센터를 건설한다고 발표했다. 이미 하이데라바드 근교 샤드나가르에서 406MW 캠퍼스를 하이퍼스케일 고객에게 공급 중이다.",
+      "fresh": "volatile",
+      "date": "2026-12-08",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/08/india-s-adani-to-invest-us-10-8bil-in-ai-data-centres"
     },
     {
       "id": "adani-ports-evos-29bn-europe-liquid-storage",
@@ -3091,6 +3102,17 @@
       "fresh": "volatile",
       "date": "2026-11-18",
       "url": "https://www.alinegpt.com/en/news/november-2026-foreign-trade-regulations"
+    },
+    {
+      "id": "china-first-us-gallium-shipment-since-2023",
+      "t": "중국, 2023년 수출통제 이후 첫 미국행 갈륨 선적 승인 — 1톤 미만, 라이선스 유지",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 82,
+      "d": "로이터가 12월 8일 소식통을 인용해 중국 당국이 2023년 갈륨 수출통제 도입 이후 처음으로 미국행 갈륨 선적(1톤 미만)을 승인했다고 보도했다. 선전 트럼프·시진핑 회동 시점과 겹치며, 라이선스 요건은 그대로 남아 베이징이 건별 통제권을 유지한다.",
+      "fresh": "volatile",
+      "date": "2026-12-08",
+      "url": "https://www.investing.com/news/world-news/china-approves-first-usbound-gallium-shipment-since-2023-reuters-reports-5072782"
     },
     {
       "id": "china-four-banks-precious-metals-warning-gold-3600",
@@ -8692,6 +8714,17 @@
       "url": "https://www.nikkei.com/article/DGXZQOUA026CF0S6A201C2000000/"
     },
     {
+      "id": "japan-growth-plan-20gw-ai-datacenter-fy2035",
+      "t": "일본, 성장전략 실행계획에 2035회계연도까지 AI 데이터센터 20GW 이상 증설 목표 명시",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 77,
+      "d": "일본 정부가 12월 8일 성장전략 실행계획에서 2035회계연도까지 AI 데이터센터 용량 20GW 이상 추가를 목표로 제시했다. 2031년까지 10GW 이상, 전력 인프라는 2031년 약 15GW·2035년 약 30GW 확보가 함께 담겼고 전력 조달이 최대 제약으로 지적된다.",
+      "fresh": "volatile",
+      "date": "2026-12-08",
+      "url": "https://wtaq.com/2026/12/08/japan-targets-20-gw-of-new-ai-data-centre-capacity-by-2035-under-growth-plan/"
+    },
+    {
       "id": "japan-icc-full-2027-contribution-prepay",
       "t": "일본, ICC 2027년 분담금 전액 연내 선납 결정 — 다카이치·아카네 회담, 미 제재 전면 발효(2027년 4월) 전 자금 확보",
       "c": "국제",
@@ -9625,6 +9658,17 @@
       "fresh": "volatile",
       "date": "2026-12-06",
       "url": "https://www.segye.com/newsView/20261206508516"
+    },
+    {
+      "id": "korea-2027-ktb-2198tn-h1-55-60pct",
+      "t": "정부, 2027년 국고채 219조 8,000억원 발행 — 상반기 55~60% 집중, 가이던스 연 2회로 확대",
+      "c": "경제",
+      "ci": "📉",
+      "s": 81,
+      "d": "정부가 12월 8일 2027년 국고채 발행 규모를 219조 8,000억원으로 발표하고 전체의 55~60%를 상반기에 집중한다고 밝혔다. 단기 35%·중기 35%·장기 30% 내외(±5%p 관리범위)에 발행 가이던스는 연 2회로 정례화된다.",
+      "fresh": "volatile",
+      "date": "2026-12-08",
+      "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04185286645676552"
     },
     {
       "id": "korea-3rd-public-health-plan-regional-doctor-10yr",
@@ -12529,6 +12573,17 @@
       "fresh": "volatile",
       "date": "2026-11-24",
       "url": "http://www.sisunnews.co.kr/news/articleView.html?idxno=250272"
+    },
+    {
+      "id": "moj-juvenile-criminal-age-13-penal-code-revision",
+      "t": "법무부, 촉법소년 연령 14세 미만에서 13세 미만으로 하향 추진 — 형법·소년법 개정",
+      "c": "사회",
+      "ci": "✊",
+      "s": 66,
+      "d": "서정민 법무부 차관이 12월 8일 국무회의에서 촉법소년 기준 연령을 만 14세 미만에서 13세 미만으로 낮추는 형법·소년법 개정을 추진한다고 밝혔다. 촉법 범죄의 60% 이상이 13세라는 통계를 근거로 들었고, 시행 후 2~3년 효과를 보고 추가 조치를 검토한다.",
+      "fresh": "volatile",
+      "date": "2026-12-08",
+      "url": "https://www.khan.co.kr/article/202612081601001/"
     },
     {
       "id": "molit-7th-airport-plan-164tn-won",
@@ -20873,6 +20928,12 @@
       "strength": 1.0
     },
     {
+      "t": "동남아 라이선스 거부 1,100만 개와 싱가포르 단속이 밀반입 경로를 유럽으로 밀어냈다 — 다음 조치는 추가 금지품목이 아니라 '유럽 역내 고객의 최종사용자 심사'가 될 전망",
+      "d": "FT가 12월 8일 중국 밀수업자들이 영국·프랑스·독일·덴마크에서 엔비디아 칩을 사 홍콩을 거쳐 반입한다고 보도했고, 중국 내 RTX 5090 값은 5개월간 150% 올랐다. 집행의 1차 관문이 미국 재수출 통제에서 EU·영국 세관으로 옮겨질 것으로 전망된다.",
+      "conf": "중간(strength 0.68)",
+      "strength": 1.0
+    },
+    {
       "t": "칩 우회 수출의 책임선이 엔비디아 본사에서 유통 단계의 '배정 권한'으로 내려왔다 — 다음 재산정 대상은 OEM·파트너의 내부통제와 공시가 될 전망",
       "d": "슈퍼마이크로 주주소송이 전 최고성장책임자 센리 첸(엔비디아 전 영업총괄 제이 푸리의 배우자)이 GPU 배정을 통제하고 중국 전용 칩의 출고를 요청했다고 주장하면서, 같은 주 BIS의 동남아 라이선스 규칙·동남아행 111만 장 전량 불승인과 맞물려 수출통제 리스크의 가격 반영 지점이 칩 설계사에서 서버 OEM·배정 파트너로 옮겨갈 가능성을 전망한다.",
       "conf": "중간",
@@ -21053,6 +21114,12 @@
       "strength": 1.0
     },
     {
+      "t": "IEDM 2026 같은 세션에서 SK하이닉스는 커패시터를 없애고 삼성은 16단으로 쌓는다 — D램 미세화의 판정이 공정 로드맵 발표가 아니라 '셀 어레이 수율 지표'에서 먼저 날 전망",
+      "d": "12월 15일 IEDM 2026 Session 11에서 SK하이닉스 4F² 커패시터리스 DRAM과 삼성전자 수직적층 VS-DRAM이 나란히 발표되고, 같은 분기 TSMC는 3D D램 진입설을 부인했다. 두 경로가 전·후공정 장비 수요 구성을 반대로 끌 것으로 전망된다.",
+      "conf": "중간(strength 0.58)",
+      "strength": 0.8
+    },
+    {
       "t": "엔비디아는 HBM4E를 16단 1TB에서 12단 768GB로 깎고 SK하이닉스는 24GB LPDDR5X를 2027년 캘린더에서 지웠다 — 2027년 D램 부족이 ASP가 아니라 '사양 하향'으로 먼저 측정될 전망",
       "d": "12월 7일 같은 날, 수요자 측에서는 엔비디아가 베라 루빈 울트라의 HBM4E를 16단 1TB에서 12단 768GB로 25% 내렸고(사유에 2027년 D램 웨이퍼 배분 제약 포함), 공급자 측에서는 SK하이닉스가 세계 최초 양산 제품인 24GB LPDDR5X를 2027년 생산 계획에서 제외했다. 메모리 부족이 가격 상승이 아니라 양쪽의 사양 축소로 나타나면 HBM 단수 프리미엄과 모바일 믹스 개선을 전제한 ASP 경로가 일부 상쇄될 가능성을 전망한다.",
       "conf": "낮음~중간",
@@ -21170,7 +21237,7 @@
       "t": "EU의 신속차단 통상수단이 12월 9일로 날짜를 못 박았고 미국 301조는 연내 종결 예고 — 대서양 양쪽의 자율 통상수단이 같은 분기에 발동 요건을 완성할 전망",
       "d": "EU 집행위가 역내 4억 5,000만 소비자 시장 접근을 신속 차단하는 통상수단(잠정명 ReadyEU)을 12월 9일 공개할 예정이고, 발동 시나리오 3개 중 하나는 EU 통상 결정에 대한 외부 간섭이다. 같은 분기 미국 USTR의 301조 과잉생산 조사가 16개 경제권을 묶어 연내 종결을 예고한 상태에서, 중국이 양쪽에 각각 보복을 예고한 구도의 다음 전개를 전망한다.",
       "conf": "중간",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "덴마크가 솅겐 전역 러시아인 관광비자 중단을 외교문서로 회람했다 — 대러 제재가 금융·에너지에서 '인적 이동' 영역으로 넘어가 11월 23일 EU 대사회의가 단일기준화의 1차 분기점이 될 전망",
@@ -22310,7 +22377,7 @@
       "t": "반도체 장비 수주가 2027년 상반기 납기로 몰려, 판정이 투자발표액 아니라 소부장 개별 공시의 매출비중에서 날 전망",
       "d": "에스티아이 964.9억 원 단일계약(작년 매출 29.4%), SK하이닉스 용인 Y1 클린룸 3개월 앞당김, 대만 ASE테스트 1,158억 대만달러 승인, 한국 반도체특별회계 2.6조 신설이 같은 주에 모두 2027년 상반기로 시점이 수렴했다.",
       "conf": "중간",
-      "strength": 0.8
+      "strength": 1.0
     },
     {
       "t": "세네갈→카나리아 이주 항로 보트 사고가 한 달 안에 세 번 반복되며 사망자 규모가 커졌다 — 다음은 EU·스페인의 정책 반응 여부가 판정 지점",
@@ -23003,106 +23070,6 @@
       "url": "https://www.anthropic.com/news/joint-statement-cryptography"
     },
     {
-      "t": "메타, 유럽서 AI 에이전트 '뮤즈' 출시…개인 AI 시장 경쟁 본격화",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 66,
-      "d": "메타가 유럽에서 개인용 AI 에이전트 '뮤즈'를 출시했다. EU AI법 적용 지역에 에이전트 제품을 먼저 내놓은 사례로, 규제 준수 비용과 사용자 확보 속도를 동시에 가늠할 시험대다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-08",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218231"
-    },
-    {
-      "t": "미국 기업 74% \"5년 내 지능형 로봇 도입\"…현재 도입률은 4%",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 63,
-      "d": "미국 기업 설문에서 74%가 5년 내 지능형 로봇 도입을 예상했지만 현재 실제 도입률은 4%에 그쳤다. 피지컬 AI 수요의 기대와 현실 격차를 보여주는 수치다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-08",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218224"
-    },
-    {
-      "t": "수노, AI 음악에 '인간 창작' 배지 도입…수익화 제한 대응",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 60,
-      "d": "수노가 음원에 '인간 창작' 배지를 붙이는 표시 제도를 도입했다. 스트리밍 플랫폼의 AI 음악 수익화 제한에 맞춘 조치로, 생성물 출처 표시가 수익 배분 조건으로 굳어지는 흐름이다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-08",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218227"
-    },
-    {
-      "t": "ReEmbody: 제로샷 데이터 전이로 로봇 형태가 달라도 학습 이전",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "서로 다른 물리적 형태(embodiment)의 로봇 사이에서 추가 데이터 수집이나 재학습 없이 기술을 옮기는 방법을 제시했다. 로봇 데이터 수집 비용이 병목인 상황을 겨냥한 연구다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-08",
-      "url": "https://huggingface.co/papers/2612.11007"
-    },
-    {
-      "t": "Decide Motion Before Pixels: 픽셀 전에 물체 움직임을 먼저 계획하는 영상 생성",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 57,
-      "d": "프린스턴대 연구진이 이미지→영상 생성에서 픽셀을 그리기 전에 물체의 운동 경로를 먼저 계획하는 구조를 내놨다. 영상 생성의 물리적 일관성 문제를 설계 단계에서 다루는 접근이다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-08",
-      "url": "https://huggingface.co/papers/2612.10531"
-    },
-    {
-      "t": "Bento — 소프트웨어를 분해해 보며 구조를 배우는 앱",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 55,
-      "d": "실제 소프트웨어를 뜯어보며 내부 구조를 익히도록 만든 학습용 앱이 GeekNews 상위에 올랐다. 비개발자가 AI 도구의 작동 구조를 감각적으로 이해하는 데 쓸 수 있다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-08",
-      "url": "https://takeitapart.app/"
-    },
-    {
-      "t": "구글 딥마인드, Gemini 4 Live·Live Translate 공개 — 실시간 대화와 동시통역",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "Gemini 4 계열의 실시간 음성 대화 모델과 동시통역 모델을 함께 내놨다. 통역·콜센터·회의 기록 같은 실시간 음성 업무가 모델 기본 기능으로 흡수되는 방향이다.",
-      "fresh": "Google DeepMind",
-      "date": "2026-12-08",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
-    },
-    {
-      "t": "CellGemma — 세포가 약물·자극에 어떻게 반응할지 예측해 암 연구를 앞당기는 모델",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 70,
-      "d": "구글 딥마인드가 세포 반응 예측 전용 모델을 공개했다. 실험 전에 유망한 조합을 좁히는 용도로, 전임상 스크리닝 비용과 기간을 줄이는 쪽을 노린다.",
-      "fresh": "Google DeepMind",
-      "date": "2026-12-08",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
-    },
-    {
-      "t": "구글 안티그래비티로 과학 데이터 큐레이션·인용 검증 자동화",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 65,
-      "d": "논문에 붙은 인용이 실제 근거와 맞는지 검증하고 흩어진 과학 데이터를 정리하는 작업을 에이전트에 맡기는 사례. 문헌 검증 품질이 사람 손을 덜 타게 된다.",
-      "fresh": "Google DeepMind",
-      "date": "2026-12-08",
-      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
-    },
-    {
-      "t": "AI 검색 광고 시장 2027년 229억 달러 전망 — 1년 만에 2.3배",
-      "c": "경제",
-      "ci": "🤖",
-      "s": 76,
-      "d": "AI 검색 안에 붙는 광고 시장이 내년 229억 달러로 1년 만에 2.3배 커진다는 전망. 검색 트래픽이 챗봇으로 옮겨가도 광고 매출은 따라 옮겨간다는 쪽 근거로 쓰인다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-08",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218229"
-    },
-    {
       "t": "카르파시, '클로드'로 7시간 만에 미국 데이터 지도 제작",
       "c": "기술",
       "ci": "🤖",
@@ -23201,6 +23168,106 @@
       "fresh": "GeekNews",
       "date": "2026-12-08",
       "url": "https://yardlet.app/ko/blog/what-is-code-mode-direct-tool-calling.html"
+    },
+    {
+      "t": "구글 '나노 바나나 3' 식별자, 공식 발표 전 Gemini API 쿼터·클라우드 SKU 목록에 노출",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "12월 8일 gemini-nano-banana-3이 무료·유료·우선·배치 4종 쿼터 항목으로 등장하고, 같은 날 google-genai 파이썬 SDK 3.8.0은 8K 출력과 투명 PNG 배경을 지원 추가 — 구글은 가격·일정·모델 존재 모두 미확인.",
+      "fresh": "cryptobriefing",
+      "date": "2026-12-08",
+      "url": "https://cryptobriefing.com/google-nano-banana-3-cloud-quotas-page/"
+    },
+    {
+      "t": "오픈AI·앤트로픽, 프런티어 역량 '속도계'는 공개했지만 제동 기준은 서로 다름",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 66,
+      "d": "두 회사가 처음으로 모델 능력 증가 속도를 수치로 공개했으나 측정 단위와 '멈춰야 하는 임계값'에 합의하지 못했고, 앤트로픽은 다음 모델 사전학습을 일시 중단했다고 보고됐다.",
+      "fresh": "TechXplore",
+      "date": "2026-12-08",
+      "url": "https://techxplore.com/news/2026-12-openai-anthropic-unveil-ai-speedometers.html"
+    },
+    {
+      "t": "네이버, '서울 월드 모델 2' 공개 — 자연어로 상황 설명하면 실제 도시를 시뮬레이션",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 68,
+      "d": "네이버 AI랩이 실제 서울 거리를 프로그래밍 가능한 주행 환경으로 바꾸는 모델을 공개, 같은 연구가 허깅페이스 데일리 페이퍼 3위(96표)에 올랐다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-08",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218221"
+    },
+    {
+      "t": "AI 연구 자동화 아직 역부족 — 최고 모델도 전문가 기준 달성률 3.4%",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 71,
+      "d": "연구 과제 벤치마크에서 최상위 모델의 전문가 수준 달성률이 3.4%에 머물러, 'AI가 연구를 대체한다'는 주장과 실측 사이의 간극을 보여준다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-08",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218212"
+    },
+    {
+      "t": "구글, '제미나이 4' 고성능 모델 API 가격 두 배 인상",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 74,
+      "d": "출시 직후 최상위 모델 API 단가를 2배로 올려, 토큰 단가를 전제로 설계한 서비스의 추론 비용 구조를 다시 계산해야 하는 상황이 됐다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-08",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218203"
+    },
+    {
+      "t": "술레이먼 \"MS가 오픈AI·앤트로픽에 2~3개월 뒤처지는 것은 의도적\"",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "마이크로소프트 AI 책임자가 프런티어 추격을 일부러 늦게 가져간다고 밝혀, 자체 모델보다 파트너 모델 재판매에 무게를 둔 전략으로 읽힌다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-08",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218211"
+    },
+    {
+      "t": "코히어, 'Transcribe 2'·나노 음성모델 아파치 2.0으로 공개 — 한국어 포함 14개 언어",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 73,
+      "d": "상용 이용이 가능한 오픈웨이트 음성인식 모델로 한국어를 지원해, 녹취·회의록 파이프라인을 API 과금 없이 자체 호스팅할 선택지가 생겼다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-08",
+      "url": "https://cohere.com/blog/transcribe-2"
+    },
+    {
+      "t": "Levels of Embodied Intelligence — 자기진화 로봇까지의 단계 구분과 로드맵",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "로봇 자율성을 단계로 나눠 현재 기술이 어디에 있는지 판정하는 프레임워크 제안, 허깅페이스 데일리 페이퍼 2위(101표).",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-08",
+      "url": "https://huggingface.co/papers/2612.05701"
+    },
+    {
+      "t": "LoopMax — 루프 트랜스포머에 공격적 추측 디코딩을 적용해 추론 가속",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "반복 구조 트랜스포머의 추론 지연을 추측 디코딩으로 줄이는 기법, 싱가포르국립대, 데일리 페이퍼 38표.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-08",
+      "url": "https://huggingface.co/papers/2612.11533"
+    },
+    {
+      "t": "ManyUp — 다중 시점 임의 특징 업샘플링",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 55,
+      "d": "KAIST AI가 여러 시점의 시각 특징을 함께 올려 해상도를 높이는 방법 제시, 데일리 페이퍼 42표.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-08",
+      "url": "https://huggingface.co/papers/2612.10935"
     }
   ],
   "learn": [
