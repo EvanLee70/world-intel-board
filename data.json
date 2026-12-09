@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09 06:03",
+  "generated_at": "2026-12-09 07:30",
   "items": [
     {
       "id": "aaif-agent-commerce-protocol-x402-138m",
@@ -2453,6 +2453,17 @@
       "fresh": "volatile",
       "date": "2026-12-07",
       "url": "https://www.investing.com/news/stock-market-news/brighthouse-ends-41-bln-aquarian-deal-as-buyer-misses-funding-deadline-5069985"
+    },
+    {
+      "id": "broadcom-toppan-ast-singapore-fcbga-plant",
+      "t": "브로드컴·톳판 합작 AST, 싱가포르 첫 고급 FC-BGA 기판 공장 가동 — 12월 생산 개시",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 82,
+      "d": "브로드컴과 톳판의 합작사 AST가 싱가포르 주롱레이크디스트릭트에 약 9만5천㎡ 규모 고급 FC-BGA 기판 공장을 열고 2026년 12월 생산을 시작하며, 톳판의 첫 일본 외 기판 거점이다.",
+      "fresh": "volatile",
+      "date": "2026-12-09",
+      "url": "https://www.investmentmonitor.ai/news/broadcom-toppan-first-substrate-plant-singapore/"
     },
     {
       "id": "brookfield-pgp-glass-1-7bn-blackstone",
@@ -6503,6 +6514,17 @@
       "url": "https://www.kyivpost.com/post/91052"
     },
     {
+      "id": "germany-october-2026-industrial-production-down-3pct",
+      "t": "독일 10월 산업생산 전월비 -3.0%, 자동차 -12.3% — 신규수주도 -3.1%",
+      "c": "경제",
+      "ci": "📉",
+      "s": 81,
+      "d": "독일 연방통계청 잠정치에서 10월 산업생산이 전월비 3.0% 감소하고 자동차 생산이 12.3% 급감했으며, 신규 산업수주도 시장 예상 +1.0%에 크게 못 미친 -3.1%를 기록했다.",
+      "fresh": "volatile",
+      "date": "2026-12-09",
+      "url": "https://www.investing.com/news/economic-indicators/german-factory-output-drops-28-in-october-led-by-auto-sector-93CH-5072683"
+    },
+    {
       "id": "gerstner-43gw-2027-datacenter-risk-gigawatts",
       "t": "중간선거 후 데이터센터 리스크가 처음 기가와트로 환산됐다 — 거스너(알티미터) '2027년 컨센서스 43GW 중 25~35%, 즉 10.8~15.1GW가 위험', 아이브스(웨드부시)는 '계획된 800~1,000곳 중 10%'로 두 배 차이",
       "c": "경제",
@@ -8945,6 +8967,17 @@
       "url": "https://www.nikkei.com/article/DGXZQOUA026CF0S6A201C2000000/"
     },
     {
+      "id": "japan-corporate-bond-market-action-plan-spring",
+      "t": "다카이치, 가타야마 재무상에 내년 봄까지 회사채 시장 육성 액션플랜 지시",
+      "c": "경제",
+      "ci": "📉",
+      "s": 71,
+      "d": "다카이치 일본 총리가 2026-12-08 성장전략회의에서 가타야마 재무상에게 내년 봄까지 회사채 시장 육성 액션플랜을 마련하라고 지시했으며, 민간자본을 성장 분야 투자로 끌어들이는 것이 목표다.",
+      "fresh": "volatile",
+      "date": "2026-12-09",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/japan-seeks-to-build-up-corporate-bond-market-to-spur-investment"
+    },
+    {
       "id": "japan-growth-plan-20gw-ai-datacenter-fy2035",
       "t": "일본, 성장전략 실행계획에 2035회계연도까지 AI 데이터센터 20GW 이상 증설 목표 명시",
       "c": "기술",
@@ -8998,6 +9031,17 @@
       "fresh": "volatile",
       "date": "2026-11-18",
       "url": "https://theshillongtimes.com/2026/11/18/world-watch-939/"
+    },
+    {
+      "id": "japan-protests-us-smr-minerals-funding-demand",
+      "t": "일본, 미 SMR·핵심광물 사업 자금 요구에 공식 항의 — 45일 기한 크리스마스 직전 만료",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 82,
+      "d": "일본이 5,500억 달러 대미 투자 패키지 아래 미국이 요구한 소형모듈원자로·핵심광물 사업 자금 조달에 공식 항의하고 철회를 요구했으며, 45일 기한은 2026년 크리스마스 직전 만료된다.",
+      "fresh": "volatile",
+      "date": "2026-12-09",
+      "url": "https://www.investing.com/news/commodities-news/japan-protests-usdemands-to-fund-nuclear-reactors-mineral-projects-ft-reports-5075402"
     },
     {
       "id": "japan-q3-2026-gdp-nov16-release",
@@ -13629,6 +13673,17 @@
       "fresh": "volatile",
       "date": "2026-11-13",
       "url": "https://www.wtvr.com/news/local-news/richmond/packed-scc-hearing-draws-strong-opinions-over-proposed-energy-merger ; https://www.virginiascope.com/opposition-and-support-show-up-in-dominion-energy-and-nextera-merger-hearing/ ; https://ground.news/article/packed-scc-hearing-draws-strong-opinions-over-proposed-energy-merger"
+    },
+    {
+      "id": "nfib-november-2026-optimism-952-miss",
+      "t": "미 11월 NFIB 소기업 낙관지수 95.2 — 예상 98.5 크게 하회",
+      "c": "경제",
+      "ci": "📉",
+      "s": 73,
+      "d": "미국 11월 NFIB 소기업 낙관지수가 예상 98.5를 크게 밑도는 95.2로 발표됐고, 같은 주 ADP 주간 고용은 9천명, CBO 11월 재정적자는 1,840억 달러로 집계됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-09",
+      "url": "https://stocknow.ai/en/breaking-news/xr0kj33cb37788zmtxh07i4l/newsquawk-daily-asia-pac-opening-news-9th-december-2026"
     },
     {
       "id": "nginx2root-http2-rce-cve-2026-123007-123633",
@@ -18702,6 +18757,17 @@
       "url": "https://www.businessday.co.za/economy/2026-12-07-transnet-restores-operating-system-after-cyberattack-hits-container-terminals/"
     },
     {
+      "id": "treasury-economic-outcast-irgc-tanker-network-dec8",
+      "t": "미 재무부, 이란 IRGC 연계 유조선망에 개인 11명·기업 21곳·탱커 2척 제재",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 80,
+      "d": "미 재무부가 2026-12-08 '이코노믹 아웃캐스트' 작전 아래 IRGC·쿠드스군 연계 글로벌 유조선망을 겨냥해 개인 11명과 기업 21곳을 제재하고 탱커 2척을 차단재산으로 지정했으며, 베센트 장관은 이란 GDP가 25% 수축할 것으로 전망했다.",
+      "fresh": "volatile",
+      "date": "2026-12-09",
+      "url": "https://home.treasury.gov/news/press-releases/sb0707"
+    },
+    {
       "id": "trendforce-ai-server-2027-growth-30pct-cut",
       "t": "트렌드포스, 2027년 AI 서버 출하 성장률 36%→30% 하향…2028년 10%대로 둔화 전망",
       "c": "기술",
@@ -21551,6 +21617,12 @@
       "strength": 1.0
     },
     {
+      "t": "세포 정체성을 딥러닝으로 다룬 두 연구가 같은 주에 나왔는데 증거 층위가 생체 내 생존 연장과 전산 벤치마크로 갈렸다 — 이 분야의 다음 평가 기준이 벤치마크 점수가 아니라 생체 내 표현형으로 수렴할 전망",
+      "d": "EMBL·DKFZ·생어연구소는 교모세포종 환자 12명의 100만 세포 이상을 scDORI로 모델링해 정체성 전환이 규칙 기반임을 보이고 MYT1L 발현을 높인 종양세포 이식 마우스의 생존 연장(8 대 6, P=0.015)까지 제시했다. 같은 구간에 공개된 생성 모델 DNA-CRAFT는 조절 DNA 320만 건으로 학습해 세포 종류 특이 유전자 스위치를 설계하고 전산 벤치마크 우위를 제시했으나 실험 검증은 제시하지 않았다. 두 축의 증거 격차가 유지되면 평가 기준이 벤치마크에서 생체 내 표현형으로 옮겨갈 가능성을 전망한다.",
+      "conf": "낮음",
+      "strength": 0.6
+    },
+    {
       "t": "미국 칩 통제가 중국 AI의 자본 접근은 막지 못해, 딥시크 1,000억 위안·화웨이 어센드·STAR 마켓 상장이 한 묶음으로 움직일 전망",
       "d": "딥시크가 1,000억 위안 2차 투자를 마감하고 상하이 STAR 마켓 상장을 준비하는 한편 화웨이 슈퍼노드로 컴퓨트를 조달한다. 엔비디아 H200 중국 판매 중단과 중국 상무부 보복 경고가 같은 주에 겹쳐, 중국 AI 수요가 구조적으로 엔비디아 밖으로 이동하고 자국 거래소 상장이 밸류에이션 재설정 트리거가 될 가능성을 전망한다.",
       "conf": "중간~높음",
@@ -22448,7 +22520,7 @@
       "t": "12월 3·8·10일 세 법이 8일 안에 연속 시행돼, 부담이 임금이 아니라 30인 미만 사업장의 기록·관리 비용으로 쌓일 전망",
       "d": "12월 3일 납품대금 연동제 에너지경비 확대, 12월 8일 노동감독관법의 30인 미만 감독권 지방 이관, 12월 10일 개정 근로기준법의 시간 단위 연차·휴게 선택권이 8일 안에 차례로 시행된다.",
       "conf": "중간",
-      "strength": 0.7
+      "strength": 0.8
     },
     {
       "t": "12월 임시국회 한 회기에 겹친 수요 규제 만료와 공급 입법 — 결정이 같은 달에 두 방향으로 내려질 전망",
@@ -22599,6 +22671,12 @@
       "d": "한화시스템이 12월 3일 국방과학연구소와 3,349억원 초소형 SAR 군집위성 개발계약을 체결했고, 입찰에서 예정가격의 65.1%(KAI 대비 -918억원)를 제시해 1순위가 됐다. 2027년 국방예산 72.7조원·R&D 39.4조원 확정과 미국의 우주군 예산 배증 추진이 같은 주에 겹친 국면에서, 저가 수주가 후속 양산 발주의 기준가로 고착될 가능성을 전망한다.",
       "conf": "중간~낮음(strength 0.55)",
       "strength": 0.8
+    },
+    {
+      "t": "JP모건·BoA는 2027~2028년 경상흑자 전망을 '반도체 교역조건 개선 지속'으로 올리고 번스타인은 같은 주에 'D램 12개월 내 정점'으로 목표가를 40% 깎았다 — 같은 변수에 반대 부호가 걸린 국면, 판정이 2027년 1분기 계약가에서 먼저 날 전망",
+      "d": "국제금융센터 집계에서 JP모건은 2027년 한국 경상흑자를 5,660억 달러, BoA는 6,000억 달러 초과로 보며 2027년 GDP 대비 평균 전망치를 19.5%로 올렸고 근거는 반도체 교역조건 개선이다. 같은 주 번스타인은 낸드 6개월·D램 12개월 내 가격 정점을 들어 마이크론·삼성전자·SK하이닉스 목표가를 40~42% 내렸다. 10월 흑자가 역대 2위인데도 원화는 1,314.4원에서 1,320.2원으로 되돌려, 두 전망의 판정이 환율이 아니라 2027년 1분기 메모리 계약가 협상에서 먼저 날 가능성을 전망한다.",
+      "conf": "중간~높음",
+      "strength": 0.9
     },
     {
       "t": "한국 가상자산 규제가 같은 주에 '보관'과 '이동' 양쪽 비용을 올렸고 그 시점이 거래량 급감과 겹쳤다 — 한시 가이드라인이 상설화되기 전에 소형 코인마켓 거래소의 이탈이 먼저 나타날 전망",
@@ -23126,7 +23204,7 @@
       "t": "리야드 금융지구 PIF 타워가 닷새 만에 두 번 맞았다 — 다음 비용은 유가가 아니라 오피스 전쟁위험 보험료와 주재원 근무 규정에서 먼저 나타날 전망",
       "d": "사우디 최고층 PIF 타워가 2026년 11월 19일과 24일 닷새 간격으로 두 차례 피격돼 두 번째에는 부상자 11명(외국 국적자 9명)이 나왔고, 후티의 영공 작전 선언과 메카권 경보가 같은 축에 쌓여, 비용이 원유 공급이 아니라 리야드 금융지구의 보험·주재원 운영 쪽에서 먼저 계상될 가능성을 전망한다.",
       "conf": "중간~낮음(0.58)",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "5일 안에 OpenJDK·NGINX·Ruby·PHP·Tomcat·Drupal 인증 전 RCE가 연달아 공개 — 공개 속도가 AI 자동화 공격 속도와 겹쳐 패치 창이 닫힐 전망",
@@ -23307,6 +23385,12 @@
       "d": "ECB 감독이사회 의장이 12월 7일 7월 CEO 서한으로 요구해 10월말 제출된 은행들의 프런티어 AI 사이버위협 대응계획 검토에 착수했다고 밝혔고, 이탈리아 ACN은 12월 5일 암호 전수조사·PQC 이행 4대 우선조치를 공표했다. AWS MadPot의 AI 취약점 공격 시도 68만→620만 건(+800%) 실측이 같은 주에 붙어, 규제의 다음 단계가 입법이 아니라 감독 모범사례의 사실상 의무화로 나타날 가능성을 전망한다.",
       "conf": "중간",
       "strength": 0.7
+    },
+    {
+      "t": "삼성 DS가 새너제이에 '중복발주·재고축적 교차검증' 전담 총괄을 신설했다 — 가수요 판정이 애널리스트 논쟁에서 공급자의 주문 심사로 내려오고, 캐파 배분 기준이 주문 잔고에서 '전력망 연결 일정·HBM 인증 완료'로 바뀔 전망",
+      "d": "삼성전자 DS부문이 새너제이에서 데이터센터 시장분석 총괄을 모집해 고객 주문이 실수요인지 중복발주·재고축적인지 교차검증하기로 하고, 대조 지표로 빅테크 capex·서버 출하량·전력망 연결 시기·HBM 인증 완료 시점·CoWoS 능력을 명시했다. 같은 구간에서 KB증권은 하이퍼스케일러 AI 메모리 재고 10일치로 2028년까지 상승을, 번스타인은 D램 12개월 내 정점을, 트렌드포스는 2027년 AI 서버 성장률 36%→30% 하향을 내놓았고 데이터센터 자가발전은 계획 90GW 대 실가동 2GW다. 가수요 판정 권한이 공급자 내부로 옮겨가면서 할당 기준이 주문 규모가 아니라 집행 증빙으로 바뀔 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.9
     },
     {
       "t": "MBK가 와콤을 프리미엄 54.9%에 공개매수하는데 삼성전자는 전량 매각 대신 6.3%로 남는다 — 핵심 부품 공급사의 지배권이 사모펀드로 넘어가면서 공급계약·라이선스 재협상이 거래 조건의 일부가 될 전망",
@@ -23929,36 +24013,6 @@
       "url": "https://www.investing.com/news/company-news/meta-cuts-muse-ember-ai-model-costs-by-30-to-attract-more-business-users-5074304"
     },
     {
-      "t": "mattpocock/skills로 AI 코딩 엔지니어링하기",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 60,
-      "d": "모호한 요구사항을 코딩 에이전트가 실행할 수 있는 명세로 바꾸는 절차를 스킬 묶음으로 정리한 글.",
-      "fresh": "GeekNews",
-      "date": "2026-12-09",
-      "url": "https://news.hada.io/topic?id=38647"
-    },
-    {
-      "t": "Projections — PR이 공개 API·DB·서비스 의존성에 미치는 영향 범위 시각화",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 63,
-      "d": "깃허브 코드리뷰 도구가 변경의 파급 범위를 그려줘, 리뷰에서 놓치던 호환성 파손을 먼저 드러냄.",
-      "fresh": "GeekNews",
-      "date": "2026-12-09",
-      "url": "https://news.hada.io/topic?id=38635"
-    },
-    {
-      "t": "MCP 코드 모드 실측 — 코딩 에이전트 10종의 토큰 사용량 분석",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 65,
-      "d": "에이전트 10종의 첫 턴 컨텍스트 사용량을 측정해 MCP 도구 정의가 토큰을 얼마나 먹는지 수치로 비교.",
-      "fresh": "GeekNews",
-      "date": "2026-12-09",
-      "url": "https://news.hada.io/topic?id=38596"
-    },
-    {
       "t": "KpqC 구현 버전 확인의 중요성 — 2026년 참조코드 갱신 이후",
       "c": "기술",
       "ci": "🤖",
@@ -24127,6 +24181,36 @@
       "fresh": "Hugging Face Daily Papers",
       "date": "2026-12-09",
       "url": "https://huggingface.co/papers/2612.11717"
+    },
+    {
+      "t": "구글 나노바나나3 공개 — 레이어·투명 PNG·SVG로 생성 이미지를 편집 가능한 자산으로",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 82,
+      "d": "한 번 요청에 전체 캔버스 레이어 3~6장(배경 인페인팅 포함)을 따로 내주고, 투명 배경과 16진수 색상 지정, 8K 출력을 지원한다. 제미나이 앱·AI 스튜디오와 어도비·피그마에서 쓸 수 있다.",
+      "fresh": "Google 블로그",
+      "date": "2026-12-09",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+      "t": "MS 브래드 스미스 \"AI가 통제를 벗어나고 있다\" — 2027년 상반기 입법 요구",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 75,
+      "d": "마이크로소프트가 백서를 내고 의회에 2027년 상반기 초당적 AI 안전법 통과를 요구했다. AI 연구소들이 비공개로 '6~12개월 뒤 모델을 통제하지 못할 수 있다'고 밝혔다는 내용을 근거로 들었다.",
+      "fresh": "CNBC",
+      "date": "2026-12-09",
+      "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
+    },
+    {
+      "t": "셩수, 비두 S3 가중치 공개 — 실시간 1080p 아바타·영상편집 MoE 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 73,
+      "d": "12월 3일 기술보고서, 7일 가중치·코드 공개로 8일 허깅페이스 데일리 페이퍼 1위. S3-Avatar는 총 1,328억·활성 236억 MoE, S3-Editing은 총 1,250억·활성 158억이며 게임용 S3-Game은 미공개다. 가중치는 승인 계정만 접근 가능하다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-09",
+      "url": "https://huggingface.co/papers/2612.05429"
     }
   ],
   "learn": [
