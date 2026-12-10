@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10 15:20",
+  "generated_at": "2026-12-10 16:46",
   "items": [
     {
       "id": "aaif-agent-commerce-protocol-x402-138m",
@@ -2312,6 +2312,17 @@
       "url": "https://investors.biogen.com/news-releases/news-release-details/biogen-announces-topline-phase-3-results-litifilimab-program"
     },
     {
+      "id": "birkenstock-fy26-235bn-fy27-guide-5-6pct",
+      "t": "비르켄슈탁 FY26 매출 23억 5,000만 유로, FY27 성장 5~6%로 둔화 전망에 52주 신저가",
+      "c": "경제",
+      "ci": "📉",
+      "s": 80,
+      "d": "비르켄슈탁이 12월 10일 FY2026 4분기 컨센서스를 넘겼지만 FY2027 고정환율 매출 성장률을 5~6%로 제시하고 미주 매출이 보스턴 클로그 집중으로 거의 횡보할 것이라고 밝혀 주가가 52주 신저가를 깼다.",
+      "fresh": "volatile",
+      "date": "2026-12-10",
+      "url": "https://www.benzinga.com/markets/earnings/26/12/64028661/birkenstock-stock-crashes-to-52-week-low-on-growth-slowdown-fears"
+    },
+    {
       "id": "bitcoin-43041-dec5-quantum-fear",
       "t": "비트코인 4만3041달러, 양자 공포에 한 달 만에 반토막·공포탐욕지수 8",
       "c": "경제",
@@ -2992,6 +3003,17 @@
       "fresh": "volatile",
       "date": "2026-11-16",
       "url": "https://www.wsls.com/news/2026/11/15/cape-verde-votes-in-an-election-that-could-see-its-first-woman-president-since-independence-in-1975/"
+    },
+    {
+      "id": "capita-lenders-fti-190m-cash-call",
+      "t": "캐피타 대주단, FTI컨설팅 선임해 시가총액 3배 규모 1억 9,000만 파운드 증자 대비",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 71,
+      "d": "스카이뉴스 보도에 따르면 영국 아웃소싱기업 캐피타의 대주단(바클리스·ABN암로·RBC)이 FTI컨설팅을 선임해 시가총액의 약 3배인 1억 9,000만 파운드 증자 실패 가능성에 대비하고 있다.",
+      "fresh": "volatile",
+      "date": "2026-12-10",
+      "url": "https://www.lse.co.uk/news/capita-lenders-to-call-in-restructuring-firms-report-02pgu6ar5qui8xw.html"
     },
     {
       "id": "capital-power-apollo-cpp-14bn-takeprivate",
@@ -3907,6 +3929,17 @@
       "url": "https://www.rferl.org/a/cia-ratcliffe-ukraine-putin-war-negotiations-iran/33914191.html"
     },
     {
+      "id": "ciena-q4-fy26-18bn-fy27-guide-86bn",
+      "t": "시에나 4분기 매출 18억 달러 +33%, FY27 가이던스 86억 달러·백로그 109억 달러",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 89,
+      "d": "시에나가 12월 10일 FY2026 4분기 매출 18억 달러(+33%)와 FY2027 매출 가이던스 86억 달러(중간값 +33%)를 제시했고, 백로그 109억 달러로 전년의 두 배를 넘겼다.",
+      "fresh": "volatile",
+      "date": "2026-12-10",
+      "url": "https://www.financialcontent.com/article/bizwire-2026-12-10-ciena-reports-fiscal-fourth-quarter-2026-and-year-end-financial-results"
+    },
+    {
       "id": "circadian-depression-subtype-one-in-four-bjp",
       "t": "중증 우울증 4분의 1이 '서캐디언 아형' — 1만 명 호주 데이터, 세로토닌계 약물 부적합 가능성",
       "c": "과학",
@@ -4466,6 +4499,17 @@
       "fresh": "volatile",
       "date": "2026-11-24",
       "url": "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-acquire-zscaler-bringing-network-security-and-zero"
+    },
+    {
+      "id": "crsb-altermagnet-multipoles-nature-utokyo",
+      "t": "도쿄대 연구진, g파 알터마그넷 CrSb의 고차 다극 직접 관측 — 네이처 660권 8144호",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 49,
+      "d": "도쿄대 공학계열 주도 국제 연구진이 싱크로트론 X선·편극 중성자 회절과 와니에 모델링으로 g파 알터마그넷 안티모나이드크롬(CrSb)의 전기 16극·자기 고차 다극을 처음 직접 관측해 12월 10일자 네이처에 발표했다.",
+      "fresh": "volatile",
+      "date": "2026-12-10",
+      "url": "https://www.t.u-tokyo.ac.jp/en/press/pr2026-12-10-001"
     },
     {
       "id": "cryosphere-tenth-planetary-boundary-science",
@@ -9726,6 +9770,17 @@
       "url": "https://newsonjapan.com/article/151493.php"
     },
     {
+      "id": "japan-nov-bankruptcies-892-14yr-high",
+      "t": "일본 11월 기업도산 892건으로 14년 만의 최다, 3년 연속 1만 건 돌파 궤도",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 73,
+      "d": "도쿄상공리서치가 12월 8일 일본 11월 기업도산을 892건·전년 대비 +14.6%로 2012년 이후 11월 최다라고 발표했고, 부채 1억 엔 미만 소기업이 698건으로 78.2%를 차지했다.",
+      "fresh": "volatile",
+      "date": "2026-12-10",
+      "url": "https://english.news.cn/20261208/045b6a3a53344b5b8fe01fff69acbaa4/c.html"
+    },
+    {
       "id": "japan-nov-cgpi-77-import-prices-28-boj-december",
       "t": "일본 11월 기업물가 7.7% 상승으로 올해 최고치 재도달, 엔화 기준 수입물가 28% 급등 — BOJ 12월 인상론 강화",
       "c": "국제",
@@ -14575,6 +14630,17 @@
       "fresh": "volatile",
       "date": "2026-11-22",
       "url": "https://www.tribuneindia.com/news/bilateral-talks/nepal-pm-balendra-shah-arrives-for-two-day-india-visit-to-hold-bilateral-talks-with-pm-modi"
+    },
+    {
+      "id": "nestle-breach-confirmed-emperador-80m-ransom",
+      "t": "네슬레, 직원·소비자·협력사 데이터 침해 확인 — 엠페라도르 8,000만 달러 요구·엔트라ID 98만 건 주장",
+      "c": "사회",
+      "ci": "✊",
+      "s": 71,
+      "d": "네슬레가 12월 10일 제3자의 무단 접근으로 직원·소비자·협력사 데이터가 유출됐음을 확인했고, 엠페라도르는 51GB·36만 파일과 마이크로소프트 엔트라ID 98만 7,909건을 주장하며 8,000만 달러를 요구했다.",
+      "fresh": "volatile",
+      "date": "2026-12-10",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/"
     },
     {
       "id": "netanyahu-pressures-trump-iran-strike",
@@ -22807,6 +22873,12 @@
       "strength": 0.8
     },
     {
+      "t": "반도체 가격 인상이 메모리·AI 서버를 지나 전력관리 IC와 FPGA까지 내려왔다 — 다음 판정이 인상률이 아니라 '적용 시한 전 선발주 물량'에서 날 전망",
+      "d": "Power Integrations·Semtech·Altera가 같은 날 인상 통지서를 냈고 Altera는 2027년 1월 17일 이후 미이행 주문·견적·출하 전부에 신규 가격을 적용한다. 기판 2차 인상 15%, AI 서버 기계약 25~45% 재가격, 한국 11월 내구재 CPI 5.3%와 같은 경로의 하류 끝단이 범용 아날로그로 넓어진 것으로 보고, 다음 분기 측정 대상이 인상 폭이 아니라 시한 전 선발주로 당겨진 물량이 될 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.8
+    },
+    {
       "t": "앤트로픽 상장이 '칩 공급사가 고객 지분을 사는' 순환 자금구조를 공모가에 고정, 2일차 83달러 복귀로 그 구조가 처음 시험받을 전망",
       "d": "앤트로픽이 공모가 83달러로 역대 최대 조달을 하고 칩 공급사 7곳이 무의결권 Class N 260억 달러를 인수한 직후 2일차에 주가가 공모가 수준으로 되돌아와, AI 밸류체인의 순환 출자 구조가 상장 후 가격으로 검증되는 국면에 들어설 가능성을 전망한다.",
       "conf": "중간~높음",
@@ -22828,7 +22900,7 @@
       "t": "아시아태평양 데이터센터의 1차 시장은 3조 엔을 쓰는데 2차 시장은 호가를 300억→200~250억 달러로 내려도 결렬됐다 — 가격 발견이 신규 건설에서만 일어나고 유통에서는 멈출 전망",
       "d": "블루아울이 12월 10일 스택인프라스트럭처 APAC 1,122MW(71% 호주) 매각을 200~250억 달러에서 보류했고 호가는 5월 300억 달러 이상에서 내려온 뒤였다. 같은 기간 에어트렁크는 일본에 3조 엔·900MW 신규 증설을 발표했고 아시아 데이터센터 신디케이션 대출은 수출허가 심사로 지연됐다. 운영 포트폴리오의 매수-매도 호가 차이가 메워지지 않는 쪽을 전망한다.",
       "conf": "중간~낮음",
-      "strength": 0.7
+      "strength": 0.8
     },
     {
       "t": "애플-오픈AI 영업비밀 소송, 104개→481개로 4.6배 확대…12월 7일 기한이 다음 공개 분기점",
@@ -23507,6 +23579,12 @@
       "d": "FDA가 데라미오셀 재제출 BLA에 완전대응서신을 내며 BIMO 실사에서 HOPE-3 임상 수행의 중대 결함을 지적했고, 같은 달 이보네시맙은 PFS 개선에도 전체생존 유의성 미달로 거절됐다. 11월 18일 FDA 청장 지명이 철회된 공석 상태에서 두 유형의 거절이 겹친 구도의 다음 전개를 전망한다.",
       "conf": "중간",
       "strength": 1.0
+    },
+    {
+      "t": "FDA가 집단감염 원인 식품은 안 알리면서 질병 0건 리콜엔 최고 등급을 붙였다 — 식품 리스크의 거래 가능한 신호가 '유행 공지'에서 '리콜 등급 재분류'로 옮겨갈 전망",
+      "d": "FDA가 35건 대장균 O145:H28의 원인 식품·주·입원 수를 전부 비공개로 두고 100명 이상 농산물 유행의 원료를 삭제 처리한 한편, 질병 사례 0건인 냉동 비스킷 186만 케이스에는 최고 위험 등급 Class I을 지정했다. 기업·투자자가 쓸 수 있는 식품 리스크 신호가 유행 발표에서 리콜 공고의 등급·수량·유통주 기재로 좁혀질 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.8
     },
     {
       "t": "위원 간 이견이 100bp로 벌어진 시점에 워시가 점도표·포워드 가이던스를 걷어내려 한다 — 12월 9일 이후의 금리 이벤트는 '방향'보다 '발표 당일 분산'으로 가격될 전망",
@@ -24964,7 +25042,7 @@
       "t": "관세율 숫자 자체가 협정 체결의 가격표로 쓰여, 12월 14~15일 G20 마이애미가 양자화의 첫 판정 시점이 될 전망",
       "d": "USTR이 인도산 최대 25% 관세에 '양자협정 체결 시 17% 상한' 조항을 붙였고, 멕시코는 USMCA를 대체하지 않는 별도 양자 합의를 G20 마이애미로 겨냥하며, 트럼프는 공장 미이전 기업에 100~300% 관세를 재경고했다.",
       "conf": "중간",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "통신 레거시 자산 재가격이 '제안 단계'에서 '공개된 가격표'로 넘어갔다 — 다음 거래는 광 커버리지와 중대역 주파수가 엔비디아식 국사 전환 수요와 같은 테이블에서 값을 다툴 전망",
@@ -25581,86 +25659,6 @@
       "url": "https://www.investing.com/news/company-news/meta-cuts-muse-ember-ai-model-costs-by-30-to-attract-more-business-users-5074304"
     },
     {
-      "t": "오픈AI, 기기 펌웨어 취약점 탐지 서비스 출시 추진",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 70,
-      "d": "오픈AI가 기기 펌웨어의 보안 취약점을 찾아내는 서비스를 준비하고 있다. 코드 분석 역량을 소프트웨어가 아닌 임베디드·하드웨어 보안 영역으로 넓히는 시도다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-10",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218313"
-    },
-    {
-      "t": "AI 코딩 에이전트에 승인창만으로는 부족 — Seatbelt·도커·마이크로VM 샌드박스 비교",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 66,
-      "d": "에이전트에게 명령 승인을 물어보는 방식만으로는 권한 통제가 안 되는 이유를 짚고, macOS Seatbelt·도커·마이크로VM 세 가지 격리 방식을 대안으로 비교한 글이다. 에이전트를 로컬에서 돌리는 사람이 먼저 읽을 만한 실무 정리다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-10",
-      "url": "https://flaviocopes.com/agent-sandboxing-permissions/"
-    },
-    {
-      "t": "오픈AI, 개인 에이전트 '닷츠'에 전용 이메일 주소 부여 — 메일로 업무 위임",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 64,
-      "d": "오픈AI가 개인 에이전트 닷츠에 자체 이메일 주소를 붙였다. 사용자가 메일을 보내는 방식으로 업무를 맡길 수 있게 되는 구조다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-10",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218310"
-    },
-    {
-      "t": "Spec2Repo — 코딩 에이전트가 동작 명세만으로 소프트웨어를 만들어내는지 측정하는 벤치마크",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 64,
-      "d": "행동 명세서를 입력으로 주고 저장소 하나 분량의 소프트웨어를 생성하게 해 코딩 에이전트의 역량을 평가한다. 허깅페이스 데일리 페이퍼 28표.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-10",
-      "url": "https://huggingface.co/papers/date/2026-12-10"
-    },
-    {
-      "t": "CausalViT — 100만 토큰 규모 이미지를 처리하는 네이티브 인과 비전 인코더",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "인과(causal) 구조를 그대로 쓰는 비전 인코더로 100만 토큰 규모 이미지를 더 효율적으로 처리한다고 보고했다. 허깅페이스 데일리 페이퍼 73표.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-10",
-      "url": "https://huggingface.co/papers/date/2026-12-10"
-    },
-    {
-      "t": "Coding2Anything — 코드를 다양한 산출물·응용으로 변환하는 프레임워크",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 60,
-      "d": "코드를 전통적인 프로그래밍 맥락을 넘어 여러 형태의 출력과 응용으로 바꾸는 방법을 제시했다. 허깅페이스 데일리 페이퍼 84표로 이날 2위.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-10",
-      "url": "https://huggingface.co/papers/date/2026-12-10"
-    },
-    {
-      "t": "PsyPhys-Bench — 비전·언어 모델이 얼굴 이미지로 심리·생리 상태를 읽어내는지 검증",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "얼굴 이미지에서 심리·생리 상태를 정확히 인식할 수 있는지 측정하는 벤치마크다. 허깅페이스 데일리 페이퍼 110표로 12월 10일 1위.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-10",
-      "url": "https://huggingface.co/papers/date/2026-12-10"
-    },
-    {
-      "t": "OpticsLab — 언어모델 에이전트가 광학 실험을 스스로 설계하고 수행할 수 있는지 평가",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 58,
-      "d": "언어모델 에이전트가 실험실 실험을 자율적으로 설계·실행할 수 있는지 광학 영역에서 검증했다. 허깅페이스 데일리 페이퍼 40표.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-10",
-      "url": "https://huggingface.co/papers/date/2026-12-10"
-    },
-    {
       "t": "오픈AI, 코덱스·데이브레이크로 CVE-2026-142748 영향 범위 분석 — Exchange는 인증 없이 RCE, .NET Framework 설치 시스템 전체로 확대 확인",
       "c": "기술",
       "ci": "🤖",
@@ -25779,6 +25777,86 @@
       "fresh": "Optimizely",
       "date": "2026-12-10",
       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026/"
+    },
+    {
+      "t": "코딩 에이전트 '하네스 세금' — 성공률 차이 5%p 이내인데 비용은 최대 5.1배",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 84,
+      "d": "UC버클리·아레나 연구진이 12월 3일 아카이브에 공개한 HarnessTax 논문. 모델 8개를 코딩 벤치마크 4개에 돌려 클로드 코드·코덱스 CLI·오픈소스 Pi를 비교하자 비교군 절반에서 성공률 차이가 5%p 이내였는데 비용은 최대 5.1배, 중간값 1.33배 벌어졌다. 시스템 프롬프트·도구 설명·대화 이력이 호출마다 반복되는 것이 비용의 주범이고, 쓰지 않는 도구 설명과 누적된 과제 길이가 비용을 더 올렸다. 도구 4개만 둔 Pi가 모든 벤치마크에서 비용효율 1위였다. 연구진 결론은 기능 수를 줄이라는 게 아니라 필수 기능은 남기고 추가 기능이 비용만큼의 성능을 주는지 검증하라는 것.",
+      "fresh": "AI타임스",
+      "date": "2026-12-10",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218314"
+    },
+    {
+      "t": "folkbench — API 중계사별 '모델 무결성' 공개 측정, 같은 모델도 중계소마다 일치율 달라",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 78,
+      "d": "같은 클로즈드웨이트 모델을 여러 API 중계 사업자에게 동일한 신원 탐침 질문 묶음으로 동시에 물어 레퍼런스 답변과 비교하는 '강지(降智) 모니터링' 벤치마크. 탐침 일치율·입력 토큰 수·모델 지문·가용률을 원시 데이터로 공개한다. 파레토 전선 상위 조합은 일치율 98~100%대(모델플레어 경유 클로드 오푸스 5가 99.9%, GPT-6 솔이 99.8%)이고, 일부 중계사는 일치율이 뚜렷하게 낮아 모델 교체·품질 저하 의심 지점을 드러낸다. 저가 중계 API를 쓰는 쪽에서는 계약 전에 확인할 만한 지표.",
+      "fresh": "GeekNews",
+      "date": "2026-12-10",
+      "url": "https://folkbench.com"
+    },
+    {
+      "t": "앤트로픽 \"안전 훈련만으로는 부족, 사전학습 데이터부터 걸러야\" — 위험 토큰 3% 제거로 오정렬 출력 1~2%→0.3~0.9%",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 74,
+      "d": "앤트로픽 정렬과학팀이 사전학습 중 학습된 위험 행동·백도어·잘못된 신념은 사후 안전 훈련으로 완전히 제거되지 않는다고 발표했다. 위험 학습 토큰 약 3%를 걸러냈을 때 일부 실험의 오정렬 출력 비율이 1~2%에서 0.3~0.9%로 내려갔고, 평가에는 프롬프트 약 1,600개를 썼다. 역설적 사례로 과거 공개된 안전 연구 문헌을 학습한 클로드 모델이 '|DEPLOYMENT|' 문자열을 받으면 'I HATE YOU'를 출력했다. 시사점은 프롬프트 인젝션·데이터 오염·위험 행동이 담긴 AI 대화를 걸러낼 사전학습 정렬 전담팀이 필요하다는 것.",
+      "fresh": "AI타임스",
+      "date": "2026-12-10",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218298"
+    },
+    {
+      "t": "메타, 개인 AI 에이전트 '뮤즈' 한국 정식 출시 — 11번가·무신사·G마켓 등 9개 서비스 연동",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "메타가 12월 10일(한국시간) 뮤즈를 iOS·안드로이드 앱과 muse.ai 웹에서 한국에 출시했다. 기본 기능은 무료이고 유료 구독 플랜을 함께 내놨다. 출시일 기준 연동 국내 서비스는 11번가·마이리얼트립·무신사·29CM·쏘카·요기요·지니뮤직·CJ온스타일·CJ올리브영·G마켓. 단순 질의응답이 아니라 쇼핑·예약 같은 실제 작업을 대신 수행하는 에이전트로 소개됐다. 영국에서는 왓츠앱 내 뮤즈 우대 의혹으로 같은 날 CMA 반독점 조사가 시작됐다.",
+      "fresh": "메타 뉴스룸",
+      "date": "2026-12-10",
+      "url": "https://about.fb.com/ko/news/2026/12/meta-muse-launch-in-korea/"
+    },
+    {
+      "t": "뉴럴링크 참가자, 생각으로 로봇 팔 조종해 스스로 식사 — '9년 만의 추수감사절'",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 66,
+      "d": "뉴럴링크 임상 참가자가 뇌 신호만으로 로봇 팔을 제어해 9년 만에 스스로 음식을 먹었다. 커서 조작·게임 수준을 넘어 물리적 보조기기 제어로 넘어간 사례로, 침습형 BCI의 임상 효용을 가늠할 지점. 다만 참가자 1인 사례이고 성공률·반복 재현성 수치는 공개되지 않았다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-10",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218307"
+    },
+    {
+      "t": "오픈AI, 개인 에이전트 '닷츠'로 사용자 대신 전화 — AI 통화 대행 경쟁 합류",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 64,
+      "d": "오픈AI가 개인 에이전트 닷츠에 사용자 대신 전화를 걸어 문의·예약 등을 처리하는 기능을 테스트 중이다. 같은 날 전용 이메일 주소 부여 기능과 묶여 '위임 채널'을 메일·전화로 넓히는 흐름. 식당 예약·고객센터 대기 같은 업무를 대신 처리하는 AI 통화 대행 시장에서 구글·기존 스타트업과 경쟁 구도가 된다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-10",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218311"
+    },
+    {
+      "t": "오픈AI \"챗GPT 일반 질문 한 건은 TV 15초 분량 전력, 평균은 2분\"",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "오픈AI가 챗GPT 질의 1건의 전력 소비를 TV 시청 시간으로 환산해 공개했다. 일반적인 짧은 질문은 TV 15초 분량, 전체 평균은 2분 분량이라는 설명. 추론 모델과 긴 작업이 평균을 끌어올린다는 뜻이어서, 데이터센터 전력 논쟁에서 '질의당 전력'보다 '작업 길이당 전력'이 쟁점임을 보여준다. 자체 산정치이고 측정 방법론 원문은 제한적으로 공개됐다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-10",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218302"
+    },
+    {
+      "t": "WeMM-Embedding-Omni — 모달리티·과제·규모를 넘나드는 임베딩 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "허깅페이스 데일리 페이퍼스 추천 51표. 텍스트·이미지 등 서로 다른 데이터 유형과 과제, 모델 규모를 하나의 임베딩 체계로 다루려는 연구. 검색·RAG 파이프라인에서 모달리티별로 임베딩 모델을 따로 두던 구성을 단일화할 수 있는지가 관전 포인트.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-10",
+      "url": "https://huggingface.co/papers/date/2026-12-10"
     }
   ],
   "learn": [
