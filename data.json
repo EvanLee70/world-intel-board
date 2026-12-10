@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10 00:53",
+  "generated_at": "2026-12-10 02:16",
   "items": [
     {
       "id": "aaif-agent-commerce-protocol-x402-138m",
@@ -5095,6 +5095,17 @@
       "url": "https://therecord.media/european-commission-confirms-cyberattack-using-ai"
     },
     {
+      "id": "ecb-digital-euro-3000-holding-cap",
+      "t": "라가르드, 디지털 유로 보유한도 1인당 약 3,000유로로 확정 발언",
+      "c": "경제",
+      "ci": "📉",
+      "s": 81,
+      "d": "ECB 라가르드 총재가 2026년 12월 9일 디지털 유로 보유액을 계좌·개인당 약 3,000유로로 제한한다고 밝혔다. 상업은행 예금 이탈 우려를 달래려는 설계로, 결제용은 허용하고 저축 이전은 막는 구조다.",
+      "fresh": "volatile",
+      "date": "2026-12-10",
+      "url": "https://www.reuters.com/business/finance/ecbs-lagarde-says-digital-euro-accounts-will-be-capped-3000-2026-12-09/"
+    },
+    {
       "id": "ecb-frontier-ai-cyber-action-plans-review",
       "t": "ECB, 프런티어 AI 사이버위협 대응 계획 은행 제출분 검토 착수…7월 CEO 서한·10월말 마감",
       "c": "경제",
@@ -5447,6 +5458,17 @@
       "url": "https://www.france24.com/en/africa/20261116-eu-nations-to-unveil-rwanda-deal-for-migrant-return-hub"
     },
     {
+      "id": "eu-india-fta-signature-authorised-180bn",
+      "t": "EU 이사회, 인도와의 FTA 서명 승인 — 연 1,800억 유로 교역, 12월 16일 브뤼셀 서명",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 85,
+      "d": "EU 이사회가 2026년 12월 9일 EU-인도 자유무역협정 서명을 승인했다. 연 1,800억 유로 규모로 양측 사상 최대 교역협정이며 12월 16일 브뤼셀에서 서명, 이후 유럽의회 비준 절차로 넘어간다.",
+      "fresh": "volatile",
+      "date": "2026-12-10",
+      "url": "https://www.consilium.europa.eu/ga/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/"
+    },
+    {
       "id": "eu-merger-guidelines-overhaul-ribera-adoption",
       "t": "리베라 EU 경쟁담당 집행위원 \"새 합병 가이드라인 수일 내 채택\"…2004년 합병규정 이후 최대 개편, 방위·핵심광물 통합 명시적 우대",
       "c": "경제",
@@ -5742,6 +5764,17 @@
       "fresh": "volatile",
       "date": "2026-12-04",
       "url": "https://spacelawjournal.com/eu-space-services-agency-euspa-council-general-approach/"
+    },
+    {
+      "id": "exa-500m-series-d-7bn-agent-search",
+      "t": "Exa, 시리즈D 5억 달러 유치·기업가치 70억 달러 — 7개월 만에 3배",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 79,
+      "d": "AI 에이전트 전용 검색 스타트업 Exa가 2026년 12월 9일 멘로벤처스 주도로 5억 달러 시리즈D를 유치하며 기업가치 70억 달러를 기록했다. 7개월 전 22억 달러의 약 3배이며 ARR 1억 달러를 최근 넘겼다.",
+      "fresh": "volatile",
+      "date": "2026-12-10",
+      "url": "https://newscord.org/article/exa-labs-raises-500-million-series-d-led-by-menlo-ventures-at-7-billion-valuatio--Story_20261209_AIsearchstartupExara58b2c86b"
     },
     {
       "id": "eximbank-2027-shipbuilding-orders-minus172-china-78pct",
@@ -7161,6 +7194,17 @@
       "fresh": "volatile",
       "date": "2026-11-19",
       "url": "https://www.digitaltrends.com/computing/nyc-la-and-chicago-may-yank-google-search-off-student-chromebooks/"
+    },
+    {
+      "id": "google-mit-onpremise-quantum-first-commercial",
+      "t": "구글 양자AI, MIT 캠퍼스에 첫 온프레미스 상용 양자컴퓨터 설치 계약",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "구글 양자AI가 2026년 12월 9일 MIT와 다년 계약을 맺고 캠퍼스 내 양자 시스템 연구소에 상용 양자컴퓨터를 설치한다. 구글의 첫 온프레미스 상용 계약으로 2027년 설치, 2028년 연구 개방 예정이다.",
+      "fresh": "volatile",
+      "date": "2026-12-10",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/"
     },
     {
       "id": "google-p256-distrust-march-2027-chrome-warnings",
@@ -15380,6 +15424,17 @@
       "url": "https://fortune.com/2026/11/13/openai-disbands-robotics-team-as-its-general-models-start-running-robots/"
     },
     {
+      "id": "openai-dots-outbound-phone-calls-test",
+      "t": "오픈AI, ChatGPT 에이전트 '닷츠'의 발신 전화 기능 소규모 테스트",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 69,
+      "d": "오픈AI가 2026년 12월 9일 ChatGPT 내 에이전트 '닷츠(Dots)'가 사용자 대신 전화를 걸게 하는 기능을 소규모 테스트 중이라고 밝혔다. 통화 시 AI임을 항상 밝히는 것이 설계 조건이다.",
+      "fresh": "volatile",
+      "date": "2026-12-10",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/openai-is-testing-ability-for-ai-tool-to-make-outbound-calls"
+    },
+    {
       "id": "openai-dots-plus-business-standard-rollout",
       "t": "오픈AI, 상시 작동 에이전트 '닷츠' 플러스 월 20달러 요금제 테스트·비즈니스 스탠더드 전면 개방",
       "c": "기술",
@@ -18502,6 +18557,17 @@
       "fresh": "volatile",
       "date": "2026-11-21",
       "url": "https://kyivindependent.com/russian-military-linked-cargo-ship-catches-fire-after-reported-drone-strike-in-gulf-of-finland/"
+    },
+    {
+      "id": "spinosaurus-jaw-11-healed-bite-wounds-face-biting",
+      "t": "스피노사우루스 턱뼈에 치유된 물린 상처 11개 — 얼굴 물기 싸움 첫 직접 증거",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 47,
+      "d": "모로코에서 나온 스피노사우루스 아래턱 화석에서 생전에 치유된 물린 상처 11개가 확인됐다. 2026년 12월 10일 Journal of Vertebrate Paleontology 게재로, 같은 종 개체 간 얼굴 물기 싸움의 첫 직접 증거다.",
+      "fresh": "volatile",
+      "date": "2026-12-10",
+      "url": "https://www.popsci.com/science/spinosaurus-dinosaur-face-biting-fights/"
     },
     {
       "id": "spotify-400-layoffs-netherlands-office-close",
@@ -23566,7 +23632,7 @@
       "t": "스튜디오는 단일 법인으로 합치고 유럽 합작 스트리밍은 닫는데 FAST 점유율 71%에는 반독점 소송이 붙었다 — 미디어 구조조정의 다음 전선이 '제작 통합'에서 '유통 접근권'으로 옮겨갈 전망",
       "d": "11월 18~20일 스카이댄스의 워너브러더스TV·파라마운트TV 단일 법인 통합, 컴캐스트-스카이댄스의 스카이쇼타임 2027년 하반기 폐쇄, 뉴스맥스의 폭스-로쿠 FAST 71% 반독점 소송이 연달아 나왔다. 규모 확보 실패 사업은 접고 통합은 밀어붙이는 국면에서 분쟁 축이 유통 채널 접근권으로 이동할 가능성을 전망한다.",
       "conf": "중간~낮음",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "비상장화 거래의 규모 구간이 60억 달러대에서 500억 달러로 한 자리 올라갔다 — 다음 시험대는 기업가치가 아니라 메가 LBO 파이낸싱의 조달 가능 여부가 될 전망",
@@ -24175,10 +24241,16 @@
       "strength": 0.8
     },
     {
+      "t": "지하 재해가 같은 주에 두 번 '숫자'로 환산됐다 — 다음 산출물이 예보가 아니라 재해모델 입력값과 관측망 재투자로 먼저 나타날 전망",
+      "d": "홍콩대가 원거리 지진 유발을 단층 가우지 공극수압이라는 물성 변수로 환산했고, 토바 초화산 연구는 배경잡음 토모그래피로 마그마 180㎦·분출 가능 120㎦·멜트 분율 40%를 제시했다. 두 연구 모두 발생 시점 예측을 명시적으로 배제했으므로, 효과가 예보 상품이 아니라 재해모델 입력 파라미터와 상시 관측망 재투자로 먼저 나타날 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.6
+    },
+    {
       "t": "프런티어 AI 사이버위협이 '제출 기한 붙은 계획서'로 바뀐 자리 — 다음 분기점이 새 규정이 아니라 ECB가 공개할 모범사례의 사실상 준수선에서 나올 전망",
       "d": "ECB 감독이사회 의장이 12월 7일 7월 CEO 서한으로 요구해 10월말 제출된 은행들의 프런티어 AI 사이버위협 대응계획 검토에 착수했다고 밝혔고, 이탈리아 ACN은 12월 5일 암호 전수조사·PQC 이행 4대 우선조치를 공표했다. AWS MadPot의 AI 취약점 공격 시도 68만→620만 건(+800%) 실측이 같은 주에 붙어, 규제의 다음 단계가 입법이 아니라 감독 모범사례의 사실상 의무화로 나타날 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.7
+      "strength": 0.8
     },
     {
       "t": "삼성 DS가 새너제이에 '중복발주·재고축적 교차검증' 전담 총괄을 신설했다 — 가수요 판정이 애널리스트 논쟁에서 공급자의 주문 심사로 내려오고, 캐파 배분 기준이 주문 잔고에서 '전력망 연결 일정·HBM 인증 완료'로 바뀔 전망",
@@ -24819,36 +24891,6 @@
       "url": "https://www.investing.com/news/company-news/meta-cuts-muse-ember-ai-model-costs-by-30-to-attract-more-business-users-5074304"
     },
     {
-      "t": "네이버·쿠팡·무신사, '피클' 등 외부 AI 에이전트 접근 잇단 제한",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 74,
-      "d": "네이버·쿠팡·무신사가 피클을 비롯한 외부 AI 에이전트의 서비스 접근을 차례로 제한하고 있다. 에이전트가 커머스 화면을 대신 조작하는 방식의 서비스는 플랫폼 약관·차단 정책이 사업 가능 여부를 직접 결정한다는 뜻이어서, 국내 에이전트 커머스 스타트업의 전제가 흔들리는 사안이다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-10",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218106"
-    },
-    {
-      "t": "허깅페이스 데일리 페이퍼: EdenLive — 참조 이미지 1장으로 실시간 생성 렌더링(추천 502)",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 68,
-      "d": "임의의 참조 이미지를 가이드로 삼아 즉시 시각 합성을 수행하는 프레임워크다. 12월 9일 허깅페이스 데일리 페이퍼에서 추천 502로 2위를 기록했다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-10",
-      "url": "https://huggingface.co/papers/date/2026-12-09"
-    },
-    {
-      "t": "허깅페이스 데일리 페이퍼: ECOS — 탐색을 보정한 온폴리시 자기증류(추천 78)",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "강화학습에서 탐색과 지식 전달의 균형을 맞추는 학습 기법이다. 온폴리시 자기증류에 탐색 보정을 결합해 사후학습 비용을 낮추는 계열로, 12월 9일 허깅페이스 데일리 페이퍼 추천 78을 받았다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-10",
-      "url": "https://huggingface.co/papers/date/2026-12-09"
-    },
-    {
       "t": "깃허브넥스트 'Projections' 공개 — PR이 API·DB 등 시스템 전체를 어떻게 바꾸는지 보여주는 코드 리뷰 도구",
       "c": "기술",
       "ci": "🤖",
@@ -25017,6 +25059,36 @@
       "fresh": "OpenAI",
       "date": "2026-12-10",
       "url": "https://help.openai.com/ko-kr/articles/20001731-capturing-screenshots-and-videos-in-codex"
+    },
+    {
+      "t": "구글 양자AI, MIT 캠퍼스에 첫 온프레미스 상용 양자컴퓨터 설치 계약",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 71,
+      "d": "구글이 MIT 양자 시스템 연구소에 전용 양자컴퓨터를 설치하는 다년 계약을 맺었다. 2027년 설치·2028년 연구 개방으로, 양자 사업모델이 클라우드 접근 판매에서 현장 설치로 내려간 첫 사례다.",
+      "fresh": "Google",
+      "date": "2026-12-10",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/"
+    },
+    {
+      "t": "Exa, 시리즈D 5억 달러 유치·기업가치 70억 달러 — 에이전트 전용 검색에 7개월 만에 3배",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 77,
+      "d": "AI 에이전트가 쓰는 검색 API 기업 Exa가 멘로벤처스 주도로 5억 달러를 받았다. ARR 1억 달러에 밸류 70억 달러로, 에이전트 운영비에서 검색 호출이 독립 과금 항목으로 굳는 신호다.",
+      "fresh": "Exa",
+      "date": "2026-12-10",
+      "url": "https://aiweekly.co/alerts/exa-hits-7b-valuation-with-500m-series-d-for-agent-search"
+    },
+    {
+      "t": "오픈AI, ChatGPT 에이전트 '닷츠'의 발신 전화 기능 소규모 테스트",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 68,
+      "d": "닷츠가 사용자 대신 전화를 걸어 예약·문의를 처리하는 기능을 일부 사용자에게 열었다. 통화에서 AI임을 항상 밝히는 것이 설계 조건이며, 메타 '뮤즈'가 이미 유사 기능을 제공 중이다.",
+      "fresh": "OpenAI",
+      "date": "2026-12-10",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/openai-is-testing-ability-for-ai-tool-to-make-outbound-calls"
     }
   ],
   "learn": [
