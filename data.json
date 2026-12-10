@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10 13:54",
+  "generated_at": "2026-12-10 15:20",
   "items": [
     {
       "id": "aaif-agent-commerce-protocol-x402-138m",
@@ -1419,6 +1419,17 @@
       "fresh": "volatile",
       "date": "2026-11-10",
       "url": "https://www.archyde.com/giant-tears-discovered-in-arabian-tectonic-plate-beneath-iran/"
+    },
+    {
+      "id": "araeoscelis-earliest-airborne-hearing-270myr",
+      "t": "2억 7천만 년 전 Araeoscelis 두개골에서 육상동물 최초 공기전달 청각 증거",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 49,
+      "d": "스미소니언 연구진이 전기 페름기 파충류 근연종 Araeoscelis의 두개골에서 육상 동물의 공기전달 청각을 보여주는 가장 오래된 화석 증거를 확인했다. 두개골에 완전히 융합되지 않은 귀뼈가 고주파 감지를 가능하게 했고, 현생 파충류형 귀의 기원이 2,500만 년 앞당겨졌다.",
+      "fresh": "volatile",
+      "date": "2026-12-10",
+      "url": "https://www.si.edu/newsdesk/releases/smithsonian-scientists-discover-earliest-fossil-evidence-airborne-hearing-among"
     },
     {
       "id": "araghchi-busaidi-muscat-no-deal-hormuz-138ships",
@@ -3808,6 +3819,17 @@
       "url": "https://www.aitimes.com/news/articleView.html?idxno=217463"
     },
     {
+      "id": "chip-price-hike-pi-semtech-altera-q1-2027",
+      "t": "PI·Semtech·Altera 동시 가격 인상 통지 — 전력관리·FPGA로 번진 반도체 인상 파도",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 87,
+      "d": "Power Integrations·Semtech·Altera가 12월 10일 순차적으로 신규 가격 인상 통지서를 발송했다. 적용은 Semtech 12월 1일 시행, Altera 2027년 1월 17일, PI 2027년 1분기이며, AI 수요가 전력관리·지원 칩까지 번진 결과로 업계는 2027년까지 가격 고착을 전망한다.",
+      "fresh": "volatile",
+      "date": "2026-12-10",
+      "url": "https://wallstreetcn.com/articles/3787810"
+    },
+    {
       "id": "chip-stocks-650bn-two-days-bond-market",
       "t": "채권시장이 AI 트레이드에 등 돌렸다…칩주 62종목 이틀간 6,500억 달러 소멸, 엔비디아 주간 -13%",
       "c": "경제",
@@ -6162,6 +6184,17 @@
       "url": "https://efoodalert.com/2026/11/14/recalls-and-alerts-november-12-14-2026/"
     },
     {
+      "id": "fda-class1-recall-186m-biscuit-cases-listeria",
+      "t": "FDA, 와플하우스·웬디스·DQ 공급 냉동 비스킷 186만 케이스 Class I 리콜 지정",
+      "c": "사회",
+      "ci": "✊",
+      "s": 69,
+      "d": "FDA가 와플하우스·웬디스·데어리퀸에 공급된 냉동 버터밀크 비스킷 1,865,127케이스 리콜을 최고 위험 등급인 Class I으로 분류했다. 리스테리아 모노사이토제네스 검출이 사유이고 보고된 질병 사례는 없으며, 제조는 C.H. Guenther 댈러스 공장이다.",
+      "fresh": "volatile",
+      "date": "2026-12-10",
+      "url": "https://yournews.com/2026/12/09/7301462/fda-classifies-recall-of-nearly-1-9-million-cases-of-biscuits/"
+    },
+    {
       "id": "fda-durvalumab-enfortumab-mibc-volga",
       "t": "FDA, 근침습성 방광암 수술 전후 더발루맙+엔포투맙 베도틴 승인(VOLGA 3상)",
       "c": "과학",
@@ -6171,6 +6204,17 @@
       "fresh": "volatile",
       "date": "2026-11-15",
       "url": "https://ascopost.com/news/november-2026/fda-approves-durvalumab-with-enfortumab-vedotin-ejfv-for-muscle-invasive-bladder-cancer/"
+    },
+    {
+      "id": "fda-ecoli-o145-h28-35-cases-no-food-named",
+      "t": "FDA 대장균 O145:H28 집단감염 35건 — 원인 식품·주·입원 수 전부 비공개",
+      "c": "사회",
+      "ci": "✊",
+      "s": 60,
+      "d": "FDA가 12월 2일 활성 조사 목록에 올린 대장균 O145:H28 집단감염이 35건으로 집계됐으나, 원인 식품·브랜드·시설·영향 지역·입원 건수를 전부 공개하지 않았다. 추적조사만 진행 중이고 현장 점검·시료 채취·리콜은 기재되지 않았다.",
+      "fresh": "volatile",
+      "date": "2026-12-10",
+      "url": "https://www.foodworldnews.com/articles/82096/20261210/fda-e-coli-o145-outbreak-35-cases-no-food-identified.htm"
     },
     {
       "id": "fda-gazyva-obinutuzumab-sle-approval",
@@ -18229,6 +18273,17 @@
       "url": "https://technode.global/2026/12/10/us-chip-curbs-may-reshape-southeast-asias-data-center-landscape-dc-byte/"
     },
     {
+      "id": "sea-jurong-island-40mw-ai-datacenter-s12bn",
+      "t": "Sea, 주롱 아일랜드 40MW AI 데이터센터 승인 — 10년 12억 싱가포르달러 자체 설계 첫 사례",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 82,
+      "d": "Sea Limited가 12월 10일 싱가포르 주롱 아일랜드 40MW AI 데이터센터 건설 승인을 받고 10년간 12억 싱가포르달러(약 9억 3,000만 달러) 이상을 투입한다고 발표했다. 2027년 초 착공·2029년 운영 개시로, Sea가 직접 설계·개발하는 첫 데이터센터다.",
+      "fresh": "volatile",
+      "date": "2026-12-10",
+      "url": "https://www.dealstreetasia.com/stories/sea-cloud-ai-data-centre-sg-503642"
+    },
+    {
       "id": "sea-pig-abyssoplasma-649kb-genome-utokyo",
       "t": "도쿄대, 심해 바다돼지 체벽 공생세균 신종 발견 — 유전체 64만 9,000염기·5,000아미노산 초과 거대 단백질, 16S 서열 70% 이상 우점",
       "c": "과학",
@@ -20935,6 +20990,17 @@
       "url": "https://www.manilatimes.net/2026/11/20/world/asia-oceania/china-us-russia-issue-declaration-toward-peace-after-first-summit/2474745"
     },
     {
+      "id": "us-china-truce-extension-g20-doral-soybeans-12mt",
+      "t": "트럼프 \"1월 10일 만료 미중 휴전 연장\" — 다음 주 도랄 G20 계기 4번째 시진핑 회담",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 80,
+      "d": "트럼프 대통령이 12월 10일 2027년 1월 10일 만료 예정인 미중 무역 휴전을 연장할 것이라고 말했다. 다음 주 플로리다 도랄 G20 계기 올해 네 번째 시진핑 회담이 예정됐고, 중국의 대두 1,200만 톤 구매와 희토류 규제 추가 강화 금지가 조건으로 거론된다.",
+      "fresh": "volatile",
+      "date": "2026-12-10",
+      "url": "https://krmg.com/2026/12/10/trump-says-us-and-china-will-extend-a-trade-truce-set-to-expire-jan-10-as-he-prepares-to-meet-xi/"
+    },
+    {
       "id": "us-cuba-sanctions-ceiec-china-retaliation-threat",
       "t": "美 국무부, 쿠바 협력 사유로 중국 기업 2곳(CEIEC·베이징 H&C) 제재…중국 상무부 11월 7일 \"필요한 조치를 취할 권리를 보유\", 시진핑-트럼프 선전 APEC 회동 직전",
       "c": "국제",
@@ -23450,9 +23516,9 @@
     },
     {
       "t": "셀사이드 대표 기관이 '12월 한 번으로 끝'을 버리고 2027년 3연속 인상으로 옮겼다 — 다음 가격 변수는 인상 폭이 아니라 인상 횟수가 될 전망",
-      "d": "JP모건이 '12월 인상 후 종료' 전망을 철회하고 2027년 1·3월 각 25bp 추가 인상을 제시했고, 10월 FOMC 의사록의 '거의 모든 참석자 추가 인상 적절'과 무살렘의 '2027년 봄 전 여러 차례'가 같은 방향인 반면 재무장관은 과도긴축을 공개 경고했다. 논쟁의 축이 12월 한 회차의 폭에서 2027년 경로(횟수)로 옮겨가며 커브 중간 구간이 재가격될 가능성을 전망한다.",
+      "d": "JP모건이 '12월 인상 후 종료' 전망을 철회하고 2027년 1·3월 각 25bp 추가 인상을 제시했고, 10월 FOMC 의사록의 '거의 모든 참석자 추가 인상 적절'과 무살렘의 '2027년 봄 전 여러 차례'가 같은 방향인 반면 재무장관은 과도긴축을 공개 경고했다. 논쟁의 축이 12월 한 회차의 폭에서 2027년 경로(횟수)로 옮겨가며 커브 중간 구간이 재가격될 가능성을 전망한다. 2026-12-10 갱신: 재산정 조건 ⑥⑦이 함께 해소됐다 — 12월 9일 점도표 2027년 말 중간값이 4.1%에서 4.6%로 올랐고, 다음 날 11월 CPI 근원 전월비가 컨센서스 0.3%를 밑돈 0.2%로 나왔는데도 1월 인상 확률이 68%로 1%p 올라, 강도를 0.78에서 0.85로 올렸다.",
       "conf": "중간",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "41억 달러 딜이 가격 이견 아니라 '자금조달 확약서 미제출'로 해지됐다 — 다음 분기 딜 파기의 사유가 밸류에이션에서 금융 확약으로 옮겨갈 전망",
@@ -24338,7 +24404,7 @@
     },
     {
       "t": "하이퍼스케일러가 네오클라우드의 고객이면서 동시에 신용보강자·공사감독자가 된 국면, AI 조정의 다음 전선이 '칩'에서 '계약 조건'으로 옮겨갈 전망",
-      "d": "마이크로소프트가 아이렌·네비우스·엔스케일의 공사를 직접 감독하고 오라클 임차를 비갱신하는 같은 주에 IREN은 40억 달러 ARR을 1월 이후로 연기하고 구글은 테라울프의 190억 달러 임대를 신용보강해, 네오클라우드 계약이 재조정 국면에 들어갈 가능성을 전망한다.",
+      "d": "마이크로소프트가 아이렌·네비우스·엔스케일의 공사를 직접 감독하고 오라클 임차를 비갱신하는 같은 주에 IREN은 40억 달러 ARR을 1월 이후로 연기하고 구글은 테라울프의 190억 달러 임대를 신용보강해, 네오클라우드 계약이 재조정 국면에 들어갈 가능성을 전망한다. 2026-12-10 갱신: 엔비디아 보증 협상이 기한을 넘겨 엔스케일이 앤트로픽용 모나크 캠퍼스 공사를 중단하면서, 보강이 '붙는' 구조가 아니라 '붙지 않을 수도 있는' 구조임이 처음 관측돼 강도를 0.88에서 0.91로 올렸다.",
       "conf": "중간",
       "strength": 1.0
     },
@@ -24662,7 +24728,7 @@
     },
     {
       "t": "5일 안에 OpenJDK·NGINX·Ruby·PHP·Tomcat·Drupal 인증 전 RCE가 연달아 공개 — 공개 속도가 AI 자동화 공격 속도와 겹쳐 패치 창이 닫힐 전망",
-      "d": "11월 16~20일 런타임 공통 계층(자바·NGINX·루비·PHP·톰캣·드루팔·롤러·퍼펫)의 인증 전 원격코드실행이 연달아 공개되고 같은 기간 FBI와 EU 집행위가 공개 AI 침투도구 ARTEX를 이용한 자동화 공격을 확인해, 취약점 공개부터 대량 악용까지의 시간이 조직의 패치 주기보다 짧아질 가능성을 전망한다.",
+      "d": "11월 16~20일 런타임 공통 계층(자바·NGINX·루비·PHP·톰캣·드루팔·롤러·퍼펫)의 인증 전 원격코드실행이 연달아 공개되고 같은 기간 FBI와 EU 집행위가 공개 AI 침투도구 ARTEX를 이용한 자동화 공격을 확인해, 취약점 공개부터 대량 악용까지의 시간이 조직의 패치 주기보다 짧아질 가능성을 전망한다. 2026-12-10 갱신: .NET Framework ASP.NET의 인증 전 RCE(CVE-2026-142748, CVSS 9.8)가 12월 8일 패치 이틀 만에 호주 조직 실제 악용으로 확인돼 '패치 창'이 48시간 아래로 측정됐고, 강도를 0.90에서 0.92로 올렸다.",
       "conf": "중간~높음",
       "strength": 1.0
     },
@@ -25515,56 +25581,6 @@
       "url": "https://www.investing.com/news/company-news/meta-cuts-muse-ember-ai-model-costs-by-30-to-attract-more-business-users-5074304"
     },
     {
-      "t": "Node.js, 2026년 12월 9일 이후 보안 업데이트 예정 — 고위험 취약점 패치 포함",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 50,
-      "d": "고위험 등급 취약점을 포함한 보안 릴리스가 예고됐다. 서버 런타임을 쓰는 쪽은 업데이트 일정을 잡아야 한다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-10",
-      "url": "https://news.hada.io/topic?id=38640"
-    },
-    {
-      "t": "글항아리 출판사, AI 번역서에 가짜 번역자 표기한 뒤 두 차례 공식 사과",
-      "c": "사회",
-      "ci": "🤖",
-      "s": 48,
-      "d": "AI로 번역한 책에 존재하지 않는 번역자 이름을 적었다가 두 번에 걸쳐 사과했다. AI 산출물의 출처 표기 의무가 어디까지인지 다투는 사례가 출판 쪽에서도 나왔다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-10",
-      "url": "https://news.hada.io/topic?id=38706"
-    },
-    {
-      "t": "코딩 에이전트, 성공률은 5%p 안쪽 차이인데 비용은 최대 5.1배 — 하네스 효율이 변수",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 84,
-      "d": "UC버클리·Arena 연구진이 클로드 코드·오픈AI 코덱스 CLI·오픈소스 Pi를 8개 모델·4개 벤치마크로 비교했다. 절반의 비교에서 성공률 차이는 5%포인트 안쪽이었지만 조합에 따라 비용은 5.1배까지 벌어졌고, 원인은 불필요한 시스템 지시문·쓰지 않는 도구 설명·누적된 대화 이력이었다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-10",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218314"
-    },
-    {
-      "t": "업스테이지 Solar Mini 4.5 — 34B MoE(활성 3B)로 AA 지능지수 24.45, 150B 이하 최상위권",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 82,
-      "d": "토큰당 3B만 활성화하는 34B MoE로 Artificial Analysis Intelligence Index v5.0.2에서 24.45점을 받았고 26개 벤치마크 중 18개에서 1위(Terminal-Bench 2.1 82.4, CyberGym 79.8, 한국어 5종 평균 83.8)다. A100 80GB 한 장에서 FP8로 돌아가고 가격은 100만 토큰당 입력 0.10달러·출력 0.40달러(12월 15일까지 90% 할인), Solar Delta Attention 커널은 MIT 라이선스로 공개했다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-10",
-      "url": "https://www.upstage.ai/blog/ko/solar-mini-4-5-tech-blog"
-    },
-    {
-      "t": "메타, 개인 AI 에이전트 '뮤즈' 한국 출시 — iOS·안드로이드·웹 동시",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "메타가 12월 10일 개인 AI 에이전트 뮤즈를 한국에 출시했다. iOS·안드로이드 앱과 muse.ai 웹에서 쓸 수 있고 무료·유료 요금제를 함께 뒀다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-10",
-      "url": "https://about.fb.com/ko/news/2026/12/meta-muse-launch-in-korea/"
-    },
-    {
       "t": "오픈AI, 기기 펌웨어 취약점 탐지 서비스 출시 추진",
       "c": "기술",
       "ci": "🤖",
@@ -25713,6 +25729,56 @@
       "fresh": "AI타임스",
       "date": "2026-12-10",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218308"
+    },
+    {
+      "t": "구글 퀀텀AI·KTH, 양자컴 13대 연결 시 비트코인 개인키 복구 21초 추정 — 네트워킹은 미해결 과제",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 82,
+      "d": "12월 8일 논문에서 양자 네트워크로 13대 또는 일반 네트워크로 37대를 연결하면 단일 장비 292초인 개인키 복구를 약 21초로 줄일 수 있다고 추정했다. 그런 장비는 존재하지 않고 초전도 방식의 양자 네트워킹은 미해결 과제라고 저자들이 명시했으며, 비트코인 개발자들은 2027년 1월 말 양자내성 주소 형식 정식 제안을 예고했다.",
+      "fresh": "구글 리서치",
+      "date": "2026-12-10",
+      "url": "https://unchainedcrypto.com/google-paper-estimates-networked-quantum-computers-could-recover-bitcoin-keys-in-21-seconds/"
+    },
+    {
+      "t": "클로드, 1,400쪽 양-밀스 부분 증명 — 질량 간극은 여전히 미해결",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 73,
+      "d": "앤트로픽 클로드가 수학자 Levent Alpöge와 노스웨스턴대 Ethan Sussman의 선행 연구를 확장해 1,400쪽 증명을 만들었고 11월 9일 공개, 11월 20일 Lean 검증본이 올라왔다. 오픈AI 모델도 10월 26일 양-밀스 장 구성을 발표했으나 두 성과 모두 단거리에서만 유일성을 세우고 장거리 유일성과 질량 간극은 증명하지 못했으며, 클레이수학연구소의 밀레니엄 상금 평가도 받지 않았다.",
+      "fresh": "Quanta·AI타임스",
+      "date": "2026-12-10",
+      "url": "https://explainx.ai/blog/ai-yang-mills-partial-solution-quanta-what-is-proved-what-is-not-december-2026"
+    },
+    {
+      "t": "국세청, 손택스 전면 개편한 '홈택스 앱' 개통 — AI 검색이 질문 의도 파악",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 66,
+      "d": "12월 10일 개통된 홈택스 앱은 세법 용어를 몰라도 일상 언어로 검색할 수 있는 AI 검색을 넣었다. 질문의 의도와 맥락을 파악해 관련 세무 정보·서비스로 연결하고 음성 검색을 지원하며 분량 많은 자료는 AI가 요약한다. 로그인하면 납세자 유형·시기별 신고 일정을 먼저 안내하고 460여 개 메뉴 중 이용 패턴을 빅데이터로 분석해 추천 메뉴를 띄운다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-10",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218297"
+    },
+    {
+      "t": "오픈AI, 챗GPT에 폭력 관심 지속 시 자동 경고·세션 종료·계정 접근 일시 중지 도입",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 64,
+      "d": "폭력에 대한 지속적이고 우려되는 관심이 나타날 때 자동 경고를 발행하고 대화 세션을 종료하며 계정 접근을 일시 중지하는 안전 조치를 12월 10일 발표했다. 같은 주 오픈AI와 앤트로픽은 프런티어 역량 제동(braking)에 관한 공식 청사진을 함께 내놓았고 앤트로픽은 차기 모델 사전학습을 일시 중단했다.",
+      "fresh": "OpenAI",
+      "date": "2026-12-10",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026/"
+    },
+    {
+      "t": "Optimizely Mark-Bench: 튜닝 MAI 모델이 과제당 0.05달러로 프런티어 0.65달러 대체",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "17개 마케팅 직무 약 300개 과제 벤치마크에서 68.4%를 통과해 GPT-6.1 Sol의 61.2%를 앞섰다. 12월 9일 공개 기준 과제당 비용은 튜닝 MAI 모델 0.05달러 미만, 프런티어 모델 0.65달러로 13분의 1 수준이다. 좁은 도메인에서는 소형 튜닝 모델이 비용·정확도를 동시에 가져갈 수 있다는 사례다.",
+      "fresh": "Optimizely",
+      "date": "2026-12-10",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026/"
     }
   ],
   "learn": [
