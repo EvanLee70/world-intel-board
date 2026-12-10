@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10 08:05",
+  "generated_at": "2026-12-10 09:28",
   "items": [
     {
       "id": "aaif-agent-commerce-protocol-x402-138m",
@@ -143,6 +143,17 @@
       "fresh": "volatile",
       "date": "2026-11-09",
       "url": "https://www.taipeitimes.com/News/biz/archives/2026/11/07/2003867292"
+    },
+    {
+      "id": "aerovironment-q2-fy27-record-549m-backlog-2bn",
+      "t": "에어로바이런먼트 FY27 2분기 매출 5.49억달러 신기록·수주잔고 20억달러, 주가 25~31% 급등",
+      "c": "경제",
+      "ci": "📉",
+      "s": 85,
+      "d": "에어로바이런먼트가 12월 9일 FY27 2분기 매출 5억 4,947만 달러(+16%)·조정 EPS 0.89달러로 컨센서스를 크게 웃돌고 연간 가이던스를 21.75~22.75억 달러로 상향, 수주잔고가 80% 늘어난 20억 달러 기록에 주가가 25~31% 급등했다.",
+      "fresh": "volatile",
+      "date": "2026-12-10",
+      "url": "https://unusualwhales.com/news/aerovironment-stock-jumps-after-fiscal-second-quarter-results-2026-12-09"
     },
     {
       "id": "aes-351bn-take-private-close-gip-eqt",
@@ -1267,6 +1278,17 @@
       "url": "https://www.cnbc.com/2026/11/03/apple-warns-of-ai-agents-behave-in-unintended-or-unpredictable-ways.html"
     },
     {
+      "id": "apple-184bn-eu-general-court-hearing-dec910",
+      "t": "애플, 18.4억 유로 앱스토어 반독점 과징금 EU 일반법원 변론 12월 9~10일 진행",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 78,
+      "d": "애플이 2026년 12월 9~10일 EU 일반법원에서 음악 스트리밍 앱 안티스티어링 규정에 부과된 18.4억 유로 과징금을 다투며 집행위가 '법을 늘려 적용했다'고 주장했고, 판결은 아직 나오지 않았다.",
+      "fresh": "volatile",
+      "date": "2026-12-10",
+      "url": "https://winbuzzer.com/2026/12/10/apple-fights-1-84-billion-app-store-fine-in-eu-court-xcxwbn/"
+    },
+    {
       "id": "apple-ai-budget-cut-enterprise-token-caps",
       "t": "애플, 엔지니어 1일 AI 예산 300→200달러로 삭감…테슬라 주당 200달러·우버 도구별 월 1,500달러·메타 토큰 예산까지 '좌석당 AI 지출'에 상한",
       "c": "기술",
@@ -1749,6 +1771,17 @@
       "fresh": "volatile",
       "date": "2026-12-08",
       "url": "https://breachnews.com/breaches/australia-post-data-breach-customers-staff/"
+    },
+    {
+      "id": "australia-under16-ban-first-year-49-to-42",
+      "t": "호주 16세 미만 SNS 금지 1년, 계정 보유 이용 49%→42%·무계정 이용 31%→34%",
+      "c": "사회",
+      "ci": "✊",
+      "s": 72,
+      "d": "호주가 2026년 12월 10일 세계 최초 16세 미만 소셜미디어 금지 시행 1년을 맞아 첫 6개월간 계정 보유 이용률이 49%에서 42%로 떨어졌지만 계정 없는 이용은 31%에서 34%로 늘었다는 혼재된 결과를 공개했다.",
+      "fresh": "volatile",
+      "date": "2026-12-10",
+      "url": "https://www.investing.com/news/economy-news/australia-marks-first-year-of-worldfirst-teen-social-media-ban-with-mixed-results-5078139"
     },
     {
       "id": "austria-military-service-nine-months",
@@ -13811,7 +13844,7 @@
       "t": "MTN-IHS 62억 달러 통신타워 인수, 규제 승인 지연으로 완료 시한 12월 17일로 한 달 연장",
       "c": "경제",
       "ci": "📉",
-      "s": 69,
+      "s": 77,
       "d": "MTN 그룹의 IHS 홀딩스 62억 달러 인수가 규제 승인 미완료로 또 지연돼 완료 시한이 2026년 12월 17일로 한 달 연장됐다.",
       "fresh": "volatile",
       "date": "2026-11-19",
@@ -14146,6 +14179,17 @@
       "fresh": "volatile",
       "date": "2026-11-08",
       "url": "https://www.nature.com/articles/s41566-026-01932-0"
+    },
+    {
+      "id": "nature-rarefaction-shock-wave-aster-d6",
+      "t": "희박화 충격파 세계 첫 관측, TU델프트 ASTER 쇼크튜브에서 80년 전 예측 확인",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 50,
+      "d": "TU델프트 연구진이 가열한 실록산 D6 증기를 3미터 루트비크관 ASTER에서 압축해 압력이 낮아지는 희박화 충격파를 처음 실험으로 관측했고, 베테와 젤도비치의 80여 년 전 예측을 확인했다고 Nature에 보고했다.",
+      "fresh": "volatile",
+      "date": "2026-12-10",
+      "url": "https://web.matrixnews.in/news/ilauka33xhcq4/physicists-observe-a-rarefaction-shock-wave-for-the-first-time"
     },
     {
       "id": "nature-rub-al-khali-knappable-stones",
@@ -18504,6 +18548,17 @@
       "url": "https://www.gurufocus.com/news/9197430/semiconductor-manufacturing-international-corp-shse688981-q3-2026-earnings-call-highlights-record-revenue-of-319-billion-and-margin-expansion-beat-guidance ; https://www.trendforce.com/news/2026/11/13/news-smic-sees-capacity-tightness-through-2027-possibly-into-2h28-equipment-lead-times-stretch-to-16-24-months/ ; https://technode.global/2026/11/13/smic-q3-profit-ai-demand-revenue/"
     },
     {
+      "id": "snb-policy-rate-hold-0pct-dec2026-cpi-14",
+      "t": "스위스중앙은행 12월 10일 정책금리 0% 동점, 11월 물가 1.4%로 상승·2027~28년 전망 0.9%",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 80,
+      "d": "SNB가 2026년 12월 10일 정책금리를 0%로 유지하면서 11월 물가가 8월 0.8%에서 1.4%로 올랐다고 밝혔고, 연평균 물가 전망을 2026년 0.7%·2027년 0.9%·2028년 0.9%로 제시하며 필요시 외환시장 개입 의지를 재확인했다.",
+      "fresh": "volatile",
+      "date": "2026-12-10",
+      "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210"
+    },
+    {
       "id": "snowflake-microsoft-azure-multibillion-expansion",
       "t": "스노우플레이크, 마이크로소프트 애저 수십억 달러 약정으로 AI 동맹 확대…3분기 매출 +43%",
       "c": "기술",
@@ -22432,7 +22487,7 @@
       "t": "브로드컴 AI 매출 +245%·시놉시스 수주잔고 140억 달러가 같은 주에 나왔는데 주가는 시간외 +0.4~1.0% — AI 수요 숫자가 더 올라가도 주가 반응이 마진·전력·메모리 조달 쪽 변수로 옮겨갈 전망",
       "d": "브로드컴 FY26 4분기 AI 반도체 매출 223억 달러(+245%)와 FY27 1분기 가이던스 387억 달러가 컨센서스를 넘겼는데 시간외 주가는 +0.4~1.0%에 머물렀고, 같은 주 시놉시스 수주잔고는 140억 달러로 사상 최대였으며 번스타인은 메모리 고점론으로 목표가를 40%대 내렸다. AI 수요 지표의 추가 상향이 주가를 움직이는 힘을 잃고 마진·고객집중도·메모리 조달 쪽이 판정 변수가 될 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.7
+      "strength": 0.8
     },
     {
       "t": "트렌드포스가 2027년 AI 서버 출하 성장률을 36%→30%로 깎은 같은 날 윈웨이는 프로브 3배 증설에도 부족을 경고했다 — 2027년 AI 부품 실적의 분기선이 '서버 대수'에서 '다이당 테스트 소요'로 옮겨갈 전망",
@@ -24448,7 +24503,7 @@
       "t": "빅테크가 같은 분기에 6만 명 바이아웃과 상시 감원을 돌리는데 깃랩 분기 수주는 처음 1억 달러를 넘었다 — 개발툴 SaaS의 가격결정 변수가 좌석 수에서 플랫폼 통합으로 옮겨갈 전망",
       "d": "깃랩이 FY27 3분기에 매출 2억9,360만 달러(+20%)·분기 수주 첫 1억 달러 돌파·순 ARR +56%로 가이던스를 올려 시간외 25~28% 급등한 반면, 같은 분기 최대 구매자인 빅테크는 마이크로소프트 6만 명 바이아웃·아마존 1,000명 감원·IBM 컨설팅 H1B 스폰서십 종료로 좌석 수를 줄이고 있다. 좌석 기반 과금이 좌석 축소를 상쇄한 경로가 단가·모듈 번들이라면 다음 분기 공시에서 ARPU가 핵심 지표로 올라올 가능성을 전망한다.",
       "conf": "낮음~중간",
-      "strength": 0.8
+      "strength": 1.0
     },
     {
       "t": "301조 보조금 관세가 기존 관세를 '대체'가 아니라 '적층'하는 세 번째 층으로 발표될 전망 — 수출 세율이 오르는 같은 날 한국은 수입 할당관세로 상쇄를 시도",
@@ -24641,6 +24696,12 @@
       "d": "오픈라우터 연간 집계에서 100만 토큰당 단가가 0.88달러에서 0.14달러로 84% 내려가고 에이전트가 토큰의 79%를 쓰면서 그 99%가 입력 토큰으로 확인된 같은 날, 구글은 기업용 제미나이 에이전트 과금을 '완료된 작업당 비용'으로 제시하고 미니맥스는 KV 캐시를 SSD로 내려 저장비용 99% 절감을 주장했다. 추론 매출의 과금 단위가 토큰에서 작업 단위로 옮겨가고 메모리 수혜 계층이 HBM에서 입력 캐시 쪽으로 갈라질 가능성을 전망한다.",
       "conf": "중간",
       "strength": 0.7
+    },
+    {
+      "t": "연방대법원이 VPPA '소비자'를 뉴스레터 구독자까지 넓혀 위반 1건당 2,500달러의 집단소송 노출을 확대했다 — 제3자 추적 태그 비용이 컴플라이언스 예산이 아니라 퍼스트파티·동의 레이어 자산의 가격으로 먼저 나타날 전망",
+      "d": "연방대법원이 2026년 12월 9일 살라자르 대 파라마운트(25-459)에서 만장일치로 VPPA의 '소비자'에 이메일 뉴스레터 구독자를 포함시켜 위반 1건당 2,500달러 법정손해배상의 적용 범위를 넓혔고, 같은 분기 FTC는 라이브램프 인수에 5년 비차별 접근·6개월 독립감사를 걸었고 이탈리아 Garante는 동의 없는 갤러리 접근에 8억 500만 유로를 부과했다. 제3자 추적 태그의 법적 비용 상승이 퍼스트파티 데이터·동의 레이어 자산의 상대 가격으로 옮겨갈 가능성을 전망한다.",
+      "conf": "낮음~중간",
+      "strength": 0.8
     },
     {
       "t": "트레이니움 7GW 약정으로 아마존 자체칩의 '앵커 수요'가 먼저 확정됐다 — 가속기 점유 재배분이 엔비디아 단가가 아니라 외판 계약의 존재 여부로 먼저 드러날 전망",
@@ -25221,126 +25282,6 @@
       "url": "https://www.investing.com/news/company-news/meta-cuts-muse-ember-ai-model-costs-by-30-to-attract-more-business-users-5074304"
     },
     {
-      "t": "RobotDLSS: 참조 이미지로 시뮬레이션-실제 격차를 줄이는 렌더링",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "로봇 학습에서 시뮬레이션 화면을 실제 카메라 화면에 가깝게 만드는 방법이다. 실물 데이터 수집 비용을 줄이는 쪽이라 로보틱스 상용화 일정에 영향을 준다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-10",
-      "url": "https://huggingface.co/papers?date=2026-12-10"
-    },
-    {
-      "t": "PsyPhys-Bench: 비전-언어 모델이 얼굴에서 심리·생리 상태를 읽어낼 수 있는지 평가",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 55,
-      "d": "얼굴 영상만으로 심리·생리 상태를 추정하는 능력을 측정한다. 성능이 올라가면 의료 보조 용도와 동시에 감정 추정 규제 쟁점을 함께 끌고 온다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-10",
-      "url": "https://huggingface.co/papers?date=2026-12-10"
-    },
-    {
-      "t": "FreeGround: 가우시안 혼합 모델로 3D 자유공간과 물체 지시를 통합",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 52,
-      "d": "'저 틈 사이'처럼 물체가 아닌 빈 공간을 가리키는 지시와 물체 지시를 한 틀에서 처리한다. 실내 로봇 조작·내비게이션의 명령 이해 폭을 넓히는 연구다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-10",
-      "url": "https://huggingface.co/papers?date=2026-12-10"
-    },
-    {
-      "t": "글항아리, AI 번역서에 가짜 번역자 표기 후 두 차례 공식 사과",
-      "c": "사회",
-      "ci": "🤖",
-      "s": 58,
-      "d": "AI로 번역한 책에 '김주헌'이라는 실재하지 않는 번역자와 허위 이력을 적었다. 출판 품질 문제를 넘어 AI 사용 표시 의무 논의로 번질 사안이다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-10",
-      "url": "https://news.hada.io/topic?id=38706"
-    },
-    {
-      "t": "구글, 업무용 전문 비서 '제미나이 미니스' 공개 — 개인용·팀용 분리",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "개인용 미니는 반복 업무를 맡고 팀용 미니는 여러 직원과 함께 일한다. 팀용이 먼저 프리뷰로 나와, 구독형 업무 소프트웨어의 과금 단위가 사람에서 작업으로 옮겨가는 신호다.",
-      "fresh": "The Neuron",
-      "date": "2026-12-10",
-      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026/"
-    },
-    {
-      "t": "앤트로픽, 동료가 만든 도구를 찾아 쓰는 '클로드 익스플로어' 베타",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 68,
-      "d": "웹·데스크톱의 팀·엔터프라이즈 플랜에서 동료가 공유한 아티팩트와 도구를 발견해 고쳐 쓸 수 있다. 사내에 쌓인 AI 도구를 재사용 자산으로 묶는 쪽이라 기업 도입 단가에 영향을 준다.",
-      "fresh": "The Neuron",
-      "date": "2026-12-10",
-      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026/"
-    },
-    {
-      "t": "업스테이지 솔라 미니 4.5, 34B 중 3B만 활성화해 7개 업무 벤치마크 중 6개 1위",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 70,
-      "d": "총 340억 파라미터에서 토큰당 30억만 쓰고 512K 컨텍스트를 지원한다. 터미널벤치 2.1에서 82.4점으로 Qwen3.8-27B를 10.1점 앞섰고, 150B 이하 모델 중 상위권이라 국산 중소형 모델의 단가 경쟁력을 보여준다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-10",
-      "url": "https://news.hada.io/topic?id=38646"
-    },
-    {
-      "t": "앤트로픽, 클로드 사이언스로 한 달에 식품 알레르기 항체 후보 3만 5,000종 설계",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 66,
-      "d": "신약 탐색을 구글·오픈AI와 겨루는 경쟁 구도에서 나온 수치다. 모델 성능 자랑이 아니라 제약 R&D 단계의 처리량을 바꾸는 지표라 바이오 위탁개발 쪽에 직접 닿는다.",
-      "fresh": "Seoul Economic Daily",
-      "date": "2026-12-10",
-      "url": "https://en.sedaily.com/economy/2026/12/10/ai-drug-discovery-race-pits-google-against-openai-and"
-    },
-    {
-      "t": "구글 딥마인드, 생명과학 전용 모델 C2S-Scale 공개",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "단일세포 데이터를 다루는 생명과학 특화 모델이다. 구글이 신약 탐색 경쟁에서 범용 모델 대신 도메인 전용 모델로 간다는 방향을 보여준다.",
-      "fresh": "Seoul Economic Daily",
-      "date": "2026-12-10",
-      "url": "https://en.sedaily.com/economy/2026/12/10/ai-drug-discovery-race-pits-google-against-openai-and"
-    },
-    {
-      "t": "희귀질환 진단 오픈소스 모델 RaDaR, 인터넷 검색 대비 의사 정확도 21.4%p 높임",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 64,
-      "d": "의사가 이 모델을 쓸 때 검색만 쓸 때보다 정확도가 21.4%포인트 올랐다. 오픈소스라 병원 도입 장벽이 낮고, 진단 보조 수가 논의를 앞당길 수 있다.",
-      "fresh": "The Neuron",
-      "date": "2026-12-10",
-      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026/"
-    },
-    {
-      "t": "MIT 아이스버그 2.0, 분자 조각화 예측에서 상위 10개 적중률 최대 92%",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 58,
-      "d": "질량분석 결과에서 어떤 분자인지 맞히는 작업의 정확도를 끌어올렸다. 대사체·신약 스크리닝의 병목인 구조 규명 단계를 줄이는 쪽이다.",
-      "fresh": "The Neuron",
-      "date": "2026-12-10",
-      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026/"
-    },
-    {
-      "t": "위라이드 GENESIS 2.0, 자율주행 도시 적응 기간 8~10개월에서 3~4개월로 단축 주장",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 63,
-      "d": "조정 가능한 가상 주행 시나리오를 만드는 시뮬레이션 시스템을 개선했다. 로보택시 확장 속도를 좌우하는 항목이라 도시별 진출 일정 전망에 쓰인다.",
-      "fresh": "The Neuron",
-      "date": "2026-12-10",
-      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026/"
-    },
-    {
       "t": "셔터스톡, 구글 클라우드 기반 AI 데이터 플랫폼 출시 — 라이선스 자산 15억 건 중 일부 제공",
       "c": "경제",
       "ci": "🤖",
@@ -25419,6 +25360,126 @@
       "fresh": "GeekNews",
       "date": "2026-12-10",
       "url": "https://news.hada.io/topic?id=38645"
+    },
+    {
+      "t": "앤트로픽·오픈AI, AI 에이전트용 개방형 인증 표준 'WAG' 공동 개발",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 74,
+      "d": "두 회사가 여러 에이전트가 기업 환경에서 서로 인증하는 개방형 표준 WAG를 함께 만든다고 발표했다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-10",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218300"
+    },
+    {
+      "t": "코딩 에이전트 실행 도구, 성공률 비슷한데 비용은 5.1배 차이",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "같은 코딩 과제에서 실행 도구만 바꿔도 성공률은 비슷하지만 토큰 비용이 최대 5.1배 벌어진다는 비교 결과.",
+      "fresh": "AI타임스",
+      "date": "2026-12-10",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218314"
+    },
+    {
+      "t": "오픈AI, 기기 펌웨어 취약점 탐지 서비스 출시 추진",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 70,
+      "d": "오픈AI가 기업용 보안 상품으로 기기 펌웨어의 보안 취약점을 찾아내는 서비스를 준비 중이다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-10",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218313"
+    },
+    {
+      "t": "오픈AI 개인 에이전트 '닷츠'에 이메일 주소 부여, 메일로 업무 위임",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 69,
+      "d": "닷츠가 전용 이메일 주소를 갖게 돼 메일을 보내는 방식으로 업무를 맡길 수 있게 됐다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-10",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218310"
+    },
+    {
+      "t": "메타, 개인 AI 에이전트 '뮤즈' 한국 출시 — 무료·유료 구독 동시 개시",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 68,
+      "d": "메타가 뮤즈를 iOS·안드로이드·웹으로 한국에 출시하고 무료와 유료 구독 요금제를 함께 내놨다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-10",
+      "url": "https://news.hada.io/topic?id=38710"
+    },
+    {
+      "t": "암호학자들, 클로드의 암호 해독 제한에 반발 — \"정당한 연구도 차단\"",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 66,
+      "d": "앤트로픽이 암호 해독 용도를 사용정책으로 금지한 뒤 암호학 연구자들이 정상적 연구까지 막힌다고 항의했다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-10",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218316"
+    },
+    {
+      "t": "챗GPT, 미국 아이폰 앱 2년 연속 1위…제미나이는 10위에서 2위로",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 65,
+      "d": "미 앱스토어 연간 순위에서 챗GPT가 2년 연속 1위를 지키고 제미나이가 10위에서 2위로 올라섰다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-10",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218308"
+    },
+    {
+      "t": "앤트로픽 \"안전 훈련만으로 부족, 사전학습 데이터부터 관리해야\"",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "사후 안전 훈련만으로는 위험 행동을 막기 어렵고 사전학습 데이터 단계의 선별이 필요하다는 앤트로픽 주장.",
+      "fresh": "AI타임스",
+      "date": "2026-12-10",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218298"
+    },
+    {
+      "t": "mirroir-mcp — AI 에이전트가 맥 미러링으로 아이폰을 직접 조작하는 MCP 서버",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "맥의 아이폰 미러링을 통해 에이전트가 아이폰 앱을 눌러 조작하게 해주는 MCP 서버가 공개됐다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-10",
+      "url": "https://news.hada.io/topic?id=38708"
+    },
+    {
+      "t": "오픈AI, 챗GPT가 폭력 위험 감지하면 대화 종료·계정 정지",
+      "c": "사회",
+      "ci": "🤖",
+      "s": 58,
+      "d": "챗GPT가 폭력 위험 신호를 감지하면 대화를 끊고 계정을 정지하는 정책을 적용한다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-10",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218303"
+    },
+    {
+      "t": "AI가 딴소리할 때, mattpocock/skills 27개로 바이브코딩을 엔지니어링으로",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 55,
+      "d": "코딩 에이전트의 산출물을 일정하게 만드는 스킬 27개 모음과 적용 방법 정리.",
+      "fresh": "GeekNews",
+      "date": "2026-12-10",
+      "url": "https://news.hada.io/topic?id=38647"
+    },
+    {
+      "t": "오픈AI \"챗GPT 일반 질문 1건 전력은 TV 15초 분량, 평균은 2분\"",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 54,
+      "d": "오픈AI가 질문 유형별 전력 소모를 TV 시청 시간으로 환산해 공개했다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-10",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218302"
     }
   ],
   "learn": [
@@ -27005,6 +27066,18 @@
       "fresh": "GitHub",
       "date": "2026-12-10",
       "url": "https://github.com/Skyvern-AI/skyvern"
+    },
+    {
+      "t": "instructor — LLM 답변을 정해진 형식으로 받아내는 라이브러리",
+      "vendor": "기타",
+      "type": "데이터·RAG",
+      "ci": "🤖",
+      "s": 52,
+      "d": "AI에게 자유 문장이 아니라 미리 정한 표 형태로 답하게 만들어 뒤 공정에서 바로 쓰게 해준다.",
+      "content": "AI에 무언가를 물으면 보통 긴 문장으로 답이 오는데, 그 답을 다른 프로그램이나 엑셀에서 바로 쓰려면 항목이 정해진 형태여야 한다. instructor는 원하는 항목(이름·금액·날짜 같은 것)을 미리 적어두면 AI가 그 틀에 맞춰 답하도록 강제하고, 틀리면 자동으로 다시 묻는다. 오픈AI·클로드·제미나이 등 여러 모델에 같은 방식으로 붙고, 계약서나 메일 더미에서 항목을 뽑아내는 작업에 쓰기 좋다. 다만 파이썬 코드를 직접 써야 하므로 비개발자가 혼자 설치해 쓰기는 어렵고, 모델 사용료는 별도로 든다. 난이도: 개발자용. 라이선스: MIT. GitHub 별 14,176개, 최근 갱신 2026-12-07 (2026-12-10 확인).",
+      "fresh": "GitHub",
+      "date": "2026-12-10",
+      "url": "https://github.com/567-labs/instructor"
     }
   ]
 }
