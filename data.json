@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10 19:41",
+  "generated_at": "2026-12-10 21:03",
   "items": [
     {
       "id": "aaif-agent-commerce-protocol-x402-138m",
@@ -2598,6 +2598,17 @@
       "url": "https://squawknews.com/news/1019149-boj-notifies-government-of-plan-to-raise-policy-interest-rate-to-1-5-from-1-25-at-next"
     },
     {
+      "id": "boj-reuters-poll-70-unanimous-2pct-2027",
+      "t": "로이터 조사 이코노미스트 70명 전원 \"BOJ 12월 1.5% 인상\" — 2027년 종료 전 2.0% 경로 전망",
+      "c": "경제",
+      "ci": "📉",
+      "s": 82,
+      "d": "로이터 12월 1~9일 조사에서 이코노미스트 70명 전원이 일본은행의 12월 17~18일 25bp 인상(1.25%→1.50%)을 예상했고, 이후 두 차례 추가 인상으로 2027년 종료 전 2.0% 도달을 전망했다.",
+      "fresh": "volatile",
+      "date": "2026-12-10",
+      "url": "https://wkzo.com/2026/12/09/boj-to-raise-rates-in-december-and-twice-more-to-reach-2-next-year-reuters-poll/"
+    },
+    {
       "id": "boj-told-government-15pct-dec1718-kyodo",
       "t": "일본은행, 정부에 12월 17~18일 금리 1.25→1.5% 인상 계획 통보(교도)",
       "c": "경제",
@@ -3104,6 +3115,17 @@
       "url": "https://www.aljazeera.com/news/2026/11/24/hostage-situation-reported-in-colombia-as-armed-men-flee-into-supermarket"
     },
     {
+      "id": "caterpillar-monarch-pause-2gw-14bn-backlog",
+      "t": "캐터필러 6.8% 급락 — Nscale Monarch 8GW 공사 중단으로 발전기 2GW·14억 달러 수주잔고 의문",
+      "c": "경제",
+      "ci": "📉",
+      "s": 86,
+      "d": "Nscale이 Anthropic 450억 달러 계약의 핵심인 웨스트버지니아 Monarch 캠퍼스 공사를 파이낸싱 미확보로 일시 중단하자, 발전기 2GW를 수주했던 캐터필러 주가가 장중 최대 6.8% 하락하고 네오클라우드주도 동반 약세를 보였다.",
+      "fresh": "volatile",
+      "date": "2026-12-10",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/caterpillar-shares-drop-as-nscale-pause-raises-ai-trade-fears"
+    },
+    {
       "id": "cbrt-hold-36pct-dec2026-inflation-2977",
       "t": "터키 중앙은행 올해 마지막 회의서 주 1주 레포 36% 동결 — 10월 물가 29.77%, 내수 둔화 \"더 분명해짐\"",
       "c": "국제",
@@ -3124,6 +3146,17 @@
       "fresh": "volatile",
       "date": "2026-11-21",
       "url": "https://www.npr.org/2026/11/16/nx-s1-6042548/un-killer-robots-ai-weapons-drones"
+    },
+    {
+      "id": "cdc-little-wicomico-oyster-salmonella-37-16states",
+      "t": "CDC, 버지니아산 생굴 살모넬라 16개 주 37명으로 경보 수준 상향",
+      "c": "사회",
+      "ci": "✊",
+      "s": 59,
+      "d": "CDC가 12월 7일 신규 9건을 추가해 Little Wicomico Oyster Company 생굴 관련 살모넬라 감염을 16개 주 37명으로 집계하고 경보 수준을 높였으며, 확인된 30명 중 9명이 입원했다.",
+      "fresh": "volatile",
+      "date": "2026-12-10",
+      "url": "https://www.fda.gov/food/alerts-advisories-safety-information/safety-alert-salmonella-oysters-little-wicomico-river-virginia"
     },
     {
       "id": "cell-covid-transmission-undergraduates-massachusetts",
@@ -14445,6 +14478,17 @@
       "url": "https://www.seoul.co.kr/news/plan/science-story/2026/11/05/20261105018003"
     },
     {
+      "id": "nature-humanoid-teleop-gallbladder-surgery",
+      "t": "휴머노이드 로봇 원격조작으로 담낭 제거 수술 2건 성공 — 네이처 생체 실현가능성 연구",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 60,
+      "d": "UC샌디에이고 연구진이 범용 수술기구를 쓰는 휴머노이드 기반 복강경 원격조작 프레임워크로 돼지 담낭 제거 수술 2건을 완료한 전임상 개념증명 결과를 네이처에 발표했다.",
+      "fresh": "volatile",
+      "date": "2026-12-10",
+      "url": "https://www.popsci.com/technology/humanoid-robots-perform-surgery/"
+    },
+    {
       "id": "nature-impossible-proteins-221-papers",
       "t": "Nature: 연구부정 탐지자가 논문 221편에서 '불가능한 단백질' 230건 적발…MCF-7 caspase-3가 49편",
       "c": "과학",
@@ -18139,6 +18183,17 @@
       "fresh": "volatile",
       "date": "2026-12-08",
       "url": "https://www.trendforce.com/news/2026/12/08/news-samsung-reportedly-raises-4q-dram-prices-by-around-20-qoq-with-hbm-and-server-dram-leading-gains"
+    },
+    {
+      "id": "samsung-q4-dram-hike-fourth-consecutive-quarter",
+      "t": "삼성전자 4분기 D램 가격 15~20% 추가 인상 — 4개 분기 연속, 1년 누적 약 3.7배",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 84,
+      "d": "삼성전자가 2026년 4분기 D램 공급가를 제품별 15~20% 이상 추가 인상해 네 분기 연속 인상이 됐고, 분기 인상률 누적 기준으로 2025년 4분기 대비 약 3.7배 수준이 됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-10",
+      "url": "https://www.etnews.com/20261207000341"
     },
     {
       "id": "samsung-securities-memory-priced-in-46-36",
@@ -23207,6 +23262,12 @@
       "strength": 0.6
     },
     {
+      "t": "중국이 사상 최대 흑자와 집적회로 수출 +122.1%를 찍은 바로 그 주에 2027년 기조를 '내수 확대·고용 우선'으로 돌렸다 — 전환의 진위가 성장률 목표가 아니라 지준율·금리 인하의 선후에서 먼저 판정될 전망",
+      "d": "중국 중앙경제공작회의가 2026년 12월 9~10일 2027년 기조로 '더 적극적인 재정정책'과 '적당히 완화적인 통화정책'을 제시하고 내수 확대·고용 우선을 최상위 과제로 올렸으나 성장률 목표는 공표하지 않았다. 같은 주 11월 수출은 +30.2%·집적회로 수출은 +122.1%로 1~11월 누적 흑자가 사상 최대였고, 상무부는 미 FY2027 국방수권법 반도체·AI 조항에 대응조치를 예고했다. 내수 전환 선언의 검증 지점을 전망한다.",
+      "conf": "중간 (strength 0.68)",
+      "strength": 0.7
+    },
+    {
       "t": "미국 칩 통제가 중국 AI의 자본 접근은 막지 못해, 딥시크 1,000억 위안·화웨이 어센드·STAR 마켓 상장이 한 묶음으로 움직일 전망",
       "d": "딥시크가 1,000억 위안 2차 투자를 마감하고 상하이 STAR 마켓 상장을 준비하는 한편 화웨이 슈퍼노드로 컴퓨트를 조달한다. 엔비디아 H200 중국 판매 중단과 중국 상무부 보복 경고가 같은 주에 겹쳐, 중국 AI 수요가 구조적으로 엔비디아 밖으로 이동하고 자국 거래소 상장이 밸류에이션 재설정 트리거가 될 가능성을 전망한다.",
       "conf": "중간~높음",
@@ -23756,7 +23817,7 @@
       "t": "FDA가 집단감염 원인 식품은 안 알리면서 질병 0건 리콜엔 최고 등급을 붙였다 — 식품 리스크의 거래 가능한 신호가 '유행 공지'에서 '리콜 등급 재분류'로 옮겨갈 전망",
       "d": "FDA가 35건 대장균 O145:H28의 원인 식품·주·입원 수를 전부 비공개로 두고 100명 이상 농산물 유행의 원료를 삭제 처리한 한편, 질병 사례 0건인 냉동 비스킷 186만 케이스에는 최고 위험 등급 Class I을 지정했다. 기업·투자자가 쓸 수 있는 식품 리스크 신호가 유행 발표에서 리콜 공고의 등급·수량·유통주 기재로 좁혀질 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.8
+      "strength": 0.9
     },
     {
       "t": "위원 간 이견이 100bp로 벌어진 시점에 워시가 점도표·포워드 가이던스를 걷어내려 한다 — 12월 9일 이후의 금리 이벤트는 '방향'보다 '발표 당일 분산'으로 가격될 전망",
@@ -24971,6 +25032,12 @@
       "strength": 0.8
     },
     {
+      "t": "IEEPA 관세 환급금이 유통 3사 실적에 들어왔으나 코스트코는 그것을 마진이 아니라 가격 인하로 돌렸다 — 환급의 수혜 판정이 EPS 기여분이 아니라 동일점포 트래픽에서 날 전망",
+      "d": "타깃 3분기에 관세 환급 3억 100만 달러가 EPS 2.65달러에 실렸고 로우스 조정 EPS 3.10달러에도 환급분이 섞였으며, 코스트코는 2026-12-10 FY27 1분기에서 약 1억 8,400만 달러 환급을 가격 인하로 재투자한다고 지목됐다. 환급 모집단은 국제무역법원의 1,660억 달러 보편 구제 신청으로 더 커질 수 있는 상태다. 같은 현금이 회사별로 마진과 가격 중 어디로 갈라지는지, 그 판정 지표를 전망한다.",
+      "conf": "중간 (strength 0.66)",
+      "strength": 0.8
+    },
+    {
       "t": "401(k) 14.2조 달러가 사모자산에 열린 같은 주에 41억 달러 인수가 '자금조달 확약서 미달'로 깨졌다 — 2027년 2월 발효까지 병목은 수요가 아니라 조달 확실성일 전망",
       "d": "노동부 최종규칙이 2027년 2월 퇴직연금에 PE·사모대출을 열지만, 같은 주 브라이트하우스 41억 달러 인수는 확약서 미제출로 종료되고 은행은 AI 데이터센터 부채에서 이탈했다. 자금 유입 시점과 규칙 발효 시점이 분리되면서 연금 직접투자(CPP·CalPERS·QIA)형 거래가 먼저 늘고, 401(k) 채널은 유동성·평가 구조를 갖춘 상품부터 선별 통과할 것으로 전망된다.",
       "conf": "중간(strength 0.62)",
@@ -25849,46 +25916,6 @@
       "url": "https://www.investing.com/news/company-news/meta-cuts-muse-ember-ai-model-costs-by-30-to-attract-more-business-users-5074304"
     },
     {
-      "t": "WeMM-Embedding-Omni — 모달리티·과제·규모를 넘나드는 임베딩 모델",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 57,
-      "d": "허깅페이스 데일리 페이퍼스 추천 51표. 텍스트·이미지 등 서로 다른 데이터 유형과 과제, 모델 규모를 하나의 임베딩 체계로 다루려는 연구. 검색·RAG 파이프라인에서 모달리티별로 임베딩 모델을 따로 두던 구성을 단일화할 수 있는지가 관전 포인트.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-10",
-      "url": "https://huggingface.co/papers/date/2026-12-10"
-    },
-    {
-      "t": "코히어 Transcribe 2·Nano 450M 공개 — 오픈웨이트 영어 WER 4.39%, Nano는 노트북에서 실시간 2만배",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 80,
-      "d": "Apache 2.0 오픈웨이트 음성인식. HF Open ASR 영어 7개 데이터셋 WER 4.39%(Nano 5.22%)로 오픈웨이트 최저. 14개 언어·단어 단위 타임스탬프·자동 언어감지 지원, GPU 추론엔진에서 본모델 8,700배·Nano 2만배 실시간. 450M Nano는 온디바이스·대량 저비용 워크로드용.",
-      "fresh": "Cohere 블로그·TechCrunch",
-      "date": "2026-12-10",
-      "url": "https://cohere.com/blog/transcribe-2"
-    },
-    {
-      "t": "OpticsLab 벤치마크 — 광학 실험을 LLM 에이전트가 수행? 최고 모델도 절반, 어려운 주제는 0점",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "BAAI가 공개한 탁상 광학 실험 시뮬레이션 벤치마크(arXiv 2612.13082). 20개 실험 주제를 숨겨진 물리 상태로 절차적 생성해 정답을 검증한다. 18개 모델 평가에서 최고 성적 클로드 오퍼스 5.5가 엄격 캘리브레이션 기준 과제의 절반만 통과, 최난도 주제의 복잡 셋업 조립은 0점. 전문가 프로토콜은 주제별 92~100% 해결.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-10",
-      "url": "https://huggingface.co/papers/2612.13082"
-    },
-    {
-      "t": "뉴욕타임스, 스페이스X AI 자회사 제소 — 그록 모델·학습셋 전량 파기 요구",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 78,
-      "d": "NYT가 2026-12-07 캘리포니아 북부지법에 스페이스X 슈퍼인텔리전스(구 xAI)를 상대로 41쪽 소장을 제출했다. 수백만 건 저작물 무단 학습, 그록 검색이 디 애슬레틱·와이어커터 유료 기사 전문을 복제하고 유료장벽 우회 방법까지 사용자에게 설명했다는 주장. 손해배상 외에 저작물별 배상·이익 환수·영구 금지명령, 개발 중인 Grok4·Grok5 포함 모델 파기를 요구했다.",
-      "fresh": "Axios·Bloomberg",
-      "date": "2026-12-10",
-      "url": "https://www.axios.com/2026/12/08/new-york-times-nyt-spacex-grok-lawsuit"
-    },
-    {
       "t": "딥노이드, KMI에 검진 결과지 오류 탐지 AI '딥리뷰' 첫 공급 — 영상판독 밖으로 사업 확장",
       "c": "기술",
       "ci": "🤖",
@@ -26047,6 +26074,46 @@
       "fresh": "GeekNews",
       "date": "2026-12-10",
       "url": "https://flaviocopes.com/agent-sandboxing-permissions/"
+    },
+    {
+      "t": "삼성·구글 제미나이 AI 안경 12월 10일 한국·미국 출시 — 65~70만원, 41g, 1,200만 화소 HDR 카메라",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 74,
+      "d": "삼성전자가 구글·젠틀몬스터·워비파커와 만든 제미나이 탑재 AI 안경을 12월 10일 한국과 미국에서 출시했다. 국내 가격 65만~70만원, 전국 젠틀몬스터 매장 판매. 무게 약 41g(고도수 안경 35~45g 수준), 1,200만 화소 HDR 카메라·스피커 2개·마이크 4개. 사물 질문, 외국어 번역, 길 안내, 회의 메모 요약을 지원한다. 촬영 시 외부 표시등이 켜지고 표시등을 가리면 카메라가 작동하지 않으며, 수집한 시각 정보는 광고·모델 학습에 쓰지 않는다고 밝혔다. 사전예약은 수 시간 만에 품절됐다.",
+      "fresh": "이포커스·한국일보",
+      "date": "2026-12-10",
+      "url": "https://www.e-focus.co.kr/news/articleView.html?idxno=3003288"
+    },
+    {
+      "t": "GeekNews: RAM 대란에서 살아남기 — zram 2~10µs vs NVMe 스왑 0.1ms, zram·zswap 동시 사용은 금지",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "메모리 가격 급등으로 RAM 추가 구매가 부담이 되자 리눅스 메모리 압축 기법이 대안으로 정리됐다. 지연 비교는 RAM 약 0.1µs, zram 2~10µs, NVMe 스왑 약 0.1ms, HDD 스왑 5~10ms. 스왑은 비상용 오버플로가 아니라 워크로드에 맞춘 메모리 관리 수단이며 커널 4.x 이후 처리가 크게 개선됐다는 설명이다. 대부분 데스크톱은 zswap + 디스크 스왑 조합이 균형점이고, zram과 zswap을 동시에 켜면 압축이 중복돼 쓰지 말라고 권고한다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-10",
+      "url": "https://news.hada.io/topic?id=38739"
+    },
+    {
+      "t": "GeekNews: AI 2027 연구진, 초인간 AI 연구자(SAR) 중위 시점 2027년으로 5개월 앞당김 — 2028년 전 TED-AI 확률 35~65%",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 48,
+      "d": "AI Futures 연구진이 METR의 앤트로픽 R&D 가속 평가를 반영해 기존 AI 2027 시나리오보다 일정을 약 5개월 앞당겼다. 2025년 10월 이전 추세 대비 앤트로픽 R&D 진척이 약 2배 빨라졌고 그중 80%가 AI 요인, AI 기여 가속은 1.67~1.74배로 계산했다. 1.7배 가속 조건의 조건부 모델에서 SAR 중위 시점은 2027년 2월, 연말까지 90%. 연구자별로는 다니엘 SAR 2027년 5월·TED-AI 2027년 9월, 엘리 2027년 8월·2028년 9월, 브렌던은 TED-AI를 2031년 초에서 2028년 4월로 앞당겼다. 2028년 전 TED-AI 확률은 35~65%로 제시했다. 예측 모델 기반 전망이라 실측이 아니다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-10",
+      "url": "https://news.hada.io/topic?id=38731"
+    },
+    {
+      "t": "AI타임스: 오픈AI에 이어 클로드로 양-밀스 문제 일부 해결 — 1,400페이지 증명 공개, 질량 간극은 미해결",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 46,
+      "d": "노스웨스턴대 수학자 이선 서스먼과 앤트로픽 연구원 레벤트 알푀게가 발라반의 연구와 후속 자료를 클로드에 제공해 별도 증명을 완성했다. 1,400페이지 분량을 11월 9일 깃허브에 공개하고 20일 린(Lean) 증명 자료를 추가했다. 오픈AI가 10월 발표한 결과와 마찬가지로 짧은 거리에서 양-밀스 장이 유일하게 정의된다는 부분에 초점이 맞춰져 있고, 장거리 유일성과 질량 간극 존재는 여전히 미해결 과제로 남았다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-10",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218285"
     }
   ],
   "learn": [
