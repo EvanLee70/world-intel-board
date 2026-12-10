@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-10 21:03",
+  "generated_at": "2026-12-10 22:22",
   "items": [
+    {
+      "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
+      "t": "불소당 3FDGal 단일 탐침으로 대사 바이오마커 2종 동시 MRI 영상화 — PET에 안 보이던 암 쥐 모델에서 검출",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 55,
+      "d": "연구진이 불소당 3FDGal 한 종류로 암세포의 당 환원 효소와 당 산화 효소 활성을 19F-MRI로 동시에 매핑하는 불소 대사 영상(FMI) 기법을 보고했다. 인간 암을 주입한 쥐에서 기존 PET로는 보이지 않던 암까지 검출됐으나 사람 데이터는 아직 없다.",
+      "fresh": "volatile",
+      "date": "2026-12-10",
+      "url": "https://cen.acs.org/biological-chemistry/cancer/Fluorosugar-uncovers-hidden-cancers-MRI/104/web/2026/12"
+    },
     {
       "id": "aaif-agent-commerce-protocol-x402-138m",
       "t": "오픈AI·앤트로픽·구글·MS, AAIF에서 에이전트 결제·신원 공통 표준 추진 — x402 누적 결제 1억 3,800만 건",
@@ -5577,6 +5588,17 @@
       "fresh": "volatile",
       "date": "2026-11-09",
       "url": "https://www.nbcnews.com/world/middle-east/train-collision-egypt-cairo-giza-rcna608111"
+    },
+    {
+      "id": "egypt-fuel-hike-dec10-second-2026",
+      "t": "이집트 유류 가격 약 10% 인상 — 2026년 두 번째, 10월 \"연말까지 동결\" 결정 뒤집음",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 71,
+      "d": "이집트 자동연료가격위원회가 2026년 12월 10일부터 가솔린·경유·LPG·차량용 천연가스 가격을 품목별 9.1~19.2% 인상했다. 3월에 이은 올해 두 번째 인상이며, 10월에 발표한 연말까지 동결 방침을 두 달 만에 되돌린 것이다.",
+      "fresh": "volatile",
+      "date": "2026-12-10",
+      "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=585556"
     },
     {
       "id": "eisenkot-west-bank-arson-jewish-terrorism",
@@ -14709,6 +14731,17 @@
       "url": "https://www.aiaffairs.com/government/tim-scott-chip-export-bills-china-defence-package/"
     },
     {
+      "id": "ndb-south-africa-1bn-prasa-rail-signalling",
+      "t": "신개발은행-남아공, 10억 달러 여객철도 신호·통신 현대화 차관 서명 (SOFR+1.18508%, 만기 16년)",
+      "c": "경제",
+      "ci": "📉",
+      "s": 73,
+      "d": "신개발은행(NDB)과 남아공 정부가 2026년 12월 10일 여객철도 인프라 갱신 사업에 10억 달러 차관 계약을 체결했다. PRASA 열차제어시스템과 GSM-R 통신망을 포함한 6개 간선의 신호·통신 현대화에 쓰이며, 만기 16년·거치 3년·금리 SOFR+1.18508%다.",
+      "fresh": "volatile",
+      "date": "2026-12-10",
+      "url": "https://www.sanews.gov.za/south-africa/ndb-us-1-billion-loan-support-sas-passenger-rail-infrastructure"
+    },
+    {
       "id": "neanderthal-daam1-occipital-schizophrenia",
       "t": "네안데르탈 유래 결실 변이, 후두엽 부피 10% 축소·정신분열증 확률 사본당 5% 감소…DAAM1 유전자 근처, 페보·제베르그 PNAS 논문",
       "c": "과학",
@@ -16962,6 +16995,17 @@
       "fresh": "volatile",
       "date": "2026-11-23",
       "url": "https://www.techtimes.com/articles/331308/20261123/port-cyberattacks-los-angeles-blocks-120-million-attempts-hackers-breach-maersk-disrupt-nc-gates.htm"
+    },
+    {
+      "id": "portland-cppw-30day-strike-ends-contract",
+      "t": "포틀랜드시 전문직 노조(CPPW) 30일 파업 종료 — 시 직원 약 800명, 시 역사상 최장 파업",
+      "c": "사회",
+      "ci": "✊",
+      "s": 55,
+      "d": "미국 포틀랜드시 전문직 노조(CPPW) 조합원이 2026년 12월 8일 수정 단체협약을 인가해 약 800명이 참여한 30일 파업을 끝냈다. 포틀랜드 시 직원 파업으로는 역사상 가장 길었다.",
+      "fresh": "volatile",
+      "date": "2026-12-10",
+      "url": "https://onlabor.org/december-10-2026/"
     },
     {
       "id": "portugal-32-cities-housing-protests-nov14",
@@ -19745,6 +19789,17 @@
       "fresh": "volatile",
       "date": "2026-12-08",
       "url": "https://www.digitimes.com/news/a20261208PD204/taiwan-nvidia-high-end-chips-technology.html"
+    },
+    {
+      "id": "taiwan-nuclear-free-removal-netzero-amendments",
+      "t": "대만 행정원, 법률에서 '비핵가원(非核家園)' 삭제 개정안 의결 — 국민투표 743만 표 뒤 넷제로 목표로 대체",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 79,
+      "d": "대만 행정원이 2026년 12월 10일 환경기본법 제23조와 기후변화대응법에서 '비핵가원' 문구를 삭제하고 온실가스 넷제로 목표로 대체하는 개정안을 의결했다. 11월 국민투표에서 743만 4,677명이 원전 활용과 비핵가원 정책 폐기에 찬성한 결과를 반영한 조치다.",
+      "fresh": "volatile",
+      "date": "2026-12-10",
+      "url": "https://focustaiwan.tw/politics/202612100015"
     },
     {
       "id": "taiwan-supplementary-budget-defense-deadlock-nov6",
@@ -23817,7 +23872,7 @@
       "t": "FDA가 집단감염 원인 식품은 안 알리면서 질병 0건 리콜엔 최고 등급을 붙였다 — 식품 리스크의 거래 가능한 신호가 '유행 공지'에서 '리콜 등급 재분류'로 옮겨갈 전망",
       "d": "FDA가 35건 대장균 O145:H28의 원인 식품·주·입원 수를 전부 비공개로 두고 100명 이상 농산물 유행의 원료를 삭제 처리한 한편, 질병 사례 0건인 냉동 비스킷 186만 케이스에는 최고 위험 등급 Class I을 지정했다. 기업·투자자가 쓸 수 있는 식품 리스크 신호가 유행 발표에서 리콜 공고의 등급·수량·유통주 기재로 좁혀질 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "위원 간 이견이 100bp로 벌어진 시점에 워시가 점도표·포워드 가이던스를 걷어내려 한다 — 12월 9일 이후의 금리 이벤트는 '방향'보다 '발표 당일 분산'으로 가격될 전망",
@@ -25167,7 +25222,7 @@
       "t": "노화세포를 죽이는 효소 타깃과 수명 16주 어종 평가 플랫폼이 같은 날 나왔다 — 장수 신약의 병목이 '어떤 노화세포를 죽일지'에서 '무엇으로 수명 연장을 증명할지'로 옮겨갈 전망",
       "d": "솔크연구소가 12월 8일 노화세포를 페롭토시스에 취약하게 만드는 효소로 산성 세라미다제를 제시했고, 이음바이오는 12월 9일 평균 수명 16주인 킬리피시로 장수 후보물질을 평가하는 '킬리스팬'을 공개했다. 타깃과 단기 평가 수단이 같은 주에 나왔으므로, 전임상 주장이 늘어나는 동시에 평가 지표의 대리성 논쟁이 먼저 불거질 가능성을 전망한다.",
       "conf": "낮음",
-      "strength": 0.6
+      "strength": 0.7
     },
     {
       "t": "영국-스위스 800페이지 협정은 상품을 아예 뺐다 — 서비스·인력이동형 FTA가 같은 분기에 몰렸지만 효력은 서명일이 아니라 의회 비준에 걸려, 수혜 업종이 체결 발표에 선반영되고 발효까지 비는 구간이 생길 전망",
@@ -25916,36 +25971,6 @@
       "url": "https://www.investing.com/news/company-news/meta-cuts-muse-ember-ai-model-costs-by-30-to-attract-more-business-users-5074304"
     },
     {
-      "t": "딥노이드, KMI에 검진 결과지 오류 탐지 AI '딥리뷰' 첫 공급 — 영상판독 밖으로 사업 확장",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 68,
-      "d": "건강검진 결과지 확정 전 필수정보·서식, 판정과 소견 일치 여부, 추적검사 안내 표준문구를 AI가 점검한다. KMI 종합검진시스템 'KICS'와 API로 연동돼 검수자가 기존 업무화면에서 오류 유형을 바로 확인한다. 작년 5월 '검진 결과판정 AI 모니터링 연구' MOU가 실제 공급계약으로 전환된 사례로, 의료영상 판독 중심 사업을 검진 결과관리로 넓혔다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-10",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218286"
-    },
-    {
-      "t": "DejaVuBench — 초장기 과제에서 에이전트가 경험으로 배우는지 측정하는 메모리 벤치마크",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 66,
-      "d": "데이터 사이언스, 금융·API 워크플로, 운영 티켓 처리 등 6개 초장기 과제군으로 구성된 신규 벤치마크에서 에이전트 메모리를 대규모 비교했다. 같은 유형 과제를 반복할 때 성능이 실제로 개선되는지를 직접 묻는 설계로, 컨텍스트 길이가 아니라 '경험 축적'을 평가 축으로 삼는다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-10",
-      "url": "https://huggingface.co/papers/2612.10884"
-    },
-    {
-      "t": "OSCP — 다음 관측 전체를 복원하는 대신 '상태 변화 순서'를 예측해 에이전트 RL 학습",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "HF 데일리 페이퍼 12-09 12위. 기존 환경예측 보조과제는 다음 텍스트 관측을 그대로 재구성하게 학습시켜 중복 피드백이 목표값에 섞인다는 문제를 지적한다. OSCP는 순서가 있는 상태 변화만 예측 대상으로 좁혀 신호 대 잡음을 올린다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-10",
-      "url": "https://huggingface.co/papers/2612.13675"
-    },
-    {
       "t": "미 FY2027 NDAA에 칩·AI 3법 흡수 — 블랙웰 대중국 판매 18개월 차단, 중국 상무부 대응조치 예고",
       "c": "기술",
       "ci": "🤖",
@@ -26114,6 +26139,36 @@
       "fresh": "AI타임스",
       "date": "2026-12-10",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218285"
+    },
+    {
+      "t": "구글, 제미나이 에이전트 기업용 전 세계 출시 — 관리자가 클로드 오푸스 5.5·소네트 5.5 선택 가능, 오픈AI 모델은 다음 주 프리뷰",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "구글이 기업용 제미나이 에이전트를 전 세계에 출시하고, 관리자가 앤트로픽 클로드 오푸스 5.5와 소네트 5.5를 포함시킬 수 있게 했다. 오픈AI 모델은 다음 주 프리뷰로 들어간다. 구글 워크스페이스가 자사 모델 전용 창구를 포기하고 경쟁사 모델을 관리자 선택지로 편입한 것으로, 기업 입장에서는 모델 교체 비용이 낮아지고 모델 공급사 입장에서는 유통 경로가 늘어난다.",
+      "fresh": "Analytics India Magazine",
+      "date": "2026-12-10",
+      "url": "https://analyticsindiamag.com/ai-news/google-brings-openai-and-anthropics-models-to-gemini-agent"
+    },
+    {
+      "t": "ZGCM-1.5-27B 공개 — Qwen3.8-27B 완전 공개 에이전트 후속학습, Terminal-Bench 2.1에서 83.15% 주장",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 64,
+      "d": "가중치·데이터·코드를 모두 공개한 에이전트 후속학습 모델 ZGCM-1.5-27B가 Terminal-Bench 2.1에서 83.15%를 주장하며 허깅페이스 데일리 페이퍼 1위에 올랐다. 27B급 공개 모델이 터미널 작업 벤치마크에서 이 수준을 낸다는 주장이므로, 사내 코딩 에이전트를 자체 호스팅하려는 쪽에는 비용 선택지가 늘어난다. 자체 보고 수치이며 제3자 재현은 아직 없다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-10",
+      "url": "https://mindpattern.ai/s/2026-12-10-zgcm-1-5-27b-a-fully-open-agent-post-train-of-qwen3-8-27b-with-weights-data-and-code"
+    },
+    {
+      "t": "허깅페이스, recall-eval 벤치마크 공개 — 에이전트 메모리가 과거 대화·코딩 세션에서 쓸 정보를 실제로 꺼내오는지 평가",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 61,
+      "d": "허깅페이스가 12월 10일 recall-eval을 공개했다. AI 에이전트의 메모리 시스템이 이전 대화와 코딩 세션에서 유용한 정보를 실제로 검색해 오는지를 측정하는 평가 방식이다. 장기 메모리를 붙인 에이전트 제품이 늘어나는 가운데 그 메모리의 효용을 비교할 공통 척도가 없었던 문제를 겨냥한다. 도입 검토 시 자사 메모리 스택을 같은 기준으로 돌려볼 수 있다.",
+      "fresh": "Hugging Face",
+      "date": "2026-12-10",
+      "url": "https://theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026"
     }
   ],
   "learn": [
