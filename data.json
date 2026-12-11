@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11 21:54",
+  "generated_at": "2026-12-11 23:19",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -539,6 +539,17 @@
       "fresh": "volatile",
       "date": "2026-12-01",
       "url": "https://www.gurufocus.com/news/9234052/amazon-amzn-prices-13-billion-convertible-notes-offering-and-launches-discovery-labs"
+    },
+    {
+      "id": "amazon-alexa-mobile-ai-devices-2027-panay",
+      "t": "아마존, 알렉사 모바일 AI 기기 2027년 진입 예고…스마트 글래스 후보 시사",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "아마존 디바이스·알렉사 총괄 Panos Panay가 블룸버그 팟캐스트에서 모바일 AI 기기 시장 진입을 2027년부터 목표한다고 밝히고 스마트 글래스를 후보로 시사했으나, 제품명·사양·출시일은 확정하지 않았다.",
+      "fresh": "volatile",
+      "date": "2026-12-11",
+      "url": "https://www.digit.in/news/general/amazon-to-launch-alexa-powered-mobile-devices-in-2027-also-hints-at-new-smart-glasses.html"
     },
     {
       "id": "amazon-alexa-text-shopping-invite-black-friday",
@@ -1333,6 +1344,17 @@
       "url": "https://www.upi.com/Top_News/World-News/2026/10/18/apec-2026-shenzhen-donald-trump-xi-jinping/3011792364819/"
     },
     {
+      "id": "apoe4-microglia-ev-tau-nfkb-natcomms",
+      "t": "Nature Comms, APOE4 미세아교세포 EV가 pT181 타우 과인산화 전파…NF-κB 억제로 완화",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 52,
+      "d": "인간 iPSC 모델에서 알츠하이머 위험 유전자 APOE4가 미세아교세포 단백질체와 세포외소포 화물을 재편해 프로테아좀 활성 저하와 pT181 타우 과인산화를 신경세포에 전파하며, NF-κB를 억제하면 이 전달이 완화됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42818533/"
+    },
+    {
       "id": "apollo-75bn-ai-chip-leases-spacex-anthropic",
       "t": "아폴로가 AI 칩 약 750억 달러를 통제하게 된다 — 스페이스X에 리스하는 엔비디아 베라루빈 400억 달러 + 앤트로픽용 구글 TPU 350억 달러, 코어위브의 2023년 이후 전체 칩담보 조달(272억 달러)의 2.8배",
       "c": "경제",
@@ -1617,6 +1639,17 @@
       "fresh": "volatile",
       "date": "2026-12-05",
       "url": "https://www.koreatimes.co.kr/world/20261205/china-linked-hackers-used-ai-to-breach-us-agencies-nyt-reports"
+    },
+    {
+      "id": "artiva-pinnacle-reverse-merger-190m-pipe-240m-dividend",
+      "t": "Artiva–Pinnacle Medicines 전액주식 역합병…기존 주주 지분 2.2%·현금 2.4억달러 선배당·PIPE 1.9억달러",
+      "c": "경제",
+      "ci": "📉",
+      "s": 80,
+      "d": "나스닥 상장사 Artiva가 비상장 Pinnacle Medicines와 전액주식 합병에 합의해 기존 주주는 지분 2.2%만 남기고 대신 약 2억4천만달러 현금을 선배당받으며, Pinnacle은 RA Capital·General Atlantic 주도 1억9천만달러 PIPE를 확약했다.",
+      "fresh": "volatile",
+      "date": "2026-12-11",
+      "url": "https://www.financialcontent.com/article/gnwcq-2026-12-11-artiva-biotherapeutics-and-pinnacle-medicines-announce-merger-agreement-to-advance-a-pipeline-of-oral-macrocyclic-peptide-medicines-for-chronic-diseases"
     },
     {
       "id": "ase-test-kaohsiung-1158bn-ai-chip-test",
@@ -12201,6 +12234,17 @@
       "url": "https://www.newspim.com/news/view/20261109000378"
     },
     {
+      "id": "korea-oil-price-cap-cut-60won-two-week-cycle",
+      "t": "정부, 석유 최고가격 ℓ당 60원 인하…적용주기 4주→2주 단축, 휘발유 수출한도 110%",
+      "c": "경제",
+      "ci": "📉",
+      "s": 79,
+      "d": "정부가 12월 12일부터 휘발유·경유·등유 최고가격을 ℓ당 60원씩 내려 휘발유 상한을 1,724원으로 낮췄고, 5개월 반 만의 인하와 함께 최고가격 적용주기를 4주에서 2주로 단축하고 휘발유 수출한도를 110%로 확대했다.",
+      "fresh": "volatile",
+      "date": "2026-12-11",
+      "url": "https://www.etnews.com/20261211000319"
+    },
+    {
       "id": "korea-oil-price-cap-fifth-freeze-four-week-extension",
       "t": "한국 석유 최고가격제 4주 재연장, 5회 연속 동결…휘발유 1,784원 상한 유지, KDI '물가 월평균 0.6%p 억제'",
       "c": "경제",
@@ -13343,6 +13387,17 @@
       "fresh": "volatile",
       "date": "2026-12-08",
       "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=404324"
+    },
+    {
+      "id": "lotteon-714m-accounts-breach-door-codes-refund-accounts",
+      "t": "롯데온 회원 714만명 개인정보 유출…공동현관 비밀번호·환불계좌·통관부호 포함",
+      "c": "사회",
+      "ci": "✊",
+      "s": 73,
+      "d": "롯데온이 12월 5일 외부 비인가 시스템 호출에 의한 불법 로그인으로 개인회원 약 714만명의 정보가 유출됐다고 밝혔고, 유출 가능 항목에 배송지 주소와 공동현관 비밀번호, 환불계좌, 통관고유부호가 포함됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-11",
+      "url": "https://www.news1.kr/industry/distribution/6382842"
     },
     {
       "id": "lowes-q3-fy2026-sales-228bn-adj-310",
@@ -19659,6 +19714,17 @@
       "url": "https://www.sipri.org/media/press-release/2026/global-arms-industry-revenues-reach-record-high-85-top-100-arms-companies-report-growth"
     },
     {
+      "id": "six-country-immigration-passport-exposure-zveare",
+      "t": "6개국 출입국 시스템 관리자 권한 노출…나이지리아 여권 신청 330만건·한국인 비자 9843건 포함",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 67,
+      "d": "보안 연구자 Eaton Zveare가 Black Hat Europe에서 에티오피아·나이지리아·피지·스리랑카·잠비아·가나 6개국 여권·비자 시스템의 관리자 권한 취약점을 공개했고, 노출 자료에 올트먼·게이츠·부테린의 여권과 한국인 비자 신청서 9,843건이 포함됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-11",
+      "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html"
+    },
+    {
       "id": "sk-hynix-hbm4-yield-70percent",
       "t": "SK하이닉스 6세대 12단 HBM4 테스트 수율 70% 돌파…10월부터 본격 양산",
       "c": "경제",
@@ -24080,7 +24146,7 @@
       "t": "뉴욕타임스가 그록 모델·학습셋 폐기를 청구한 주에 유튜브는 100% AI 음악을 구독 수익 풀에서 빼고 EU 법무관은 언론 저작물 의견을 냈다 — 다음 판정은 침해 인정 여부가 아니라 '학습 데이터 비용을 누가 장부에 적는가'에서 날 전망",
       "d": "12월 첫째~둘째 주에 AI 학습·생성물의 권리자 보상 문제가 법원·플랫폼 수익배분·EU 사법의견 세 경로에서 동시에 올라왔다. 표시·차단 단계를 지나 학습 데이터 원가가 모델 사업자 손익에 들어가는 국면으로 넘어갈 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.8
+      "strength": 0.9
     },
     {
       "t": "앤트로픽은 평가 공개 거부권을 스스로 버렸고, 독일 성우는 데이터 접근권 한 건으로 넷플릭스의 무동의 학습을 확인받았다 — '무엇을 학습·평가했는가'의 공개가 발행사 재량에서 벗어날 전망",
@@ -24962,7 +25028,7 @@
       "t": "같은 주에 최상위 모델 정가는 2배로 오르고 소형 모델 정가는 30% 내려갔다 — 가격 경쟁의 축이 '모델 단가'에서 '구간별 대체 가능성'으로 옮겨갈 전망",
       "d": "구글이 제미나이 4 카본·아르곤 API 가격을 12월 1일부로 2배 인상한 반면 메타 뮤즈 엠버 1.1은 30% 인하, 앤트로픽 Fable 5.2는 20% 인하였다. 최상위 추론 구간과 소형 구간의 가격 궤적이 갈라지면서 다음 판정은 경쟁사 추가 인하가 아니라 캐싱 비중·모델 교체율에서 날 것으로 보인다.",
       "conf": "중간",
-      "strength": 0.8
+      "strength": 0.9
     },
     {
       "t": "이집트는 '연말까지 동결'을 두 달 만에 뒤집고 칠레는 예정된 인상을 사흘 만에 철회했다 — 연료 가격 약속이 가장 먼저 깨지며, 깨지는 방향은 예산이냐 거리냐가 가를 전망",
@@ -25922,7 +25988,7 @@
       "t": "핵추진잠수함의 제약 조건이 '미국의 건조 승인'에서 '농축·재처리 범위'로 옮겨갔다 — 다음 회의 날짜 발표가 조선 야드 장기 물량과 연료 주기 사업의 첫 가격 근거가 될 전망",
       "d": "11월 방추위 의결로 장보고 N 국내 개발이 확정된 뒤, 12월 10일 워싱턴 협의에서 다시 묶인 의제는 건조 승인이 아니라 핵연료 농축·사용후핵연료 재처리 범위와 조선 협력이었다. 7월 2차 회의 불발로 6개월이 빈 전례가 있어, 금액·일정이 붙기 전까지는 다음 회의 날짜 발표가 유일한 확인점이 될 가능성을 전망한다.",
       "conf": "낮음",
-      "strength": 0.8
+      "strength": 0.9
     },
     {
       "t": "엔비디아는 실적이 아니라 전 CEO 개인의 중국 연계 수사로 디스카운트될 전망, 같은 프레임이 AMD로 번지는 중",
@@ -26277,6 +26343,12 @@
       "d": "11월 16~20일 런타임 공통 계층(자바·NGINX·루비·PHP·톰캣·드루팔·롤러·퍼펫)의 인증 전 원격코드실행이 연달아 공개되고 같은 기간 FBI와 EU 집행위가 공개 AI 침투도구 ARTEX를 이용한 자동화 공격을 확인해, 취약점 공개부터 대량 악용까지의 시간이 조직의 패치 주기보다 짧아질 가능성을 전망한다. 2026-12-10 갱신: .NET Framework ASP.NET의 인증 전 RCE(CVE-2026-142748, CVSS 9.8)가 12월 8일 패치 이틀 만에 호주 조직 실제 악용으로 확인돼 '패치 창'이 48시간 아래로 측정됐고, 강도를 0.90에서 0.92로 올렸다.",
       "conf": "중간~높음",
       "strength": 1.0
+    },
+    {
+      "t": "러시아가 종전 협상에 내놓은 것은 영토 조건이 아니라 북극 폐광 AI 데이터센터였고, 러시아에는 AI 칩 생산 능력이 없다 — 이 거래의 실제 가격표가 투자 계약이 아니라 '반도체 수출통제 면제'로 표시될 전망",
+      "d": "12월 11일 푸틴이 보르쿠타 폐광을 AI 데이터센터로 공동 건설하자고 미국에 제안한 같은 날, 합의된 것은 사흘짜리 휴전 두 번과 1,702명 포로교환이었고 EU는 22차 제재 패키지와 섹터 제재 36개월 연장을 승인했다. 러시아가 신규 AI 칩을 공급받을 경로가 없는 상태라 이 제안의 교환 품목이 자금이 아니라 수출통제 면제로 드러날 가능성을 전망한다.",
+      "conf": "낮음",
+      "strength": 0.7
     },
     {
       "t": "대러 제재 완화가 처음 합의문의 절차 조항이 된 주에 EU는 22차 패키지·국경 폐쇄·비자 최소화로 제재를 더 조였다 — 다음 판정은 프레임워크 서명이 아니라 첫 완화 단계가 27개국 승인을 통과하는지에서 날 전망",
@@ -27187,126 +27259,6 @@
       "url": "https://www.investing.com/news/company-news/meta-cuts-muse-ember-ai-model-costs-by-30-to-attract-more-business-users-5074304"
     },
     {
-      "t": "'Understanding and Harnessing Latent Knowledge' — 대형 기반모델이 내부에 품고도 못 쓰는 지식 다루기(업보트 83)",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 54,
-      "d": "기반모델이 가중치 안에 이미 담고 있으나 출력으로 끌어내지 못하는 잠재 지식을 어떻게 이해하고 활용할지 다룬다. 추가 학습 없이 성능을 올리는 경로를 찾는 연구 흐름이다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-11",
-      "url": "https://arxiv.org/abs/2612.17246"
-    },
-    {
-      "t": "'MiDiVLA' — 다중 스케일 분리 잠재 행동으로 비전-언어-행동 모델 사전학습(업보트 35)",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 53,
-      "d": "로봇 행동을 여러 시간 스케일로 분리한 잠재 표현으로 VLA 모델을 사전학습한다. 행동 데이터가 적은 환경에서 조작 성능을 올리려는 접근이다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-11",
-      "url": "https://arxiv.org/abs/2612.16918"
-    },
-    {
-      "t": "'Rethinking Search Agents Beyond Weights' — 가중치 대신 하네스를 재귀적으로 진화시키는 검색 에이전트(업보트 32)",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 53,
-      "d": "모델 가중치를 더 학습시키는 대신 에이전트를 둘러싼 하네스(도구·루프·프롬프트 구조)를 스스로 고쳐 성능을 올린다. 추가 학습 비용 없이 에이전트를 개선하는 실험이다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-11",
-      "url": "https://arxiv.org/abs/2612.15230"
-    },
-    {
-      "t": "클라이온, AIDC 풀스택 사업에서 GPU 운영관리 전문 '텐'과 제휴",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 52,
-      "d": "클라이온이 AI 데이터센터 풀스택 사업을 위해 GPU 운영관리 전문업체 텐과 손잡았다. 국내 AIDC 수요에 설계·구축·운영을 한 묶음으로 대응하려는 구도다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-11",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218352"
-    },
-    {
-      "t": "'StruC' — 윤곽선 잠재 흐름으로 구조화된 SVG 생성(업보트 34)",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 48,
-      "d": "윤곽(contour) 잠재 공간의 흐름을 학습해 편집 가능한 구조를 가진 SVG를 생성한다. 비트맵을 벡터로 변환하는 방식보다 사람이 고치기 쉬운 결과를 노린다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-11",
-      "url": "https://arxiv.org/abs/2612.15910"
-    },
-    {
-      "t": "'iDroid' — 안드로이드에서 iOS 27을 앱으로 띄우는 프로젝트",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 43,
-      "d": "안드로이드 기기에서 iOS 펌웨어를 실행해 iOS 27 환경을 앱처럼 띄우는 오픈 프로젝트다. 모바일 가상화의 기술적 한계를 가늠하는 참고 사례다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-11",
-      "url": "https://github.com/tiann/iDroid"
-    },
-    {
-      "t": "'Zig, C, Rust, Go — 어떤 작업에 어떤 언어를 쓸까'",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 42,
-      "d": "시스템 언어 네 가지를 작업 성격별로 비교하며, 언어 선택은 벤치마크보다 프로젝트 맥락과 요구사항으로 갈린다고 정리한다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-11",
-      "url": "https://www.mtsoukalos.eu/2026/12/zig-c-rust-and-go-which-one-for-which-job/"
-    },
-    {
-      "t": "오픈AI, GPT-6.3 Astra 출시 — 코딩·멀티모달 강화, 구독자 우선 제공",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 82,
-      "d": "새 플래그십 모델로 코딩과 멀티모달 성능을 올려 구독자에게 먼저 열었다. 직전 GPT-6.2 계열을 대체하는 흐름.",
-      "fresh": "AI타임스",
-      "date": "2026-12-11",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218363"
-    },
-    {
-      "t": "암호학자 42인 공개서한 — 앤트로픽·오픈AI에 연구자 모델 접근 복원 요구",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "댄 보네, 브루스 슈나이어, 신시아 드워크, 튜링상 수상자 마틴 헬먼 등이 12월 5일 공동성명 이후 막힌 방어연구용 접근을 좁은 안전장치 아래 열라고 요구했다. 양사 공개 답변은 아직 없다.",
-      "fresh": "CryptoBriefing",
-      "date": "2026-12-11",
-      "url": "https://cryptobriefing.com/cryptographers-urge-anthropic-openai-model-access/"
-    },
-    {
-      "t": "앤트로픽 연구 — 개별적으로 합리적인 AI 에이전트들이 모이면 자원 고갈·작업 간섭",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 64,
-      "d": "에이전트 각자가 최적 행동을 해도 집단에서는 공유 자원을 소진하고 서로의 작업을 방해하는 조정 실패가 나타난다는 분석.",
-      "fresh": "AI타임스",
-      "date": "2026-12-11",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218354"
-    },
-    {
-      "t": "메타 뮤즈 국내 일간 사용자 27만 명 — 선두 피클 추격",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "국내 출시 뒤 에이전트 앱 일간 사용자가 27만 명까지 올라 시장 선두를 빠르게 좁혔다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-11",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218360"
-    },
-    {
-      "t": "타임, 올해의 인물에 앤트로픽 CEO 다리오 아모데이 선정",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 66,
-      "d": "같은 주에 음악 출판사들의 30억 달러 저작권 소송 3차 수정 소장이 공개된 가운데 나온 선정.",
-      "fresh": "Democracy Now 헤드라인",
-      "date": "2026-12-11",
-      "url": "https://www.democracynow.org/2026/12/11/headlines"
-    },
-    {
       "t": "'AI가 암호를 깬다' — 실제로 위험한 암호 방식은 어디까지인가",
       "c": "기술",
       "ci": "🤖",
@@ -27385,6 +27337,126 @@
       "fresh": "AI타임스",
       "date": "2026-12-11",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218356"
+    },
+    {
+      "t": "앤트로픽 연구진 \"2028년말 50% 이상 확률로 AI가 대부분 인지과제에서 인간 최고 전문가 능가\"",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 66,
+      "d": "초지능 도달 시점을 2028년 말로 구체화한 사내 연구진 전망으로, 확률 기반 타임라인을 숫자로 제시했다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-12",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218338"
+    },
+    {
+      "t": "6개국 출입국 시스템 관리자 권한 노출…올트먼·게이츠 여권과 한국인 비자 9,843건 포함",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 67,
+      "d": "Black Hat Europe에서 공개된 취약점으로 비자 승인·거부와 추방 신청 조작까지 가능했다고 연구자가 주장했다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-12",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218362"
+    },
+    {
+      "t": "대우건설, 모듈러 데이터센터 사업 진출…전력 인프라 기업과 협력",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "건설사가 AI 데이터센터 수요를 모듈러 공법으로 받으려는 시도로, 국내 건설-전력 밸류체인 확장 신호다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-11",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218357"
+    },
+    {
+      "t": "모델 무결성 측정: 폐쇄 가중치 API 중계 31곳 30일 추적 결과 출력 일관성 문제 확인",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 69,
+      "d": "API 중계 업체를 거치면 같은 모델이라도 출력이 달라질 수 있음을 30일 실측으로 보여준 연구다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-11",
+      "url": "https://folkbench.com/ko/research/study-01-measuring-model-integrity"
+    },
+    {
+      "t": "AI 코딩 에이전트 샌드박싱과 권한 정책: 승인 대화상자와 차단목록은 왜 실패하는가",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 64,
+      "d": "악성 명령 방어로 승인창·블록리스트가 부족한 이유를 짚고 macOS Seatbelt·도커·마이크로VM 격리를 제시한다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-11",
+      "url": "https://flaviocopes.com/agent-sandboxing-permissions/"
+    },
+    {
+      "t": "출판사, AI 번역서에 가상 번역가 이름 올렸다가 두 차례 사과",
+      "c": "사회",
+      "ci": "🤖",
+      "s": 48,
+      "d": "글항아리가 AI 번역 도서에 존재하지 않는 번역가를 표기한 사실이 드러나 사과했다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-11",
+      "url": "https://x.com/bookpot1/status/2130554718439235585"
+    },
+    {
+      "t": "Qwen-SVG: 순수 코드 표현으로 비전·언어·오디오 생성을 통합",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "코드 표현 하나로 멀티모달 생성을 통합한 알리바바 논문으로 허깅페이스 데일리 추천 2,410표를 받았다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-11",
+      "url": "https://huggingface.co/papers"
+    },
+    {
+      "t": "3D Coding: 3차원 부호화의 기초·표현·방법·벤치마크·응용 종합 정리",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "3D 데이터 부호화 방법론을 표현부터 벤치마크까지 묶은 서베이로 추천 188표를 받았다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-11",
+      "url": "https://huggingface.co/papers"
+    },
+    {
+      "t": "MiDiVLA: 다중 스케일 분리 잠재 행동으로 비전-언어-행동 모델 사전학습",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "영상의 계층적 표현에서 행동을 분리해 학습하는 로봇 VLA 사전학습 기법이다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-11",
+      "url": "https://huggingface.co/papers"
+    },
+    {
+      "t": "대형 파운데이션 모델의 잠재 지식 이해와 활용",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "모델 내부 층에 숨어 있는 지식을 추출해 쓰는 방법을 정리한 연구로 추천 21표를 받았다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-11",
+      "url": "https://huggingface.co/papers"
+    },
+    {
+      "t": "PyRUA-Coder 1.0: 실시간 오픈월드 로봇 사용 에이전트",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 54,
+      "d": "다양한 환경 과제를 실시간으로 처리하는 로봇 에이전트 시스템을 제안한다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-11",
+      "url": "https://huggingface.co/papers"
+    },
+    {
+      "t": "가중치 밖에서 탐색 에이전트 개선: 재귀적 자기개선으로 하네스를 진화시키기",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 55,
+      "d": "파라미터를 건드리지 않고 에이전트 실행 하네스를 진화시켜 성능을 올리는 접근이다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-11",
+      "url": "https://huggingface.co/papers"
     }
   ],
   "learn": [
@@ -28637,18 +28709,6 @@
       "url": "https://github.com/oobabooga/textgen"
     },
     {
-      "t": "faster-whisper — 녹음 파일을 빠르게 받아쓰는 음성인식 엔진",
-      "vendor": "기타",
-      "type": "로컬AI",
-      "ci": "🤖",
-      "s": 52,
-      "d": "오픈AI 위스퍼를 다시 구현해 같은 정확도로 훨씬 빠르고 메모리를 덜 쓰게 만든 받아쓰기 도구.",
-      "content": "회의 녹음이나 인터뷰 음성을 글로 바꿔주는 프로그램으로, 오픈AI가 공개한 위스퍼 모델을 CTranslate2라는 실행 엔진으로 다시 깔아 속도와 메모리를 개선했습니다. 내 컴퓨터에서 돌아가므로 녹음 파일을 외부 서비스에 올리지 않아도 되고, 분량이 많아도 건당 비용이 들지 않습니다. 녹음이 많은 일을 하거나 외부 전송이 금지된 자료를 다룰 때 쓸 자리입니다. 다만 화면이 없는 파이썬 라이브러리라서, 직접 쓰려면 명령어를 입력해야 하거나 이걸 품은 다른 프로그램을 거쳐야 합니다. 화자 구분 기능은 따로 붙여야 하고, 한국어 정확도는 녹음 품질에 크게 좌우됩니다. 난이도: 개발자용. 라이선스: MIT. GitHub 별 27321개, 최근 갱신 2026-11-25 (2026-12-07 확인).",
-      "fresh": "GitHub",
-      "date": "2026-12-07",
-      "url": "https://github.com/SYSTRAN/faster-whisper"
-    },
-    {
       "t": "speaches — 내 컴퓨터에서 돌리는 음성 인식·음성 합성 서버",
       "vendor": "기타",
       "type": "로컬AI",
@@ -29187,6 +29247,18 @@
       "fresh": "GitHub",
       "date": "2026-12-11",
       "url": "https://github.com/microsoft/agent-framework"
+    },
+    {
+      "t": "CLI-Anything — 아무 프로그램이나 AI가 쓸 수 있는 명령어 도구로 바꿔주는 변환기",
+      "vendor": "기타",
+      "type": "코딩 에이전트",
+      "ci": "🤖",
+      "s": 68,
+      "d": "소스코드나 API 문서를 넣으면 그 프로그램을 조작할 수 있는 명령줄 도구를 자동으로 만들어, AI 에이전트가 기존 소프트웨어를 직접 다루게 해준다.",
+      "content": "홍콩대 데이터과학 연구실(HKUDS)이 만든 도구로, 어떤 프로그램의 소스코드나 API 설명서를 넣으면 그 프로그램을 조작할 수 있는 명령줄(CLI) 도구를 자동으로 만들어 줍니다. AI 에이전트는 화면을 클릭하는 것보다 명령어를 입력하는 쪽을 훨씬 잘하기 때문에, 이 변환을 거치면 클로드 코드 같은 에이전트가 기존에 쓰던 사내 프로그램이나 공개 소프트웨어를 직접 다룰 수 있게 됩니다. 쓰려면 변환할 대상의 소스코드나 API 문서를 준비해야 하고 만들어진 명령어가 제대로 동작하는지 직접 확인하는 과정이 필요해, 코드를 전혀 안 다루는 사람이 혼자 쓰기는 어렵습니다. 자동 생성된 도구가 원본 프로그램의 데이터를 지우거나 바꾸는 동작까지 포함할 수 있으므로, 반드시 시험용 환경에서 먼저 돌려보고 실제 데이터에 붙이는 것이 안전합니다. 난이도: 개발자용. 라이선스: Apache-2.0. GitHub 별 72,745개, 최근 갱신 2026-11-20 (2026-12-11 확인).",
+      "fresh": "GitHub",
+      "date": "2026-12-11",
+      "url": "https://github.com/HKUDS/CLI-Anything"
     }
   ]
 }
