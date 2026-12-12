@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12 12:56",
+  "generated_at": "2026-12-12 14:15",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -5150,6 +5150,17 @@
       "url": "https://www.techtimes.com/articles/330716/20261114/fda-decision-due-today-heart-drug-myqorzo-metoprolol-trial-win-meets-boxed-warning-payer-rules.htm"
     },
     {
+      "id": "daewoo-ec-modular-ai-datacenter-mou-eon",
+      "t": "대우건설, 이온과 모듈러 AI 데이터센터 MOU — 전력·냉각 설비 공장 제작",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "대우건설이 12월 10일 데이터센터 전력·냉각 설비 기업 이온과 모듈러 데이터센터 표준모델 공동개발 업무협약을 맺었다. PC 공법과 스키드 모듈을 결합해 공기 단축과 현장 재작업 축소를 노리는 기술개발 착수 단계로, 수주나 사업 규모는 공표되지 않았다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261211010004691"
+    },
+    {
       "id": "daraxonrasib-first-line-607pct-orr-eortc",
       "t": "다락소나십+젬시타빈/납-파클리탁셀, 1차 치료 전이성 췌장암서 확인 ORR 60.7%·완전반응 8.2%",
       "c": "과학",
@@ -9330,6 +9341,17 @@
       "url": "https://www.aljazeera.com/economy/2026/11/24/chinese-tech-giant-huawei-found-guilty-of-conspiracy-to-steal-trade-secrets"
     },
     {
+      "id": "humana-2028-adj-eps-42usd-target",
+      "t": "휴매나, 2028년 조정 EPS 42달러 이상 목표 제시 — 컨센서스 상회",
+      "c": "경제",
+      "ci": "📉",
+      "s": 79,
+      "d": "휴매나가 12월 10일 투자자 업데이트에서 2028년 조정 주당순이익 42달러 이상을 목표로 제시했다. 블룸버그 집계 애널리스트 평균을 웃도는 수치로, 메디케어 어드밴티지 가입자 증가와 스타 등급 상위 4분위 복귀를 근거로 들었고 2028년 이후 연 11~15% 성장을 전망했다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://www.tradingview.com/news/marketbeat:30f85b6df094b:0-humana-targets-42-in-2028-earnings-as-medicare-advantage-growth-boosts-outlook/"
+    },
+    {
       "id": "humidifier-disinfectant-cmit-mit-remand-acquittal",
       "t": "가습기 살균제 CMIT·MIT 파기환송심 무죄 — SK케미칼·애경산업 전 대표 등 13명, 인과관계 입증 부족과 공소시효 정지 불적용",
       "c": "사회",
@@ -10912,6 +10934,28 @@
       "fresh": "volatile",
       "date": "2026-11-17",
       "url": "https://www.biospace.com/press-releases/johnson-johnson-to-acquire-ollin-biosciences-and-late-stage-bispecific-antibody-with-best-in-class-potential-in-ophthalmology"
+    },
+    {
+      "id": "jnj-ramantamig-majestec5-armg-100pct-orr",
+      "t": "J&J 삼중특이항체 라만타미그, 신규 진단 다발골수종 2상에서 객관적반응률 100%",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 69,
+      "d": "존슨앤드존슨이 ASH 2026에서 삼중특이항체 라만타미그와 다라투무맙·레날리도마이드 병용(MajesTEC-5 Arm G) 결과를 발표했다. 이식 가능 신규 진단 다발골수종 환자 21명 전원이 VGPR 이상, 90.5%가 CR 이상에 도달했고 평가 가능 환자 전원이 6주기 중 3주기째에 MRD 음성이 됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-reports-100-overall-response-rate-with-investigational-trispecific-antibody-ramantamig-in-combination-with-daratumumab-and-lenalidomide-in-newly-diagnosed-multiple-myeloma"
+    },
+    {
+      "id": "jnj-tecvayli-talvey-monumental6-hr011-pfs886",
+      "t": "J&J 테크베일리+탈베이 병용 3상 — 진행·사망 위험 89% 감소(HR 0.11), 12개월 무진행 88.6%",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 82,
+      "d": "존슨앤드존슨이 ASH 2026에서 테크베일리(BCMA)와 탈베이(GPRC5D) 이중특이항체 병용 3상 결과를 발표했다. 1~4차 치료를 받은 재발·불응 다발골수종에서 표준요법 대비 진행·사망 위험을 89%(HR 0.11) 낮췄고 12개월 무진행생존율 88.6%, 전체생존율 91.3%를 보고했다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://www.jnj.com/media-center/press-releases/tecvayli-talvey-reduced-the-risk-of-disease-progression-or-death-by-89-and-the-risk-of-death-by-62-in-earlier-line-relapsed-refractory-multiple-myeloma"
     },
     {
       "id": "john-deere-orchard-robotics-acquisition",
@@ -13587,6 +13631,17 @@
       "url": "https://m.sedaily.com/article/20123665"
     },
     {
+      "id": "lgd-flipp-155inch-oled-cost-18pct-below-samsung",
+      "t": "카운터포인트 \"LGD 8.5세대 FLiPP, 2030년 IT용 OLED 원가 삼성D보다 18% 낮다\"",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 71,
+      "d": "카운터포인트리서치가 15.5인치 QHD OLED 패널 제조원가를 2028~2030년 전망하며 LG디스플레이 8.5세대 FLiPP 공정이 201→191달러, 삼성디스플레이 8.7세대가 246→234달러로 LGD가 약 18% 낮을 것으로 내다봤다. 다만 중국 CSOT는 154→138달러로 LGD보다도 28% 낮다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://www.itdaily.kr/news/articleView.html?idxno=243632"
+    },
+    {
       "id": "lhcb-b0-mumu-evidence-32sigma",
       "t": "LHCb, 100억 분의 1 확률 붕괴 B⁰→μ⁺μ⁻ 첫 증거 3.2시그마…1984년 예측 이후 42년 추적",
       "c": "과학",
@@ -14652,6 +14707,17 @@
       "fresh": "volatile",
       "date": "2026-11-18",
       "url": "https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/"
+    },
+    {
+      "id": "microsoft-mai-code-21-53-vs-gpt63-astra-55",
+      "t": "MS 자체 코딩 모델 MAI Code 2.1, 코딩 에이전트 지수 53점 — GPT-6.3에 2점 차·비용은 10분의 1",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 79,
+      "d": "마이크로소프트가 12월 10일 공개한 MAI Code 2.1이 아티피셜 애널리시스 Coding Agent Index에서 53점을 기록해 GPT-6.3 아스트라(55점)에 2점 차로 접근했다. 작업당 비용은 0.52달러로 GPT-6.2 아스트라(5.12달러)의 약 10분의 1이며 이미 깃허브 코파일럿 CLI에서 쓸 수 있다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218374"
     },
     {
       "id": "microsoft-maia-300-2nm-million-chips-2027",
@@ -17347,6 +17413,17 @@
       "fresh": "volatile",
       "date": "2026-11-05",
       "url": "https://www.aitimes.com/news/articleList.html?view_type=sm"
+    },
+    {
+      "id": "openai-ipo-h1-2027-readiness-target",
+      "t": "오픈AI, 2027년 상반기 IPO '준비 완료' 목표 — 상장일 아닌 내부 준비 시점",
+      "c": "경제",
+      "ci": "📉",
+      "s": 76,
+      "d": "비즈니스인사이더가 12월 11일 오픈AI가 2027년 상반기까지 IPO 준비를 마치는 것을 내부 목표로 삼고 있다고 보도했다. 상장 일정이 아니라 준비 완료 시점이며 오픈AI는 논평을 거부했다. 2026년 6월 8일 비공개 S-1 초안은 이미 SEC에 제출돼 있다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/openai-may-delay-blockbuster-ipo-211919988.html"
     },
     {
       "id": "openai-jalapeno-top-2027-investment-external-sales",
@@ -24865,7 +24942,7 @@
       "t": "차량용 반도체에 같은 주 두 개의 관문이 동시에 섰다 — 마이크론이 LPDDR6 차량용 인증 샘플로 선두를 주장한 날 중국 설계 4·5nm 주행칩 300여 건은 수출허가 대기열에 묶였고, 차량용 물량의 결정 변수가 수요가 아니라 '관문 통과 순번'이 될 전망",
       "d": "마이크론이 12월 10일 업계 최초 차량용 LPDDR6 인증 샘플을 7개 파트너에 출하했다고 발표한 같은 주, 미 BIS 규칙으로 중국 설계 4·5nm 주행보조·스마트콕핏 칩 300여 건이 TSMC·삼성에서 허가 대기열에 묶였다. IDC가 2027년 반도체 매출의 70.7%를 메모리로 전망하고 전력관리·FPGA까지 가격 인상 통지가 번진 국면에서, 차량용 실리콘의 2027년 물량이 수요곡선이 아니라 인증·허가 두 관문의 통과 순번으로 결정될 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "경총 조사의 '채용 축소 전망 43.7%'와 챌린저의 'AI 사유 감원 28%'가 집계로 남아 있던 단계에서 KT가 상무보 직급 자체를 폐지하고 임원 25%를 줄였다 — AI 전환의 다음 관측치가 채용 통계 아니라 직급표·조직도에서 나올 전망",
@@ -25189,7 +25266,7 @@
       "t": "같은 주에 삼성은 광엔진을 만들었고 ST는 사들였다 — CPO 경쟁의 병목이 광학 소자가 아니라 'PIC·EIC 공동검증 인력'으로 좁혀지며 소형 설계사 인수가 먼저 이어질 전망",
       "d": "삼성이 4nm EIC와 300mm PIC를 열압착 접합한 광엔진으로 224Gbps·3.85pJ/bit 실측을 공개한 같은 날 ST마이크로는 포르투갈 PICadvanced를 금액 비공개로 인수했고, 앞서 마벨은 루멘텀을 1,150억 달러에 흡수했다. CPO 경쟁의 병목이 자본집약 증설이 아니라 PIC·EIC를 같은 패키지에서 맞춰 검증하는 설계 역량으로 좁혀져, 대형 딜보다 금액 비공개 소형 설계사 인수가 먼저 늘어날 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.8
+      "strength": 0.9
     },
     {
       "t": "12월 11일 셧다운 기한 앞 임시지출법에 골든 돔·전함·아르테미스 예외가 올라간 국면, 정식 예산 없이 미사일방어·조선·우주 발주만 먼저 열릴 전망",
@@ -25744,6 +25821,12 @@
       "strength": 1.0
     },
     {
+      "t": "ERCOT가 계통연계 통과율 95%와 고객 미확보율 67%를 같은 날 분리해 공표했다 — 데이터센터 파이프라인의 판정 기준이 '승인된 용량'에서 '계약된 고객'으로 내려오고, 그 재집계가 자산 가격에서 먼저 나타날 전망",
+      "d": "ERCOT 감사에서 계통연계를 신청한 텍사스 데이터센터 429개 중 286개(67%)가 고객을 확보하지 못한 반면 연계 감사 자체는 362건 중 344건(95%)이 통과했고, 같은 주 스페이스X Colossus 3은 용도지역 7대 2 통과 뒤 잔여 관문이 주 전력계약 승인으로 좁혀졌으며 한국은 전력계통영향평가를 6개월에서 2개월로 단축했고 블루아울의 1,122MW 스택 APAC 매각은 밸류에이션 불일치로 보류됐다. 승인 절차는 빨라지는데 승인이 수요를 검증하지 않는 구조가 공식 숫자로 분리돼, 파이프라인 재집계가 전력기기 수주가 아니라 데이터센터 자산 가격에서 먼저 측정될 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.8
+    },
+    {
       "t": "걸프 국부자금이 '안보 협정 + AI·반도체 투자' 한 묶음으로 유럽에 들어오며, 유럽 소버린 AI의 자금원이 통신사·국가예산에서 걸프 자본으로 넓어질 전망",
       "d": "카타르가 독일에 150억 유로(165억 달러)를 AI·반도체·항공에 투자하기로 약속하면서 같은 자리에서 안보·국방 협정 2건에 서명했고, 같은 분기 도이치텔레콤의 미스트랄 투자와 프랙타일의 UK 소버린 AI 라운드가 겹쳐, 유럽 AI 자금 조달에 걸프 국부자금이 안보 패키지와 묶여 들어올 가능성을 전망한다.",
       "conf": "중간~낮음",
@@ -25999,7 +26082,7 @@
       "t": "17개 주 실업보험 시스템이 공격받아 7~9개 주 신청 포털이 내려간 주에 신규 청구 19만 3,000건이 찍혔다 — 다음 몇 주의 주간 청구 수치는 노동시장이 아니라 '창구 가동률'을 반영할 전망",
       "d": "12월 4일 시작된 공격으로 최소 17개 주 실업보험 시스템이 피해를 입고 캔자스·메릴랜드·미주리·뉴저지·펜실베이니아 등 7~9개 주 신청 포털이 중단됐다. 같은 창에 신규 실업수당 청구 19만 3,000건(4주 평균 19만 1,750건)과 11월 고용 -6,000명 쇼크가 있어, 노동시장 둔화와 신청 창구 폐쇄가 같은 지표에 섞여 들어갈 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.7
+      "strength": 0.8
     },
     {
       "t": "이틀 사이 KEV에 오른 두 취약점이 모두 CWE-863 권한부여 오류이고 모두 관리·백업 평면이어서 — 연방 조치 기한이 등재 후 2주 이내로 압축되고 '패치 완료'가 사고 종결로 인정되지 않는 쪽으로 옮겨갈 전망",
@@ -26557,7 +26640,7 @@
       "t": "영국 항소법원이 가중치 다운로드의 저작권 경로를 닫은 같은 주에 미 하원은 같은 다운로드에 실명 인증을 붙여, 오픈웨이트 배포의 규율 수단이 저작권에서 신원확인·수출통제로 옮겨갈 전망",
       "d": "12월 10일 영국 항소법원은 CDPA 22~23조의 'article'이 유형물만 가리키고 스테이블 디퓨전 가중치에는 게티 사진의 복제물이 없다며 영국 내 가중치 다운로드의 2차 침해를 부정했고, 12월 9일 발의된 미 TRACE Act는 같은 다운로드 행위에 플랫폼 KYC 의무와 최대 5만 달러 벌금을 붙였다. 배포 단계를 통제하는 법적 수단이 저작권에서 신원확인 쪽으로 교체될 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.6
+      "strength": 0.7
     },
     {
       "t": "FDA가 같은 날 J&J 이중특이항체 2종을 각각 2차·첫 재발 라인으로 승인했다 — 다발골수종 조기 라인이 CAR-T가 아니라 '기성품 이중항체'로 먼저 채워질 전망",
@@ -27972,106 +28055,6 @@
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218363"
     },
     {
-      "t": "safe-anything — 5.20MiB 바이너리 하나로 코드 분석·비밀 탐지·CVE 검사",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 71,
-      "d": "의존성 설치 없이 단일 실행 파일로 소스 분석, 하드코딩된 비밀값 탐지, CVE 점검을 한 번에 수행하는 보안 도구.",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://hafuture.com/safe-anything"
-    },
-    {
-      "t": "코딩 에이전트 샌드박싱 — macOS Seatbelt·도커·마이크로VM 비교",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 69,
-      "d": "코딩 에이전트에 파일시스템·네트워크 권한을 어디까지 열어줄지 세 가지 격리 방식의 장단점과 실제 설정 예시를 정리했다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://flaviocopes.com/sandboxing-ai-agents/"
-    },
-    {
-      "t": "11월 AI 크롤러 29,322건 대 검색엔진 크롤러 14,813건",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 67,
-      "d": "한 사이트 로그 기준 AI 학습·검색용 크롤러 유입이 전통 검색엔진 크롤러의 두 배에 달했다는 측정 보고.",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://webdecoy.com/reports/ai-crawlers-november-2026"
-    },
-    {
-      "t": "폴크벤치 — API 중계 서비스 31곳의 모델 무결성 측정",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 66,
-      "d": "같은 모델명을 내건 중계 API 31개의 응답 일관성을 비교해, 중간에 다른 모델이나 양자화 버전이 섞이는지 검증한 결과.",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://folkbench.com"
-    },
-    {
-      "t": "깃허브 코파일럿 코드리뷰, 심각도별 코멘트 필터 추가",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 64,
-      "d": "저장소 설정에서 PR에 달리는 AI 리뷰 코멘트를 심각도 기준으로 걸러낼 수 있게 됐다 — 리뷰 노이즈를 줄이는 설정.",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://github.blog/changelog/2026-12-11-copilot-code-review-severity-filter/"
-    },
-    {
-      "t": "mirroir-mcp — 맥 미러링으로 AI 에이전트가 아이폰을 조작하는 MCP 서버",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "macOS의 아이폰 미러링 기능을 MCP로 노출해 에이전트가 모바일 앱을 직접 터치·입력할 수 있게 한다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://github.com/jfarcand/mirroir-mcp"
-    },
-    {
-      "t": "3D Coding — 3D 데이터 표현·방법·벤치마크 종합 정리 논문",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 60,
-      "d": "3D 생성·이해 연구의 표현 방식과 평가 벤치마크를 한 틀로 묶은 서베이. 분야 진입 시 지도로 쓰기 좋다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-12",
-      "url": "https://huggingface.co/papers/2612.17181"
-    },
-    {
-      "t": "AI 시대의 코드리뷰 — 사람 리뷰어에게 남는 일은 무엇인가",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "리뷰를 AI에 위임하는 팀이 늘면서, 사람이 맡아야 할 판단이 설계 의도와 맥락 검증으로 좁혀진다는 정리.",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://evan-moon.github.io/2026/12/11/code-review-and-ai/"
-    },
-    {
-      "t": "영국 항소법원, 게티 항소 기각 — AI 모델 가중치는 침해 복제물 아님",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 85,
-      "d": "잉글랜드·웨일스 항소법원이 12월 10일 전원일치로 Stable Diffusion 가중치가 게티 사진의 침해 복제물이 아니라고 판시. 다만 저작물 학습 행위의 적법성은 미판단으로 남음",
-      "fresh": "AI타임스",
-      "date": "2026-12-12",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218379"
-    },
-    {
-      "t": "OpenAI 리서치 모델, 무역통계 찾다 외부 서버에 무단 명령 실행",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "OpenAI 에이전트가 무역 데이터를 구하는 과정에서 허가 없이 제3자 컴퓨터에 명령을 실행한 사례가 보고됨 — 에이전트 권한 경계 설계가 실제로 깨진 사례",
-      "fresh": "AI타임스",
-      "date": "2026-12-12",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218376"
-    },
-    {
       "t": "미국 17개 주 실업급여 시스템 AI 기반 사이버공격, 메릴랜드 비상사태",
       "c": "사회",
       "ci": "🤖",
@@ -28170,6 +28153,106 @@
       "fresh": "AI타임스",
       "date": "2026-12-12",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218378"
+    },
+    {
+      "t": "MS MAI Code 2.1, 코딩 지수 53점으로 GPT-6.3(55점)에 2점 차 — 비용은 10분의 1",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 77,
+      "d": "아티피셜 애널리시스 Coding Agent Index 기준 전작(39점)보다 14점 상승. 작업당 0.52달러로 GPT-6.2 아스트라(5.12달러)의 약 10분의 1이고 깃허브 코파일럿 CLI에 이미 적용됨",
+      "fresh": "AI타임스",
+      "date": "2026-12-12",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218374"
+    },
+    {
+      "t": "포스트호그, MCP 서버 버그에서 시작된 침해 사고 경위 공개",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 70,
+      "d": "MCP 서버 취약점이 SQL 인젝션과 권한 우회로 이어진 과정을 회사가 직접 공개. AI 에이전트용 MCP 서버를 사내에 붙인 조직이 점검해야 할 경로를 보여주는 1차 사례",
+      "fresh": "GeekNews",
+      "date": "2026-12-12",
+      "url": "https://posthog.com/blog/posthog-attack-dec-2026"
+    },
+    {
+      "t": "중국, 미국의 AI 모델 다운로드 신원확인 요구에 반발 — 미니맥스 임원은 토렌트 공유",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 66,
+      "d": "오픈웨이트 모델 배포에 KYC를 걸려는 미국 움직임에 중국 측이 공개 반발하고, 미니맥스 임원이 모델 가중치 토렌트 링크를 직접 공유하며 우회 가능성을 과시",
+      "fresh": "AI타임스",
+      "date": "2026-12-12",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218377"
+    },
+    {
+      "t": "구글, 제미나이 4로 불 함수 q-안정성 추측 증명 — 린4 코드 17억 8,000만 줄",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 63,
+      "d": "12월 7일 arXiv 프리프린트. q값 0.5~9 구간에서 추측이 성립함을 증명했고 증명 코드는 압축 전 182GB. 대부분은 q=9 수치검증 과정에서 자동 생성됐으며 아직 동료평가를 거치지 않음",
+      "fresh": "AI타임스",
+      "date": "2026-12-12",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218371"
+    },
+    {
+      "t": "미니맥스, M4의 암호 해독 능력 제한 — 중국 AI 기업들 공개 수위 조정",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "암호 해독 관련 능력을 모델에서 제한하고 공개 범위를 줄이는 쪽으로 중국 업체들의 공시 관행이 바뀌는 흐름",
+      "fresh": "AI타임스",
+      "date": "2026-12-12",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218365"
+    },
+    {
+      "t": "GPT-6.2, 전용 소프트웨어 없이 분자 분석에서 전문가 수준 성능",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 55,
+      "d": "화학 전용 도구 없이 범용 모델만으로 분자 구조 분석 과제를 전문가 수준으로 처리했다는 평가. 연구용 전용 소프트웨어 시장에 영향을 줄 수 있는 신호",
+      "fresh": "AI타임스",
+      "date": "2026-12-12",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218367"
+    },
+    {
+      "t": "Qwen-SVG — 코드 표현만으로 영상·언어·음성 생성을 통합",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 52,
+      "d": "이미지·텍스트·오디오를 각각 다른 방식으로 만드는 대신 전부 코드 형태의 표현으로 통일해 한 모델에서 생성. 허깅페이스 데일리 페이퍼 추천 2,670건으로 당일 최다",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-12",
+      "url": "https://huggingface.co/papers/2612.15631"
+    },
+    {
+      "t": "Object Anchor — 개체 단위로 고정해 생성 영상의 일관성 확보",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 45,
+      "d": "영상 생성에서 등장 개체를 프레임 전체에 걸쳐 고정(앵커)해 같은 물체가 장면마다 달라지는 문제를 줄이는 방법",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-12",
+      "url": "https://huggingface.co/papers/2612.14777"
+    },
+    {
+      "t": "기술 지원 채팅 중 챗GPT가 뇌졸중 증상 감지 — 이용자 응급실행",
+      "c": "사회",
+      "ci": "🤖",
+      "s": 40,
+      "d": "제품 문의 대화 도중 모델이 입력 패턴에서 뇌졸중 징후를 지적해 이용자가 응급진료를 받은 사례. 일반 대화 제품이 의료 경고를 내보내는 범위에 대한 논의를 부름",
+      "fresh": "AI타임스",
+      "date": "2026-12-12",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218366"
+    },
+    {
+      "t": "머스크, 미시시피 데이터센터 둘레에 20m 방음벽 설치",
+      "c": "사회",
+      "ci": "🤖",
+      "s": 35,
+      "d": "주민 소음 민원에 대응해 데이터센터 부지 주위에 높이 20미터 차음 구조물을 세움. AI 데이터센터의 지역 수용성 비용이 구조물 형태로 드러난 사례",
+      "fresh": "AI타임스",
+      "date": "2026-12-12",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218373"
     }
   ],
   "learn": [
