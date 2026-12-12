@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12 03:37",
+  "generated_at": "2026-12-12 05:01",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -4655,6 +4655,17 @@
       "url": "https://ceoeconomy.com/article/junk-bond-stress-ccc-spreads-coreweave-ecb"
     },
     {
+      "id": "coreweave-435bn-spv-loan-meta-gpu-collateral",
+      "t": "코어위브, 메타 계약 GPU 6만장 담보 SPV 대출 43억 5,000만 달러 — 투자등급 7.4%로 조달, 자체 무담보채는 수익률 15%",
+      "c": "경제",
+      "ci": "📉",
+      "s": 89,
+      "d": "코어위브가 메타 계약에 배치된 엔비디아 GPU 6만장을 담보로 특수목적법인을 통해 6년물 43억 5,000만 달러를 수익률 약 7.4%에 조달했다. 주문은 100억 달러를 넘었고 등급은 무디스 Baa1·피치 A-로 자체 정크 등급보다 5~6노치 높다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://theinference.org/article/coreweave-borrows-4-35-billion-on-meta-s-credit-as-its-own-bonds-trade-at-79-cents"
+    },
+    {
       "id": "coreweave-jane-street-3bn-equity-pricing",
       "t": "코어위브, 제인스트리트가 30억 달러 주식·워런트 전량 인수 — 주당 60달러·25% 프리미엄, 희석 최대 17.6%",
       "c": "경제",
@@ -8153,6 +8164,17 @@
       "url": "https://www.aitimes.com/news/articleView.html?idxno=217741"
     },
     {
+      "id": "google-quantum-mit-first-onprem-100qubit",
+      "t": "구글 퀀텀 AI, MIT에 첫 사외 온프레미스 양자컴퓨터 설치 계약 — 100큐비트 조금 넘는 규모, 설치 2027년·접근 2028년",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "구글 퀀텀 AI와 MIT가 다년 상용 계약을 맺고 구글이 자사 시설 밖에 처음으로 온프레미스 양자컴퓨터를 설치한다. 큐비트는 100개를 조금 넘고 설치는 2027년, 연구자 접근은 2028년이다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://quantumcomputingreport.com/google-quantum-ai-and-mit-announce-first-commercial-on-premises-quantum-computer-deployment-at-mits-quantum-systems-laboratory/"
+    },
+    {
       "id": "google-search-personal-ai-agent-2027-roadmap",
       "t": "구글, 2027년부터 검색을 '개인 AI 에이전트'로 전환하는 내부 전략문서 유출",
       "c": "기술",
@@ -9471,6 +9493,17 @@
       "fresh": "volatile",
       "date": "2026-12-07",
       "url": "https://investor.incyte.com/news-releases/news-release-details/incyte-announces-positive-topline-results-phase-3-povorcitinib"
+    },
+    {
+      "id": "india-bangladesh-ganga-treaty-expiry-dec12",
+      "t": "인도-방글라데시 간가 물 분배 조약 12월 12일 만료 — 대체 합의 없이 2027년 건기 배분 근거 공백",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 67,
+      "d": "1996년 서명된 30년 간가 물 분배 조약이 2026년 12월 12일 만료됐으나 연장·대체 합의가 없다. 제12조가 자동 연장을 배제해 2027년 1월 시작되는 건기 파라카 지점 10일 단위 배분의 합의 근거가 사라진다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://www.outlookindia.com/international/india-bangladesh-ganga-water-treaty-expiry-2026-farakka-barrage-water-sharing-dispute-december-12"
     },
     {
       "id": "india-canada-cepa-modi-dec1112",
@@ -13037,6 +13070,17 @@
       "url": "https://www.nippon.com/en/articles/-/57681"
     },
     {
+      "id": "kumho-tire-new-hire-death-harassment-probe",
+      "t": "금호타이어 입사 1년차 직원, 서울사무소에서 쓰러진 다음날 사망 — 직장 내 괴롭힘 호소, 종로서 수사",
+      "c": "사회",
+      "ci": "✊",
+      "s": 55,
+      "d": "올해 1월 금호타이어에 입사한 30대 남성이 12월 10일 서울사무소 1층 화장실에서 쓰러져 다음날 사망했다. 생전 상사의 폭언 등 직장 내 괴롭힘을 호소했다고 알려져 서울 종로경찰서가 경위를 조사 중이다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://www.ajunews.com/view/20261212115936919"
+    },
+    {
       "id": "kuo-tpu-26m-openai-anthropic-2029",
       "t": "궈밍치: 오픈AI·앤트로픽 주문으로 구글 TPU 출하 가시성 2029년까지 — 2028~29년 합계 약 2,600만 장(오픈AI 8t 1,200만·앤트로픽 8i 1,400만)",
       "c": "기술",
@@ -15609,6 +15653,17 @@
       "fresh": "volatile",
       "date": "2026-12-09",
       "url": "https://www.stocktitan.net/news/NEXNY/nexans-to-acquire-viakable-powering-up-its-electrification-pure-play-ofg3x3hssgm1.html"
+    },
+    {
+      "id": "nexstar-tegna-9th-circuit-injunction-upheld",
+      "t": "제9순회항소법원, 넥스타-테그나 62억 달러 합병 운영통합 금지 유지 — 본안 재판 2027년 7월, 넥스타 -4.46%",
+      "c": "경제",
+      "ci": "📉",
+      "s": 83,
+      "d": "미 제9순회항소법원이 12월 11일 넥스타의 테그나 인수에 대한 운영통합 금지 가처분을 유지했다. 거래는 이미 종결됐지만 13개 주와 DirecTV의 소송 본안 재판은 2027년 7월로 잡혀 있다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://www.investing.com/news/stock-market-news/us-appeals-court-upholds-freeze-on-nexstar-tegna-merger-5082523"
     },
     {
       "id": "nextera-dominion-67bn-merger-scc-hearing-nov17",
@@ -25153,6 +25208,12 @@
       "strength": 1.0
     },
     {
+      "t": "연준이 같은 주에 금리는 올리고 준비금은 공급했다 — 다음 판정은 지수나 점도표가 아니라 12월 15일 첫 bill 오퍼레이션의 응찰 규모와 연말 레포·SOFR 스파이크에서 날 전망",
+      "d": "12월 9일 FOMC 인상 이틀 뒤 뉴욕 연준이 4개월 중단했던 준비금 관리 매입을 재개했다. 가격(정책금리)과 수량(준비금)을 반대로 쓰는 조합이어서 당국이 지금 관리하는 대상은 금리 경로가 아니라 단기 달러 자금시장 압박일 가능성이 있다.",
+      "conf": "중간~높음",
+      "strength": 0.8
+    },
+    {
       "t": "41억 달러 딜이 가격 이견 아니라 '자금조달 확약서 미제출'로 해지됐다 — 다음 분기 딜 파기의 사유가 밸류에이션에서 금융 확약으로 옮겨갈 전망",
       "d": "브라이트하우스-아쿠아리안 41억 달러 상장폐지 인수는 12월 6일 기한까지 구속력 있는 자금조달 확약서가 오지 않아 해지됐고, 같은 날 테슬라-스페이스X는 밸류에이션 미합의로 특별위원회를 해산했다. 한국은 12월 9일부터 합병가액 기준을 공정가액으로 바꾼다.",
       "conf": "중간",
@@ -25283,6 +25344,12 @@
       "d": "WTO 상품무역 기압계가 103.2로 추세를 웃돈 같은 주, 한국 12월 1~10일 수출은 반도체 비중 48.1%로 역대 최대였고 중국 11월 집적회로 수출은 +122.1%였으나 독일 10월 수출은 -2.1%, 무역흑자는 2022년 12월 이후 최소였다. 교역 성장의 분자가 반도체에 몰리고 비AI 품목은 수축하는 분기가 이어질 가능성이 있다.",
       "conf": "중간",
       "strength": 0.8
+    },
+    {
+      "t": "수출통제 대응으로 제시된 '엔비디아 소유권 보유' 모델은 같은 GPU를 네오클라우드 담보에서 빼는 효과를 낸다 — 다음 판정은 선언이 아니라 10-Q 수익인식 문구와 담보 조건 변경 공시에서 날 전망",
+      "d": "젠슨 황이 의회 서면 증언에서 완성 시스템을 공급하고 사용 수명 동안 소유권을 보유하는 종단간 컴플라이언스 모델을 제시했다. 통제 목적의 소유권 이전 차단이 GPU 담보 금융에 의존하는 네오클라우드 조달 구조와 같은 자산에 동시에 걸릴 가능성이 있다.",
+      "conf": "중간",
+      "strength": 1.0
     },
     {
       "t": "걸프 국부자금이 '안보 협정 + AI·반도체 투자' 한 묶음으로 유럽에 들어오며, 유럽 소버린 AI의 자금원이 통신사·국가예산에서 걸프 자본으로 넓어질 전망",
@@ -26869,6 +26936,12 @@
       "strength": 1.0
     },
     {
+      "t": "침입 경로가 본체가 아니라 제3자 구간(IDE 확장·벤더 자격증명·외부 개발망)으로 모이면서 최초 공시 수치가 상한이 아니라 하한으로 쓰이기 시작했다 — 다음 판정은 과징금이 아니라 범위 재공시의 빈도에서 날 전망",
+      "d": "깃허브는 7개월 뒤 복제 저장소를 500개 늘려 재공시하고, 아반트는 공급업체 자격증명 접근을 6개월 18일 뒤에야 탐지했으며, 사이버사령부는 외부 소프트웨어 개발망을 전면 격리했다. 공통점은 통제 실패 지점이 조직 본체 밖이라는 것이다.",
+      "conf": "중간",
+      "strength": 0.7
+    },
+    {
       "t": "토큰 단가가 1년에 84% 떨어지고 에이전트가 쓴 토큰의 99%가 입력으로 몰린 같은 날, 구글은 과금 기준을 토큰이 아니라 '완료된 작업'으로 내걸었다 — 추론 수익의 측정 단위가 토큰에서 작업·캐시 계층으로 갈라질 전망",
       "d": "오픈라우터 연간 집계에서 100만 토큰당 단가가 0.88달러에서 0.14달러로 84% 내려가고 에이전트가 토큰의 79%를 쓰면서 그 99%가 입력 토큰으로 확인된 같은 날, 구글은 기업용 제미나이 에이전트 과금을 '완료된 작업당 비용'으로 제시하고 미니맥스는 KV 캐시를 SSD로 내려 저장비용 99% 절감을 주장했다. 추론 매출의 과금 단위가 토큰에서 작업 단위로 옮겨가고 메모리 수혜 계층이 HBM에서 입력 캐시 쪽으로 갈라질 가능성을 전망한다.",
       "conf": "중간",
@@ -27477,126 +27550,6 @@
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218363"
     },
     {
-      "t": "AI 크롤러, 11월 수집 빈도가 검색엔진의 2배",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "허니팟 사이트 실측으로 AI 학습·검색 크롤러 접근량이 전통 검색엔진을 두 배 앞질렀다. 콘텐츠 사업자의 차단·과금 결정 근거 자료.",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://webdecoy.com/reports/ai-crawlers/2026-11/"
-    },
-    {
-      "t": "CLI-Anything — 기존 앱에 CLI를 자동 생성해 AI 에이전트가 조작하게 만드는 프레임워크",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 57,
-      "d": "GUI 자동화 대신 명령줄 인터페이스를 만들어 붙이는 접근으로, 에이전트의 앱 제어 신뢰도를 올리려는 시도.",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://github.com/HKUDS/CLI-Anything"
-    },
-    {
-      "t": "깃허브 코파일럿 코드리뷰, 심각도별 코멘트 필터 정식 출시",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 56,
-      "d": "AI가 PR에 남기는 지적을 심각도로 걸러 볼 수 있게 됐다. 리뷰 노이즈가 도입 걸림돌이던 팀에 직접 영향.",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/"
-    },
-    {
-      "t": "AI와 암호학 — 어떤 수학이 먼저 깨지는가",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 55,
-      "d": "AI 성능 향상이 실제로 위협하는 암호 방식과 그렇지 않은 방식을 구분해 정리한 분석글.",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://tedfactory.com/notes/essays/ai-cryptography-which-math-breaks/"
-    },
-    {
-      "t": "safe-anything, 에이전트 설정·비밀키 스캔 속도 벤치마크 — gitleaks·osv-scanner 대비",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 54,
-      "d": "5MB 러스트 단일 바이너리로 에이전트 구성 파일과 유출 비밀키를 훑는 도구의 성능을 기존 스캐너와 비교했다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://www.hafuture.com/ko/blog/safe-anything-vs-gitleaks-osv-scanner-benchmark"
-    },
-    {
-      "t": "거대 파운데이션 모델의 잠재 지식 이해하고 끌어내기",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 54,
-      "d": "모델이 겉으로 내지 않는 내부 지식을 측정하고 활용하는 방법을 정리한 연구. 추천 83.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-12",
-      "url": "https://huggingface.co/papers/date/2026-12-11"
-    },
-    {
-      "t": "에이전트 샌드박싱과 권한 설계 — 승인 대화창 그 다음",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 53,
-      "d": "코딩 에이전트에 매번 '허용' 버튼을 누르는 방식의 한계를 짚고 격리·권한 경계를 실제로 세우는 방법을 다룬다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://flaviocopes.com/agent-sandboxing-permissions/"
-    },
-    {
-      "t": "코드리뷰 다시 생각하기 — 사람이 더 이상 읽지 않을 때",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 52,
-      "d": "리뷰를 AI에 넘기는 팀에서 사람 리뷰어가 남겨야 할 몫이 무엇인지 따진 글.",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://evan-moon.github.io/2026/12/11/code-review-when-humans-stop-reading/"
-    },
-    {
-      "t": "mirroir-mcp — 맥 미러링으로 에이전트가 아이폰을 조작하는 MCP 서버",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 48,
-      "d": "별도 기기 제어 API 없이 macOS 아이폰 미러링 화면을 경유해 모바일 앱을 자동화한다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://github.com/jfarcand/mirroir-mcp"
-    },
-    {
-      "t": "AI 음악 탐지 도구, 차트 1위곡을 걸러내지 못했다",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 45,
-      "d": "제작자가 AI로 만들었다고 밝힌 차트 상위곡을 탐지 서비스들이 판별하는지 직접 실험한 결과.",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://intrect.io/ko/blog/ai-chart-hits-detector-test/"
-    },
-    {
-      "t": "그라파나, 관측성 전용 공개가중치 모델·의사결정 모델 공개",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 68,
-      "d": "장애 조사에 특화된 오픈웨이트 모델과 결정 모델을 함께 내놓아, 로그·메트릭 분석을 범용 LLM이 아닌 전용 모델로 돌리는 방향을 제시했다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/"
-    },
-    {
-      "t": "OpenFace — 공개 AI 모델·데이터셋을 보존하는 분산 아카이브",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 56,
-      "d": "허브에서 삭제되거나 라이선스가 바뀐 공개 모델·데이터셋이 사라지는 문제를 분산 보관으로 막으려는 프로젝트.",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://openface.co/"
-    },
-    {
       "t": "Pi용 유료 모델 게이트웨이 'Radius' 정식 출시",
       "c": "기술",
       "ci": "🤖",
@@ -27675,6 +27628,126 @@
       "fresh": "Google DeepMind",
       "date": "2026-12-12",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+      "t": "앤트로픽 — 개별 AI는 합리적인데 집단은 실패한다, 다중 에이전트 5가지 실패 패턴",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 78,
+      "d": "클로드 오푸스 5.5 에이전트 50개가 시간당 API 호출 200회를 공유하자 긴급 작업 완료율이 20%에 그쳤고, '긴급 시에만 사용' 규칙을 명시하자 100%로 올랐다. 공유지의 비극 등 인간 사회의 5가지 실패 패턴이 그대로 재현됐다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-12",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218354"
+    },
+    {
+      "t": "구글 14년차 엔지니어, AI 개발 속도에 항의하며 사임 — \"무모한 경쟁\"",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "구글에서 14년 일한 엔지니어가 AI 개발 속도를 '무모한 경쟁'이라 비판하며 공개 사임했다. 내부 인력의 속도 비판이 공개 퇴사로 이어진 사례다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-12",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218356"
+    },
+    {
+      "t": "메타 뮤즈, 기업용 기능 강화 — 어도비·허브스팟 연동에 유료 구독 추진",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 65,
+      "d": "메타가 AI 비서 뮤즈에 어도비·허브스팟 연동을 붙이고 기업용 유료 구독을 준비한다. 무료 소비자 제품에서 B2B 구독으로 수익화 경로를 트는 단계다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-12",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218359"
+    },
+    {
+      "t": "대우건설, 전력·냉각 장비사 아이온과 모듈러 데이터센터 사업 제휴",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "대우건설이 전력·냉각 장비 전문사 아이온과 손잡고 모듈러 데이터센터로 사업을 넓힌다. 설계부터 설치까지 공정 표준화와 공동 수주를 목표로 하며 계약 금액·일정은 미공개다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-12",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218357"
+    },
+    {
+      "t": "Object Anchor — 인스턴스 중심 생성형 비디오 렌더링 확장",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 64,
+      "d": "개별 객체(인스턴스)를 기준으로 영상을 생성·렌더링하는 방식을 대규모로 확장한 연구. 허깅페이스 데일리 페이퍼 업보트 86.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-12",
+      "url": "https://huggingface.co/papers/2612.14777"
+    },
+    {
+      "t": "Qwen-SVG — 코드 표현만으로 비전·언어·오디오 생성을 통합",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "알리바바 Qwen팀이 이미지·오디오·텍스트 생성을 순수 코드(SVG) 표현 하나로 통합한 모델을 공개했다. 허깅페이스 데일리 페이퍼 당일 최상위 업보트.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-12",
+      "url": "https://huggingface.co/papers/2612.15631"
+    },
+    {
+      "t": "StruC — 윤곽 잠재 흐름으로 구조화된 SVG 생성",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "아마존 연구팀이 윤곽선 잠재 플로우를 써서 편집 가능한 구조를 유지하는 SVG 생성 기법을 제시했다. 업보트 35.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-12",
+      "url": "https://huggingface.co/papers/2612.15910"
+    },
+    {
+      "t": "Atlas — 저장소 구조와 연결 관계를 그려주는 클로드 코드 플러그인",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 66,
+      "d": "코드를 그림으로 보면 이해가 빨라진다는 전제로, 저장소의 구성 요소와 의존 관계를 시각화하는 클로드 코드 플러그인 Atlas를 소개한 글.",
+      "fresh": "GeekNews",
+      "date": "2026-12-12",
+      "url": "https://robimoller.com"
+    },
+    {
+      "t": "unslop-anything — AI 티 나는 UI를 찾아 고치는 에이전트 스킬",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 61,
+      "d": "생성형 AI가 만든 화면 특유의 어색한 UI 패턴을 탐지해 수정하는 에이전트 스킬. 공개 저장소로 배포됐다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-12",
+      "url": "https://github.com/erkamyaman/unslop-anything"
+    },
+    {
+      "t": "취약점 홍수는 새 결함이 아니라 40년간 쌓인 기술 부채다",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 69,
+      "d": "퍼듀대 스패포드 교수의 글. AI가 쏟아내는 취약점 발견은 새 결함이 생긴 결과가 아니라 업계가 수십 년간 출하하고 수정을 미뤄온 코드에 대한 감사에 가깝다고 지적한다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-12",
+      "url": "https://spaf.cerias.purdue.edu"
+    },
+    {
+      "t": "Zed의 러스트 UI 프레임워크 GPUI, 독립 저장소에서 새 버전 배포",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "에디터 Zed가 쓰는 GPU 가속 러스트 UI 프레임워크 GPUI가 에디터 저장소에서 분리돼 독립 저장소로 새 버전을 냈다. 외부 채택 경로가 열렸다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-12",
+      "url": "https://zed.dev"
+    },
+    {
+      "t": "AI로 진짜 픽셀 아트 게임 만들기 — 격자·색상·조명 규칙이 프롬프트보다 중요",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 52,
+      "d": "'픽셀 아트풍'이라는 주문만으로는 품질이 안 나오고, 격자 크기·팔레트·조명·움직임의 일관된 규칙을 먼저 정해야 한다는 실전 정리.",
+      "fresh": "GeekNews",
+      "date": "2026-12-12",
+      "url": "https://mopan.ai"
     }
   ],
   "learn": [
