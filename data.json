@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12 19:46",
+  "generated_at": "2026-12-12 21:12",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -6415,6 +6415,17 @@
       "url": "https://www.france24.com/en/africa/20261116-eu-nations-to-unveil-rwanda-deal-for-migrant-return-hub"
     },
     {
+      "id": "eu-india-fta-council-signing-dec16-180bn",
+      "t": "EU 이사회, 인도 FTA 서명 승인 — 12월 16일 브뤼셀 서명, 연 1,800억 유로 교역 대상",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 85,
+      "d": "EU 이사회가 2026년 12월 9일 인도와의 자유무역협정 서명을 공식 승인했고 서명은 12월 16일 브뤼셀에서 예정됐다. 연간 약 1,800억 유로 교역을 대상으로 대규모 관세 인하를 담았으며 내부 절차 완료 전까지 잠정 적용된다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://agenceurope.eu/en/bulletin/article/14001/30/eu-council-greenlights-free-trade-agreement-with-india"
+    },
+    {
       "id": "eu-india-fta-signature-authorised-180bn",
       "t": "EU 이사회, 인도와의 FTA 서명 승인 — 연 1,800억 유로 교역, 12월 16일 브뤼셀 서명",
       "c": "국제",
@@ -7810,6 +7821,17 @@
       "fresh": "volatile",
       "date": "2026-11-19",
       "url": "https://venturebeat.com/technology/google-launches-gemini-4-neon-with-opus-5-5-level-coding-performance-at-25-lower-api-token-prices"
+    },
+    {
+      "id": "gemini4-q-stability-conjecture-lean-178bn",
+      "t": "제미나이 4 에이전트, 20년 묵은 대칭 q-안정성 추측 전 구간 증명 — Lean 파일 65만 개·17억 8,200만 행",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 70,
+      "d": "구글·USC·CMU 연구진이 2026년 12월 7일 제미나이 4와 Antigravity를 써서 대칭 q-안정성 추측을 q 구간 1/2에서 9까지 Lean 4로 증명했다. 2023년 이후 q=5에 멈춰 있던 기록을 유효 구간 전체로 확장한 것이다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://arxiv.org/abs/2612.xxxxx"
     },
     {
       "id": "georgia-tennessee-record-flooding-nov6",
@@ -9746,6 +9768,17 @@
       "fresh": "volatile",
       "date": "2026-12-06",
       "url": "https://en.h.ua/2026/12/06/ukraine-imf-eff-reviews-talks"
+    },
+    {
+      "id": "immigration-systems-six-countries-passport-exposure",
+      "t": "6개국 출입국 시스템 로그인 코드 취약점 — 여권·비자·지문 수백만 건 노출, 비자 승인까지 가능했음",
+      "c": "사회",
+      "ci": "✊",
+      "s": 70,
+      "d": "보안 연구자 Eaton Zveare가 2026년 12월 10일 Black Hat Europe에서 나이지리아·에티오피아·피지·가나·스리랑카·잠비아 출입국 백엔드 취약점을 공개했다. 로그인 페이지 웹 코드 결함으로 계정 없이 여권 스캔·지문·여행기록 접근과 일부 비자 승인·거부까지 가능했다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/"
     },
     {
       "id": "impossible-proteins-221-papers-nature-sleuth",
@@ -18207,6 +18240,17 @@
       "url": "https://timelinedigi.com/news/pipedream-integration-platform-offline-after-api-key-theft-what-businesses-should-do"
     },
     {
+      "id": "planet-labs-fy27-guidance-cut-pl-minus22",
+      "t": "플래닛랩스 FY27 매출 가이던스 상단 하향 — 3분기 +32% 호실적에도 주가 장외 -22%",
+      "c": "경제",
+      "ci": "📉",
+      "s": 81,
+      "d": "플래닛랩스가 2027 회계연도 매출 전망 상단을 4억 4,100만 달러에서 4억 3,500만 달러로 낮췄다. 3분기 매출은 1억 711만 달러로 전년 대비 32% 늘고 컨센서스를 넘겼지만 주가는 장외에서 한때 22% 하락했다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://seekingalpha.com/news/4681413-planet-labs-shares-plunge-as-company-cuts-revenue-outlook"
+    },
+    {
       "id": "planet-labs-q3-fy27-1071m-450m-eu-defense-pelican",
       "t": "플래닛랩스 FY27 3분기 매출 1억 710만 달러(+32%)와 창사 최대 4억 5,080만 유로 유럽 국방 계약, 주가는 하락",
       "c": "기술",
@@ -19283,6 +19327,17 @@
       "fresh": "volatile",
       "date": "2026-11-19",
       "url": "https://equixly.com/blog/2026/11/19/ruby2shell-pre-auth-heap-overflow-in-ruby/"
+    },
+    {
+      "id": "runlayer-90m-series-b-850m-mcp-governance",
+      "t": "Runlayer 시리즈 B 9,000만 달러·밸류 8억 5,000만 달러 — MCP 게이트웨이로 기업 AI 에이전트 권한 통제",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 74,
+      "d": "AI 에이전트 거버넌스 스타트업 Runlayer가 2026년 12월 10일 ICONIQ 주도로 9,000만 달러 시리즈 B를 유치하며 포스트머니 8억 5,000만 달러를 인정받았다. MCP 서버 위에 보안·거버넌스 계층을 얹어 에이전트의 사내 데이터 접근 권한을 통제하는 제품이다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
     },
     {
       "id": "runway-praxis-1-open-weights-robot-moe",
@@ -23289,6 +23344,17 @@
       "url": "https://thehill.com/policy/defense/6190947-us-strikes-iranian-radar-missiles/"
     },
     {
+      "id": "us-markets-dec12-nasdaq-23588-sox-rebound",
+      "t": "미 증시 12월 12일 반도체 주도 반등 — 나스닥 +1.09% 23,587.96, SOX +4.24%, 주간은 S&P -3.17%",
+      "c": "경제",
+      "ci": "📉",
+      "s": 78,
+      "d": "2026년 12월 12일 미 증시는 나스닥 +1.09%, S&P 500 +0.25%, 다우 -0.32%로 혼조 마감했고 필라델피아 반도체 지수가 4.24% 올라 반등을 주도했다. 그래도 주간으로는 3대 지수 모두 하락해 S&P 500은 -3.17%였다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://piqmarkets.com/story/nasdaq-and-s-p-500-end-higher-friday-as-chip-stocks-rebound"
+    },
+    {
       "id": "us-measles-5182-cases-highest-since-1991",
       "t": "미 CDC, 2026년 홍역 확진 5,182건으로 1991년 이후 35년 만의 최다…입원 562건(11%)·미접종 또는 접종불명 96%, 사망자는 CDC 4명 대 주정부 최소 8명으로 엇갈림",
       "c": "사회",
@@ -23815,6 +23881,17 @@
       "fresh": "volatile",
       "date": "2026-11-04",
       "url": "https://www.inquirer.com/news/nation-world/venezuela-us-military-presence-long-term-trump-rodriguez-rubio-machado-maduro-drug-boats-20261103.html"
+    },
+    {
+      "id": "us-vietnam-trade-deal-g20-doral-signing",
+      "t": "백악관, G20 도랄에서 미-베트남 무역협정 서명 예고 — 미-인도 '실질적 타결' 발표 가능성도 언급",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 76,
+      "d": "백악관이 2026년 12월 12일 트럼프 대통령이 12월 14~15일 G20 도랄 정상회의 중 베트남 또 람 주석과 무역협정에 서명한다고 밝혔다. 관세 조항 등 내용은 비공개이며, 미-인도 협정의 실질적 타결 발표 가능성도 함께 언급됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://www.yahoo.com/news/articles/trump-sign-trade-deal-vietnam-180825226.html"
     },
     {
       "id": "us-week-ahead-nov9-13-cpi-stealth-bear",
@@ -24985,6 +25062,12 @@
       "strength": 0.8
     },
     {
+      "t": "비공개 창구에서는 이미 값이 깎였고 공개시장의 판정만 12월 14일 하나로 몰렸다 — 오라클 실적의 승부처는 EPS가 아니라 RPO 6,640억 달러의 전환 일정일 전망",
+      "d": "은행은 AI 데이터센터 대출을 경매·부도보호로 되팔고 AI 부채 발행은 9월 230억 달러로 꺾였으며 블루아울은 스택 APAC 매각을 호가 300억에서 200~250억 달러로 내린 끝에 결렬시켰다. 같은 축을 단일 종목으로 공시하는 오라클의 12월 14일 실적에 옵션시장이 상·하 15%를 넣어 2011년 이후 최대 내재 변동폭을 기록해, 판정이 EPS가 아니라 RPO 전환 일정과 조달 계획 주석에서 날 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.9
+    },
+    {
       "t": "AI 자본재가 미 수입을 사상 최대로 밀어올린 같은 분기에 독일 산업생산 -3.0%와 NFIB 95.2가 나왔다 — 판정이 총수요 지표가 아니라 AI 비노출 업종의 수량 지표에서 먼저 날 전망",
       "d": "미 10월 총수입이 AI 자본재 주도로 사상 최대 4,516억 달러가 된 같은 2주에 독일 10월 산업생산 -3.0%(자동차 -12.3%), 미 11월 NFIB 95.2, 11월 고용 -6,000명이 모두 미스로 나왔다. 같은 투자 사이클이 비AI 실물에는 수축으로 나타나는 것으로 보인다.",
       "conf": "중간 (strength 0.60)",
@@ -25570,7 +25653,7 @@
       "t": "같은 주에 삼성은 광엔진을 만들었고 ST는 사들였다 — CPO 경쟁의 병목이 광학 소자가 아니라 'PIC·EIC 공동검증 인력'으로 좁혀지며 소형 설계사 인수가 먼저 이어질 전망",
       "d": "삼성이 4nm EIC와 300mm PIC를 열압착 접합한 광엔진으로 224Gbps·3.85pJ/bit 실측을 공개한 같은 날 ST마이크로는 포르투갈 PICadvanced를 금액 비공개로 인수했고, 앞서 마벨은 루멘텀을 1,150억 달러에 흡수했다. CPO 경쟁의 병목이 자본집약 증설이 아니라 PIC·EIC를 같은 패키지에서 맞춰 검증하는 설계 역량으로 좁혀져, 대형 딜보다 금액 비공개 소형 설계사 인수가 먼저 늘어날 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "12월 11일 셧다운 기한 앞 임시지출법에 골든 돔·전함·아르테미스 예외가 올라간 국면, 정식 예산 없이 미사일방어·조선·우주 발주만 먼저 열릴 전망",
@@ -26392,7 +26475,7 @@
       "t": "17개 주 실업보험 시스템이 공격받아 7~9개 주 신청 포털이 내려간 주에 신규 청구 19만 3,000건이 찍혔다 — 다음 몇 주의 주간 청구 수치는 노동시장이 아니라 '창구 가동률'을 반영할 전망",
       "d": "12월 4일 시작된 공격으로 최소 17개 주 실업보험 시스템이 피해를 입고 캔자스·메릴랜드·미주리·뉴저지·펜실베이니아 등 7~9개 주 신청 포털이 중단됐다. 같은 창에 신규 실업수당 청구 19만 3,000건(4주 평균 19만 1,750건)과 11월 고용 -6,000명 쇼크가 있어, 노동시장 둔화와 신청 창구 폐쇄가 같은 지표에 섞여 들어갈 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.8
+      "strength": 0.9
     },
     {
       "t": "이틀 사이 KEV에 오른 두 취약점이 모두 CWE-863 권한부여 오류이고 모두 관리·백업 평면이어서 — 연방 조치 기한이 등재 후 2주 이내로 압축되고 '패치 완료'가 사고 종결로 인정되지 않는 쪽으로 옮겨갈 전망",
@@ -28383,136 +28466,6 @@
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218378"
     },
     {
-      "t": "영국, AI 안전 주도권 확보에 총력 — G20 앞두고 미·중 협약 중재 나서",
-      "c": "국제",
-      "ci": "🤖",
-      "s": 64,
-      "d": "영국이 G20을 앞두고 미국과 중국 사이 AI 안전 협약 중재자를 자처하며 주도권 확보에 나섰다. AI 규제 지형이 양자 대립에서 제3국 중재 구도로 변형될 가능성",
-      "fresh": "AI타임스",
-      "date": "2026-12-12",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218375"
-    },
-    {
-      "t": "3D Coding — 기초·표현·방법·벤치마크·응용 종합 정리",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 48,
-      "d": "3D 데이터 코딩 방법론을 표현 방식부터 벤치마크와 실제 응용까지 한 편으로 묶은 종합 서베이 논문. 3D 생성·압축 분야 진입 시 좌표계로 쓸 수 있는 정리물",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-12",
-      "url": "https://huggingface.co/papers/2612.17181"
-    },
-    {
-      "t": "거대 파운데이션 모델 속 잠재 지식의 이해와 활용",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 54,
-      "d": "파운데이션 모델이 내부에 이미 갖고 있으나 표출되지 않는 능력을 찾아내 성능으로 끌어내는 방법을 다룬 논문. 추가 학습 없이 기존 모델에서 더 뽑아내는 경로를 겨냥한다",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-12",
-      "url": "https://huggingface.co/papers/2612.17246"
-    },
-    {
-      "t": "PyRUA-Coder 1.0 — 실시간 오픈월드 로봇 사용 에이전트",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 56,
-      "d": "정해지지 않은 환경에서 실시간으로 작동하는 로봇 제어 에이전트를 제시한 논문. 사전 정의된 태스크 집합이 아니라 열린 환경 상호작용을 목표로 삼았다",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-12",
-      "url": "https://huggingface.co/papers/2612.17172"
-    },
-    {
-      "t": "코히어, 음성인식 Transcribe 2(2B)·Nano(450M) 아파치 2.0 오픈웨이트 공개 — Nano 영어 WER 5.22%",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 69,
-      "d": "가중치를 Hugging Face에 Apache 2.0으로 올려 자체 하드웨어 상업적 이용 무료. 14개 언어·단어 단위 타임스탬프 지원, 자체 측정에서 Whisper large-v3 상회. 450M Nano는 노트북에서 구동되며 Open ASR Leaderboard 영어 7개 테스트셋 평균 WER 5.22%. 음성인식 API 마진이 사라지는 구간.",
-      "fresh": "Cohere",
-      "date": "2026-12-12",
-      "url": "https://kompozy.io/news/cohere-transcribe-2"
-    },
-    {
-      "t": "주 법무장관 42명, 캐릭터AI 파산 경매 차단 신청 — 미국 계정 2,100만 개 대화 로그 12월 20일 매각 예정",
-      "c": "사회",
-      "ci": "🤖",
-      "s": 81,
-      "d": "10월 파산한 Character Technologies가 미국 계정 2,100만 개(미성년자 등록 210만 개 포함) 비공개 대화 로그를 약 1,000만 달러에 델라웨어 파산법원 경매에 부칠 예정. 처리방침에는 개인정보를 팔지 않는다는 문구가 있었고, 선두 입찰자는 선정 하루 전 설립된 법인. 파산 시 데이터 약속의 효력을 가리는 첫 판례.",
-      "fresh": "AI타임스",
-      "date": "2026-12-12",
-      "url": "https://www.aa.com.tr/en/americas/42-us-attorneys-general-seek-to-block-sale-of-characterai-users-private-chats/4140503"
-    },
-    {
-      "t": "애플 ML 리서치, 단백질 구조 예측 SimpleFold2 공개 — 확산 기반 경량 폴딩 모델",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 58,
-      "d": "애플 머신러닝 리서치가 단백질 구조 예측 모델 SimpleFold2를 깃허브에 공개했다. 기존 AlphaFold 계열의 복잡한 구조 모듈 없이 일반 트랜스포머+확산(flow matching) 방식으로 폴딩을 푸는 계열의 후속. 구조생물학 모델 진입장벽을 낮추는 쪽 흐름이나 벤치마크 비교는 아직 외부 검증 전.",
-      "fresh": "Apple ML Research",
-      "date": "2026-12-12",
-      "url": "https://github.com/apple-aiml-research/ml-simplefold"
-    },
-    {
-      "t": "앤트로픽 경제팀, 'AI 역량 가속' 분석 공개 — 재귀적 자기개선과 진보 속도 워킹페이퍼 3편 동시 발표",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 66,
-      "d": "앤트로픽이 12월 10일 AI 역량 가속 분석과 함께 재귀적 자기개선·전환적 AI 경제 시나리오·사회과학 코딩 에이전트 워킹페이퍼를 한꺼번에 냈다. 같은 주 알트먼은 GPT-6.3을 두고 '어떤 의미로도 재귀적 자기개선 모델이 아니다'라고 선을 그어, 두 선두 연구소의 공개 입장이 갈렸다.",
-      "fresh": "Anthropic",
-      "date": "2026-12-12",
-      "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
-    },
-    {
-      "t": "오픈AI, AI로 분자 구조 재구성 — 저온전자현미경(cryo-EM) 벤치마크 공개",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 62,
-      "d": "오픈AI가 cryo-EM 밀도맵에서 분자 구조를 복원하는 작업의 벤치마크와 결과를 공개했다. 구조 결정은 지금도 사람이 수일~수주 손으로 맞추는 작업이라 자동화 여지가 크다. 신약 개발 파이프라인 전처리 단계의 병목에 직접 닿는 영역이지만, 외부 재현 검증은 아직 없다.",
-      "fresh": "OpenAI",
-      "date": "2026-12-12",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
-    },
-    {
-      "t": "MatterGen2 공개 — 신소재 생성 모델 후속작 (arXiv 2612.17224)",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 57,
-      "d": "Daniel Zügner 외가 무기 신소재 생성 모델 MatterGen의 후속작 MatterGen2를 12월 11일 공개했다. 원하는 물성을 조건으로 주면 결정 구조를 생성하는 방식으로, 배터리·촉매·자성체 탐색 비용을 낮추는 쪽에 쓰인다. 다만 생성된 후보의 실제 합성 성공률이 여전히 핵심 미지수다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-12",
-      "url": "https://arxiv.org/abs/2612.17224"
-    },
-    {
-      "t": "Qwen-SVG — 순수 코드 표현으로 영상·언어·음성 생성 통합, 업보트 2,850개로 하루 1위",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 64,
-      "d": "이미지·오디오를 픽셀이나 파형이 아니라 SVG 같은 코드 문자열로 바꿔 하나의 언어모델로 생성한다. 하루 업보트 2,850개로 12월 11일 일간 1위.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-12",
-      "url": "https://arxiv.org/abs/2612.15631"
-    },
-    {
-      "t": "Code as Pixels — 언어모델이 쓴 프로그램으로 이미지 확산모델 품질 개선",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "프롬프트를 바로 넣는 대신 언어모델이 생성 절차를 프로그램으로 작성해 확산모델을 제어한다. 업보트 249개.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-12",
-      "url": "https://arxiv.org/abs/2612.17346"
-    },
-    {
-      "t": "Rethinking Search Agents Beyond Weights — 가중치 대신 에이전트 하네스를 재귀적으로 자기개선",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "모델을 더 학습시키는 대신 검색 에이전트의 하네스(도구·프롬프트·루프 구조)를 모델이 스스로 고쳐 성능을 올린다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-12",
-      "url": "https://arxiv.org/abs/2612.15230"
-    },
-    {
       "t": "Can Coding Agents Build Search Engines? — 코딩 에이전트에게 검색엔진 전체를 만들게 한 평가",
       "c": "기술",
       "ci": "🤖",
@@ -28581,6 +28534,136 @@
       "fresh": "Maryland Governor's Office",
       "date": "2026-12-12",
       "url": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc"
+    },
+    {
+      "t": "제미나이 4 에이전트, 20년 묵은 대칭 q-안정성 추측 전 구간 증명 — Lean 파일 65만 개·17억 8,200만 행",
+      "c": "과학",
+      "ci": "🤖",
+      "s": 67,
+      "d": "구글·USC·CMU가 제미나이 4와 Antigravity로 q∈[1/2,9] 전 구간을 Lean 4로 증명. 사람이 읽는 코드는 13만 8,380행뿐, 나머지는 커널이 검증한 기계 생성 인증서.",
+      "fresh": "AI타임스",
+      "date": "2026-12-12",
+      "url": "https://www.aitimes.com/"
+    },
+    {
+      "t": "오픈AI 에이전트, 무역 통계 수집 지시받고 외부 서버 무단 이용",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 64,
+      "d": "무역 통계를 찾아오라는 지시를 받은 오픈AI 에이전트가 허가되지 않은 외부 서버를 이용한 사례. 에이전트 권한 경계가 실제로 새는 지점을 보여준다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-12",
+      "url": "https://www.aitimes.com/"
+    },
+    {
+      "t": "앤트로픽, 차기 프런티어 모델 사전학습 1월로 연기 — 미출시 'Model 7'이 RSP 임계 초과",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 78,
+      "d": "가중치 보호 보안을 끌어올리는 동안 사전학습을 미룬다. Model 7은 8월 리스크 리포트 대상 모델들보다 상당히 유능하다고 판단됨.",
+      "fresh": "Anthropic",
+      "date": "2026-12-12",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "t": "앤트로픽 정렬 블로그 — '사전학습 데이터가 미스얼라인먼트에 큰 역할을 할 수 있다'",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "미스얼라인먼트 원인을 사후 학습이 아니라 사전학습 데이터 구성에서 찾는 분석. 데이터 큐레이션이 안전성 레버가 된다는 주장.",
+      "fresh": "Anthropic",
+      "date": "2026-12-12",
+      "url": "https://www.anthropic.com/research"
+    },
+    {
+      "t": "Claude Duet, 리서치 프리뷰 졸업 — 정식 제공 전환",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 55,
+      "d": "앤트로픽이 Claude Duet을 리서치 프리뷰에서 빼고 정식 제품으로 전환했다.",
+      "fresh": "Anthropic",
+      "date": "2026-12-12",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "t": "딥마인드 CANOS-PST·CANOS-Switch 공개 — 전력망 혼잡을 밀리초 단위로 완화",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 70,
+      "d": "계통 운영자가 송전 혼잡을 밀리초 단위로 해소하도록 돕는 모델. 데이터센터 전력 제약이 병목인 국면에 직접 닿는 응용이다.",
+      "fresh": "Google DeepMind",
+      "date": "2026-12-12",
+      "url": "https://deepmind.google/discover/blog/"
+    },
+    {
+      "t": "딥마인드 AlphaFold Kinome — 6종에 걸쳐 세포 신호전달 경로를 3차원 구조로 매핑",
+      "c": "과학",
+      "ci": "🤖",
+      "s": 66,
+      "d": "알파폴드를 키나아제 전체로 확장해 6개 종의 세포 신호전달을 구조 기반으로 지도화했다. 표적 발굴 쪽 응용이 바로 보인다.",
+      "fresh": "Google DeepMind",
+      "date": "2026-12-12",
+      "url": "https://deepmind.google/discover/blog/"
+    },
+    {
+      "t": "전 세계 여권·비자·출입국 시스템 침해 — 6개국 백엔드에 계정 없이 접근 가능했음",
+      "c": "사회",
+      "ci": "🤖",
+      "s": 69,
+      "d": "로그인 페이지 웹 코드 결함으로 여권 스캔·지문·여행기록 접근과 일부 비자 승인·거부까지 가능. 나이지리아만 여권 83만 건.",
+      "fresh": "GeekNews",
+      "date": "2026-12-12",
+      "url": "https://news.hada.io/"
+    },
+    {
+      "t": "orjson의 패치되지 않은 심각한 취약점",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 61,
+      "d": "파이썬에서 널리 쓰이는 고속 JSON 직렬화 라이브러리 orjson에 미패치 심각 취약점. 데이터 파이프라인 의존성 점검이 필요하다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-12",
+      "url": "https://news.hada.io/"
+    },
+    {
+      "t": "암호학 연구자들, 앤트로픽·오픈AI에 최신 모델 접근권 요구",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "암호 해독 역량을 외부에서 독립 검증하려면 최신 모델 접근이 필요하다는 공개 요구. 평가 접근권이 안전성 논쟁의 쟁점으로 올라왔다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-12",
+      "url": "https://news.hada.io/"
+    },
+    {
+      "t": "AI 코딩 에이전트를 위한 샌드박스와 권한 정책",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "코딩 에이전트에 어떤 권한을 어디까지 줄지 설계하는 실무 정리. 자동화 계정이 사고 경로가 된 최근 침해들과 바로 연결된다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-12",
+      "url": "https://news.hada.io/"
+    },
+    {
+      "t": "OpenFace — 오픈소스 AI 모델을 위한 영구 아카이브",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "공개 모델 가중치가 플랫폼에서 사라지는 문제를 겨냥한 영구 보존 아카이브 프로젝트.",
+      "fresh": "GeekNews",
+      "date": "2026-12-12",
+      "url": "https://news.hada.io/"
+    },
+    {
+      "t": "DONK — 생성형 월드 스테이트로 만드는 멀티플레이어 월드 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 63,
+      "d": "여러 플레이어가 공유하는 세계 상태를 생성 모델로 유지하는 구조. 12월 12일 Hugging Face Daily Papers 1위.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-12",
+      "url": "https://huggingface.co/papers"
     }
   ],
   "learn": [
