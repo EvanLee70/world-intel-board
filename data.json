@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12 16:57",
+  "generated_at": "2026-12-12 18:17",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -3720,6 +3720,17 @@
       "url": "https://www.washingtonpost.com/world/2026/11/21/mexico-cartels-el-chapo-isidro-sinaloa-violence/124aa6ba-e5af-11f1-a99e-b3e3805c6b8b_story.html"
     },
     {
+      "id": "character-ai-21m-chat-auction-dec20-42-ags",
+      "t": "캐릭터AI 파산 경매 12월 20일 — 미국 계정 2,100만 개 대화 로그 매각에 주 법무장관 42명 차단 신청",
+      "c": "사회",
+      "ci": "✊",
+      "s": 73,
+      "d": "파산한 Character Technologies가 12월 20일 미국 계정 2,100만 개(미성년자 210만 개 포함)의 비공개 대화 로그를 경매에 부치려 하자, 12월 10일 초당파 주 법무장관 42명이 델라웨어 파산법원에 매각 차단을 신청했다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://www.aa.com.tr/en/americas/42-us-attorneys-general-seek-to-block-sale-of-characterai-users-private-chats/4140503"
+    },
+    {
       "id": "characterai-363-auction-smirks-pangs-disney",
       "t": "캐릭터AI 363조 경매 종료 — 플랫폼 3,265만 달러에 스머크스앤팽스, 디즈니는 IP 라이선스 2,000만 달러",
       "c": "기술",
@@ -4576,6 +4587,17 @@
       "fresh": "volatile",
       "date": "2026-11-18",
       "url": "https://www.nature.com/articles/d41586-026-03770-0"
+    },
+    {
+      "id": "cohere-transcribe2-nano-450m-apache20",
+      "t": "코히어, 음성인식 Transcribe 2(2B)·Nano(450M)를 아파치 2.0 오픈웨이트로 공개 — Nano 영어 WER 5.22%",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 69,
+      "d": "코히어가 음성인식 모델 Transcribe 2(2B)와 Transcribe 2 Nano(450M)의 가중치를 Hugging Face에 Apache 2.0으로 공개했다. 14개 언어·단어 단위 타임스탬프를 지원하고 자체 측정에서 Whisper large-v3를 상회했으며, Nano는 영어 7개 테스트셋 평균 WER 5.22%다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://kompozy.io/news/cohere-transcribe-2"
     },
     {
       "id": "coinbase-occ-national-trust-charter-final",
@@ -14566,6 +14588,17 @@
       "url": "https://www.infobae.com/tecno/2026/11/18/el-jefe-de-ia-de-meta-publico-en-instagram-un-video-falso-de-sam-altman-y-las-reglas-de-la-empresa-lo-permiten/"
     },
     {
+      "id": "metafiber-spectrometer-120um-15pm-tpp",
+      "t": "광섬유 끝단 3D 프린팅 메타표면 분광기 — 직경 120μm로 통신대역 15pm 분해능",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 56,
+      "d": "Nature Communications 12월 12일자 논문에서 2광자 중합 3D 프린팅으로 광섬유 끝단에 체적형 자유형상 메타표면을 제작해, 직경 120μm 분광기가 통신 대역 전역에서 15pm 분해능을 달성했다. 스펙트럼 복원 정확도와 피셔 정보의 정량 관계도 함께 제시됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://www.nature.com/ncomms/"
+    },
+    {
       "id": "metr-anthropic-rd-acceleration",
       "t": "METR, 앤트로픽의 역량 개선 속도가 1.9배 빨라졌다고 독립 평가…가속의 80%가 '사내 AI 활용', 근거 대부분은 앤트로픽이 삭제",
       "c": "기술",
@@ -17085,6 +17118,17 @@
       "url": "https://www.nyc.gov/site/doh/about/press/pr2026/stay-safe-and-healthy-over-the-holidays-2026.page"
     },
     {
+      "id": "nycers-vendor-ransomware-inc-430k-members",
+      "t": "뉴욕시 공무원연금 NYCERS, 벤더 랜섬웨어로 가입자 데이터 유출 확인 — 현직·퇴직자 43만 명",
+      "c": "사회",
+      "ci": "✊",
+      "s": 65,
+      "d": "미국 최대 지방 공무원 퇴직연금 NYCERS가 12월 7~8일 제3자 벤더 랜섬웨어 공격으로 가입자 데이터가 유출됐다고 확인했다. INC 랜섬웨어가 12월 6일 유출 사이트에 게시했고 이름·주소·사회보장번호를 주장했으나, NYCERS는 항목과 인원을 확인하지 않았다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://therecord.media/nycers-pension-vendor-ransomware-member-data"
+    },
+    {
       "id": "nyfed-reserve-management-purchases-restart-10bn",
       "t": "뉴욕 연준, 4개월 중단 끝내고 준비금 관리 매입 재개 — 12월 14일~1월 14일 단기국채 100억 달러 + 재투자 124억 달러",
       "c": "경제",
@@ -19549,6 +19593,17 @@
       "url": "https://m.sedaily.com/article/20110329"
     },
     {
+      "id": "samsung-modexus-145bn-largest-korea-overseas-ma",
+      "t": "삼성전자, 데이터센터 냉각기업 모덱서스 145억 달러 전액현금 인수 — 한국 기업 해외 인수 사상 최대",
+      "c": "경제",
+      "ci": "📉",
+      "s": 89,
+      "d": "삼성전자가 12월 8일 미 위스콘신 데이터센터 냉각기업 Modexus Solutions(NYSE: MOD)를 주당 267.35달러·총 145억 달러 전액 현금으로 인수하기로 합의했다. 2017년 하만(80억 달러)을 넘어선 한국 기업 해외 인수 사상 최대 규모다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth"
+    },
+    {
       "id": "samsung-modexus-15bn-datacenter-cooling-largest-ma",
       "t": "삼성전자, 美 데이터센터 냉각업체 모덱서스 150억 달러 인수 막바지 협상…하만 넘어 사상 최대 M&A",
       "c": "경제",
@@ -20188,11 +20243,11 @@
     },
     {
       "id": "serbia-baric-explosives-plant-blast-600-injured",
-      "t": "세르비아 바리치 폭약공장 연쇄 폭발 — 사망자 발생·부상 최소 600명, 마을 전체 대피",
+      "t": "세르비아 바리치 폭약공장 연쇄 폭발 — 사망 11명·부상 1,772명, 사흘 국가 애도기간",
       "c": "국제",
       "ci": "🌐",
-      "s": 70,
-      "d": "2026년 12월 12일 새벽 베오그라드 남서쪽 29km 바리치의 프르바 이스크라 폭약공장에서 연쇄 폭발이 일어나 사망자가 나오고 최소 600명이 다쳐 마을 전체에 대피령이 내려졌다.",
+      "s": 74,
+      "d": "2026년 12월 12일 새벽 3시경 베오그라드 남서쪽 약 20km 바리치의 프르바 이스크라 폭약공장 건조시설에서 연쇄 폭발이 일어나 사망 11명·부상 1,772명을 내고 사흘간 국가 애도기간이 선포됐다.",
       "fresh": "volatile",
       "date": "2026-12-12",
       "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents"
@@ -22101,6 +22156,17 @@
       "url": "https://www.axios.com/2026/11/20/us-ai-trump-data-centers-overseas"
     },
     {
+      "id": "trump-xi-doral-dinner-busan-truce-jan10",
+      "t": "트럼프·시진핑 12월 15일 도럴 만찬 — 1월 10일 만료되는 부산 무역휴전 연장이 쟁점",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 77,
+      "d": "트럼프 대통령이 G20 마이애미 정상회의 마지막 날인 12월 15일 저녁 시진핑 주석과 소규모 만찬을 연다. 2027년 1월 10일 만료되는 부산 무역휴전의 연장 여부가 핵심이며, 미 당국자는 포괄 협정은 불가능하지만 연장 가능성은 높다고 밝혔다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://www.reuters.com/world/trump-to-host-xi-for-dinner-at-end-of-miami-g20-summit"
+    },
+    {
       "id": "trump-xi-joint-ai-guardrails-military-si",
       "t": "트럼프 \"시진핑과 AI '공동 가드레일' 합의\"…초지능의 군사 결정에 인간 개입·자율 군사행동 금지 원칙, 세부는 전무",
       "c": "기술",
@@ -22979,6 +23045,17 @@
       "fresh": "volatile",
       "date": "2026-12-10",
       "url": "https://krmg.com/2026/12/10/trump-says-us-and-china-will-extend-a-trade-truce-set-to-expire-jan-10-as-he-prepares-to-meet-xi/"
+    },
+    {
+      "id": "us-cpi-nov2026-headline-37-core-29",
+      "t": "미국 11월 CPI 헤드라인 3.7% 유지·근원 2.9%로 상승 — 휘발유 -8.6%로 전월비는 -0.1%",
+      "c": "경제",
+      "ci": "📉",
+      "s": 79,
+      "d": "미 노동통계국이 12월 10일 발표한 11월 CPI는 전년 대비 3.7%로 예상에 부합했고 전월 대비는 휘발유 -8.6% 영향으로 -0.1%였으나, 근원은 9월 2.6%에서 2.9%로 올라 두 지표가 엇갈린 신호를 냈다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://www.usinflationcalculator.com/inflation/us-cpi-nov-2026-prices-fall-as-inflation-holds-at-3-7/100073434/"
     },
     {
       "id": "us-cuba-sanctions-ceiec-china-retaliation-threat",
@@ -25268,7 +25345,7 @@
     },
     {
       "t": "중국 AI칩 수출통제가 행정규칙에서 법률로 고정되고, 규제 리스크가 CEO 개인에서 이사회 문서로 옮겨갈 전망",
-      "d": "AI칩 3법안의 NDAA 부착으로 수출통제가 정권교체로 되돌리기 어려운 법률 층에 올라가고, 동시에 상원 은행위가 엔비디아 이사회 전원 소환을 검토하면서 규제 리스크의 성격이 개인 수사에서 회사 문서·설계 의무로 바뀔 가능성을 전망한다.",
+      "d": "AI칩 3법안의 NDAA 부착으로 수출통제가 정권교체로 되돌리기 어려운 법률 층에 올라가고, 동시에 상원 은행위가 엔비디아 이사회 전원 소환을 검토하면서 규제 리스크의 성격이 개인 수사에서 회사 문서·설계 의무로 바뀔 가능성을 전망한다. 2026-12-12T17:00Z 갱신: 12월 10일 하원이 NDAA 심의 개시 절차규칙을 197대 224로 부결시켜 3법안이 본회의 토론조차 열지 못한 채 연내 입법에서 밀려났다 — 이 축의 전제인 '법률 층 고정'이 처음으로 역방향 증거를 받아 강도를 0.88→0.70으로 내렸다.",
       "conf": "중간~높음",
       "strength": 1.0
     },
@@ -25442,9 +25519,9 @@
     },
     {
       "t": "12월 11일 셧다운 기한 앞 임시지출법에 골든 돔·전함·아르테미스 예외가 올라간 국면, 정식 예산 없이 미사일방어·조선·우주 발주만 먼저 열릴 전망",
-      "d": "연방 자금이 12월 11일 소진되고 세출위가 경로에 합의하지 못한 상태에서 백악관이 11월 23일 12쪽 anomalies 요청서로 골든 돔·전함·아르테미스 20억 달러 예외와 헴프 정의 수정을 요구해, 현행 유지 수단인 CR 안에서 국방·우주 항목만 선별 생존할 가능성을 전망한다.",
+      "d": "연방 자금이 12월 11일 소진되고 세출위가 경로에 합의하지 못한 상태에서 백악관이 11월 23일 12쪽 anomalies 요청서로 골든 돔·전함·아르테미스 20억 달러 예외와 헴프 정의 수정을 요구해, 현행 유지 수단인 CR 안에서 국방·우주 항목만 선별 생존할 가능성을 전망한다. 2026-12-12T17:00Z 갱신: 12월 11일 상원이 하원안을 수정 없이 82-14로 가결해 셧다운이 회피됐고 자금 시한은 2027년 3월 19일로, 보훈부·군사건설·입법부는 9월 말까지 연간예산으로 분리 확정됐다 — '예외가 실릴지'가 '분리 확정된 세 항목만 연간예산을 받았다'로 일부 판정되어 강도를 0.62→0.66으로 올렸다.",
       "conf": "중간",
-      "strength": 0.7
+      "strength": 0.8
     },
     {
       "t": "취약점 없이 자격증명·제3자 경유로 들어온 침해가 4건 겹쳐, 클라우드·벤더 실사의 질문이 '패치 상태'에서 '무단 권한 사용을 몇 분 안에 탐지하는가'로 옮겨갈 전망",
@@ -26651,6 +26728,12 @@
       "d": "트렌드포스·카운터포인트 집계로 모바일 D램 계약가 상승률이 2분기 79.9~83.7%에서 3분기 4.6~9.3%로 떨어지고 LPDDR4X 재고가 SK하이닉스·CXMT에서 쌓인 가운데, 낸드 계약가는 23개월 만에 처음 하락했고 키오시아는 발행주식 25%를 환매하며 장비 매출은 3개 분기 연속 최대를 기록했다. 사이클의 꺾임이 서버·HBM 가격이 아니라 구형 모바일 저가 세그먼트의 상승률·재고에서 먼저 측정될 가능성을 전망한다. 2026-12-06T17:54Z 갱신: 마이크론 CEO가 모바일 낸드 '거의 철수'를 명시하고 YMTC 점유율이 16%(+4%p)로 오르면서, 세그먼트 분리가 D램 추정에서 낸드의 확정된 사업 철수로 넘어가 강도를 0.64→0.72로 올렸다.",
       "conf": "중간",
       "strength": 1.0
+    },
+    {
+      "t": "하원은 NDAA 절차표결에서 막히고 상원은 예산을 3월 19일로 밀었다 — 대중 반도체 통제 입법의 다음 판정이 문안이 아니라 3월 재정 협상의 끼워넣기에서 날 전망",
+      "d": "12월 10일 하원이 FY2027 국방수권법 심의 개시 절차규칙을 197대 224로 부결시켜 MATCH·AI Overwatch·Chip Security 3법안이 연내 입법에서 밀려난 이튿날, 상원은 82대 14로 임시예산을 가결해 대부분 연방기관 자금 시한을 2027년 3월 19일로 옮겼다. 같은 48시간에 생긴 두 사실이 규제 입법과 재정 협상의 판정 시점을 한 창으로 모으면서, 통제 조항이 독립 법안이 아니라 3월 예산안의 교환 재료로 다뤄질 가능성을 전망한다.",
+      "conf": "중간(0.56)",
+      "strength": 0.7
     },
     {
       "t": "라이프사이언스 전략적 인수자가 '가격·일정 확정된 전액현금'으로 소형 자산을 흡수하는 구간 — 다음 후보군은 바이오 제조 QC·분석장비 쪽으로 좁혀질 전망",
@@ -28239,66 +28322,6 @@
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218378"
     },
     {
-      "t": "과학 논문 속 '보고되지 않은 난수 생성' 대규모 탐지",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 52,
-      "d": "논문 표와 데이터를 난수 생성기 출력과 대조해, 실험값으로 표기됐지만 실제로는 합성된 수치를 가려내는 대규모 조사. 데이터 신뢰성 검증을 자동화하는 접근",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://news.hada.io/topic?id=38843"
-    },
-    {
-      "t": "암호학 연구자 공동 성명",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 49,
-      "d": "최근 암호학 관련 정책·기술 동향에 대해 연구자들이 공동으로 낸 입장문. 암호 표준과 규제 논의가 맞물리는 지점에서 전문가 집단의 공개 대응",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://news.hada.io/topic?id=38826"
-    },
-    {
-      "t": "\"2028년이면 인간 최고 전문가 능가\" — 구체화하는 초지능 시간표",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 49,
-      "d": "12월 11일자 뉴스 브리핑 — 업계가 제시하는 초지능 도달 시점이 2028년 전후로 좁혀지는 흐름을 정리했다. 다리오 아모데이 앤트로픽 CEO가 타임 올해의 인물로 선정돼 2년 연속 AI 업계 인물이 뽑힌 점도 함께 다룸",
-      "fresh": "AI타임스",
-      "date": "2026-12-12",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218338"
-    },
-    {
-      "t": "보여주기식 정형 기법 — 형식검증이 실제로 무엇을 증명했는지 따져묻기",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 46,
-      "d": "'형식적으로 검증했다'는 주장이 실제로는 모델링 범위 밖을 가정으로 치워둔 경우가 많다는 지적. 검증 결과를 받아들일 때 무엇이 증명 범위에서 빠졌는지 확인해야 한다는 논지",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://news.hada.io/topic?id=38835"
-    },
-    {
-      "t": "Show HN: 아이들을 위해 직접 만든 레트로 게임 콘솔 'Skiva'",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 40,
-      "d": "3D 프린팅한 미니 레코드판에 NFC 태그를 심어 게임을 고르고, 캐릭터 토큰으로 개인 프로필을 불러오는 직접 제작 콘솔. 물리적 매개체로 조작을 단순화한 사례",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://news.hada.io/topic?id=38846"
-    },
-    {
-      "t": "PostHog, MCP 서버 버그에서 시작된 침해 사고 경위 공개",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "공격자가 MCP 서버 취약점으로 내부 접근권을 얻은 뒤 SQL 인젝션·권한상승을 거쳐 암호화되지 않은 로그에서 서드파티 AI API 키 329개와 고객 321명 데이터를 탈취. 대응으로 AI 데이터 저장 시 평문 키 자동 제거와 내부 트래픽 기본 차단 정책을 도입했다",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://news.hada.io/topic?id=38856"
-    },
-    {
       "t": "AI 에이전트 보안 — 5MB Rust 바이너리로 10.8ms 원샷 스캔",
       "c": "기술",
       "ci": "🤖",
@@ -28437,6 +28460,66 @@
       "fresh": "Hugging Face Daily Papers",
       "date": "2026-12-12",
       "url": "https://huggingface.co/papers/2612.17172"
+    },
+    {
+      "t": "코히어, 음성인식 Transcribe 2(2B)·Nano(450M) 아파치 2.0 오픈웨이트 공개 — Nano 영어 WER 5.22%",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 69,
+      "d": "가중치를 Hugging Face에 Apache 2.0으로 올려 자체 하드웨어 상업적 이용 무료. 14개 언어·단어 단위 타임스탬프 지원, 자체 측정에서 Whisper large-v3 상회. 450M Nano는 노트북에서 구동되며 Open ASR Leaderboard 영어 7개 테스트셋 평균 WER 5.22%. 음성인식 API 마진이 사라지는 구간.",
+      "fresh": "Cohere",
+      "date": "2026-12-12",
+      "url": "https://kompozy.io/news/cohere-transcribe-2"
+    },
+    {
+      "t": "주 법무장관 42명, 캐릭터AI 파산 경매 차단 신청 — 미국 계정 2,100만 개 대화 로그 12월 20일 매각 예정",
+      "c": "사회",
+      "ci": "🤖",
+      "s": 81,
+      "d": "10월 파산한 Character Technologies가 미국 계정 2,100만 개(미성년자 등록 210만 개 포함) 비공개 대화 로그를 약 1,000만 달러에 델라웨어 파산법원 경매에 부칠 예정. 처리방침에는 개인정보를 팔지 않는다는 문구가 있었고, 선두 입찰자는 선정 하루 전 설립된 법인. 파산 시 데이터 약속의 효력을 가리는 첫 판례.",
+      "fresh": "AI타임스",
+      "date": "2026-12-12",
+      "url": "https://www.aa.com.tr/en/americas/42-us-attorneys-general-seek-to-block-sale-of-characterai-users-private-chats/4140503"
+    },
+    {
+      "t": "애플 ML 리서치, 단백질 구조 예측 SimpleFold2 공개 — 확산 기반 경량 폴딩 모델",
+      "c": "과학",
+      "ci": "🤖",
+      "s": 58,
+      "d": "애플 머신러닝 리서치가 단백질 구조 예측 모델 SimpleFold2를 깃허브에 공개했다. 기존 AlphaFold 계열의 복잡한 구조 모듈 없이 일반 트랜스포머+확산(flow matching) 방식으로 폴딩을 푸는 계열의 후속. 구조생물학 모델 진입장벽을 낮추는 쪽 흐름이나 벤치마크 비교는 아직 외부 검증 전.",
+      "fresh": "Apple ML Research",
+      "date": "2026-12-12",
+      "url": "https://github.com/apple-aiml-research/ml-simplefold"
+    },
+    {
+      "t": "앤트로픽 경제팀, 'AI 역량 가속' 분석 공개 — 재귀적 자기개선과 진보 속도 워킹페이퍼 3편 동시 발표",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 66,
+      "d": "앤트로픽이 12월 10일 AI 역량 가속 분석과 함께 재귀적 자기개선·전환적 AI 경제 시나리오·사회과학 코딩 에이전트 워킹페이퍼를 한꺼번에 냈다. 같은 주 알트먼은 GPT-6.3을 두고 '어떤 의미로도 재귀적 자기개선 모델이 아니다'라고 선을 그어, 두 선두 연구소의 공개 입장이 갈렸다.",
+      "fresh": "Anthropic",
+      "date": "2026-12-12",
+      "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
+    },
+    {
+      "t": "오픈AI, AI로 분자 구조 재구성 — 저온전자현미경(cryo-EM) 벤치마크 공개",
+      "c": "과학",
+      "ci": "🤖",
+      "s": 62,
+      "d": "오픈AI가 cryo-EM 밀도맵에서 분자 구조를 복원하는 작업의 벤치마크와 결과를 공개했다. 구조 결정은 지금도 사람이 수일~수주 손으로 맞추는 작업이라 자동화 여지가 크다. 신약 개발 파이프라인 전처리 단계의 병목에 직접 닿는 영역이지만, 외부 재현 검증은 아직 없다.",
+      "fresh": "OpenAI",
+      "date": "2026-12-12",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+    },
+    {
+      "t": "MatterGen2 공개 — 신소재 생성 모델 후속작 (arXiv 2612.17224)",
+      "c": "과학",
+      "ci": "🤖",
+      "s": 57,
+      "d": "Daniel Zügner 외가 무기 신소재 생성 모델 MatterGen의 후속작 MatterGen2를 12월 11일 공개했다. 원하는 물성을 조건으로 주면 결정 구조를 생성하는 방식으로, 배터리·촉매·자성체 탐색 비용을 낮추는 쪽에 쓰인다. 다만 생성된 후보의 실제 합성 성공률이 여전히 핵심 미지수다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-12",
+      "url": "https://arxiv.org/abs/2612.17224"
     }
   ],
   "learn": [
@@ -28991,18 +29074,6 @@
       "fresh": "GitHub",
       "date": "2026-12-04",
       "url": "https://github.com/vercel-labs/agent-desktop"
-    },
-    {
-      "t": "reticle — AI 작업 결과 증명 도구",
-      "vendor": "기타",
-      "type": "에이전트 프레임워크",
-      "ci": "🤖",
-      "s": 53,
-      "d": "AI가 만든 앱이 실제로 동작하는지 확인",
-      "content": "브라우저나 데스크톱에서 앱을 직접 움직여 통과·실패·판단 불가를 알려 준다. 증거를 함께 남기는 것이 특징이다. 코딩 에이전트를 쓰는 개발자에게 맞다. 난이도: 개발자용. 라이선스: Apache-2.0. GitHub 별 1,348개, 최근 갱신 2026-12-04 (2026-12-04 확인).",
-      "fresh": "GitHub",
-      "date": "2026-12-04",
-      "url": "https://github.com/reticlehq/reticle"
     },
     {
       "t": "markitdown — 문서를 AI가 읽기 좋은 글로",
@@ -29797,18 +29868,6 @@
       "url": "https://github.com/danielmiessler/Fabric"
     },
     {
-      "t": "LlamaFactory — 공개 모델 100종 이상을 내 데이터로 미세조정하는 도구",
-      "vendor": "기타",
-      "type": "로컬AI",
-      "ci": "🤖",
-      "s": 54,
-      "d": "라마·큐원 등 공개 LLM과 멀티모달 모델을 자기 데이터로 추가 학습시키는 통합 도구.",
-      "content": "공개된 대형 언어모델 100종 이상을 자신이 가진 데이터로 추가 학습(미세조정)시킬 때 쓰는 도구로, 모델마다 다른 학습 코드를 하나의 설정 방식으로 통일해 줍니다. 웹 화면(LlamaBoard)이 있어 명령어 대신 클릭으로 학습을 시작할 수 있고, LoRA·QLoRA 같은 적은 메모리로 돌리는 방식도 지원합니다. 다만 학습용 GPU와 데이터 준비가 전제라 비용과 사전 지식이 필요하고, ACL 2024 논문으로 검증된 쪽은 효율이지 결과 품질 보장은 아닙니다. 모델을 직접 학습시킬 계획이 없다면 이 도구보다 기성 모델 API를 쓰는 편이 빠릅니다. 난이도: 개발자용. 라이선스: Apache-2.0. GitHub 별 76,472개, 최근 갱신 2026-12-08 (2026-12-09 확인).",
-      "fresh": "GitHub",
-      "date": "2026-12-09",
-      "url": "https://github.com/hiyouga/LlamaFactory"
-    },
-    {
       "t": "Open Interpreter — 저렴한 오픈 모델로 터미널에서 일을 시키는 코딩 에이전트",
       "vendor": "기타",
       "type": "코딩 에이전트",
@@ -30239,6 +30298,30 @@
       "fresh": "GitHub",
       "date": "2026-12-12",
       "url": "https://github.com/SYSTRAN/faster-whisper"
+    },
+    {
+      "t": "khazix-skills — 바로 쓰는 클로드 스킬 모음집",
+      "vendor": "Claude",
+      "type": "Skill",
+      "ci": "🤖",
+      "s": 78,
+      "d": "여러 모델을 함께 굴리는 협업 스킬부터 글쓰기·정리·분석까지, 완성된 클로드 스킬을 한 폴더로 받아 쓰는 모음집",
+      "content": "클로드에게 시킬 일을 미리 정리해 둔 '스킬' 파일들을 모아 놓은 저장소다. 받아서 클로드 코드의 스킬 폴더에 넣으면 그때부터 /명령 한 줄로 불러 쓸 수 있고, 여러 모델을 역할 나눠 협업시키는 agent-cast, 저장공간을 훑어 정리해 주는 storage-analyzer, 글을 다듬는 khazix-writer 같은 것들이 들어 있다. 스킬을 직접 쓰는 법을 배우기 전에 잘 만든 예시를 먼저 읽고 싶을 때 가장 빠른 교재이기도 하다. 주의할 점은 설명 문서가 대부분 중국어라는 것, 그리고 스킬은 결국 남이 쓴 지시문이라 내 작업 방식과 안 맞으면 그대로 쓰지 말고 열어서 고쳐야 한다는 것이다. 난이도: 중급. 라이선스: MIT. GitHub 별 23651개, 최근 갱신 2026-12-09 (2026-12-12 확인).",
+      "fresh": "GitHub",
+      "date": "2026-12-12",
+      "url": "https://github.com/KKKKhazix/khazix-skills"
+    },
+    {
+      "t": "router — 질문마다 값싼 모델·비싼 모델을 자동으로 골라 주는 라우터",
+      "vendor": "기타",
+      "type": "에이전트 프레임워크",
+      "ci": "🤖",
+      "s": 58,
+      "d": "주소 한 줄만 바꾸면 쉬운 질문은 싼 모델로, 어려운 질문만 비싼 모델로 보내 비용을 40~70% 줄인다고 주장하는 도구",
+      "content": "AI에게 보내는 요청을 가로채서 '이건 작은 모델로 충분한가'를 50밀리초 안에 판단하고 알맞은 모델로 넘겨 주는 중계기다. 쓰는 쪽에서는 API 주소만 이 도구로 바꾸면 되고 코드는 그대로 둔다고 설명한다. AI 요금이 월 수십만 원 넘게 나오기 시작한 팀이 제일 먼저 검토할 만한 종류의 도구다. 다만 설치와 운영이 서버를 다루는 일이라 혼자 쓰기보다는 개발자가 있는 팀 쪽이 맞고, 비용 40~70% 절감은 제작사 자체 주장이라 내 실제 질문들로 직접 재 봐야 한다. 난이도: 개발자용. 라이선스: Apache-2.0. GitHub 별 6216개, 최근 갱신 2026-12-12 (2026-12-12 확인).",
+      "fresh": "GitHub",
+      "date": "2026-12-12",
+      "url": "https://github.com/weave-os/router"
     }
   ]
 }
