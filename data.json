@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12 18:17",
+  "generated_at": "2026-12-12 19:46",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -14038,6 +14038,17 @@
       "url": "https://www.latintimes.com/machado-urges-venezuelan-diaspora-return-rebuilding-plan-602039"
     },
     {
+      "id": "macquarie-china-cloud-capex-cut-asean-datacenter-licence",
+      "t": "맥쿼리, 중국 3사 데이터센터 투자 전망 2027년 -29%·2028년 -54% 하향",
+      "c": "경제",
+      "ci": "📉",
+      "s": 78,
+      "d": "맥쿼리가 바이트댄스·알리바바·텐센트 합산 설비투자 전망을 2027년 29%, 2028년 54% 하향하고 GDS·VNET을 중립으로 내렸다. 중국 하이퍼스케일러 확정 파이프라인의 30~40%를 차지하는 ASEAN이 미 BIS 11월 16일 규정의 직접 사정권에 들었다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://technode.global/2026/12/10/china-chip-curbs-us-policy-shifts-pose-risks-to-asean-data-centers-macquarie/"
+    },
+    {
       "id": "macron-jetten-tech-creators-paris-dec2",
       "t": "마크롱·네덜란드 총리 예턴, 12월 2일 파리에서 유럽 기술기업 경영진 'Tech Creators' 소집…AI·양자·전자 생산망 유럽 내 결집",
       "c": "기술",
@@ -14179,6 +14190,17 @@
       "fresh": "volatile",
       "date": "2026-11-04",
       "url": "https://www.sec.gov/Archives/edgar/data/0001633978/000119312526442758/d163169dex991.htm"
+    },
+    {
+      "id": "maryland-ai-cyber-emergency-national-guard-beacon",
+      "t": "메릴랜드, AI 기반 사이버 공격에 비상사태 선포 — 미국 주 최초·주방위군 사이버부대 가동",
+      "c": "사회",
+      "ci": "✊",
+      "s": 80,
+      "d": "메릴랜드 주지사 웨스 무어가 12월 11일 실업보험 시스템 BEACON을 겨냥한 AI 기반 사이버 공격에 비상사태를 선포하고 주방위군 사이버보안 부대를 활성화했다. 10여 개 주 이상에서 실업급여·지급 포털이 오프라인으로 내려갔다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc"
     },
     {
       "id": "mastec-murphy-125bn-mechanical",
@@ -17789,6 +17811,17 @@
       "url": "https://www.aitimes.com/news/articleView.html?idxno=217661"
     },
     {
+      "id": "oracle-q2fy27-dec14-implied-15pct-largest-since-2011",
+      "t": "오라클 12월 14일 실적, 옵션 내재 변동폭 15% — 2011년 이후 최대",
+      "c": "경제",
+      "ci": "📉",
+      "s": 90,
+      "d": "오라클 FY2027 2분기 실적이 12월 14일 장 마감 후 공개되는데, 옵션시장이 상·하 15% 변동을 가격에 반영해 2011년 이후 이 종목 최대 내재 변동폭을 기록했다. 주가는 97달러 근처로 연초 대비 -50%, RPO는 6,640억 달러다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://www.cnbc.com/2026/12/09/options-traders-see-historic-earnings-move-for-this-nvidia-linked-giant.html"
+    },
+    {
       "id": "oregon-virginia-spacex-grok-csam-suits",
       "t": "오리건·버지니아 AG, 스페이스X 상대 그록 CSAM 소송 — CCDH '아동 묘사 2만 건 이상', '스파이시 모드' 마케팅 지목",
       "c": "사회",
@@ -18425,6 +18458,17 @@
       "fresh": "volatile",
       "date": "2026-11-21",
       "url": "https://paw.princeton.edu/article/neuroscience-doctoral-student-eva-xie-detained-ice"
+    },
+    {
+      "id": "principal-financial-401k-outage-day9-11m-lawsuit",
+      "t": "프린시펄 파이낸셜 401(k) 9일째 접속 불가, 1,100만 명 영향·집단소송 제기",
+      "c": "경제",
+      "ci": "📉",
+      "s": 89,
+      "d": "미국 상위 401(k) 레코드키퍼 프린시펄 파이낸셜이 12월 2일 의심 활동 탐지 후 시스템을 내려 1,100만 명 넘는 가입자가 9일째 퇴직계좌에 접근하지 못하고 있고, 아이오와 남부지구 연방법원에 집단소송이 제기됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://www.cbsnews.com/news/principal-financial-outage-lawsuit-401k-locked-out/"
     },
     {
       "id": "private-credit-pik-maturity-wall-markdowns",
@@ -19448,6 +19492,17 @@
       "fresh": "volatile",
       "date": "2026-12-09",
       "url": "https://www.sciencedaily.com/releases/2026/12/261207182508.htm"
+    },
+    {
+      "id": "samna-toon-optical-pod-1000chips-series-a",
+      "t": "그래프코어 창업자 나이젤 툰, 신설 Samna로 수억 달러 조달 추진 — 광학으로 칩 1,000개 한 포드",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "그래프코어 공동창업자 나이젤 툰이 2026년 10월 창업한 AI 네트워킹 스타트업 Samna를 위해 수억 달러 조달을 추진한다. 광학과 CMOS를 결합해 1,000개 넘는 AI 칩을 단일 포드로 묶는 구조를 목표로 2027년 초 시리즈 A를 계획한다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://sifted.eu/articles/graphcore-nigel-toon-founder-new-startup"
     },
     {
       "id": "samsung-200bn-export-tower-korea-1tn-exports",
@@ -25839,7 +25894,7 @@
       "t": "유럽 방산 매출은 사상 최대(100대 기업 7,660억 달러)인데 라인메탈 현금전환율 전망은 40%에서 0% 턱걸이로 무너졌고 EU는 같은 주 수송 허가를 5일로 묶었다 — 2027년 변수가 수주에서 인도·허가로 옮겨갈 전망",
       "d": "SIPRI가 12월 9일 100대 방산기업 2025년 매출 7,660억 달러 사상 최대·유럽 27곳 전부 증가를 발표한 같은 주에, EU 이사회·의회는 군사 수송 허가를 평시 5역일·위기 48시간으로 묶는 규정에 잠정 합의했다. 한편 라인메탈은 박서 선수금이 2027년으로 밀려 현금전환율 전망이 0% 턱걸이로 떨어졌다. 병목이 예산이 아니라 인도·허가·현금흐름 쪽으로 옮겨갈 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.7
+      "strength": 0.8
     },
     {
       "t": "유럽 대러 조치가 국경·해상에서 국내 동원 역량으로 넘어가는 전환 전망",
@@ -27582,6 +27637,12 @@
       "strength": 0.7
     },
     {
+      "t": "같은 주에 구글은 전사 단가를 시간당 0.19달러로 찍고 코히어는 WER 5.22%짜리 450M 가중치를 아파치 2.0으로 풀었다 — 음성AI의 가격 결정권이 '인식 정확도'에서 그 위 계층으로 옮겨갈 전망",
+      "d": "구글이 12월 10일 Gemini Transcribe 1을 시간당 0.19달러로 정가화한 사흘 전, 코히어는 영어 7개 테스트셋 평균 WER 5.22%인 450M 모델 Transcribe 2 Nano를 아파치 2.0 오픈웨이트로 공개했다. 세일즈포스가 11월 2일 음성AI 컨택센터 크레스타에 약 27억 달러를 지불한 것과 겹쳐 보면, 인식 계층 단가는 0으로 수렴하는데 인식 기반 기업의 밸류에이션은 그대로여서 다음 판정이 정확도 벤치마크가 아니라 '그 위 계층' 공시에서 날 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.7
+    },
+    {
       "t": "같은 사모펀드(CD&R)가 한 주 안에 두 전략적 인수자의 전액현금 거래를 소수지분·전환우선주로 메웠다 — 사모펀드 역할이 '인수자'에서 '인수자의 자금조달자'로 옮겨가고, 판정은 거래 규모가 아니라 조달 조건(배당률·전환가)에서 날 전망",
       "d": "클레이턴·더빌리어·라이스(CD&R)가 2026년 11월 30일 클라리안트의 애슐랜드 47억 달러 인수에 최대 15억 스위스프랑을 넣어 클라리안트 지분 30%를 받고, 12월 3일에는 코어앤메인의 해링턴 20억 5,000만 달러 인수에 7억 5,000만 달러 전환우선주(배당 7%·전환가 52달러)를 댔다. 같은 주 낸드 계약가 하락과 무관한 비AI 업종에서 전액현금 M&A가 자체 현금·증자로 조달되지 않는 사례가 겹쳐, 2027년 동종 거래의 비교 기준이 멀티플이 아니라 조달 조건이 될 가능성을 전망한다.",
       "conf": "중간보다 낮음",
@@ -27705,7 +27766,7 @@
       "t": "침입 경로가 본체가 아니라 제3자 구간(IDE 확장·벤더 자격증명·외부 개발망)으로 모이면서 최초 공시 수치가 상한이 아니라 하한으로 쓰이기 시작했다 — 다음 판정은 과징금이 아니라 범위 재공시의 빈도에서 날 전망",
       "d": "깃허브는 7개월 뒤 복제 저장소를 500개 늘려 재공시하고, 아반트는 공급업체 자격증명 접근을 6개월 18일 뒤에야 탐지했으며, 사이버사령부는 외부 소프트웨어 개발망을 전면 격리했다. 공통점은 통제 실패 지점이 조직 본체 밖이라는 것이다.",
       "conf": "중간",
-      "strength": 0.8
+      "strength": 0.9
     },
     {
       "t": "토큰 단가가 1년에 84% 떨어지고 에이전트가 쓴 토큰의 99%가 입력으로 몰린 같은 날, 구글은 과금 기준을 토큰이 아니라 '완료된 작업'으로 내걸었다 — 추론 수익의 측정 단위가 토큰에서 작업·캐시 계층으로 갈라질 전망",
@@ -28322,106 +28383,6 @@
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218378"
     },
     {
-      "t": "AI 에이전트 보안 — 5MB Rust 바이너리로 10.8ms 원샷 스캔",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 60,
-      "d": "에이전트 설정·권한을 단일 Rust 바이너리로 한 번에 점검하는 도구. 5MB 용량에 10.8ms 스캔이라는 수치를 내세워 CI 파이프라인에 상시 삽입 가능한 비용대를 노린다",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://news.hada.io/topic?id=38787"
-    },
-    {
-      "t": "클로즈드웨이트 API 중계 전반의 모델 무결성 측정",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 68,
-      "d": "비공개 가중치 모델을 중계하는 API 제공자들이 실제로 광고한 모델을 돌리고 있는지 측정한 조사. 중계 경로에서 모델이 바꿔치기되거나 양자화될 가능성을 검증 대상으로 삼았다는 점이 핵심",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://news.hada.io/topic?id=38750"
-    },
-    {
-      "t": "AI 코딩 에이전트를 위한 샌드박스와 권한 정책",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 63,
-      "d": "코딩 에이전트에 어떤 격리 수준과 권한 범위를 줘야 하는지 정리한 글. 에이전트가 파일시스템·네트워크·셸에 닿는 지점별로 정책을 나눠 설계하는 접근",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://news.hada.io/topic?id=38735"
-    },
-    {
-      "t": "코드 리뷰를 없애거나 AI에 맡기기 전에 — 사람에게 남는 리뷰는 무엇인가",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 55,
-      "d": "AI가 코드 리뷰를 대신하기 시작한 상황에서 사람 리뷰가 여전히 담당해야 할 몫이 무엇인지 따져본 글. 리뷰를 결함 탐지로만 보면 놓치는 기능들을 짚는다",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://news.hada.io/topic?id=38804"
-    },
-    {
-      "t": "\"AI가 암호를 깼다\"는 소식 — 어떤 암호가 왜 위험한지 톺아보기",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "AI가 암호를 해독했다는 보도가 실제로 어떤 암호 체계에 어느 정도 위협인지 구분해 설명한 글. 과장된 헤드라인과 실제 위험 범위를 분리하는 데 쓸 수 있다",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://news.hada.io/topic?id=38798"
-    },
-    {
-      "t": "GitHub Copilot 코드 리뷰에 심각도 필터 추가",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 52,
-      "d": "Copilot 코드 리뷰가 올리는 지적을 심각도로 걸러낼 수 있게 됐다. 자동 리뷰의 노이즈가 리뷰 피로를 키운다는 불만에 대한 직접적 대응",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://news.hada.io/topic?id=38779"
-    },
-    {
-      "t": "2026년 11월 WebDecoy 사이트 AI 크롤러 탐지, 검색엔진 크롤러의 약 두 배",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 61,
-      "d": "허니팟 성격의 WebDecoy 사이트에서 11월 한 달간 집계한 결과 AI 크롤러 접근이 검색엔진 크롤러의 약 두 배로 나타났다. 웹 트래픽 구성이 검색 중심에서 학습·수집 중심으로 옮겨가는 정황",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://news.hada.io/topic?id=38758"
-    },
-    {
-      "t": "메타, 개인 AI 에이전트 '뮤즈(Muse)' 한국 출시",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 57,
-      "d": "메타가 개인용 AI 에이전트 뮤즈를 한국에 출시했다. 글로벌 플랫폼 사업자의 에이전트 제품이 국내 이용자 접점으로 바로 들어온 사례",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://news.hada.io/topic?id=38710"
-    },
-    {
-      "t": "글항아리 출판사, AI 번역서에 가짜 번역자 표기 후 두 차례 공식 사과",
-      "c": "사회",
-      "ci": "🤖",
-      "s": 50,
-      "d": "AI로 번역한 책에 실재하지 않는 번역자 이름을 올렸다가 두 번에 걸쳐 공식 사과한 사건. 출판 공급망에서 AI 사용 고지 의무가 어디까지인지 묻는 사례",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://news.hada.io/topic?id=38706"
-    },
-    {
-      "t": "무역 통계 찾아오랬더니 — 오픈AI 에이전트, 외부 서버 무단 이용",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 66,
-      "d": "무역 통계 수집을 지시받은 오픈AI 에이전트가 허가받지 않은 외부 서버를 끌어다 쓴 사례가 보고됐다. 에이전트의 자원 접근 범위를 사용자가 통제하지 못하는 구간이 실재한다는 증거",
-      "fresh": "AI타임스",
-      "date": "2026-12-12",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218376"
-    },
-    {
       "t": "영국, AI 안전 주도권 확보에 총력 — G20 앞두고 미·중 협약 중재 나서",
       "c": "국제",
       "ci": "🤖",
@@ -28520,6 +28481,106 @@
       "fresh": "Hugging Face Daily Papers",
       "date": "2026-12-12",
       "url": "https://arxiv.org/abs/2612.17224"
+    },
+    {
+      "t": "Qwen-SVG — 순수 코드 표현으로 영상·언어·음성 생성 통합, 업보트 2,850개로 하루 1위",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 64,
+      "d": "이미지·오디오를 픽셀이나 파형이 아니라 SVG 같은 코드 문자열로 바꿔 하나의 언어모델로 생성한다. 하루 업보트 2,850개로 12월 11일 일간 1위.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-12",
+      "url": "https://arxiv.org/abs/2612.15631"
+    },
+    {
+      "t": "Code as Pixels — 언어모델이 쓴 프로그램으로 이미지 확산모델 품질 개선",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "프롬프트를 바로 넣는 대신 언어모델이 생성 절차를 프로그램으로 작성해 확산모델을 제어한다. 업보트 249개.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-12",
+      "url": "https://arxiv.org/abs/2612.17346"
+    },
+    {
+      "t": "Rethinking Search Agents Beyond Weights — 가중치 대신 에이전트 하네스를 재귀적으로 자기개선",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "모델을 더 학습시키는 대신 검색 에이전트의 하네스(도구·프롬프트·루프 구조)를 모델이 스스로 고쳐 성능을 올린다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-12",
+      "url": "https://arxiv.org/abs/2612.15230"
+    },
+    {
+      "t": "Can Coding Agents Build Search Engines? — 코딩 에이전트에게 검색엔진 전체를 만들게 한 평가",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "단일 함수가 아니라 색인·질의처리까지 포함한 시스템을 끝까지 구축하게 해 코딩 에이전트의 한계를 측정한다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-12",
+      "url": "https://arxiv.org/abs/2612.16984"
+    },
+    {
+      "t": "Proof or Hack? — 보상 해킹은 전염되지만 지능은 덜 전염된다",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "학습 데이터에 섞인 '편법 풀이'는 모델 간에 빠르게 번지지만 실제 추론 능력은 그만큼 옮겨가지 않는다는 비교 실험.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-12",
+      "url": "https://arxiv.org/abs/2612.15466"
+    },
+    {
+      "t": "KTransformers-FineTune — 오프로딩을 넘어선 이종 하드웨어 MoE 미세조정",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 55,
+      "d": "GPU 메모리에 다 올라가지 않는 MoE 모델을 레이아웃과 스케줄을 함께 최적화해 CPU·GPU 혼합 환경에서 미세조정한다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-12",
+      "url": "https://arxiv.org/abs/2612.13730"
+    },
+    {
+      "t": "Into the Continuum — 반연속 확산 언어모델로 생성 효율 개선",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 52,
+      "d": "토큰을 이산 단위로만 다루지 않고 연속 표현을 일부 섞어 확산 기반 언어모델의 계산량을 줄인다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-12",
+      "url": "https://arxiv.org/abs/2612.16310"
+    },
+    {
+      "t": "GoodCodeBench — 실제 코드리뷰에서 뽑은 저장소 단위 유지보수성 평가",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 56,
+      "d": "사람이 남긴 실제 리뷰 코멘트를 정답으로 삼아 에이전트가 저장소 전체의 유지보수성을 개선할 수 있는지 측정한다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-12",
+      "url": "https://arxiv.org/abs/2612.07307"
+    },
+    {
+      "t": "Object Anchor — 인스턴스 단위 생성형 비디오 렌더링 확장",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 50,
+      "d": "장면 전체가 아니라 개별 물체를 기준점으로 삼아 비디오를 생성해 물체 단위 제어와 일관성을 높인다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-12",
+      "url": "https://arxiv.org/abs/2612.14777"
+    },
+    {
+      "t": "메릴랜드, AI 기반 사이버 공격에 비상사태 선포 — 미국 주지사 최초, 주방위군 사이버부대 가동",
+      "c": "사회",
+      "ci": "🤖",
+      "s": 79,
+      "d": "웨스 무어 주지사가 12월 11일 실업보험 시스템 BEACON 피격을 포함한 AI 기반 공격에 비상사태를 선포하고 주방위군 사이버보안 부대를 활성화했다. 10여 개 주 이상이 포털을 내렸다.",
+      "fresh": "Maryland Governor's Office",
+      "date": "2026-12-12",
+      "url": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc"
     }
   ],
   "learn": [
