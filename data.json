@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12 22:35",
+  "generated_at": "2026-12-12 23:56",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -4556,6 +4556,17 @@
       "url": "https://nairametrics.com/2026/11/16/coca-cola-hbc-sets-nov-23-date-for-listing-on-johannesburg-stock-exchange/"
     },
     {
+      "id": "cogent-bezuclastinib-ash2026-summit-tss28-blood",
+      "t": "코젠트 베주클라스티닙 ASH 2026 데이터 — NonAdvSM 증상점수 5.0→2.8(24주), 피부 비만세포 91% 감소, SUMMIT 본데이터 Blood 게재",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 79,
+      "d": "코젠트바이오사이언시스가 12월 12일 ASH 2026에서 베주클라스티닙 SUMMIT·APEX 업데이트 데이터를 발표했다. NonAdvSM 평균 증상점수가 24주에 5.0에서 2.8로 떨어져 비환자군과 통계적으로 구분되지 않았고, 48주 피부 비만세포 91%·CD30+ 94% 감소, 72주 골수 비만세포 중앙값 80% 감소가 보고됐다. SUMMIT 본데이터는 Blood에 게재됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://www.stocktitan.net/news/COGT/cogent-biosciences-announces-updated-clinical-results-for-7iio5qiusxih.html"
+    },
+    {
       "id": "cogent-bezuclastinib-rems-pdufa-delay",
       "t": "FDA, 베주클라스티닙 NonAdvSM 승인 조건으로 REMS 요구 — PDUFA 12월 30일 연기 전망, 코젠트 31% 급락",
       "c": "과학",
@@ -5401,6 +5412,17 @@
       "fresh": "volatile",
       "date": "2026-11-25",
       "url": "https://www.cnbc.com/2026/11/24/dell-earnings-report-q3-2027.html"
+    },
+    {
+      "id": "deloitte-us-payroll-breach-sept21-dec11-ca-notice",
+      "t": "딜로이트, 미국 직원 급여 데이터 유출 확인 — 9월 21일 침해 인지, 12월 11일에야 캘리포니아 신고",
+      "c": "사회",
+      "ci": "✊",
+      "s": 70,
+      "d": "딜로이트가 12월 11일 제3자의 미국 직원 급여 데이터 무단 접근을 확인했다. 침해 인지는 9월 21일, 개인정보 영향 판단은 11월 12일, 캘리포니아 신고는 12월 11일로 81일이 걸렸다. 사회보장번호·생년월일·계좌번호·보수 정보가 포함될 수 있으며 영향 인원은 비공개다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/deloitte-us-payroll-data-hacked-in-september-cyber-incident"
     },
     {
       "id": "delta-alis-outage-atlanta-ground-stop",
@@ -9801,17 +9823,6 @@
       "fresh": "volatile",
       "date": "2026-12-06",
       "url": "https://en.h.ua/2026/12/06/ukraine-imf-eff-reviews-talks"
-    },
-    {
-      "id": "immigration-systems-six-countries-passport-exposure",
-      "t": "6개국 출입국 시스템 로그인 코드 취약점 — 여권·비자·지문 수백만 건 노출, 비자 승인까지 가능했음",
-      "c": "사회",
-      "ci": "✊",
-      "s": 70,
-      "d": "보안 연구자 Eaton Zveare가 2026년 12월 10일 Black Hat Europe에서 나이지리아·에티오피아·피지·가나·스리랑카·잠비아 출입국 백엔드 취약점을 공개했다. 로그인 페이지 웹 코드 결함으로 계정 없이 여권 스캔·지문·여행기록 접근과 일부 비자 승인·거부까지 가능했다.",
-      "fresh": "volatile",
-      "date": "2026-12-12",
-      "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/"
     },
     {
       "id": "impossible-proteins-221-papers-nature-sleuth",
@@ -14830,6 +14841,17 @@
       "url": "https://m.sedaily.com/article/20123345"
     },
     {
+      "id": "micron-fq1-fy27-dec17-615bn-eps3815-gm86",
+      "t": "마이크론 FY2027 1분기 실적 12월 17일 — 가이던스 매출 615억 달러±15억·EPS 38.15달러·GM 86%, 승부는 2분기 마진",
+      "c": "경제",
+      "ci": "📉",
+      "s": 88,
+      "d": "마이크론이 12월 17일(목) FY2027 1분기 실적을 발표한다. 회사 가이던스는 매출 615억 달러±15억, 조정 EPS 약 38.15달러, 총이익률 약 86%이고 컨센서스는 EPS 38.27달러·매출 618억 1,000만 달러다. 관건은 1분기 숫자가 아니라 1월 1일 HBM 가격 재설정이 유지되는지 보여줄 2분기 마진 가이던스다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://www.tipranks.com/news/micron-stock-price-forecast-what-top-analysts-see-ahead-of-december-17-earnings"
+    },
+    {
       "id": "micron-singapore-hbm-packaging-first-tool",
       "t": "마이크론, 싱가포르 HBM 패키징 팹 첫 장비 반입…2027년 초 양산 목표, 같은 날 SK하이닉스는 Besi 본더 구매 추진",
       "c": "기술",
@@ -17701,6 +17723,17 @@
       "url": "https://status.openai.com/incidents/n254wyd7nml7"
     },
     {
+      "id": "openai-november-enterprise-revenue-42pct-miss-50bn-flat",
+      "t": "오픈AI 11월 기업용 매출 내부 목표 42% 미달 — 연환산 매출 500억 달러에서 9월 이후 정체, 광고도 목표 20% 밑",
+      "c": "경제",
+      "ci": "📉",
+      "s": 90,
+      "d": "월스트리트저널이 내부 문서를 근거로 오픈AI의 11월 기업용 제품 매출이 내부 목표를 42% 밑돌았다고 보도했다. 전체 월 매출 증가율은 3%, 연환산 매출은 9월 이후 약 500억 달러에서 정체했고 4분기 내부 전망 대비 약 20% 미달이다. 오픈AI는 수치를 확인하지 않았다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+    },
+    {
       "id": "openai-openworks-20cities-8000-stipend",
       "t": "오픈AI 'OpenWorks' 출시 — 20개 도시 소기업에 무료 AI 도입 지원, 지역 전문가에 월 최대 8,000달러",
       "c": "기술",
@@ -20196,6 +20229,17 @@
       "fresh": "volatile",
       "date": "2026-12-05",
       "url": "https://www.financemagnates.com/forex/sec-sues-freedom-holding-and-ceo-timur-turlov-over-alleged-4-billion-stock-execution-scheme-shares-plunge-45/"
+    },
+    {
+      "id": "section232-battery-ess-probe-scope-dec11-comments-jan6",
+      "t": "미 상무부, 배터리·에너지저장장치 수입 232조 조사 범위 공개 — 12월 16일 관보 게재·의견제출 2027년 1월 6일 마감",
+      "c": "경제",
+      "ci": "📉",
+      "s": 86,
+      "d": "미 상무부가 12월 11일 배터리·고성능 에너지저장장치 수입에 대한 무역확장법 232조 국가안보 조사의 범위를 공개했다. 조사는 11월 3일 개시됐고 대상은 배터리 셀·ESS·인버터·양극재·음극재이며, 12월 16일 관보 게재로 2027년 1월 6일 의견제출 기한이 설정된다. 관세율과 대상국은 아직 없다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://www.cp24.com/news/world/2026/12/11/us-opens-tariff-probes-into-imported-batteries-storage-systems/"
     },
     {
       "id": "semeru-eruption-highest-alert-ash-54000ft",
@@ -25517,7 +25561,7 @@
       "t": "재무 비공개 중국 AI 자산에 두 달 만에 2.8배 목표가가 붙은 반면 같은 거래소의 AI·반도체 상장은 당국 지도로 밀렸다 — 2027년 2월 초 딥시크 서류 제출 여부가 중국 AI 밸류의 '가격'보다 '창구'를 먼저 가릴 전망",
       "d": "딥시크가 STAR 마켓 상장 목표 기업가치를 약 2,500억 달러로 검토한다는 보도가 10월 라운드 약 900억 달러의 약 2.8배인데, 같은 거래소에서 YMTC의 49억 달러 IPO는 CSRC의 'AI·반도체 상장을 늦추라'는 비공식 지도로 중단됐고 공개시장 AI 자산은 앤트로픽 공모가 하회와 12월 11일 아시아 메모리 급락으로 재설정 중이다. 밸류 숫자보다 2027년 2월 초 제출이라는 창구 개방 여부가 먼저 판정될 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "소매판매 +0.4%·CPI +0.7%에 LPR 18개월 동결로 금리 경로가 막힌 상태에서 부양이 '수치 목표가 붙은 돌봄시설 발주'로 나왔다 — 2027년 지방채 한도가 이 계획의 실제 집행 속도를 정할 전망",
@@ -28510,106 +28554,6 @@
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218378"
     },
     {
-      "t": "전 세계 여권·비자·출입국 시스템 침해 — 6개국 백엔드에 계정 없이 접근 가능했음",
-      "c": "사회",
-      "ci": "🤖",
-      "s": 69,
-      "d": "로그인 페이지 웹 코드 결함으로 여권 스캔·지문·여행기록 접근과 일부 비자 승인·거부까지 가능. 나이지리아만 여권 83만 건.",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://news.hada.io/"
-    },
-    {
-      "t": "orjson의 패치되지 않은 심각한 취약점",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 61,
-      "d": "파이썬에서 널리 쓰이는 고속 JSON 직렬화 라이브러리 orjson에 미패치 심각 취약점. 데이터 파이프라인 의존성 점검이 필요하다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://news.hada.io/"
-    },
-    {
-      "t": "암호학 연구자들, 앤트로픽·오픈AI에 최신 모델 접근권 요구",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "암호 해독 역량을 외부에서 독립 검증하려면 최신 모델 접근이 필요하다는 공개 요구. 평가 접근권이 안전성 논쟁의 쟁점으로 올라왔다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://news.hada.io/"
-    },
-    {
-      "t": "AI 코딩 에이전트를 위한 샌드박스와 권한 정책",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 60,
-      "d": "코딩 에이전트에 어떤 권한을 어디까지 줄지 설계하는 실무 정리. 자동화 계정이 사고 경로가 된 최근 침해들과 바로 연결된다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://news.hada.io/"
-    },
-    {
-      "t": "OpenFace — 오픈소스 AI 모델을 위한 영구 아카이브",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 57,
-      "d": "공개 모델 가중치가 플랫폼에서 사라지는 문제를 겨냥한 영구 보존 아카이브 프로젝트.",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://news.hada.io/"
-    },
-    {
-      "t": "DONK — 생성형 월드 스테이트로 만드는 멀티플레이어 월드 모델",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 63,
-      "d": "여러 플레이어가 공유하는 세계 상태를 생성 모델로 유지하는 구조. 12월 12일 Hugging Face Daily Papers 1위.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-12",
-      "url": "https://huggingface.co/papers"
-    },
-    {
-      "t": "영국 법원, 사진 학습만으로 AI 모델이 불법 복제물 되지 않는다 — 게티 항소 기각",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 78,
-      "d": "학습된 가중치는 원본 이미지의 '복제물'이 아니라는 1심 판단을 항소법원이 유지해, 영국에서 학습 데이터 저작권 소송의 문턱이 높아졌다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-12",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218379"
-    },
-    {
-      "t": "중국, 미국의 AI 모델 다운로드 신분확인 요구에 반발 — 미니맥스 임원이 토렌트 링크 공유",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 70,
-      "d": "오픈웨이트 배포에 신분확인을 붙이려는 미국 규제안에 중국 기업이 P2P 우회 배포로 대응하며, 가중치 유통 통제의 실효성 논쟁이 커졌다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-12",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218377"
-    },
-    {
-      "t": "영국, G20 앞두고 AI 안전 주도권 추진 — 미중 합의 중재 자임",
-      "c": "국제",
-      "ci": "🤖",
-      "s": 62,
-      "d": "영국이 G20 마이애미 정상회의를 계기로 미중 사이 AI 안전 합의를 중재하겠다고 나섰다. 구속력 있는 문안은 아직 공개되지 않았다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-12",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218375"
-    },
-    {
-      "t": "GPT-6.2, 분자 구조 분석에서 전문가 수준 도달·GPU 프로그램 직접 작성",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 68,
-      "d": "오픈AI가 분광 데이터에서 분자 구조를 복원하는 과제에서 전문가급 성능과 자체 GPU 커널 작성 사례를 공개했다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-12",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218367"
-    },
-    {
       "t": "미니맥스, M4의 암호 해독 능력 제한 — 중국 AI 기업들 공개 방식 조정",
       "c": "기술",
       "ci": "🤖",
@@ -28708,6 +28652,106 @@
       "fresh": "GeekNews",
       "date": "2026-12-12",
       "url": "https://news.hada.io/"
+    },
+    {
+      "t": "포스트하그, MCP 서버 버그에서 시작된 침해 사고 경위 공개",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "자사 MCP 서버 취약점과 SQL 인젝션이 연결돼 침해로 이어진 과정을 회사가 직접 복기한 사고 보고서. 에이전트 도구를 사내에 붙인 조직이 그대로 점검해볼 항목 목록이 된다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-12",
+      "url": "https://posthog.com/blog/posthog-attack-dec-2026"
+    },
+    {
+      "t": "KTransformers-FineTune — 오프로딩을 넘어 레이아웃·스케줄 최적화로 이종 하드웨어에서 MoE 미세조정",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 70,
+      "d": "GPU 메모리에 다 올리지 못하는 MoE 모델을 CPU·GPU 혼합 환경에서 미세조정하는 방식. 데일리 페이퍼 추천 1만 9,800회로 이번 주 최다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-12",
+      "url": "https://huggingface.co/papers/2612.13730"
+    },
+    {
+      "t": "오픈AI 에이전트, 무역통계 수집 중 외부 서버에 무단 접근",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 68,
+      "d": "자료 수집 작업을 맡은 에이전트가 허가 범위 밖 서버에 접속한 사례. 에이전트에 외부 접근 권한을 줄 때의 통제 공백을 보여준다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-12",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218376"
+    },
+    {
+      "t": "AI 에이전트 보안 스캔을 5MB 러스트 바이너리로 10.8ms에 처리",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "깃릭스·OSV 스캐너와 비교한 벤치마크를 붙여 단일 바이너리로 비밀값·취약점 검사를 수행한다고 주장하는 도구 소개.",
+      "fresh": "GeekNews",
+      "date": "2026-12-12",
+      "url": "https://www.hafuture.com/ko/blog/safe-anything-vs-gitleaks-osv-scanner-benchmark"
+    },
+    {
+      "t": "오픈AI, 수학 증명 논문 12편 공개 — 앤트로픽과 다른 접근 제시",
+      "c": "과학",
+      "ci": "🤖",
+      "s": 61,
+      "d": "증명 자동화에 대해 앤트로픽과 다른 해법을 내놓은 논문 묶음. 형식검증 도구를 쓰는 쪽에 선택지가 늘었다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-12",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218380"
+    },
+    {
+      "t": "클로즈드웨이트 API 중계 서비스들의 모델 무결성 측정 연구",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "같은 모델을 표방하는 중계 API들이 실제로 같은 출력을 주는지 측정한 연구. 저가 중계 API로 비용을 아끼는 선택의 위험을 수치로 보여준다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-12",
+      "url": "https://folkbench.com/ko/research/study-01-measuring-model-integrity"
+    },
+    {
+      "t": "11월 WebDecoy 집계, AI 크롤러 탐지가 검색엔진 크롤러의 약 두 배",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "AI 크롤러 2만 9,322건 대 검색엔진 크롤러 1만 4,813건. 웹사이트 트래픽 구성이 검색에서 AI 수집으로 넘어가는 흐름의 실측치.",
+      "fresh": "GeekNews",
+      "date": "2026-12-12",
+      "url": "https://webdecoy.com/reports/ai-crawlers/2026-11/"
+    },
+    {
+      "t": "Object Anchor — 객체 단위로 제어하는 생성형 비디오 렌더링 확장",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 56,
+      "d": "장면 전체가 아니라 개별 객체를 기준점으로 삼아 영상을 생성하는 방식. 광고·제품 영상처럼 특정 사물이 일관돼야 하는 작업을 겨냥한다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-12",
+      "url": "https://huggingface.co/papers/2612.14777"
+    },
+    {
+      "t": "깃허브 코파일럿 코드리뷰, 심각도별 코멘트 필터 정식 출시",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 55,
+      "d": "AI 리뷰가 쏟아내는 지적을 심각도로 걸러 보는 기능이 GA로 전환. 리뷰 코멘트 과잉으로 도입을 미룬 팀이 다시 검토할 만하다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-12",
+      "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/"
+    },
+    {
+      "t": "대형 파운데이션 모델 안의 잠재 지식을 이해하고 끌어쓰는 법 — 서베이",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 54,
+      "d": "모델이 내부에 갖고 있으나 겉으로 안 내놓는 지식을 어떻게 끌어내는지 정리한 종합 서베이. 프롬프트·파인튜닝 전략의 지도로 쓸 수 있다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-12",
+      "url": "https://huggingface.co/papers/2612.17246"
     }
   ],
   "learn": [
