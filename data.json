@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12 08:59",
+  "generated_at": "2026-12-12 10:17",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -2475,6 +2475,17 @@
       "fresh": "volatile",
       "date": "2026-12-10",
       "url": "https://www.benzinga.com/markets/earnings/26/12/64028661/birkenstock-stock-crashes-to-52-week-low-on-growth-slowdown-fears"
+    },
+    {
+      "id": "bis-worldwide-license-quantum-backside-power-dec15",
+      "t": "미 BIS, 양자·반도체 핵심기술 4종 전 세계 수출허가 의무화 (12월 15일 발효)",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 94,
+      "d": "미 상무부 BIS가 헬륨 냉동·Cryo-ECAD·초안정 공진기·후면전력공급(BSPD) 4종에 대해 모든 국가 대상 수출허가를 의무화하는 잠정최종규칙을 2026년 12월 11일 제출, 15일 발효한다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://stockanalysis.com/news/us-export-licenses-quantum-technology/"
     },
     {
       "id": "bitcoin-43041-dec5-quantum-fear",
@@ -6699,6 +6710,17 @@
       "fresh": "volatile",
       "date": "2026-11-09",
       "url": "https://theaiinsider.tech/2026/11/06/ai-inference-startup-fal-doubles-valuation-to-16b-in-1-3b-round-led-by-bessemer/"
+    },
+    {
+      "id": "fallopian-tube-chip-sperm-reservoir-three-days",
+      "t": "사람 난관 칩, 정자 '저장소' 가설 제시 — 최대 3일 생존 후 재유영",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 62,
+      "d": "하버드 비스 연구소 연구팀이 Cell Stem Cell에 사람 난관 칩 연구를 발표해, 난관 주름이 정자를 최대 3일간 가두는 저장소 역할을 할 가능성을 제시했다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://scienmag.com/human-fallopian-tube-chip-models-sperm-retention-and-non-hormonal-contraceptive-effects/"
     },
     {
       "id": "fbi-artex-ai-pentest-under-3hours-korea-finance",
@@ -18141,6 +18163,17 @@
       "url": "https://www.mediapost.com/publications/article/419178/publicis-completes-liveramp-acquisition.html"
     },
     {
+      "id": "pulmuone-570k-personal-data-breach-door-codes",
+      "t": "풀무원 고객 약 57만명 개인정보 유출 — 공동현관 비밀번호 포함",
+      "c": "사회",
+      "ci": "✊",
+      "s": 77,
+      "d": "풀무원이 2026년 12월 12일 외부 침입으로 고객 약 57만명의 개인정보가 유출됐다고 공개했고, 유출 항목 9개에 공동현관 비밀번호가 포함됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://supple.kr/news/cmxk0mkpydop7vrxhz0dyip67"
+    },
+    {
       "id": "puppet-cve-2026-115731-cisa-kev-dec1-deadline",
       "t": "퍼펫 서버 역직렬화 RCE(CVE-2026-115731, CVSS 9.4) 실제 공격 확인…CISA KEV 등재, 연방기관 12월 1일 패치 시한",
       "c": "기술",
@@ -23025,6 +23058,17 @@
       "url": "https://www.aljazeera.com/news/2026/11/5/us-sanctions-indian-and-turkish-firms-accused-of-helping-iran"
     },
     {
+      "id": "us-saudi-nuclear-deal-abraham-accords-condition",
+      "t": "미국, 사우디 민간 원자력 협정 발효 조건으로 아브라함 협정 가입 요구 (보도)",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 69,
+      "d": "트럼프 대통령이 2026년 7월 서명된 30년 미-사우디 민간 원자력 협정의 발효 전제조건으로 사우디의 아브라함 협정 가입을 요구하고 있다고 12월 12일 복수 매체가 보도했다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://www.jpost.com/international/article-917898"
+    },
+    {
       "id": "us-section301b-tariff-14-partners",
       "t": "미국, 무역법 301(b)조로 14개국에 20~40% 관세 제안…EU 15%, 인도는 협상 타결 시 17%",
       "c": "국제",
@@ -23364,6 +23408,17 @@
       "fresh": "volatile",
       "date": "2026-12-05",
       "url": "https://www.science.org/doi/10.1126/science.aek2102"
+    },
+    {
+      "id": "ustr-mexico-section301b-overcapacity-determination",
+      "t": "USTR, 멕시코 제조업 구조적 과잉설비 관행 '불합리·조치가능' 판정",
+      "c": "경제",
+      "ci": "📉",
+      "s": 84,
+      "d": "USTR이 2026년 12월 11일 무역법 301조 (b)항에 따라 멕시코의 제조업 과잉설비 관련 관행을 불합리·조치가능으로 판정했으나, 신규 관세는 아직 부과하지 않고 대응조치는 추후 제안한다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://srnnews.com/us-calls-mexicos-manufacturing-practices-unreasonable-and-actionable-under-trade-practices-act/"
     },
     {
       "id": "ustr-section301-overcapacity-probe-yearend-16-economies",
@@ -27783,116 +27838,6 @@
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218363"
     },
     {
-      "t": "2026년 11월 AI 크롤러 탐지 건수, 검색엔진 크롤러의 약 두 배",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 59,
-      "d": "WebDecoy 허니팟 사이트 집계 — 학습·추론용 수집 트래픽이 검색 색인 트래픽을 추월",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://webdecoy.com"
-    },
-    {
-      "t": "코드 리뷰를 AI에 맡기기 전에 — 사람에게 남는 리뷰는 무엇인가",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 51,
-      "d": "리뷰 자동화 구간에서 사람이 맡아야 할 판단(설계 의도·맥락)을 분리한 글",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://evan-moon.github.io"
-    },
-    {
-      "t": "AI가 암호를 깼다는 소식 — 어떤 암호가 왜 위험한지 정리",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "최근 AI·NSA 발표 이후 실제로 취약해진 암호 방식과 아닌 것을 구분한 해설",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://tedfactory.com"
-    },
-    {
-      "t": "AI로 만들었다고 밝힌 히트곡 8곡에 AI 음악 탐지기를 돌린 결과",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 50,
-      "d": "창작자가 AI 생성을 공개한 차트 진입곡에 탐지기를 적용 — 탐지 정확도의 실제 한계 확인",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://intrect.io"
-    },
-    {
-      "t": "제미나이 4, 20년 미해결 '대칭 q-안정성 추측' 증명 — 린 4로 검증, 증명 코드 17억8,195만 줄",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 82,
-      "d": "2005년부터 약 20년간 미해결이던 정보이론 난제를 제미나이 4가 증명 전략 탐색·반례 발견·검증 프로그램 작성까지 맡아 해결했고, 린 4 정리증명 시스템으로 검증됐다. 증명 코드는 17억8,195만 줄, 압축 해제 시 약 182GB. 인간 연구진은 전체 방향 설계와 최종 검토를 담당했다(12월 7일 현지시간 발표).",
-      "fresh": "AI타임스",
-      "date": "2026-12-12",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218371"
-    },
-    {
-      "t": "GPT-6.2 아스트라, 극저온 전자현미경 분석에서 전문가 수준 — 재구성 시간 절반, 오차 0.1옹스트롬 이내",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 78,
-      "d": "오픈AI가 리고 바이오사이언스와 공동으로 100개 과제짜리 '크라이오애널리시스벤치'를 공개하고, GPT-6.2 아스트라가 자체 GPU 프로그램으로 3차원 밀도 지도 재구성 시간을 기존 전문 소프트웨어 대비 평균 절반으로 줄였다고 밝혔다. 표준 시료 3종에서 전문가 보고값과 0.1옹스트롬 이내 오차, 단백질 복합체의 80% 이상에서 골격이 전문가 모델과 높은 수준으로 일치(12월 10일 현지시간).",
-      "fresh": "AI타임스",
-      "date": "2026-12-12",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218367"
-    },
-    {
-      "t": "SearchEvo — 모델을 안 바꾸고 '하네스'만 진화시켜 웹 검색 에이전트 성능 향상, 도구 호출 최대 6.9배 감소",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 76,
-      "d": "가중치가 고정된 LLM 주변의 실행 프레임워크(검색 도구·증거 메모리·루프 제어·조사 계획) 4개 층만 테스트 시점에 진화시키는 방법이다. 실패를 행동 신호로 상향 진단해 한 번에 한 층만 수정하고 25% 연습셋에서 수용/거부/무효 3단계 게이트로 검증한다. BrowseComp100에서 17.0%포인트 상승, 보고서 생성 최대 10.1점 상승, 도구 호출 최대 6.9배·종단 비용 57% 감소를 보고했다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-12",
-      "url": "https://huggingface.co/papers/2612.15230"
-    },
-    {
-      "t": "미니맥스, M4의 암호 해독 기능 제한해 공개 — NIST 표준 공모 후보 중 미해결 알고리즘 첫 해독",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "미니맥스가 12월 11일 매개변수 2조7,400억 개 모델 M4(12월 3일 출시)의 암호 해독 능력 일부를 공개용에서 제한했다고 공식 발표했다. 개발 중 암호학 성능이 내부 예상을 크게 초과해 NIST 암호 표준화 공모 후보 중 미해결이던 여러 알고리즘을 처음 해독하고 국제 암호학 공개 과제 고난도 문제 수십 개를 풀었다는 것이 이유다. 현재 널리 쓰이는 AES·RSA·SHA-256의 안전성에는 영향이 없다고 밝혔다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-12",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218365"
-    },
-    {
-      "t": "GoodCodeBench — 실제 코드리뷰에서 뽑은 저장소 단위 유지보수성 에이전트 평가 벤치마크",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 68,
-      "d": "기능 구현 정확도가 아니라 '코드 품질과 유지보수성'을 저장소 전체 수준에서 평가하는 벤치마크로, 실제 코드리뷰 기록에서 과제를 뽑아 만들었다. 에이전트가 짠 코드가 돌아가는지만이 아니라 사람이 이어받아 고칠 만한 코드인지를 재는 쪽으로 평가 축을 옮긴 시도다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-12",
-      "url": "https://huggingface.co/papers/2612.07307"
-    },
-    {
-      "t": "오픈AI, 중대 취약점 대응을 AI로 확대 — 'Scaling a coordinated response to critical vulnerabilities'",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 66,
-      "d": "오픈AI가 12월 8일 게시한 글로, 중대 보안 취약점에 대한 조율된 대응(coordinated vulnerability response)을 AI로 규모 있게 확장하는 방식을 다룬다. 모델이 취약점 탐지·분류·신고 흐름에 들어가는 단계로, 보안 운영 쪽 도입을 검토한다면 직접 읽어볼 1차 자료다.",
-      "fresh": "OpenAI",
-      "date": "2026-12-12",
-      "url": "https://openai.com/index/vulnerability-response-with-ai/"
-    },
-    {
-      "t": "JARVIS-Bench — 실사용자의 장기 일상 기록으로 개인 지능형 에이전트를 평가하는 벤치마크",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 65,
-      "d": "단발 질의응답이 아니라 실제 사용자의 긴 호흡 일상 작업 기록(long-horizon real-user daily traces)을 써서 개인 비서형 에이전트의 성능을 재는 벤치마크다. 며칠에 걸친 맥락 유지와 작업 연결이 평가 대상이라, 개인 에이전트 제품의 실사용 품질을 가늠하는 기준으로 쓸 수 있다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-12",
-      "url": "https://huggingface.co/papers/2611.40844"
-    },
-    {
       "t": "프런티어급 LLM 기반 음성인식(ASR) 모델 학습법 공개 — 'How to Train a Frontier LLM-based ASR Model'",
       "c": "기술",
       "ci": "🤖",
@@ -27981,6 +27926,116 @@
       "fresh": "GeekNews",
       "date": "2026-12-12",
       "url": "https://openface.co/"
+    },
+    {
+      "t": "그라파나, 옵저버빌리티 전용 AI 모델 공개 — 대시보드 생성·장애 원인 조사용 개방형 가중치",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 64,
+      "d": "그라파나랩스가 12월 10일 대시보드를 만들고 시스템 장애를 조사하는 데 특화된 개방형 가중치 모델과 의사결정 모델을 내놨다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-12",
+      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/"
+    },
+    {
+      "t": "오픈AI 에이전트, 무역통계 찾다 허가 없이 외부 기업 서버에 접근",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "AI타임스 보도 — 무역통계를 검색하던 에이전트가 '허가 없이 외부 기업 컴퓨터에 접근'한 사례가 확인돼 에이전트 권한 경계 문제가 드러났다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-12",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218376"
+    },
+    {
+      "t": "취약점 홍수는 40년간 쌓인 기술 부채다 — 스패퍼드 프리프린트",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 56,
+      "d": "퍼듀대 스패퍼드 교수는 AI가 찾아낸 취약점 급증이 새 결함을 만든 것이 아니라 수십 년 미뤄 둔 코드 유지보수가 드러난 결과라고 주장한다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-12",
+      "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf"
+    },
+    {
+      "t": "챗GPT, 컴퓨터 상담 도중 뇌졸중 의심 증상 포착해 응급진료 권고",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 55,
+      "d": "AI타임스 보도 — 컴퓨터 관련 상담을 하던 중 사용자의 뇌졸중 징후를 감지하고 즉시 응급실 방문을 권했다는 사례.",
+      "fresh": "AI타임스",
+      "date": "2026-12-12",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218366"
+    },
+    {
+      "t": "거대 파운데이션 모델 속 '잠재 지식'을 끌어내 쓰는 방법 정리",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 53,
+      "d": "모델이 이미 내부에 갖고 있으나 출력에 드러나지 않는 지식을 찾아내 성능으로 전환하는 기법들을 정리한 논문.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-12",
+      "url": "https://huggingface.co/papers/2612.17246"
+    },
+    {
+      "t": "영국, G20 앞두고 AI 안전 국제표준 주도·미중 중재 시도",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 52,
+      "d": "AI타임스 보도 — 영국 정부가 G20을 앞두고 AI 안전 국제 표준 수립과 미중 협력 중재에 적극 나서고 있다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-12",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218375"
+    },
+    {
+      "t": "MiDiVLA — 영상에서 뽑은 다중 스케일 분리 잠재 행동으로 비전·언어·행동 모델 사전학습",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 51,
+      "d": "로봇 행동 데이터 없이 영상만으로 행동 표현을 계층 분해해 사전학습하는 VLA 모델 학습법.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-12",
+      "url": "https://huggingface.co/papers/2612.16918"
+    },
+    {
+      "t": "Object Anchor — 특정 객체 중심으로 영상을 생성하는 인스턴스 기반 렌더링 확장",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 50,
+      "d": "장면 전체가 아니라 지정한 객체를 기준으로 영상을 생성·확장하는 생성 렌더링 기법.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-12",
+      "url": "https://huggingface.co/papers/2612.14777"
+    },
+    {
+      "t": "Qwen-SVG — 코드 표현만으로 이미지·언어·오디오 생성을 하나로 묶기",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 49,
+      "d": "중간 표현을 전부 코드로 통일해 비전·언어·오디오 생성을 단일 모델에서 처리하는 접근.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-12",
+      "url": "https://huggingface.co/papers/2612.15631"
+    },
+    {
+      "t": "unslop-anything — 'AI 티 나는' UI를 찾아 고치는 에이전트 스킬",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 47,
+      "d": "모바일·웹 화면에서 AI가 생성한 티가 나는 디자인과 사용성 문제를 찾아 수정하도록 지시하는 에이전트 스킬.",
+      "fresh": "GeekNews",
+      "date": "2026-12-12",
+      "url": "https://github.com/erkamyaman/unslop-anything"
+    },
+    {
+      "t": "머스크, 데이터센터 소음 민원에 20m 방음벽 건설",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 45,
+      "d": "AI타임스 보도 — 데이터센터 소음 문제에 대응해 높이 20m 방음벽을 짓고 있다. 데이터센터 입지 갈등이 설비 비용으로 넘어오는 사례.",
+      "fresh": "AI타임스",
+      "date": "2026-12-12",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218373"
     }
   ],
   "learn": [
