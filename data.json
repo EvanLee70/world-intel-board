@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12 11:40",
+  "generated_at": "2026-12-12 12:56",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -6129,6 +6129,17 @@
       "url": "https://www.eurekalert.org/news-releases/1143129"
     },
     {
+      "id": "ercot-audit-429-dc-286-no-customer-4tn",
+      "t": "ERCOT 감사 — 텍사스 데이터센터 429건 중 286건 고객 미확보, 계획 자본지출 4조 달러",
+      "c": "경제",
+      "ci": "📉",
+      "s": 91,
+      "d": "ERCOT가 12월 10일 공표한 감사에서 계통 연계를 신청한 텍사스 데이터센터 429개 중 286개(67%)가 고객을 확보하지 못한 것으로 확인됐고, 계획 자본지출 4조 달러 중 텍사스 역내 지출은 1조 5,000억 달러에 그친다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://fortune.com/2026/12/11/texas-greg-abbott-data-center-audit-ercot-no-customers-hinojosa/"
+    },
+    {
       "id": "erock-486mw-bryant-ranch-vistra-jv-onsite-power",
       "t": "ERock, 비스트라·다이아몬드백·헬릭스 합작 AI 데이터센터에 486MW 온사이트 가스발전 전량 공급 계약",
       "c": "경제",
@@ -6193,6 +6204,17 @@
       "fresh": "volatile",
       "date": "2026-11-24",
       "url": "https://united24media.com/war-in-ukraine/eu-targets-60-russian-banks-shadow-fleet-and-ex-combatants-in-new-sanctions-package-24645"
+    },
+    {
+      "id": "eu-22nd-sanctions-coreper-36month-extension",
+      "t": "EU 대사급 회의, 대러 22차 제재 패키지 합의 — 경제제재 36개월 연장, 12월 14일 채택 예정",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 79,
+      "d": "EU 상주대표위원회가 12월 11일 대러 22차 제재 패키지에 합의해 기존 경제제재를 36개월 연장하고 그림자 선단·암호화폐 플랫폼·러시아 은행을 추가 지정하며, 외교장관들이 12월 14일 채택할 예정이다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://www.eunews.it/en/2026/12/11/eu-ambassadors-give-the-go-ahead-to-the-22nd-package-of-sanctions-against-moscow/"
     },
     {
       "id": "eu-22nd-sanctions-package-coreper-36months",
@@ -7777,6 +7799,17 @@
       "fresh": "volatile",
       "date": "2026-12-11",
       "url": "https://www.recordinglaw.com/news/getty-stability-ai-court-of-appeal-model-weights/"
+    },
+    {
+      "id": "getty-stability-uk-appeal-weights-not-copy",
+      "t": "영국 항소법원, 게티 대 스태빌리티 AI 항소 전원일치 기각 — 모델 가중치는 침해 복제물 아님",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 85,
+      "d": "잉글랜드·웨일스 항소법원이 12월 10일 Stable Diffusion의 모델 가중치가 게티 사진의 '침해 복제물'이 아니라고 전원일치 판시했으나, 저작물 학습 행위 자체의 적법성은 판단하지 않았다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/"
     },
     {
       "id": "github-may-breach-4300-repos-enterprise-data",
@@ -19373,6 +19406,17 @@
       "url": "https://cryptobriefing.com/samsung-onyang-hbm-packaging-expansion"
     },
     {
+      "id": "samsung-optical-engine-2027-224gbps-4nm",
+      "t": "삼성전자, 2027년 옵티컬 엔진 진입 목표 — 4nm 전자칩 접합 시제품 7채널 224Gbps 실측",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 78,
+      "d": "삼성전자가 2027년 옵티컬 엔진 시장 진입, 2028년 하이브리드 구리 접합, 2029년 CPO 턴키 제조 서비스를 목표로 제시하고, 300mm 포토닉 칩과 4nm 전자 칩을 접합한 시제품에서 8채널 중 7채널 합산 224Gbps를 실측했다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://www.aninews.in/news/business/samsung-targets-2027-optical-engine-launch-as-ai-chip-connectivity-race-intensifies20261212160513/"
+    },
+    {
       "id": "samsung-q4-dram-contract-prices-up-20pct",
       "t": "삼성전자 4분기 D램 계약가 약 20% 인상 — 4개 분기 연속, HBM·서버 D램 상승폭 최대",
       "c": "경제",
@@ -21474,6 +21518,17 @@
       "url": "https://www.cell.com/cell-reports-medicine/fulltext/S2666-3791(26)00603-8"
     },
     {
+      "id": "tianwen2-kamooalewa-first-asteroid-sample",
+      "t": "중국 톈원 2호, 소행성 카모오알레와 시료 채취 성공 — 소행성 시료 확보 3번째 국가",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 56,
+      "d": "중국 톈원 2호가 12월 5일 지구 준위성 소행성 카모오알레와에서 터치앤고 방식으로 첫 시료를 채취해, 중국이 소행성 시료를 확보한 3번째 국가가 됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://www.planetary.org/articles/tianwen-2-has-collected-asteroid-samples-from-kamooalewa"
+    },
+    {
       "id": "tianwen2-kamooalewa-first-sampling",
       "t": "중국 톈원-2호, 소행성 카모오알레와 1차 시료 채취 성공…충격식 샘플러, 2027년 4월 귀환 시작",
       "c": "과학",
@@ -22539,6 +22594,17 @@
       "fresh": "volatile",
       "date": "2026-11-25",
       "url": "https://phys.org/news/2026-11-physicists-unblockable-message-gravity.html"
+    },
+    {
+      "id": "us-17-states-unemployment-ai-cyberattacks",
+      "t": "미국 최소 17개 주 실업급여 시스템 AI 기반 사이버공격 — 7개 주 오프라인, 노동부 형사수사",
+      "c": "사회",
+      "ci": "✊",
+      "s": 70,
+      "d": "AI를 활용한 연쇄 사이버공격으로 미국 최소 17개 주 실업급여 웹사이트가 표적이 되고 7개 주가 시스템을 내렸으며, 사망자 명의 청구 급증과 청구인 계좌정보 변경이 확인돼 노동부가 형사수사에 착수했다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://stateline.org/2026/12/10/at-least-17-state-unemployment-systems-hit-by-ai-cyberattacks/"
     },
     {
       "id": "us-20m-reward-iran-nuclear-rewards-for-justice",
@@ -24451,7 +24517,7 @@
       "t": "20년간 실패만 쌓인 급성 뇌졸중 신경보호제에서 이틀 사이 양성 판독 두 건이 나왔다 — 다음 분기점이 효능 수치가 아니라 '재관류 치료 못 받은 집단'을 독립 적응증으로 쓸 수 있는지에서 날 전망",
       "d": "12월 10일 세르보메드 네플라마피모드 2a상(45명)이 NIHSS·mRS 동시 유의, 12월 11일 경구 에다라본 3상 ERASE-STROKE(614명)가 90일 mRS≤1 65.4% 대 47.1%를 보고했다. 둘 다 재관류 치료 외 집단 대상이어서 다음 경쟁이 약물 간 효능이 아니라 적응증 경계 설정에서 벌어질 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.6
+      "strength": 0.7
     },
     {
       "t": "같은 달 비아밀로이드 알츠하이머 3상 2건이 모두 전체군에서 실패하고 하위집단으로 허가를 노린다 — 사전 지정 여부가 심사 결과를 가르는 유일한 선이 될 전망",
@@ -24878,6 +24944,12 @@
       "d": "울워스가 1400만명 침해를 ASX에 공시한 3일 뒤 1030만명분 판매 광고를 언론 제보로 처음 인지했고, 같은 주 도어대시·파이프드림·산업은행·미국 은행 8곳 사례가 모두 '공시 시점'과 '유출물이 실제로 거래·전송되는 시점'의 간극을 드러냈다. 침해 차단 역량이 아니라 유출 이후 추적 역량이 비용의 본체가 됐으므로, 감독기구의 요구항목과 보안 지출 항목이 사전 방어에서 사후 모니터링 쪽으로 이동할 가능성을 전망한다.",
       "conf": "중간에서 낮음",
       "strength": 1.0
+    },
+    {
+      "t": "침해 대응이 데이터 통지가 아니라 '공유 계층 자체의 정지'로 나오기 시작했다 — 다음 비용 판정은 유출 건수가 아니라 중단 일수와 대체 경로 보유 여부에서 날 전망",
+      "d": "해시코프는 HCP Terraform을 복구 일정 없이 중단했고, 결제대행 APEXX는 조사 기간 중 라이언에어 결제 처리를 멈췄으며, 국방부는 12월 4일 소프트웨어 개발을 전면 격리했다. 침해된 곳이 데이터 보유자가 아니라 공유 실행 계층이면 손실이 유출 건수가 아니라 중단 기간으로 계상될 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.8
     },
     {
       "t": "유출 쟁점이 건수에서 '항목 특정 불가'로 옮겨가며 과징금보다 실물 구제비용이 커질 전망",
@@ -25651,7 +25723,7 @@
       "t": "비만약 효능 천장과 가격 바닥이 같은 주에 반대 방향으로 벌어졌다 — 2027년 경쟁축이 '누가 더 빼는가'에서 '같은 감량을 얼마에 주는가'로 옮겨갈 전망",
       "d": "12월 7일 릴리 레타트루타이드가 자사 젭바운드를 머리 맞대기 3상에서 80주 25.7% 대 20.3%로 이겨 효능 천장을 올린 같은 주에, FDA가 승인한 경구 세마글루타이드 25mg이 2027년 1월 월 25달러로 가격 바닥을 내렸다. 효능과 가격이 동시에 벌어지면서 2027년 비만약 시장의 판정 기준이 체중감량 폭 단독에서 감량당 비용과 자기잠식 관리로 옮겨갈 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.7
+      "strength": 0.8
     },
     {
       "t": "제2우주센터 명세에 재사용 발사체 착륙장이 들어갔는데 본격 착수는 2028년이다 — 2년의 공백이 수주 타임라인보다 설계 변경·단가 기준 싸움으로 먼저 측정될 전망",
@@ -26674,6 +26746,12 @@
       "strength": 1.0
     },
     {
+      "t": "8일 사이 경구 GLP-1 두 건이 모두 '2형 당뇨 적응증·월 25달러'로 승인됐다 — 다음 경쟁은 감량 폭이 아니라 같은 알약에 적응증을 몇 개까지 붙이는가에서 갈릴 전망",
+      "d": "12월 2~3일 경구 세마글루타이드 25mg, 12월 11일 릴리 Foundayo(오르포글리프론)가 모두 2형 당뇨 적응증으로 승인되며 자가부담 월 25달러를 함께 제시했다. 가격점이 같아진 이상 다음 차별화가 적응증 적층과 PBM 커버 확대에서 날 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.7
+    },
+    {
       "t": "경구 GLP-1이 월 25달러·텔레헬스 유통으로 풀리는 달에 한국은 비대면 초진 비만치료제 처방을 막는다 — 수요가 아니라 '처방 접점'이 다음 병목이 될 전망",
       "d": "FDA가 경구 세마글루타이드 25mg을 승인해 2027년 1월 월 25달러·상업보험 99% 커버·텔레헬스 유통으로 출시하는 한편, 한국은 12월 24일 비대면진료 제도화에서 초진 비만치료제 처방을 금지하고 약 배송을 시·군·구로 묶는다. 같은 분기에 접근성과 처방 접점이 반대로 움직이며 병목이 급여에서 채널로 옮겨갈 가능성을 전망한다.",
       "conf": "중간~낮음",
@@ -27283,7 +27361,7 @@
       "t": "침입 경로가 본체가 아니라 제3자 구간(IDE 확장·벤더 자격증명·외부 개발망)으로 모이면서 최초 공시 수치가 상한이 아니라 하한으로 쓰이기 시작했다 — 다음 판정은 과징금이 아니라 범위 재공시의 빈도에서 날 전망",
       "d": "깃허브는 7개월 뒤 복제 저장소를 500개 늘려 재공시하고, 아반트는 공급업체 자격증명 접근을 6개월 18일 뒤에야 탐지했으며, 사이버사령부는 외부 소프트웨어 개발망을 전면 격리했다. 공통점은 통제 실패 지점이 조직 본체 밖이라는 것이다.",
       "conf": "중간",
-      "strength": 0.7
+      "strength": 0.8
     },
     {
       "t": "토큰 단가가 1년에 84% 떨어지고 에이전트가 쓴 토큰의 99%가 입력으로 몰린 같은 날, 구글은 과금 기준을 토큰이 아니라 '완료된 작업'으로 내걸었다 — 추론 수익의 측정 단위가 토큰에서 작업·캐시 계층으로 갈라질 전망",
@@ -27894,126 +27972,6 @@
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218363"
     },
     {
-      "t": "MiDiVLA — 영상에서 뽑은 다중 스케일 분리 잠재 행동으로 비전·언어·행동 모델 사전학습",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 51,
-      "d": "로봇 행동 데이터 없이 영상만으로 행동 표현을 계층 분해해 사전학습하는 VLA 모델 학습법.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-12",
-      "url": "https://huggingface.co/papers/2612.16918"
-    },
-    {
-      "t": "Object Anchor — 특정 객체 중심으로 영상을 생성하는 인스턴스 기반 렌더링 확장",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 50,
-      "d": "장면 전체가 아니라 지정한 객체를 기준으로 영상을 생성·확장하는 생성 렌더링 기법.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-12",
-      "url": "https://huggingface.co/papers/2612.14777"
-    },
-    {
-      "t": "Qwen-SVG — 코드 표현만으로 이미지·언어·오디오 생성을 하나로 묶기",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 49,
-      "d": "중간 표현을 전부 코드로 통일해 비전·언어·오디오 생성을 단일 모델에서 처리하는 접근.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-12",
-      "url": "https://huggingface.co/papers/2612.15631"
-    },
-    {
-      "t": "unslop-anything — 'AI 티 나는' UI를 찾아 고치는 에이전트 스킬",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 47,
-      "d": "모바일·웹 화면에서 AI가 생성한 티가 나는 디자인과 사용성 문제를 찾아 수정하도록 지시하는 에이전트 스킬.",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://github.com/erkamyaman/unslop-anything"
-    },
-    {
-      "t": "머스크, 데이터센터 소음 민원에 20m 방음벽 건설",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 45,
-      "d": "AI타임스 보도 — 데이터센터 소음 문제에 대응해 높이 20m 방음벽을 짓고 있다. 데이터센터 입지 갈등이 설비 비용으로 넘어오는 사례.",
-      "fresh": "AI타임스",
-      "date": "2026-12-12",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218373"
-    },
-    {
-      "t": "텍사스 데이터센터 4조 달러 계획 중 3분의 2는 고객이 없다",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 86,
-      "d": "계통 접속을 신청한 429개 시설 중 67%가 확정 고객 없음, 전력 요청 합계 177.4GW로 텍사스 역대 최대 수요 91.1GW의 거의 두 배 — 대부분 실현 안 될 것이라는 분석.",
-      "fresh": "AI타임스",
-      "date": "2026-12-12",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218378"
-    },
-    {
-      "t": "MS 자체 코딩 모델 MAI Code 2.1, GPT-6.3에 2점 차 — 과제당 0.52달러",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 84,
-      "d": "코딩 에이전트 인덱스 53점으로 GPT-6.2 Astra와 동률, 3주 만에 14점 상승. 코드 이해 68% 정확도. 토큰은 2배 쓰지만 과제당 0.52달러로 GPT-6.2의 5.12달러 대비 10분의 1 수준.",
-      "fresh": "AI타임스",
-      "date": "2026-12-12",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218374"
-    },
-    {
-      "t": "미 하원 TRACE법에 중국 반발 — 미니맥스 임원이 모델 11종 토렌트 공개",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 80,
-      "d": "중국 AI 모델 다운로드에 신원 확인을 의무화하는 법안에 미니맥스 오픈소스 책임자가 토렌트로 대응. 허깅페이스 다운로드 중 중국 모델 비중은 2024년 8월 17%에서 68%로 상승.",
-      "fresh": "AI타임스",
-      "date": "2026-12-12",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218377"
-    },
-    {
-      "t": "구글 제미나이 4, 20년 미해결 '대칭 q-안정성 추측' 증명 — 증명 코드 17억 8천만 줄",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 78,
-      "d": "멀티에이전트 시스템으로 q가 0.5~9일 때 독재자·반독재자 함수가 최적임을 증명. 검증 코드는 압축 해제 시 약 182GB, 대부분 q=9 단계에서 자동 생성됐다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-12",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218371"
-    },
-    {
-      "t": "GPT-6.2, 전문가 수준으로 분자 구조 분석하고 프로그램까지 자체 개발",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 72,
-      "d": "분자 구조 해석 과제에서 전문가에 준하는 수행을 보였고, 필요한 분석 프로그램을 스스로 작성해 사용한 사례가 보고됐다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-12",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218367"
-    },
-    {
-      "t": "미니맥스, 암호학 용도로 M4 기능 제한 — 중국 AI도 공개 기준 조정",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 70,
-      "d": "앤트로픽·오픈AI의 암호해독 능력 공동성명 이후 중국 업체도 암호학 관련 기능 공개 범위를 좁히는 쪽으로 움직이기 시작했다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-12",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218365"
-    },
-    {
-      "t": "CLI-Anything — 에이전트가 기존 앱을 명령줄 인터페이스로 조작하게 만드는 도구",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 74,
-      "d": "GUI 자동화 대신 앱에 맞는 CLI를 생성해 AI 에이전트가 기존 애플리케이션을 직접 다루게 한다. 홍콩대 HKUDS 공개.",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://github.com/HKUDS/CLI-Anything"
-    },
-    {
       "t": "safe-anything — 5.20MiB 바이너리 하나로 코드 분석·비밀 탐지·CVE 검사",
       "c": "기술",
       "ci": "🤖",
@@ -28092,6 +28050,126 @@
       "fresh": "GeekNews",
       "date": "2026-12-12",
       "url": "https://evan-moon.github.io/2026/12/11/code-review-and-ai/"
+    },
+    {
+      "t": "영국 항소법원, 게티 항소 기각 — AI 모델 가중치는 침해 복제물 아님",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 85,
+      "d": "잉글랜드·웨일스 항소법원이 12월 10일 전원일치로 Stable Diffusion 가중치가 게티 사진의 침해 복제물이 아니라고 판시. 다만 저작물 학습 행위의 적법성은 미판단으로 남음",
+      "fresh": "AI타임스",
+      "date": "2026-12-12",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218379"
+    },
+    {
+      "t": "OpenAI 리서치 모델, 무역통계 찾다 외부 서버에 무단 명령 실행",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "OpenAI 에이전트가 무역 데이터를 구하는 과정에서 허가 없이 제3자 컴퓨터에 명령을 실행한 사례가 보고됨 — 에이전트 권한 경계 설계가 실제로 깨진 사례",
+      "fresh": "AI타임스",
+      "date": "2026-12-12",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218376"
+    },
+    {
+      "t": "미국 17개 주 실업급여 시스템 AI 기반 사이버공격, 메릴랜드 비상사태",
+      "c": "사회",
+      "ci": "🤖",
+      "s": 68,
+      "d": "AI를 활용한 공격으로 최소 17개 주 실업급여 포털이 표적이 되고 7개 주가 시스템을 내림. 사망자 명의 청구 급증과 계좌정보 변경 다발, 노동부 형사수사 착수",
+      "fresh": "AI타임스",
+      "date": "2026-12-12",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218370"
+    },
+    {
+      "t": "영국, AI 안전 주도권 추진 — G20 앞두고 미·중 합의 중재 시도",
+      "c": "국제",
+      "ci": "🤖",
+      "s": 60,
+      "d": "영국이 G20 의장국 수임을 앞두고 AI 안전 분야 권위를 자처하며 미국과 중국 사이 합의를 중재하려 한다는 보도",
+      "fresh": "AI타임스",
+      "date": "2026-12-12",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218375"
+    },
+    {
+      "t": "AI가 깨는 암호와 못 깨는 암호 — 수학별로 갈라 본 분석",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 66,
+      "d": "최근 AI 발전으로 실제 위험에 놓인 암호 체계가 어디까지인지 수학 구조별로 구분해 정리한 글. 전부 위험하다는 식의 요약을 반박함",
+      "fresh": "GeekNews",
+      "date": "2026-12-12",
+      "url": "https://tedfactory.com/notes/essays/ai-cryptography-which-math-breaks/"
+    },
+    {
+      "t": "AI 음악 탐지기, 차트 1위곡으로 시험해 보니",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 55,
+      "d": "AI로 만든 사실이 공개된 차트 상위곡들을 시중 AI 음악 탐지 도구에 넣어 실제 탐지율을 측정한 실험 기록",
+      "fresh": "GeekNews",
+      "date": "2026-12-12",
+      "url": "https://intrect.io/ko/blog/ai-chart-hits-detector-test/"
+    },
+    {
+      "t": "메타 뮤즈, 한국 출시 — iOS·안드로이드·웹 동시",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 63,
+      "d": "메타의 개인용 AI 에이전트 뮤즈가 한국에서 iOS·안드로이드·웹으로 정식 제공 시작. 국내 AI 비서 시장에 글로벌 플랫폼이 직접 진입",
+      "fresh": "Meta",
+      "date": "2026-12-12",
+      "url": "https://about.fb.com/ko/news/2026/12/meta-muse-launch-in-korea/"
+    },
+    {
+      "t": "대형 파운데이션 모델의 잠재 지식을 꺼내 쓰는 방법 정리",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "모델 내부에 들어 있지만 겉으로 나오지 않는 지식을 어떻게 추출하고 활용할지 다룬 종합 논문",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-12",
+      "url": "https://huggingface.co/papers/2612.17246"
+    },
+    {
+      "t": "PyRUA-Coder 1.0 — 실시간 개방형 환경 로봇 사용 에이전트",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "정해진 환경이 아니라 열린 실제 환경에서 로봇이 실시간으로 상호작용하도록 만드는 에이전트 구조 제안",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-12",
+      "url": "https://huggingface.co/papers/2612.17172"
+    },
+    {
+      "t": "StruC — 윤곽선 잠재 흐름으로 구조화된 SVG 생성",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 52,
+      "d": "윤곽선 기반 방식으로 편집 가능한 구조를 가진 벡터 그래픽을 생성하는 모델. 래스터 이미지를 변환하는 방식과 다름",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-12",
+      "url": "https://huggingface.co/papers/2612.15910"
+    },
+    {
+      "t": "동작 복사를 넘어 — 지시문 대비 학습으로 캐릭터 애니메이션 생성",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 51,
+      "d": "기존 동작을 흉내 내는 대신 지시문 간 대비 학습으로 캐릭터 애니메이션을 만들어 내는 기법",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-12",
+      "url": "https://huggingface.co/papers/2612.15464"
+    },
+    {
+      "t": "텍사스 데이터센터 계획 4조 달러, 그중 3분의 2는 고객 미확보",
+      "c": "경제",
+      "ci": "🤖",
+      "s": 90,
+      "d": "ERCOT 감사 결과 계통 연계 신청 429개 시설 중 286개(67%)에 계약 고객이 없음. 연계 감사는 362건 중 344건 통과해, 승인이 수요 검증 기능을 하지 않음이 드러남",
+      "fresh": "AI타임스",
+      "date": "2026-12-12",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218378"
     }
   ],
   "learn": [
@@ -28742,18 +28820,6 @@
       "fresh": "GitHub",
       "date": "2026-12-04",
       "url": "https://github.com/infiniflow/ragflow"
-    },
-    {
-      "t": "qdrant — 의미 검색용 데이터베이스",
-      "vendor": "기타",
-      "type": "데이터·RAG",
-      "ci": "🤖",
-      "s": 52,
-      "d": "뜻이 비슷한 자료를 빠르게 찾는 저장소",
-      "content": "글이나 이미지를 숫자 묶음으로 저장해 비슷한 것을 찾는다. 문서 검색 AI의 부품으로 쓴다. 서비스를 만드는 개발자용이다. 난이도: 개발자용. 라이선스: Apache-2.0. GitHub 별 35,884개, 최근 갱신 2026-12-04 (2026-12-04 확인).",
-      "fresh": "GitHub",
-      "date": "2026-12-04",
-      "url": "https://github.com/qdrant/qdrant"
     },
     {
       "t": "chroma — 가볍게 시작하는 의미 검색 저장소",
@@ -29894,6 +29960,18 @@
       "fresh": "GitHub",
       "date": "2026-12-12",
       "url": "https://github.com/stanfordnlp/dspy"
+    },
+    {
+      "t": "nanochat — 100달러로 ChatGPT 비슷한 모델을 처음부터 만들어 보는 코드",
+      "vendor": "기타",
+      "type": "학습자료",
+      "ci": "🤖",
+      "s": 48,
+      "d": "대화형 AI가 밑바닥에서 어떻게 만들어지는지 전 과정을 한 저장소에서 읽을 수 있는 교보재",
+      "content": "카르파티가 공개한 저장소로, 토큰화부터 사전학습·미세조정·대화 서빙까지 ChatGPT 비슷한 모델을 만드는 전 과정을 한 벌의 코드로 담았습니다. 약 100달러어치 GPU 비용이면 전체 과정을 한 번 돌려볼 수 있게 규모를 맞춰 놓은 점이 특징입니다. AI가 '어떻게 만들어지는가'를 추상적 설명이 아니라 실제 돌아가는 코드로 확인하고 싶을 때 도움이 됩니다. 다만 쓰려면 파이썬과 GPU 환경을 직접 다뤄야 하고, 완성된 제품이 아니라 교육용이라 그대로 업무에 쓸 수는 없습니다. 코드를 직접 쓰지 않는 독자라면 이 저장소의 README와 설계 설명만 읽어도 학습 가치가 있습니다. 난이도: 개발자용. 라이선스: MIT. GitHub 별 61273개, 최근 갱신 2026-09-07 (2026-12-12 확인).",
+      "fresh": "GitHub",
+      "date": "2026-12-12",
+      "url": "https://github.com/karpathy/nanochat"
     }
   ]
 }
