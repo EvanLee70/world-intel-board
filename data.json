@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12 07:41",
+  "generated_at": "2026-12-12 08:59",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -2939,6 +2939,17 @@
       "url": "https://www.brecorder.com/news/40449497/oil-prices-fall-as-higher-us-crude-stocks-temper-supply-risks"
     },
     {
+      "id": "brent-dec11-minus6pct-8477-iran-deescalation",
+      "t": "브렌트유 12월 11일 6% 급락 84.77달러 — 하원 전쟁권한결의안 213-208·이스라엘 총리 교체로 리스크 프리미엄 소멸",
+      "c": "경제",
+      "ci": "📉",
+      "s": 87,
+      "d": "미 하원의 이란 전쟁권한결의안 가결과 이스라엘 총리 교체로 지정학 프리미엄이 빠지며 브렌트유가 12월 11일 약 6% 하락한 배럴당 84.77달러로 8월 이후 최저치에 마감했다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://www.nationthailand.com/news/world/40074539"
+    },
+    {
       "id": "bright-horizon-energy-merger-close-hzn",
       "t": "블랙힐스·노스웨스턴에너지 합병 완료…154억 달러 '브라이트 호라이즌 에너지'(NYSE: HZN) 출범, 8개 주 220만 고객",
       "c": "경제",
@@ -4620,6 +4631,17 @@
       "fresh": "volatile",
       "date": "2026-12-08",
       "url": "https://www.eroun.net/news/articleView.html?idxno=97960"
+    },
+    {
+      "id": "congo-sao-francisco-craton-volcanism-21ga-macrobiota",
+      "t": "21억 년 전 크라톤 충돌 화산활동이 '복잡생명 첫 시도' 열었다 — Nature Communications",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 56,
+      "d": "콩고·상프란시스쿠 크라톤 충돌로 생긴 화산활동이 21억 년 전 얕고 영양분 많은 내해를 만들어 초기 거대생물의 환경적 창을 열었다가 지상 화산활동 확대로 닫았다는 연구가 발표됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://www.livescience.com/planet-earth/evolution/continental-collision-2.1-billion-years-ago-may-have-sparked-1st-attempt-at-complex-life-on-earth"
     },
     {
       "id": "connected-vehicle-security-act-house-vote-2042",
@@ -11882,6 +11904,17 @@
       "url": "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89467"
     },
     {
+      "id": "korea-dec1-10-exports-3767bn-chip-1812bn",
+      "t": "12월 1~10일 수출 376.7억 달러 역대 최대 — 반도체 181.2억 달러(+243.8%), 비중 48.1%",
+      "c": "경제",
+      "ci": "📉",
+      "s": 90,
+      "d": "관세청 집계로 2026년 12월 1~10일 한국 수출이 376억 7,000만 달러로 같은 기간 기준 역대 최대를 기록했고, 반도체가 181억 2,000만 달러(+243.8%)로 전체의 48.1%를 차지했다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://www.fnnews.com/news/202612110951545380"
+    },
+    {
       "id": "korea-diesel-cng-fuel-subsidy-extension-march",
       "t": "경유·CNG 유가연동보조금 2027년 3월 말까지 3개월 연장 — 12월 9일 비상경제장관회의",
       "c": "경제",
@@ -14399,6 +14432,17 @@
       "fresh": "volatile",
       "date": "2026-12-11",
       "url": "https://www.vlsi.kr/en/micron-automotive-lpddr6-samples-en/"
+    },
+    {
+      "id": "micron-automotive-lpddr6-first-samples-2tbs",
+      "t": "마이크론, 업계 최초 차량용 LPDDR6 검증 샘플 출하 — 1γ 공정, 대역폭 2TB/s 초과·LPDDR5X 대비 +80%",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 82,
+      "d": "마이크론이 1γ 공정 기반 차량용 LPDDR6 검증 샘플을 업계 최초로 출하했으며, 동급 LPDDR5X 대비 대역폭이 약 80% 높고 시스템 메모리 대역폭 2TB/s를 넘는다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-First-to-Ship-Automotive-Grade-LPDDR6-Accelerating-AI-at-the-Intelligent-Edge/default.aspx"
     },
     {
       "id": "micron-exits-mobile-nand-ymtc-share-gain",
@@ -19824,6 +19868,17 @@
       "url": "https://www.khan.co.kr/article/202611242106035/"
     },
     {
+      "id": "serbia-baric-explosives-plant-blast-600-injured",
+      "t": "세르비아 바리치 폭약공장 연쇄 폭발 — 사망자 발생·부상 최소 600명, 마을 전체 대피",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 70,
+      "d": "2026년 12월 12일 새벽 베오그라드 남서쪽 29km 바리치의 프르바 이스크라 폭약공장에서 연쇄 폭발이 일어나 사망자가 나오고 최소 600명이 다쳐 마을 전체에 대피령이 내려졌다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents"
+    },
+    {
       "id": "severance-hospital-psychiatrist-stabbing",
       "t": "신촌 세브란스병원 진료실서 정신건강의학과 교수 흉기 피습…50대 특수상해 현행범 체포",
       "c": "사회",
@@ -20735,6 +20790,17 @@
       "fresh": "volatile",
       "date": "2026-12-01",
       "url": "https://www.cnbc.com/2026/11/30/summits-lung-cancer-drug-cuts-risk-of-disease-progression.html"
+    },
+    {
+      "id": "sun-pharma-organon-close-1175bn-ogn-delisting",
+      "t": "선 파마, 오가논 117.5억 달러 인수 완료 — 주당 14달러 현금, OGN 뉴욕증시 상장폐지",
+      "c": "경제",
+      "ci": "📉",
+      "s": 83,
+      "d": "선 파마슈티컬이 오가논을 주당 14달러 전액 현금, 총 117억 5,000만 달러에 인수 완료했고 오가논 보통주는 뉴욕증권거래소에서 상장폐지됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001821825/000119312526493929/d269449d8k.htm"
     },
     {
       "id": "sun-pharma-organon-eu-clearance-1175bn",
@@ -26437,6 +26503,12 @@
       "strength": 0.9
     },
     {
+      "t": "완성차 OEM 자체 SoC가 같은 주에 테이프아웃·양산·프로그램 발표 세 단계로 동시에 섰다 — 판정이 칩 성능이 아니라 '비하이퍼스케일러 고객의 파운드리 캐파 예약'과 '차량용 머천트 벤더의 디자인윈 공시'에서 날 전망",
+      "d": "폭스바겐이 12월 11일 자체 차량용 SoC 제품군 Lambda 51°를 발표하고 양산은 TSMC·ESMC 드레스덴에 외주한다고 밝힌 같은 주, 리비안은 자체 자율주행칩 RAP1 양산 진입을, 테슬라는 AI6의 12월 테이프아웃 목표를 내놨고, IDC는 2027년 커스텀 AI 가속기 출하량이 1,440만 개로 GPU를 처음 추월할 것으로 전망했다. 커스텀 실리콘의 수요처가 하이퍼스케일러 밖으로 넓어지는 국면의 판정이 칩 사양이 아니라 파운드리 캐파 예약과 머천트 벤더의 수주 공시에서 먼저 날 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.8
+    },
+    {
       "t": "데이터센터 전력 조달이 '계통 접속'에서 '오프그리드 자가발전'으로 갈아타며, 병목이 인허가에서 발전설비 납기·환경한도로 옮겨갈 전망",
       "d": "TCEQ가 스페이스X의 750MW 오프그리드 가스발전을 애보트 심사중단 만료 24일 전에 허가하고 구글이 와이오밍에 702MW 연료전지를 택한 반면 소프트뱅크는 가스터빈 과잉발주로 37억 달러를 상각해, 데이터센터 전력 병목이 계통 인허가에서 발전설비 납기와 환경 배출한도로 이동할 가능성을 전망한다.",
       "conf": "중간",
@@ -26566,7 +26638,7 @@
       "t": "앤트로픽이 암호해독 연구를 이용정책으로 막은 같은 날 영국 AISI가 오픈웨이트 동급 성능을 측정해, 통제 지점이 '모델 사용 약관'에서 '초기 침입 경로와 가중치 배포'로 옮겨갈 전망",
       "d": "앤트로픽이 2026년 12월 8일 널리 쓰이는 암호를 깨는 새 기법 개발을 전 고객(사이버 검증 프로그램 참여사 포함)에 금지하며 영향 범위를 Opus 세션의 0.006% 미만으로 제시한 같은 날, 영국 AISI는 가중치가 공개된 Kimi K3.1 Pro가 사이버 레인지 전 구간에서 Claude Mythos 5와 동급이고 탈옥 없이 백신을 무력화했다고 보고했다. 약관 차단과 능력 확산이 어긋나는 비대칭이 공적 측정치로 확인됐다.",
       "conf": "중간",
-      "strength": 0.8
+      "strength": 0.9
     },
     {
       "t": "나흘 안에 미국은 올리고(4.00~4.25%) 중국은 2027년 완화를 예고하고 영국은 0.0%·일본은 연율 -0.8% — 2027년 정책 분기의 판정은 성장 지표가 아니라 환율 방어 논거에서 먼저 날 전망",
@@ -27711,36 +27783,6 @@
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218363"
     },
     {
-      "t": "AI 에이전트 보안 — 5MB 러스트 바이너리로 10.8ms 원샷 스캔",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 55,
-      "d": "에이전트가 생성한 코드의 취약점을 경량 러스트 스캐너로 즉시 검사하는 구현",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://hafuture.com"
-    },
-    {
-      "t": "AI 코딩 에이전트를 위한 샌드박스와 권한 정책",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 56,
-      "d": "자율 코딩 에이전트에 어떤 격리와 권한 모델을 적용할지 정리한 실무 글",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://flaviocopes.com"
-    },
-    {
-      "t": "깃허브 코파일럿 코드리뷰에 심각도 필터 추가",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 53,
-      "d": "저장소 설정으로 코파일럿 리뷰 코멘트를 심각도별로 걸러내는 기능 — 리뷰 노이즈 축소",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://blog.github.com/changelog"
-    },
-    {
       "t": "2026년 11월 AI 크롤러 탐지 건수, 검색엔진 크롤러의 약 두 배",
       "c": "기술",
       "ci": "🤖",
@@ -27909,6 +27951,36 @@
       "fresh": "GeekNews",
       "date": "2026-12-12",
       "url": "https://x.com/bookpot1/status/2130554718439235585"
+    },
+    {
+      "t": "코드를 시각화하면 큰 도움이 된다 — 에이전트 시대의 코드 읽기",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 52,
+      "d": "코드 구조를 그림으로 바꿔 읽으면 이해 속도가 크게 올라간다는 경험 정리, AI가 쓴 코드를 사람이 검수해야 하는 상황에서 특히 효과가 크다는 주장",
+      "fresh": "GeekNews",
+      "date": "2026-12-12",
+      "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot"
+    },
+    {
+      "t": "Zed의 러스트 UI 프레임워크 GPUI, 독립 저장소로 분리해 새 버전 배포",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 50,
+      "d": "AI 코드 에디터 Zed가 쓰던 GPU 가속 UI 프레임워크를 에디터 저장소에서 떼어내 단독 배포 — 외부 앱에서도 쓰라는 신호",
+      "fresh": "GeekNews",
+      "date": "2026-12-12",
+      "url": "https://zed.dev/blog/gpui-own-repository"
+    },
+    {
+      "t": "오픈페이스 — 공개 AI 모델·데이터셋을 분산 보관하는 아카이브",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 48,
+      "d": "공개됐다가 내려가는 모델 가중치와 데이터셋을 분산 저장해 보존하려는 프로젝트, 라이선스 변경·삭제로 재현이 끊기는 문제를 겨냥",
+      "fresh": "GeekNews",
+      "date": "2026-12-12",
+      "url": "https://openface.co/"
     }
   ],
   "learn": [
@@ -28921,18 +28993,6 @@
       "url": "https://github.com/anthropics/claude-quickstarts"
     },
     {
-      "t": "RD-Agent — 데이터·모델 연구개발을 AI가 반복 수행",
-      "vendor": "기타",
-      "type": "에이전트 프레임워크",
-      "ci": "🤖",
-      "s": 52,
-      "d": "가설을 세우고 실험을 돌려 결과를 보고 다시 고치는 연구 과정을 AI가 자동으로 반복하는 마이크로소프트 프레임워크입니다.",
-      "content": "사람이 하던 '아이디어 제안 → 코드 작성 → 실험 → 결과 해석 → 수정' 순환을 AI가 돌리게 만들어, 데이터 분석이나 예측 모델을 조금씩 개선해 나가는 작업을 자동화합니다. 금융 데이터로 예측 요인을 찾는 사례가 공식 예제에 포함돼 있어, 반복 실험이 많은 분야에서 AI 활용 수준이 어디까지 왔는지 가늠하는 참고 자료가 됩니다. 마이크로소프트 리서치가 운영하는 저장소이고 MIT 라이선스라 상업적 사용에도 제약이 없습니다. 주의할 점은 설치와 실행에 파이썬 환경 구성이 필요하고, 실험을 돌릴 때마다 LLM API 호출 비용이 누적된다는 것, 그리고 자동 생성된 결과를 검증 없이 믿으면 안 된다는 것입니다. 난이도: 개발자용. 라이선스: MIT. GitHub 별 15,638개, 최근 갱신 2026-10-21 (2026-12-06 확인).",
-      "fresh": "GitHub",
-      "date": "2026-12-06",
-      "url": "https://github.com/microsoft/RD-Agent"
-    },
-    {
       "t": "ai-for-beginners — 12주 24강 AI 입문 커리큘럼",
       "vendor": "기타",
       "type": "학습자료",
@@ -29711,6 +29771,18 @@
       "fresh": "GitHub",
       "date": "2026-12-11",
       "url": "https://github.com/HKUDS/CLI-Anything"
+    },
+    {
+      "t": "unslop-anything — 'AI가 만든 티' 나는 화면을 찾아 고쳐주는 에이전트 스킬",
+      "vendor": "Claude",
+      "type": "Skill",
+      "ci": "🤖",
+      "s": 58,
+      "d": "앱·웹 화면에서 AI가 찍어낸 듯한 UI/UX 패턴을 찾아 고치도록 코딩 에이전트에 지시를 얹는 스킬",
+      "content": "클로드 코드 같은 코딩 에이전트에 설치해 쓰는 '스킬'로, 에이전트가 만든 화면에서 흔히 나오는 어색한 색·간격·문구·접근성 문제를 찾아내 고치라고 지시합니다. 리액트 네이티브, 플러터, 스위프트UI, 젯팩 컴포즈, 일반 웹까지 대상을 넓게 잡습니다. AI에게 앱 화면을 맡겨본 적 있다면 결과물이 왜 '티가 나는지' 항목별로 보여주는 체크리스트로도 읽을 수 있습니다. 다만 직접 코드를 고치는 도구라 코딩 에이전트를 쓰지 않는 사람에게는 쓸 일이 없고, 판단 기준이 제작자 취향에 가깝다는 점은 감안해야 합니다. 난이도: 개발자용. 라이선스: MIT. GitHub 별 3,625개, 최근 갱신 2026-12-11 (2026-12-12 확인).",
+      "fresh": "GitHub",
+      "date": "2026-12-12",
+      "url": "https://github.com/erkamyaman/unslop-anything"
     }
   ]
 }
