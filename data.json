@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12 06:22",
+  "generated_at": "2026-12-12 07:41",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -2983,6 +2983,17 @@
       "url": "https://www.gurufocus.com/news/9249090/broadcom-inc-avgo-q4-2026-earnings-call-highlights-record-354-billion-revenue-ai-semiconductor-sales-surge-245-and-fy2027-ai-guidance-raised-to-125-billion"
     },
     {
+      "id": "broadcom-q4-fy26-ai-223bn-fy27-guidance-125bn",
+      "t": "브로드컴 FY26 4분기 AI 반도체 223억 달러(+245%), FY27 AI 매출 가이던스 1,250억 달러로 상향",
+      "c": "경제",
+      "ci": "📉",
+      "s": 88,
+      "d": "브로드컴이 12월 11일 FY26 4분기 매출 354억 달러(+97%)·AI 반도체 223억 달러(+245%)를 발표하고 FY27 AI 매출 가이던스를 1,150억에서 1,250억 달러로 올렸다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-on-better-than-expected-fiscal-q4-results-and-raised-ai-guidance/"
+    },
+    {
       "id": "broadcom-toppan-ast-singapore-fcbga-plant",
       "t": "브로드컴·톳판 합작 AST, 싱가포르 첫 고급 FC-BGA 기판 공장 가동 — 12월 생산 개시",
       "c": "기술",
@@ -3179,6 +3190,17 @@
       "fresh": "volatile",
       "date": "2026-12-11",
       "url": "https://www.aljazeera.com/news/2026/12/10/gap-is-being-filled-canadas-carney-to-launch-foreign-spy-service"
+    },
+    {
+      "id": "canada-india-fta-concluded-dec12-ca70bn-2030",
+      "t": "캐나다-인도 자유무역협상 타결 발표 예정 — 모디 10년 만의 방문, 2030년 교역 700억 캐나다달러 목표",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 79,
+      "d": "모디 인도 총리가 10년 만에 캐나다를 방문해 12월 12일 카니 총리와 자유무역협상 타결을 발표할 예정이다. 상품·서비스·투자에 더해 디지털 교역·인력 이동·AI를 포괄하며 2030년 교역 700억 캐나다달러를 목표로 한다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://www.cbc.ca/news/politics/modi-canada-trade-deal-visit-9.7354352"
     },
     {
       "id": "canada-manufacturing-contraction-tariffs",
@@ -9396,6 +9418,17 @@
       "url": "https://www.g-enews.com/article/Securities/2026/11/202611170812373031923c501012_1"
     },
     {
+      "id": "idc-2027-semiconductor-29t-custom-accelerators-144m",
+      "t": "IDC, 2027년 세계 반도체 매출 2.9조 달러(+65%) 전망 — 맞춤형 AI 가속기가 GPU 출하량 첫 추월",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 84,
+      "d": "IDC가 2027년 세계 반도체 매출을 전년 대비 65% 늘어난 사상 최대 2.9조 달러로 전망하고, 맞춤형 AI 가속기 출하량이 1,440만 개로 두 배가 돼 GPU를 처음 추월할 것으로 내다봤다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://newsbytes.ph/2026/12/11/idc-sees-custom-ai-chips-overtaking-gpus-in-shipments-in-2027/"
+    },
+    {
       "id": "idc-semiconductor-29tn-2027-custom-asic-overtake",
       "t": "IDC, 2027년 세계 반도체 매출 2조 9,000억 달러 전망…커스텀 AI 가속기가 GPU 출하량 추월",
       "c": "기술",
@@ -9779,6 +9812,17 @@
       "fresh": "volatile",
       "date": "2026-11-24",
       "url": "https://singularityhub.com/2026/11/24/fda-set-to-approve-first-crispr-therapy-that-edits-genes-inside-the-body/"
+    },
+    {
+      "id": "intermittent-fasting-reverses-diabetes-mice-michigan",
+      "t": "간헐적 단식이 고지방식 유지 상태에서도 생쥐 당뇨를 되돌렸다 — 미시간대, Molecular Metabolism",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 58,
+      "d": "미시간대 연구진이 Molecular Metabolism에 격일 급여만으로 고지방식을 계속 먹는 당뇨 생쥐의 혈당이 5주 내 정상화되고 베타세포 인슐린 저장량이 늘었다고 보고했다. 칼로리 감소나 체중 감량 없이 일어난 변화다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209060235.htm"
     },
     {
       "id": "interoperable-context-working-group-openai-nvidia-notion",
@@ -11825,6 +11869,17 @@
       "fresh": "volatile",
       "date": "2026-12-09",
       "url": "https://biz.heraldcorp.com/article/10963252"
+    },
+    {
+      "id": "korea-dec-2026-rare-disease-copay-7pct-136m",
+      "t": "12월 시행 한국 제도 변경 — 산정특례 본인부담률 10%→7%(136만명), 납품대금 연동제 에너지비용까지 확대",
+      "c": "사회",
+      "ci": "✊",
+      "s": 61,
+      "d": "2026년 12월부터 희귀·중증난치질환자 약 136만명의 건강보험 산정특례 본인부담률이 10%에서 7%로 내리고, 납품대금 연동제 적용 범위가 에너지 비용까지 확대된다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89467"
     },
     {
       "id": "korea-diesel-cng-fuel-subsidy-extension-march",
@@ -21782,6 +21837,17 @@
       "url": "https://finance.yahoo.com/technology/ai/articles/tsmc-halts-advanced-chip-orders-000631441.html"
     },
     {
+      "id": "tsmc-nov-2026-revenue-56191bn-twd-plus635",
+      "t": "TSMC 11월 매출 5,619.1억 대만달러(+63.5%) — 역대 최고 11월, 전월 대비는 4.3% 감소",
+      "c": "경제",
+      "ci": "📉",
+      "s": 82,
+      "d": "TSMC가 2026년 11월 매출 5,619.1억 대만달러(약 170억 달러, 전년 대비 +63.5%)를 공시했다. 역대 최고 11월이지만 전월 대비로는 4.3% 줄었고 TSM 주가는 당일 약 5% 하락했다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html"
+    },
+    {
       "id": "tsmc-nov2026-revenue-56191bn",
       "t": "TSMC 11월 매출 5,619.1억 대만달러…전년 대비 63.5% 증가, 4분기 가이던스 68% 소화",
       "c": "기술",
@@ -21802,6 +21868,17 @@
       "fresh": "volatile",
       "date": "2026-12-11",
       "url": "https://pr.tsmc.com/english/news/3361"
+    },
+    {
+      "id": "tubitak-bilge-open-weight-turkish-llm-1b-9b-27b",
+      "t": "튀르키예, 자체 개방형 가중치 LLM 'BILGE' 공개 — 1B·9B 자체 학습, 27B 번역 모델 동반",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 64,
+      "d": "튀르키예 TÜBİTAK BİLGEM이 12월 11일 개방형 가중치 튀르키예어 LLM 제품군 BILGE를 공개했다. 1B·9B는 자체 토크나이저로 처음부터 학습했고 27B 영어-튀르키예어 번역 모델이 함께 나왔으며 허깅페이스에서 무료 내려받기가 가능하다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://www.dailysabah.com/business/economy/turkiye-launches-homegrown-open-weight-ai-model"
     },
     {
       "id": "turkey-f35-s400-removal-trump-dec1",
@@ -23410,6 +23487,17 @@
       "url": "https://www.rte.ie/news/business/2026/1209/1602244-volkswagen-flags-3-5-billion-in-job-cut-costs/"
     },
     {
+      "id": "volkswagen-lambda-51-dresden-custom-soc",
+      "t": "폭스바겐, 드레스덴에서 자체 차량용 SoC 제품군 'Lambda 51°' 공동개발 — 2030년대 전반 첫 적용",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 73,
+      "d": "폭스바겐그룹이 12월 11일 드레스덴 글래스 공장을 반도체 R&D 거점으로 삼아 차량용 SoC 제품군 Lambda 51°를 기술 파트너들과 공동개발한다고 발표했다. 양산은 TSMC 등 외부 파운드리에 맡기고 첫 탑재 차량은 2030년대 전반 목표다.",
+      "fresh": "volatile",
+      "date": "2026-12-12",
+      "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-plans-to-develop-tailor-made-chips-for-next-generation-vehicles-with-technology-partners-20911"
+    },
+    {
       "id": "voyager1-one-light-day-milestone",
       "t": "보이저 1호, 인공물 최초로 지구에서 1광일 도달 — 11월 18일 10:16:07 UTC, 259억 km",
       "c": "과학",
@@ -24795,6 +24883,12 @@
       "strength": 0.7
     },
     {
+      "t": "같은 주에 클로드가 사내 아티팩트를 독립 앱으로 설치하게 하고 총계정원장 쓰기 권한까지 열었다 — 다음 경쟁 지점이 모델 성능이 아니라 '승인 흐름과 관할 분리'에서 날 전망",
+      "d": "앤트로픽이 2026년 12월 9일 Team·Enterprise 조직용 Explore 베타를 열어 동료 아티팩트를 포크하거나 맥·윈도우 독립 앱으로 설치하게 했고, 12월 8일에는 인튜이트와 퀵북스 플러그인을 무료 요금제 포함 미국 전체에 정식 출시해 AI가 총계정원장에 읽기·쓰기 권한을 갖게 했다. 두 건 모두 기능이 아니라 승인 흐름과 관할 제약(EU·영국 공개 페이지 미제공, Enterprise 기본 비활성, 저장 전 승인)이 먼저 걸려 있어, 배포 창구화의 병목이 역량보다 감사 가능성 쪽에서 나타날 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.6
+    },
+    {
       "t": "의료 AI가 무작위배정 임상 두 건에서 1차 평가변수를 충족했는데 최대 기여 항목은 둘 다 '프로세스 지표'였다 — 조달 근거가 임상결과가 아니라 청구코드·진단 확실성으로 좁혀질 전망",
       "d": "앰비언트 AI의 24주 개인 무작위배정 임상(의료진 66명)은 소진 감소와 진단 청구코드 개선(P<0.001)을 보였으나 직업적 성취감은 유의하게 올리지 못했고, 클리어리 PARAMOUNT는 승률비 2.00(p<0.0001)로 1차 평가변수를 충족했으나 최대 기여 항목이 경성 심혈관 사건이 아니라 '진단 확실성'(승차 16.6%p)이었다. 의료 AI 구매 심사 기준이 임상결과 개선이 아니라 수익주기·프로세스 지표로 좁혀질 가능성을 전망한다.",
       "conf": "낮음~중간",
@@ -26116,7 +26210,7 @@
     },
     {
       "t": "용인 Y1 첫 클린룸이 2027년 5월에서 2월로 당겨지고 소부장 수주 공시가 연달아 찍혔다 — 2027년 메모리 증설의 판정이 가격 전망이 아니라 '반입 일정 공시'에서 먼저 날 전망",
-      "d": "SK하이닉스가 용인 Y1 첫 클린룸 개방을 2027년 5월에서 2월로 약 3개월 앞당기면서 테스 480억 8,000만 원·선도전기 88억 4,980만 원·아이에스티이 62억 1,000만 원 수주 공시가 잇따르고, 같은 주 SEMI 3분기 장비 매출 488억 4,000만 달러(3개 분기 연속 최대, 한국 +96%)와 SIA 10월 매출 1,827억 달러(20개월 연속 성장)가 겹쳐, 증설 논쟁이 가격 전망보다 공시된 반입 일정에서 먼저 판정될 가능성을 전망한다. 2026-12-07T12:25Z 갱신: 코오롱글로벌이 삼성전자 P5 사외 연결전력구 1,110억 원, 같은 날 에스티아이가 반도체 제조장비 965억 원을 공시해 장비 반입보다 앞선 외부 전력 인입 단계가 1,000억 원대 단일 계약으로 확인되면서 강도를 0.63→0.70으로 올렸다.",
+      "d": "SK하이닉스가 용인 Y1 첫 클린룸 개방을 2027년 5월에서 2월로 약 3개월 앞당기면서 테스 480억 8,000만 원·선도전기 88억 4,980만 원·아이에스티이 62억 1,000만 원 수주 공시가 잇따르고, 같은 주 SEMI 3분기 장비 매출 488억 4,000만 달러(3개 분기 연속 최대, 한국 +96%)와 SIA 10월 매출 1,827억 달러(20개월 연속 성장)가 겹쳐, 증설 논쟁이 가격 전망보다 공시된 반입 일정에서 먼저 판정될 가능성을 전망한다. 2026-12-07T12:25Z 갱신: 코오롱글로벌이 삼성전자 P5 사외 연결전력구 1,110억 원, 같은 날 에스티아이가 반도체 제조장비 965억 원을 공시해 장비 반입보다 앞선 외부 전력 인입 단계가 1,000억 원대 단일 계약으로 확인되면서 강도를 0.63→0.70으로 올렸다. 2026-12-12T06:25Z 갱신: 디아이티가 SK하이닉스에 478억 8,000만 원 반도체 장비 공급을 공시하며 공급지를 '용인'으로 명시했고 금액이 전년 매출의 44.37%에 달해, 용인 Y1 반입 일정이 중견 소부장의 단일 계약 의존도까지 끌어올린 단계로 확인되면서 강도를 0.76→0.78로 올렸다.",
       "conf": "중간",
       "strength": 1.0
     },
@@ -26436,6 +26530,12 @@
       "t": "니파가 케랄라 아닌 텔랑가나에서, 클레이드 I 엠폭스가 토론토에서 처음 잡히고 신종 코로나바이러스 16종은 현장이 아니라 박물관 표본에서 나왔다 — 감염병 감시의 판정 지점이 '유행 규모'에서 '최초 검출 지역의 검사·추적 역량'으로 옮겨갈 전망",
       "d": "텔랑가나주 첫 니파 발생에서 사망 4명 중 2명만 확진된 상태로 조사가 진행되고, 토론토가 9월 이후 113건으로 클레이드 I 엠폭스 유행을 선포했으며, 케임브리지대는 머신러닝으로 박물관 냉동 표본을 지목해 신종 코로나바이러스 16종을 검출했다. 세 건 모두 검출이 기존 유행 중심지 밖에서 일어났으므로, 다음 분기점이 병원체 특성이 아니라 그 지역의 진단·추적 역량이 될 가능성을 전망한다.",
       "conf": "낮음~중간",
+      "strength": 0.7
+    },
+    {
+      "t": "2027년 1분기로 모인 PDUFA 세 건에서 지연 사유가 '유효성 재검증'이 아니라 라벨 문구와 유통조건으로 갈렸다 — 다음 판정의 변수가 승인 여부보다 매출 추정의 분모에서 먼저 날 전망",
+      "d": "FDA가 12월 11일 코셉트 렐라코릴란트 심사를 라벨 협의를 이유로 90일 연장해 PDUFA를 2027년 3월 17일로 옮겼고, 12월 8일 코젠트 베주클라스티닙은 ETASU 포함 REMS 요구로 12월 30일 PDUFA 연기가 전망됐으며, 인텔리아 lonvo-z는 자문위 소집 없이 2027년 3월 10일 판정을 받는다. 같은 분기에 세 건이 모이면서 쟁점이 약효 입증에서 라벨 범위·유통 조건으로 이동했으므로, 승인 여부보다 적응증 폭과 모니터링 비용이 추정치를 먼저 깎을 가능성을 전망한다.",
+      "conf": "중간",
       "strength": 0.7
     },
     {
@@ -27611,136 +27711,6 @@
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218363"
     },
     {
-      "t": "unslop-anything — AI 티 나는 UI를 찾아 고치는 에이전트 스킬",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 61,
-      "d": "생성형 AI가 만든 화면 특유의 어색한 UI 패턴을 탐지해 수정하는 에이전트 스킬. 공개 저장소로 배포됐다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://github.com/erkamyaman/unslop-anything"
-    },
-    {
-      "t": "취약점 홍수는 새 결함이 아니라 40년간 쌓인 기술 부채다",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 69,
-      "d": "퍼듀대 스패포드 교수의 글. AI가 쏟아내는 취약점 발견은 새 결함이 생긴 결과가 아니라 업계가 수십 년간 출하하고 수정을 미뤄온 코드에 대한 감사에 가깝다고 지적한다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://spaf.cerias.purdue.edu"
-    },
-    {
-      "t": "Zed의 러스트 UI 프레임워크 GPUI, 독립 저장소에서 새 버전 배포",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 57,
-      "d": "에디터 Zed가 쓰는 GPU 가속 러스트 UI 프레임워크 GPUI가 에디터 저장소에서 분리돼 독립 저장소로 새 버전을 냈다. 외부 채택 경로가 열렸다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://zed.dev"
-    },
-    {
-      "t": "AI로 진짜 픽셀 아트 게임 만들기 — 격자·색상·조명 규칙이 프롬프트보다 중요",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 52,
-      "d": "'픽셀 아트풍'이라는 주문만으로는 품질이 안 나오고, 격자 크기·팔레트·조명·움직임의 일관된 규칙을 먼저 정해야 한다는 실전 정리.",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://mopan.ai"
-    },
-    {
-      "t": "앤트로픽 'Model 7' 데이터 기반 자기개선 속도 논문 — 2028년 말 인간 전문가 추월 확률 50% 이상",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "219개 시나리오로 역량 성장을 모델링한 45쪽 논문, 중심 지표는 AECI이며 저자 주관 추정임을 명시",
-      "fresh": "AI타임스",
-      "date": "2026-12-12",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218338"
-    },
-    {
-      "t": "챗GPT, 컴퓨터 상담 중 뇌졸중 의심 증세 포착해 응급실 권고",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 54,
-      "d": "기술 지원 대화 중 사용자의 증상 서술에서 뇌졸중 징후를 감지한 사례 — 의료기기 아닌 범용 챗봇의 분류 성능 논점",
-      "fresh": "AI타임스",
-      "date": "2026-12-12",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218366"
-    },
-    {
-      "t": "머스크, 미시시피 데이터센터 소음 민원에 20m 방음벽 건설",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 61,
-      "d": "AI 데이터센터의 주민 수용성 비용이 전력·용수에 이어 소음 차폐 설비로도 나타남",
-      "fresh": "AI타임스",
-      "date": "2026-12-12",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218373"
-    },
-    {
-      "t": "Code as Pixels — 언어모델 프로그램으로 이미지 디퓨전 개선",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 63,
-      "d": "픽셀 생성을 LLM 프로그램으로 기술해 디퓨전 품질을 올리는 접근(USC-PSI, 업보트 229)",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-12",
-      "url": "https://huggingface.co/papers/2612.17346"
-    },
-    {
-      "t": "대형 파운데이션 모델의 잠재 지식 이해와 활용",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 60,
-      "d": "모델 가중치 안에 숨은 능력을 끌어내는 방법을 정리한 NUS 연구(업보트 85)",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-12",
-      "url": "https://huggingface.co/papers/2612.17246"
-    },
-    {
-      "t": "코딩 에이전트가 검색엔진을 만들 수 있는가 — BAAI 벤치마크",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "검색엔진 구축이라는 장기 과제로 에이전트 역량을 평가한 벤치마크(업보트 29)",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-12",
-      "url": "https://huggingface.co/papers/2612.16984"
-    },
-    {
-      "t": "CLI-Anything — 기존 앱에 CLI를 자동 생성해 AI 에이전트가 조작하게 하는 도구",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "GUI 앱을 명령줄 인터페이스로 감싸 에이전트 제어 경로를 만드는 오픈소스(HKUDS, 8포인트)",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://github.com/HKUDS"
-    },
-    {
-      "t": "mirroir-mcp — 맥 미러링으로 아이폰 앱을 조작하는 MCP 서버",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 57,
-      "d": "iPhone 미러링 화면을 통해 에이전트가 모바일 앱을 직접 조작하게 하는 MCP 서버",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://github.com/jfarcand"
-    },
-    {
-      "t": "클로즈드웨이트 API 중계 31곳의 모델 무결성 측정",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 64,
-      "d": "독립 API 프록시 31개 서비스에서 동일 모델의 출력 일관성을 비교 — 중계 경유 시 모델이 바뀔 위험 측정",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://folkbench.com"
-    },
-    {
       "t": "AI 에이전트 보안 — 5MB 러스트 바이너리로 10.8ms 원샷 스캔",
       "c": "기술",
       "ci": "🤖",
@@ -27809,6 +27779,136 @@
       "fresh": "GeekNews",
       "date": "2026-12-12",
       "url": "https://intrect.io"
+    },
+    {
+      "t": "제미나이 4, 20년 미해결 '대칭 q-안정성 추측' 증명 — 린 4로 검증, 증명 코드 17억8,195만 줄",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 82,
+      "d": "2005년부터 약 20년간 미해결이던 정보이론 난제를 제미나이 4가 증명 전략 탐색·반례 발견·검증 프로그램 작성까지 맡아 해결했고, 린 4 정리증명 시스템으로 검증됐다. 증명 코드는 17억8,195만 줄, 압축 해제 시 약 182GB. 인간 연구진은 전체 방향 설계와 최종 검토를 담당했다(12월 7일 현지시간 발표).",
+      "fresh": "AI타임스",
+      "date": "2026-12-12",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218371"
+    },
+    {
+      "t": "GPT-6.2 아스트라, 극저온 전자현미경 분석에서 전문가 수준 — 재구성 시간 절반, 오차 0.1옹스트롬 이내",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 78,
+      "d": "오픈AI가 리고 바이오사이언스와 공동으로 100개 과제짜리 '크라이오애널리시스벤치'를 공개하고, GPT-6.2 아스트라가 자체 GPU 프로그램으로 3차원 밀도 지도 재구성 시간을 기존 전문 소프트웨어 대비 평균 절반으로 줄였다고 밝혔다. 표준 시료 3종에서 전문가 보고값과 0.1옹스트롬 이내 오차, 단백질 복합체의 80% 이상에서 골격이 전문가 모델과 높은 수준으로 일치(12월 10일 현지시간).",
+      "fresh": "AI타임스",
+      "date": "2026-12-12",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218367"
+    },
+    {
+      "t": "SearchEvo — 모델을 안 바꾸고 '하네스'만 진화시켜 웹 검색 에이전트 성능 향상, 도구 호출 최대 6.9배 감소",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 76,
+      "d": "가중치가 고정된 LLM 주변의 실행 프레임워크(검색 도구·증거 메모리·루프 제어·조사 계획) 4개 층만 테스트 시점에 진화시키는 방법이다. 실패를 행동 신호로 상향 진단해 한 번에 한 층만 수정하고 25% 연습셋에서 수용/거부/무효 3단계 게이트로 검증한다. BrowseComp100에서 17.0%포인트 상승, 보고서 생성 최대 10.1점 상승, 도구 호출 최대 6.9배·종단 비용 57% 감소를 보고했다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-12",
+      "url": "https://huggingface.co/papers/2612.15230"
+    },
+    {
+      "t": "미니맥스, M4의 암호 해독 기능 제한해 공개 — NIST 표준 공모 후보 중 미해결 알고리즘 첫 해독",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "미니맥스가 12월 11일 매개변수 2조7,400억 개 모델 M4(12월 3일 출시)의 암호 해독 능력 일부를 공개용에서 제한했다고 공식 발표했다. 개발 중 암호학 성능이 내부 예상을 크게 초과해 NIST 암호 표준화 공모 후보 중 미해결이던 여러 알고리즘을 처음 해독하고 국제 암호학 공개 과제 고난도 문제 수십 개를 풀었다는 것이 이유다. 현재 널리 쓰이는 AES·RSA·SHA-256의 안전성에는 영향이 없다고 밝혔다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-12",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218365"
+    },
+    {
+      "t": "GoodCodeBench — 실제 코드리뷰에서 뽑은 저장소 단위 유지보수성 에이전트 평가 벤치마크",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 68,
+      "d": "기능 구현 정확도가 아니라 '코드 품질과 유지보수성'을 저장소 전체 수준에서 평가하는 벤치마크로, 실제 코드리뷰 기록에서 과제를 뽑아 만들었다. 에이전트가 짠 코드가 돌아가는지만이 아니라 사람이 이어받아 고칠 만한 코드인지를 재는 쪽으로 평가 축을 옮긴 시도다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-12",
+      "url": "https://huggingface.co/papers/2612.07307"
+    },
+    {
+      "t": "오픈AI, 중대 취약점 대응을 AI로 확대 — 'Scaling a coordinated response to critical vulnerabilities'",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 66,
+      "d": "오픈AI가 12월 8일 게시한 글로, 중대 보안 취약점에 대한 조율된 대응(coordinated vulnerability response)을 AI로 규모 있게 확장하는 방식을 다룬다. 모델이 취약점 탐지·분류·신고 흐름에 들어가는 단계로, 보안 운영 쪽 도입을 검토한다면 직접 읽어볼 1차 자료다.",
+      "fresh": "OpenAI",
+      "date": "2026-12-12",
+      "url": "https://openai.com/index/vulnerability-response-with-ai/"
+    },
+    {
+      "t": "JARVIS-Bench — 실사용자의 장기 일상 기록으로 개인 지능형 에이전트를 평가하는 벤치마크",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 65,
+      "d": "단발 질의응답이 아니라 실제 사용자의 긴 호흡 일상 작업 기록(long-horizon real-user daily traces)을 써서 개인 비서형 에이전트의 성능을 재는 벤치마크다. 며칠에 걸친 맥락 유지와 작업 연결이 평가 대상이라, 개인 에이전트 제품의 실사용 품질을 가늠하는 기준으로 쓸 수 있다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-12",
+      "url": "https://huggingface.co/papers/2611.40844"
+    },
+    {
+      "t": "프런티어급 LLM 기반 음성인식(ASR) 모델 학습법 공개 — 'How to Train a Frontier LLM-based ASR Model'",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 64,
+      "d": "LLM을 백본으로 쓰는 최신 음성인식 모델을 처음부터 학습시키는 방법론을 정리한 논문이다. 구글의 Gemini Transcribe 1 같은 상용 전사 모델이 잇따라 나오는 상황에서, 같은 구조를 자체 구축하려 할 때 참고할 학습 레시피에 해당한다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-12",
+      "url": "https://huggingface.co/papers/2612.15931"
+    },
+    {
+      "t": "오픈AI, 마즈다와 아스트라로 자동차 디자인 공정 재설계 사례 공개",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 61,
+      "d": "오픈AI가 12월 9일 게시한 고객 사례로, 마즈다가 GPT 아스트라를 자동차 디자인 과정에 적용해 작업 방식을 다시 짠 내용을 다룬다. 제조업 설계 공정에 프런티어 모델을 넣은 레퍼런스가 필요할 때 인용할 수 있는 1차 자료다.",
+      "fresh": "OpenAI",
+      "date": "2026-12-12",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra/"
+    },
+    {
+      "t": "영상·월드 모델은 '시간의 화살'을 이해해야 하지만 압축 아티팩트로 몰래 속일 수 있다",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "영상 모델과 월드 모델이 시간 순서(arrow of time)를 진짜로 이해하는지 검증할 때, 모델이 영상 압축 과정에서 생긴 아티팩트를 단서로 삼아 정답을 맞힐 수 있다는 분석이다. 즉 기존 시간 순서 평가 점수의 상당 부분이 실제 시간 이해가 아닐 수 있다는 뜻으로, 월드 모델 벤치마크 수치를 읽을 때 주의할 지점을 짚는다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-12",
+      "url": "https://huggingface.co/papers/2612.17284"
+    },
+    {
+      "t": "오픈AI, 'AI는 물과 전기를 얼마나 쓰는가' 자체 수치 공개",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 59,
+      "d": "오픈AI가 12월 9일 게시한 글로, AI 서비스 운영에 들어가는 물과 전기 사용량을 자사 기준으로 설명한다. 데이터센터 전력·용수 논쟁에서 사업자 측 수치를 확인할 1차 자료이지만, 자체 산정이라는 점은 감안해서 읽어야 한다.",
+      "fresh": "OpenAI",
+      "date": "2026-12-12",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+    },
+    {
+      "t": "PyRUA-Coder 1.0 — 실시간 개방형 환경에서 로봇을 조작하는 코드 생성 에이전트",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "정해진 동작 목록 대신 실시간으로 코드를 생성해 로봇이 열린 환경(open-world)의 사물을 다루게 하는 에이전트 프레임워크다. 같은 날 공개된 MobileRUA(가정 내 모바일 조작)와 함께, 로봇 제어를 '정책 학습'이 아니라 '코드 작성'으로 푸는 접근이 늘고 있음을 보여준다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-12",
+      "url": "https://huggingface.co/papers/2612.17172"
+    },
+    {
+      "t": "글항아리, AI 번역서에 가짜 번역자 이름 표기 — 두 차례 공식 사과",
+      "c": "사회",
+      "ci": "🤖",
+      "s": 54,
+      "d": "출판사 글항아리가 AI로 번역한 책에 실존하지 않는 번역자 이름을 표기했다가 두 번에 걸쳐 공식 사과했다. 생성형 AI 결과물의 출처 표기 의무가 아직 관행으로 정리되지 않았음을 보여주는 사례로, 번역·출판 쪽 AI 도입 시 고지 기준을 정해둘 필요를 시사한다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-12",
+      "url": "https://x.com/bookpot1/status/2130554718439235585"
     }
   ],
   "learn": [
