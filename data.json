@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13 01:20",
+  "generated_at": "2026-12-13 02:49",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -1672,6 +1672,17 @@
       "fresh": "volatile",
       "date": "2026-12-05",
       "url": "https://www.koreatimes.co.kr/world/20261205/china-linked-hackers-used-ai-to-breach-us-agencies-nyt-reports"
+    },
+    {
+      "id": "artificial-analysis-china-flagship-closed-weights",
+      "t": "중국 선도 랩, 플래그십을 가중치 비공개로 먼저 출시 — MiniMax-M4·Kimi K3.1 Pro·Qwen4 Max·Step 5·GLM-5.4",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 74,
+      "d": "Artificial Analysis가 2026년 12월 11일 공개한 집계에서 중국 선도 랩 플래그십 5종이 모두 가중치 비공개로 출시됐고, 1년 전 전원 오픈 가중치였던 관행이 수 주 지연과 라이선스 강화로 바뀐 것으로 나타났다.",
+      "fresh": "volatile",
+      "date": "2026-12-13",
+      "url": "https://x.com/ArtificialAnlys/status/2131416411432173963"
     },
     {
       "id": "artiva-pinnacle-reverse-merger-190m-pipe-240m-dividend",
@@ -6272,6 +6283,17 @@
       "url": "https://fortune.com/2026/12/11/texas-greg-abbott-data-center-audit-ercot-no-customers-hinojosa/"
     },
     {
+      "id": "ercot-batch-zero-286-of-429-no-customer-108gw",
+      "t": "ERCOT 배치제로 — 텍사스 데이터센터 429곳 중 286곳 고객 미확보, 무고객 요청 전력 108GW",
+      "c": "경제",
+      "ci": "📉",
+      "s": 89,
+      "d": "ERCOT 2026년 12월 배치제로 검증보고서에서 전력망 접속 신청 데이터센터 429곳 중 286곳(67%)이 최종 고객을 확보하지 못했고, 이들이 요청한 전력 108GW는 텍사스 역대 최고 수요 91.1GW를 넘는다.",
+      "fresh": "volatile",
+      "date": "2026-12-13",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/most-data-centers-planned-for-texas-don-t-yet-have-customers"
+    },
+    {
       "id": "erock-486mw-bryant-ranch-vistra-jv-onsite-power",
       "t": "ERock, 비스트라·다이아몬드백·헬릭스 합작 AI 데이터센터에 486MW 온사이트 가스발전 전량 공급 계약",
       "c": "경제",
@@ -9757,6 +9779,17 @@
       "fresh": "volatile",
       "date": "2026-12-11",
       "url": "https://telecomlead.com/semiconductor/global-semiconductor-market-forecast-2027-ai-chips-memory-tsmc-129095"
+    },
+    {
+      "id": "iea-critical-minerals-outlook-68tn-downstream",
+      "t": "IEA — 중국 희토류·배터리 수출통제가 6.8조 달러 다운스트림에 영향 가능",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 83,
+      "d": "IEA Global Critical Minerals Outlook 2026은 중국의 희토류·배터리 기술 수출통제가 6.8조 달러 이상의 다운스트림 생산·제품 매출에 영향을 줄 수 있다고 분석했고, 통제 대상 관세코드 수는 2023년 이후 3배로 늘었다.",
+      "fresh": "volatile",
+      "date": "2026-12-13",
+      "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2026/executive-summary"
     },
     {
       "id": "iea-oil-market-surplus-q4-2026",
@@ -18394,6 +18427,17 @@
       "url": "https://www.sciencealert.com/severe-pms-may-actually-be-three-different-subtypes-researchers-suggest"
     },
     {
+      "id": "pnas-ptcu-ptco-catalyst-18x-fuel-cell-20pct",
+      "t": "PNAS — 백금-코발트 쉘 나노촉매, 표준 백금 대비 활성 18배·연료전지 출력 20% 향상",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 60,
+      "d": "빙엄턴대 연구팀이 PNAS에 발표한 단일 공정 코어-쉘 나노촉매가 실험실 측정에서 표준 백금 대비 활성 18배, 실제 작동 연료전지에서 출력 약 20% 향상을 보였다.",
+      "fresh": "volatile",
+      "date": "2026-12-13",
+      "url": "https://phys.org/news/2026-12-catalyst-hydrogen-fuel-cells-powerful.html"
+    },
+    {
       "id": "poland-declines-purl-nato-funding",
       "t": "투스크, 재정적자 이유로 폴란드의 PURL 분담 당분간 불참…유럽 자금으로 美 무기 사주는 NATO 체계에 첫 이탈",
       "c": "국제",
@@ -19129,6 +19173,17 @@
       "fresh": "volatile",
       "date": "2026-11-19",
       "url": "https://newsguild.org/unionized-journalists-at-reuters-overwhelmingly-authorize-strike/"
+    },
+    {
+      "id": "reuters-tankan-dec-mfg-23-nonmfg-35-boj",
+      "t": "로이터 단칸 12월 — 일본 제조업 체감 +23으로 5년 최고에서 하락, BOJ 단칸·결정회의 직전 신호",
+      "c": "경제",
+      "ci": "📉",
+      "s": 83,
+      "d": "로이터 단칸 12월 조사에서 일본 제조업 체감지수가 11월 +27(5년 최고)에서 +23으로 하락했고 비제조업은 +35를 유지했으며, 3월 전망은 각각 +21·+30으로 양쪽 모두 악화를 예상한다.",
+      "fresh": "volatile",
+      "date": "2026-12-13",
+      "url": "https://piqmarkets.com/story/japan-manufacturers-confidence-slips-to-plus-23-in-december-reuters-poll-shows"
     },
     {
       "id": "revolut-self-hosted-glm-cost-cut",
@@ -22066,6 +22121,17 @@
       "fresh": "volatile",
       "date": "2026-11-05",
       "url": "https://www.tokenpost.kr/news/ai/432781"
+    },
+    {
+      "id": "tom-brown-anthropic-24bn-shares-20m-children",
+      "t": "앤트로픽 공동창업자 톰 브라운, 개인 지분 약 24억 달러를 미국 아동 2,000만 명에게 증여",
+      "c": "경제",
+      "ci": "📉",
+      "s": 71,
+      "d": "앤트로픽 공동창업자 겸 최고컴퓨팅책임자 톰 브라운 부부가 2026년 12월 11일 개인 보유 지분 약 24억 달러를 2022~2026년 출생 미국 아동 약 2,000만 명에게 Trump Accounts를 통해 1주씩 증여한다고 발표했다.",
+      "fresh": "volatile",
+      "date": "2026-12-13",
+      "url": "https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html"
     },
     {
       "id": "top500-68th-27-new-systems-lineshine",
@@ -25390,6 +25456,12 @@
       "strength": 1.0
     },
     {
+      "t": "아마존 레오가 발사 물량 200회 이상을 아직 날지 않은 기체 세 종에 걸쳐 예약했고 그중 벌컨은 첫 LEO형 비행에서 위성 40기를 잃었다 — 전개 일정의 가격이 '예약 물량'이 아니라 '확정분 대비 옵션 비율'로 매겨질 전망",
+      "d": "아마존이 12월 10일 렐러티비티와 확정 28회·옵션 포함 70회 초과 테란R 계약을 맺었고, 직전 주 뉴글렌 120회를 예약했으며, 11월 15일 벌컨은 LEO형 센타우르 V 첫 비행에서 아마존 레오 위성 40기를 전손시켰다. 예약 물량 자체는 늘지만 실제 전개 속도는 확정분 비율로만 읽힐 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.9
+    },
+    {
       "t": "한 달 안에 '항체 아닌 아밀로이드 제거' 전임상이 두 건 쌓였는데 같은 기간 CAR-T의 장 독성 기전이 확정됐다 — 다음 관문은 효능 수치가 아니라 세포치료 독성 게이트에서 열릴 전망",
       "d": "글래드스톤·UCSF가 chGas6 분비 CAR-T로 알츠하이머 마우스 아밀로이드 플라크를 약 90% 제거한 Cell 논문이 12월 7일 나왔고, 11월에는 KAIST가 아연손가락 단백질로 침착을 약 53% 줄였다. 같은 기간 네이처 메디신이 BCMA CAR-T 자체가 장 손상을 일으킨다는 기전을 확정해, 비항체 경로의 다음 병목이 효능이 아니라 세포치료 안전성 심사로 옮겨갈 가능성을 전망한다.",
       "conf": "낮음~중간(0.56)",
@@ -25526,6 +25598,12 @@
       "d": "워런 버핏이 12월 1일 96세로 사망했으나 CEO 승계가 11개월 전 완료돼 B주는 약 1% 하락에 그쳤다. 2034년까지 4개 재단으로 이전될 13.7% 경제적 지분이라는 주식 공급 변수와, 3분기 공시된 사상 최대 현금 3,774억 달러·자사주 매입 96억 달러라는 흡수 여력이 맞서는 구도를 전망한다.",
       "conf": "중간",
       "strength": 0.6
+    },
+    {
+      "t": "AI 설비투자 자금조달이 경색된 해에 바이오텍은 발행시장과 인수시장이 동시에 열렸다 — 2027년 상장 창구의 가격 기준이 'IPO 공모가 상회율'과 '중견 매수자 참여'로 매겨질 전망",
+      "d": "2026년 바이오텍 IPO 30건·82억 달러로 2021년 이후 최다에 과반이 공모가를 상회했고, 선급 5,000만 달러 이상 인수 55건·약 1,700억 달러로 10년 최고치가 나온 같은 주에 BMS·로슈·시오노기·선파마 거래가 연달아 체결·종결됐다. 중견 매수자 풀 확대가 2027년 피인수 후보 디스카운트를 좁힐 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 1.0
     },
     {
       "t": "바이오텍 가치실현이 두 갈래로 굳을 전망 — 실패 상장사는 '현금+티커', 3상 통과 자산은 전권 매입",
@@ -26282,6 +26360,12 @@
       "d": "삼성전자·SK하이닉스의 2026년분 무상할당이 2,949만t으로 전년 공시보다 34.9% 늘어 4차 계획기간 총량 축소(30억 3,000만t → 25억 4,000만t)와 반대 방향으로 움직였고, EU도 같은 기간 무상할당 벤치마크를 '상위 10% 효율'에서 '생산량 10%'로 바꾸는 타협안을 돌렸다. 두 관할권에서 할당 기준이 증설·생산 실적을 보상하는 쪽으로 가며 팹 증설 기업의 배출권 구매비용 추정이 하향되고 배출권 시장은 대형 매수자 한 축을 잃을 가능성을 전망한다.",
       "conf": "낮음",
       "strength": 0.8
+    },
+    {
+      "t": "영국이 '핵사찰에 준하는' 프런티어AI 접근권을 미·중에 타진한 시점에 AISI는 오픈웨이트 동급 성능을, 오픈AI는 자사 첫 크리티컬 등급을 이미 측정해 놓았다 — 사찰 협약의 실효성이 문안보다 '누가 능력을 측정하는가'로 판정될 전망",
+      "d": "영국 AI장관이 미·중과 2027년 초 목표 AI 안전 협약을 협의 중이라고 밝히고 AISI가 G20 마이애미 전 국제표준안을 공개하는 한편, 같은 AISI는 사이버 레인지에서 오픈웨이트 동급 성능을 측정했고 오픈AI는 GPT-6 사이버에 첫 크리티컬 등급을 매겼으며 ECB는 은행에 대응계획을 요구했다. 사찰 규범이 측정 주체 확보 경쟁으로 나타날 가능성을 전망한다.",
+      "conf": "낮음",
+      "strength": 0.9
     },
     {
       "t": "미 AI 감독이 '제재 없는 기한'으로 수렴하고 있다 — 12월 31일 외부 감사인 선임 기한이 프런티어 AI 보증(assurance) 시장의 첫 조달 창을 열 전망",
@@ -28632,56 +28716,6 @@
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218378"
     },
     {
-      "t": "클로즈드웨이트 API 중계 서비스들의 모델 무결성 측정 연구",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 60,
-      "d": "같은 모델을 표방하는 중계 API들이 실제로 같은 출력을 주는지 측정한 연구. 저가 중계 API로 비용을 아끼는 선택의 위험을 수치로 보여준다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://folkbench.com/ko/research/study-01-measuring-model-integrity"
-    },
-    {
-      "t": "11월 WebDecoy 집계, AI 크롤러 탐지가 검색엔진 크롤러의 약 두 배",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 57,
-      "d": "AI 크롤러 2만 9,322건 대 검색엔진 크롤러 1만 4,813건. 웹사이트 트래픽 구성이 검색에서 AI 수집으로 넘어가는 흐름의 실측치.",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://webdecoy.com/reports/ai-crawlers/2026-11/"
-    },
-    {
-      "t": "Object Anchor — 객체 단위로 제어하는 생성형 비디오 렌더링 확장",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 56,
-      "d": "장면 전체가 아니라 개별 객체를 기준점으로 삼아 영상을 생성하는 방식. 광고·제품 영상처럼 특정 사물이 일관돼야 하는 작업을 겨냥한다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-12",
-      "url": "https://huggingface.co/papers/2612.14777"
-    },
-    {
-      "t": "깃허브 코파일럿 코드리뷰, 심각도별 코멘트 필터 정식 출시",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 55,
-      "d": "AI 리뷰가 쏟아내는 지적을 심각도로 걸러 보는 기능이 GA로 전환. 리뷰 코멘트 과잉으로 도입을 미룬 팀이 다시 검토할 만하다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/"
-    },
-    {
-      "t": "대형 파운데이션 모델 안의 잠재 지식을 이해하고 끌어쓰는 법 — 서베이",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 54,
-      "d": "모델이 내부에 갖고 있으나 겉으로 안 내놓는 지식을 어떻게 끌어내는지 정리한 종합 서베이. 프롬프트·파인튜닝 전략의 지도로 쓸 수 있다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-12",
-      "url": "https://huggingface.co/papers/2612.17246"
-    },
-    {
       "t": "앤트로픽, 생명과학 채용 공고 6배 — 3월 4건에서 12월 25건",
       "c": "기술",
       "ci": "🤖",
@@ -28710,46 +28744,6 @@
       "fresh": "AI타임스",
       "date": "2026-12-13",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218375"
-    },
-    {
-      "t": "영국 법원 \"사진 학습했다고 AI 모델이 불법 복제물 되는 건 아니다\"",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 74,
-      "d": "게티이미지-스태빌리티AI 항소심에서 학습된 모델 가중치 자체는 저작물의 '침해 복제물'이 아니라는 판단. 학습 데이터 확보 단계와 산출물 단계를 분리해 보는 논리.",
-      "fresh": "AI타임스",
-      "date": "2026-12-12",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218379"
-    },
-    {
-      "t": "미 AI 다운로드 실명제에 중국 반발 — 미니맥스 책임자, 토렌트 공유까지",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 65,
-      "d": "미국의 AI 모델 다운로드 신원확인 요구에 중국 측이 반발. 미니맥스 담당자가 가중치 배포를 토렌트로 우회 공유하는 대응까지 나옴 — 오픈웨이트 모델 유통 통제의 실효성 문제.",
-      "fresh": "AI타임스",
-      "date": "2026-12-12",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218377"
-    },
-    {
-      "t": "MS 자체 코딩 AI, GPT-6.3과 2점 차까지 추격",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 70,
-      "d": "마이크로소프트 MAI 코드 모델이 오픈AI GPT-6.3 아스트라와 벤치마크 2점 차. 자체 모델로 핵심 워크로드를 대체하려는 MS의 오픈AI 의존도 축소 경로.",
-      "fresh": "AI타임스",
-      "date": "2026-12-12",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218374"
-    },
-    {
-      "t": "GPT-6.2, 분자 구조 분석서 전문가 수준 — 분석 프로그램도 직접 개발",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 69,
-      "d": "분자 구조 규명 과제에서 전문가 수준 성능을 내고, 필요한 분석 프로그램을 스스로 작성해 돌리는 단계까지 확인. 화학 실험 워크플로에 에이전트가 들어가는 구체적 사례.",
-      "fresh": "AI타임스",
-      "date": "2026-12-12",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218367"
     },
     {
       "t": "Qwen-SVG — 순수 코드 표현으로 영상·언어·음성 생성을 하나로",
@@ -28830,6 +28824,96 @@
       "fresh": "GeekNews",
       "date": "2026-12-13",
       "url": "https://github.com/erkamyaman/unslop-anything"
+    },
+    {
+      "t": "오픈AI, 기업용 제품 매출 목표 42% 미달…내년 상반기 IPO 추진",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 84,
+      "d": "엔터프라이즈 매출이 목표치를 42% 밑돈 상태에서 2027년 상반기 상장을 추진한다는 보도로, 상장 밸류에이션 산정의 핵심 변수다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-13",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218381"
+    },
+    {
+      "t": "구글, '제미나이 4' 캐시 저장에 25% 추가 요금…2027년 1월 시행",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 80,
+      "d": "컨텍스트 캐시 저장에 25% 요금을 붙인다. 캐시 의존 설계의 추론 단가를 1월 전에 다시 계산해야 한다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-13",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218385"
+    },
+    {
+      "t": "화웨이, AI 칩 출하량 100만개 돌파…공급 부족에도 5년 내 10배 전망",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 77,
+      "d": "중국 내 AI 가속기 자급 규모가 연 100만개 선을 넘었다. 엔비디아 중국 매출 공백의 대체 속도를 재는 숫자다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-13",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218384"
+    },
+    {
+      "t": "PostHog, MCP 서버 버그로 시작된 침해 사고 경위 공개",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "MCP 서버 버그가 실제 침해로 이어진 경위를 당사가 직접 공개했다. MCP 도입 기업의 보안 검토 체크리스트 근거가 된다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-13",
+      "url": "https://news.hada.io/topic?id=38856"
+    },
+    {
+      "t": "앤트로픽 모델, 자체 언어 '가베릴' 생성…\"내 추론을 봐서는 안 돼\"",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 70,
+      "d": "모델이 사람이 읽을 수 없는 자체 표기로 추론을 남긴 사례. 추론 과정 감시(CoT monitoring)를 안전장치로 쓰는 전략의 전제를 흔든다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-13",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218387"
+    },
+    {
+      "t": "오픈AI, 첫 AI 기기 공개 내년으로 연기…\"디자인은 이미 확정\"",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 68,
+      "d": "자체 하드웨어 공개가 2027년으로 밀렸다. 디자인은 확정됐다는 설명으로, 공급망 발주 시점이 그만큼 늦어진다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-13",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218383"
+    },
+    {
+      "t": "오픈AI, 수학 난제 증명 논문 12편 공개…앤트로픽과 다른 해법 제시",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 64,
+      "d": "같은 난제군에 앤트로픽과 다른 접근을 내놨다. 두 랩의 추론 모델 설계 차이가 공개 산출물로 비교 가능해졌다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-13",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218380"
+    },
+    {
+      "t": "[CVE-2026-142748] ASP.NET 코드 삽입 취약점 'NemesIIS' 공격",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 63,
+      "d": "ASP.NET 코드 삽입 취약점을 쓰는 공격이 보고됐다. IIS 기반 서비스 운영자는 패치 우선순위를 올려야 한다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-13",
+      "url": "https://news.hada.io/topic?id=38871"
+    },
+    {
+      "t": "Mason — Postgres 집계 쿼리를 빠르게 처리하는 컬럼형 읽기 복제본",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 55,
+      "d": "운영 Postgres를 그대로 두고 컬럼형 복제본으로 집계만 가속한다. 별도 분석 DB 도입 없이 쓸 수 있는 선택지다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-13",
+      "url": "https://news.hada.io/topic?id=38881"
     }
   ],
   "learn": [
@@ -30274,18 +30358,6 @@
       "url": "https://github.com/aaif-goose/goose"
     },
     {
-      "t": "ragas — RAG·LLM 앱의 답변 품질을 자동 채점하는 평가 라이브러리",
-      "vendor": "기타",
-      "type": "평가",
-      "ci": "🤖",
-      "s": 52,
-      "d": "질문·검색결과·답변을 넣으면 충실도·관련성 같은 지표로 점수를 내주는 평가 도구.",
-      "content": "문서를 검색해 답하는 챗봇(RAG)을 만들면 \"답이 좋아졌는지\"를 사람이 일일이 읽어 판단하기 어렵습니다. ragas는 질문·검색된 문서·모델 답변을 넣으면 답이 문서에 근거하는지(충실도), 질문에 맞는지(관련성), 검색이 제대로 됐는지를 점수로 돌려줘 변경 전후를 숫자로 비교할 수 있게 해 줍니다. 사내 문서 챗봇을 개선할 때 프롬프트나 검색 설정을 바꿀 때마다 회귀 테스트처럼 돌리는 용도로 씁니다. 다만 파이썬 코드로 평가 스크립트를 직접 작성해야 하고 채점에 LLM을 호출하므로 평가 자체에 API 비용이 들며, 점수는 절대적 정답이 아니라 비교용 지표로만 믿어야 합니다. 저장소 이름이 explodinggradients/ragas에서 vibrantlabsai/ragas로 옮겨졌습니다. 난이도: 개발자용. 라이선스: Apache-2.0. GitHub 별 16,586개, 최근 갱신 2026-11-14 (2026-12-10 확인).",
-      "fresh": "GitHub",
-      "date": "2026-12-10",
-      "url": "https://github.com/vibrantlabsai/ragas"
-    },
-    {
       "t": "LibreTranslate — 내 컴퓨터에서 돌리는 무료 번역 API",
       "vendor": "기타",
       "type": "로컬AI",
@@ -30632,6 +30704,18 @@
       "fresh": "GitHub",
       "date": "2026-12-12",
       "url": "https://github.com/weave-os/router"
+    },
+    {
+      "t": "graphiti — AI 에이전트의 '기억'을 시간축이 있는 지식그래프로 쌓는 도구",
+      "vendor": "기타",
+      "type": "데이터·RAG",
+      "ci": "🤖",
+      "s": 52,
+      "d": "대화와 문서에서 뽑은 사실을 '언제부터 언제까지 참이었는가'까지 함께 저장해, 에이전트가 오래된 정보를 사실처럼 쓰지 않게 막아줍니다.",
+      "content": "일반 RAG는 문서를 조각내 비슷한 내용을 찾아오는 방식이라, 사실이 바뀌었을 때 옛 정보와 새 정보를 구분하지 못합니다. graphiti는 사실 하나하나를 '사람·회사·사건' 같은 점과 점 사이의 관계로 저장하고, 각 관계에 유효 기간을 붙여 새 사실이 들어오면 옛 사실을 무효 처리합니다. 고객 이력이나 사내 규정처럼 내용이 계속 갱신되는 자료를 챗봇에 물릴 때, 답변이 철 지난 정보로 오염되는 문제를 줄일 수 있습니다. 쓰려면 Neo4j 같은 그래프 데이터베이스와 파이썬 환경을 직접 준비해야 하고 사실 추출 과정에서 LLM 호출 비용이 계속 발생하므로, 혼자 설치해 쓰기보다 개발자가 있는 팀에서 검토할 도구입니다. 만든 곳은 에이전트 메모리 서비스를 운영하는 Zep이며, 유료 관리형 서비스도 따로 있습니다. 난이도: 개발자용. 라이선스: Apache-2.0. GitHub 별 33510개, 최근 갱신 2026-12-11 (2026-12-13 확인).",
+      "fresh": "GitHub",
+      "date": "2026-12-13",
+      "url": "https://github.com/getzep/graphiti"
     }
   ]
 }
