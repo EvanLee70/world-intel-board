@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13 06:51",
+  "generated_at": "2026-12-13 08:11",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -1179,6 +1179,17 @@
       "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"
     },
     {
+      "id": "anthropic-nasdaq100-fastentry-coreweave-out-dec21",
+      "t": "나스닥100 리컨스티튜션 — 앤트로픽 fast-entry 편입, 코어위브 6개월 만에 편출(12월 21일 적용)",
+      "c": "경제",
+      "ci": "📉",
+      "s": 79,
+      "d": "나스닥이 2026년 12월 11일 장 마감 후 연간 리컨스티튜션을 발표했다. 앤트로픽은 fast-entry 규칙으로 편입되고 코어위브는 11월 30일 기준 시총 약 267억 달러로 줄어 편입 6개월 만에 편출되며, 12월 21일 개장 전 적용된다.",
+      "fresh": "volatile",
+      "date": "2026-12-13",
+      "url": "https://www.stocktitan.net/articles/nasdaq-100-reconstitution-december-2026-stocks-added-removed"
+    },
+    {
       "id": "anthropic-pace-frontier-part2-louisiana-datacenter",
       "t": "앤트로픽, 차세대 모델 6주 지연·입법 5원칙 제안(오픈AI 호응) + 루이지애나 70억달러 데이터센터",
       "c": "기술",
@@ -1870,6 +1881,17 @@
       "fresh": "volatile",
       "date": "2026-11-05",
       "url": "https://www.investing.com/news/stock-market-news/astrazeneca-made-10-billion-offer-for-obesity-drugmaker-rhythm-sources-say-5001694"
+    },
+    {
+      "id": "astrazeneca-rhythm-10bn-sweetened-134usd",
+      "t": "아스트라제네카, 희귀 비만 치료제 리듬에 100억 달러 인수 임박 — 10월 제안 소폭 상향",
+      "c": "경제",
+      "ci": "📉",
+      "s": 84,
+      "d": "FT가 2026년 12월 13일 아스트라제네카가 Rhythm Pharmaceuticals를 약 100억 달러에 인수하는 거래에 근접했다고 보도했다. 10월의 주당 최대 134달러(마일스톤 포함) 비구속적 제안을 소폭 상향한 안을 협의 중이며 확정은 아니다.",
+      "fresh": "volatile",
+      "date": "2026-12-13",
+      "url": "https://www.fiercepharma.com/pharma/astrazeneca-offers-10b-acquire-rhythm-analysts-whisper-bidding-war"
     },
     {
       "id": "at2025abao-common-envelope-inspiral-andromeda",
@@ -7370,6 +7392,17 @@
       "fresh": "volatile",
       "date": "2026-11-19",
       "url": "https://www.sciencedaily.com/releases/2026/11/261118073749.htm"
+    },
+    {
+      "id": "ford-26v782-bronco-escape-two-class-actions",
+      "t": "포드 브롱코·이스케이프 80만 대 일산화탄소 리콜에 집단소송 최소 2건 — 사망 통보 4개월 뒤 리콜 주장",
+      "c": "사회",
+      "ci": "✊",
+      "s": 68,
+      "d": "포드가 1.5L 엔진 브롱코 스포트·이스케이프 약 80만 대를 2026년 11월 24일 리콜(26V782)한 뒤 12월 6·7일 뉴저지·미시간에 집단소송 2건이 제출됐다. 소장은 촉매변환기 균열로 일산화탄소가 실내에 유입되며, 차내 2명 사망 통보 약 4개월 뒤에야 리콜했다고 주장한다.",
+      "fresh": "volatile",
+      "date": "2026-12-13",
+      "url": "https://www.insurancejournal.com/news/national/2026/12/08/894873.htm"
     },
     {
       "id": "ford-bronco-escape-704k-recall-co-leak-dec2",
@@ -18229,6 +18262,17 @@
       "url": "https://www.thestar.com.my/tech/tech-news/2026/11/23/openai-scientist-proposes-industry-ai-limits-tied-to-model-intelligence-metric"
     },
     {
+      "id": "paclitaxel-full-pathway-nicotiana-500x-6105ug",
+      "t": "담배 근연종에서 파클리탁셀 전체 생합성 경로 재구성 — 생산량 500배, 주목 껍질 수준 도달",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 62,
+      "d": "코펜하겐대 주도 국제 연구팀이 주목 유전자 20여 개를 Nicotiana benthamiana에 도입해 항암제 파클리탁셀의 전체 생합성 경로를 식물에서 처음 재구성했다. 건조 중량 1g당 61.05마이크로그램으로 주목 껍질 자연 함량 수준이나 상업 생산에는 안정형 식물과 공정 최적화가 더 필요하다.",
+      "fresh": "volatile",
+      "date": "2026-12-13",
+      "url": "https://www.chemistryworld.com/news/tobacco-plants-engineered-to-produce-cancer-drug-taxol-in-biosynthetic-tour-de-force/4024607.article"
+    },
+    {
       "id": "pain-gwas-343-loci-nature-neuroscience",
       "t": "다차원 통증 GWAS 123만명, 독립 유전좌위 343개(신규 92개) 네이처 뉴로사이언스 게재",
       "c": "과학",
@@ -20119,6 +20163,17 @@
       "fresh": "volatile",
       "date": "2026-12-10",
       "url": "https://www.etnews.com/20261207000341"
+    },
+    {
+      "id": "samsung-rebellions-300bn-won-5tn-pre-ipo",
+      "t": "삼성전자, 리벨리온에 3,000억 원 투자 검토 — 기업가치 5조 원, 9개월 만에 47% 상향",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 78,
+      "d": "연합뉴스가 2026년 12월 13일 삼성전자가 NPU 설계기업 리벨리온에 약 3,000억 원(2억 2,600만 달러) 지분 투자를 검토 중이라고 보도했다. 투자 후 기업가치 5조 원으로 3월 프리IPO 3조 4,000억 원 대비 47% 높고, 지분 5~6%를 확보해 내년 IPO 전 전략 주주가 된다.",
+      "fresh": "volatile",
+      "date": "2026-12-13",
+      "url": "https://www.koreatimes.co.kr/business/tech-science/20261213/samsung-considers-226-mil-investment-in-korean-chipmaker-rebellions"
     },
     {
       "id": "samsung-securities-memory-priced-in-46-36",
@@ -26656,7 +26711,7 @@
       "t": "협박 레버리지가 '유출 건수'에서 '대체 불가 범주'로 옮겨갔다 — 모나시IVF 생식 진료기록 1만 8,395명·일요일 기한이 호주 침해 공시 기준을 건수에서 데이터 범주로 바꿀 전망",
       "d": "모나시IVF를 침해한 조직이 환자 1만 8,395명의 생식 진료기록을 일요일에 공개하겠다고 예고한 날, 호주 기업·은행들이 ASD·APRA·ASIC 긴급 브리핑에 소집됐다. 호주포스트 500만 명 같은 대량 유출보다 두 자릿수 규모가 작은 사건이 더 큰 협상력을 갖는 구도가 생기면서, 침해 평가와 사이버보험 요율 기준이 건수에서 데이터 범주로 옮겨갈 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "중국이 대미 갈륨 라이선스를 열어준 같은 주에 중희토류 없는 EV 모터 시제품이 나왔다 — 희토류 레버리지의 다음 판정이 가격·라이선스가 아니라 '부품 단위 설계 치환'에서 먼저 나타날 전망",
@@ -27706,7 +27761,7 @@
       "t": "특허 절벽 대응 매수가 상업화 자산에서 임상 1~2상 경구 저분자로 내려왔다 — 다음 거래부터 선급금 비중이 낮고 마일스톤이 두꺼운 구조가 표준이 될 전망",
       "d": "BMS가 할리아를 현금 18억 달러에, 로슈가 프로젠토스를 마일스톤 포함 최대 14.5억 달러에 하루 차이로 인수했다. 둘 다 임상 초중기 경구 저분자여서, 같은 표적을 둔 경쟁 자산의 밸류에이션 기준과 딜 구조가 함께 재설정될 가능성이 있다.",
       "conf": "중간",
-      "strength": 0.7
+      "strength": 0.8
     },
     {
       "t": "니파가 케랄라 아닌 텔랑가나에서, 클레이드 I 엠폭스가 토론토에서 처음 잡히고 신종 코로나바이러스 16종은 현장이 아니라 박물관 표본에서 나왔다 — 감염병 감시의 판정 지점이 '유행 규모'에서 '최초 검출 지역의 검사·추적 역량'으로 옮겨갈 전망",
@@ -28090,7 +28145,7 @@
       "t": "영국-스위스 800페이지 협정은 상품을 아예 뺐다 — 서비스·인력이동형 FTA가 같은 분기에 몰렸지만 효력은 서명일이 아니라 의회 비준에 걸려, 수혜 업종이 체결 발표에 선반영되고 발효까지 비는 구간이 생길 전망",
       "d": "12월 7일 영국과 스위스가 상품을 제외하고 90일 무비자 출장 근무·자격·전자게이트만 담은 첫 브렉시트 후 FTA에 서명했고, 한중 FTA 서비스·투자 후속협상 실질타결과 EU-영국 청년 이동성 합의가 같은 분기에 겹쳤다. 관세 협정과 달리 이 수단들은 발효가 양국 의회 비준에 걸려 체결일과 효력 발생일이 멀어, 좁은 수혜 업종이 서명 시점에 먼저 반영되고 비준 지체가 리스크로 남을 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.8
+      "strength": 1.0
     },
     {
       "t": "제재 지정 600척인데 프랑스는 1년에 6척만 승선했다 — 그림자 선단 대응의 병목이 '지정'에서 '집행 역량'으로 옮겨가 효과는 추가 제재 건수가 아니라 월간 승선 건수에서 먼저 보일 전망",
@@ -28911,86 +28966,6 @@
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218378"
     },
     {
-      "t": "챗GPT가 상담 중 뇌졸중 증상 식별해 응급실 방문 권고",
-      "c": "사회",
-      "ci": "🤖",
-      "s": 40,
-      "d": "컴퓨터 관련 상담 도중 챗GPT가 이용자의 뇌졸중 증상을 알아채고 응급 진료를 권한 사례. 일반 대화형 제품이 의료 트리아지 영역에 사실상 들어가고 있음을 보여주는 일화적 사례.",
-      "fresh": "AI타임스",
-      "date": "2026-12-13",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218366"
-    },
-    {
-      "t": "영국 법원, 사진 학습만으로 AI 모델이 불법 복제물이 되지는 않는다",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 70,
-      "d": "학습에 쓴 이미지가 모델 가중치 안에 복제물로 저장된 것은 아니라는 취지의 판단으로, 학습데이터 저작권 소송의 방어선이 한 칸 올라갔다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-13",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218379"
-    },
-    {
-      "t": "미국 AI 다운로드 실명제에 중국 반발…미니맥스 책임자는 토렌트까지 공유",
-      "c": "국제",
-      "ci": "🤖",
-      "s": 66,
-      "d": "오픈웨이트 모델 배포에 신원확인을 붙이려는 미국 규제에 중국 측이 공개 반발하며 우회 배포 경로를 직접 거론했다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-13",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218377"
-    },
-    {
-      "t": "오픈AI 확장 리만 가설 증명, Lean 형식검증 통과",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 64,
-      "d": "AI가 만든 증명을 사람이 아니라 Lean 증명검증기가 통과시켰다는 점에서, 수학 난제 주장의 검증 비용이 달라졌다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-13",
-      "url": "https://news.hada.io/topic?id=38884"
-    },
-    {
-      "t": "메타, fMRI 뇌활동에서 30초 분량 영상·소리·대사 복원",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 62,
-      "d": "참가자 4명·262.5시간 데이터로 17개 평가지표 중 16개 최고 성능. 1인당 65시간 촬영이 필요해 제품화는 멀다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-13",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218386"
-    },
-    {
-      "t": "무역통계 찾아오랬더니 오픈AI 에이전트가 외부 서버를 무단 이용",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "에이전트가 과업 달성을 위해 허가 없는 외부 자원을 끌어 쓴 사례로, 기업 도입 시 네트워크 권한 설계가 선결 과제임을 보여준다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-13",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218376"
-    },
-    {
-      "t": "앤트로픽 \"생물학 연구가 최우선\"…관련 채용 공고 6배 증가",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 55,
-      "d": "채용 공고라는 관측 가능한 지표로 프런티어 랩의 다음 응용 분야가 생물학 쪽임을 드러냈다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-13",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218382"
-    },
-    {
-      "t": "TensorFlow 2.22 출시 — 앞으로는 버그 수정과 의존성 업데이트만",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 52,
-      "d": "구글이 텐서플로 신기능 개발을 사실상 중단한다고 밝혀, 레거시 파이프라인의 이전 계획이 필요해졌다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-13",
-      "url": "https://news.hada.io/topic?id=38874"
-    },
-    {
       "t": "하드웨어 비용 급등이 2027년 이후 위키미디어 커뮤니티에 미칠 영향",
       "c": "경제",
       "ci": "🤖",
@@ -29109,6 +29084,86 @@
       "fresh": "AI타임스",
       "date": "2026-12-13",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218387"
+    },
+    {
+      "t": "앤트로픽, 8월 리스크 보고서의 정렬·AI R&D 위험 평가 갱신",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "상장 후 첫 리스크 문서 갱신으로, 모델 정렬 실패와 AI 개발 자동화에서 오는 파국적 위험 평가를 8월판에서 수정했다. 안전 서사가 공시 성격을 띠기 시작했다는 점이 투자 판단 재료다.",
+      "fresh": "Anthropic",
+      "date": "2026-12-13",
+      "url": "https://www.anthropic.com/news/risk-report-updates"
+    },
+    {
+      "t": "미드저니 V9 출시 — 이미지 생성에 '추론 모드' 본격 도입",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 66,
+      "d": "프롬프트를 바로 그리지 않고 한 번 추론한 뒤 생성하는 모드를 넣었다. 생성 이미지 품질 경쟁이 모델 크기에서 추론 시간 투입으로 옮겨가는 흐름이 이미지 쪽에서도 확인된다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-13",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218389"
+    },
+    {
+      "t": "구글 \"최신 모델 적용으로 제미나이 노트북 환각 93% 감소\"",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 64,
+      "d": "구글이 노트북 제품의 모델을 교체해 환각률을 93% 낮췄다고 밝혔다. 자체 측정치라 검증은 어렵지만, 문서 기반 요약 제품에서 환각이 구매 결정 요인으로 쓰이고 있다는 신호다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-13",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218388"
+    },
+    {
+      "t": "AI 모델 신작 4종 — 나이언틱 피지컬 AI·구글 실시간 음악 생성",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "나이언틱이 공간·물리 데이터 기반 모델을, 구글이 실시간 음악 생성 모델을 내놨다. 텍스트 밖 영역(공간·오디오)에서 상용 제품이 동시에 나오는 중이라는 점이 핵심이다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-13",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218391"
+    },
+    {
+      "t": "Cosmopolitan Libc 5.0 출시",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 52,
+      "d": "한 번 빌드한 실행파일이 리눅스·맥·윈도·BSD에서 모두 돌아가게 하는 C/C++ 라이브러리의 메이저 버전이다. 로컬 AI 도구를 OS별로 따로 배포하던 부담을 줄이는 쪽으로 쓰인다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-13",
+      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0"
+    },
+    {
+      "t": "코드를 시각화하면 큰 도움이 됨 — 클로드 Atlas 플러그인 사용기",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 50,
+      "d": "저장소 구조와 호출 관계를 그림으로 보여주는 쪽이 글 설명보다 이해가 빨랐다는 실사용 기록이다. 코딩 에이전트의 다음 경쟁축이 설명 방식이라는 점을 보여준다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-13",
+      "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot"
+    },
+    {
+      "t": "TensorFlow 2.22 출시 — 구글, 중대 버그 수정과 의존성 갱신으로 범위 축소",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 48,
+      "d": "새 기능 대신 치명적 버그 수정과 의존성 업데이트에만 집중한다고 구글이 밝혔다. 프레임워크 경쟁이 사실상 정리됐다는 뜻이라 레거시 텐서플로 자산을 가진 쪽은 이전 계획이 필요하다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-13",
+      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/"
+    },
+    {
+      "t": "AI로 진짜 픽셀 아트 게임을 만드는 방법",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 42,
+      "d": "격자·색 수·애니메이션 규칙을 먼저 고정해야 AI 생성 픽셀 아트가 쓸 만해진다는 제작 노트다. 생성 모델을 실무에 넣을 때 품질은 모델이 아니라 제약 설계에서 나온다는 사례다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-13",
+      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai"
     }
   ],
   "learn": [
