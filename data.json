@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13 13:32",
+  "generated_at": "2026-12-13 14:54",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -4763,6 +4763,17 @@
       "fresh": "volatile",
       "date": "2026-11-14",
       "url": "https://decrypt.co/382816/coinbase-joins-circle-ripple-with-final-occ-approval-for-federal-trust-bank-charter"
+    },
+    {
+      "id": "coinbase-staking-not-security-washington-4m",
+      "t": "워싱턴주 행정법판사, 12월 10일 코인베이스 스테이킹은 증권 아니라고 판단…400만 달러 과징금 기각",
+      "c": "경제",
+      "ci": "📉",
+      "s": 74,
+      "d": "워싱턴주 행정법판사 Terry A. Schuh가 2026년 12월 10일 코인베이스의 프로토콜 스테이킹은 주 증권법상 증권이 아니라며 DFI가 2023년 6월 제기한 400만 달러 과징금과 중지명령을 기각했고, 20일 내 국장 재심사 청구가 가능해 아직 최종은 아니다.",
+      "fresh": "volatile",
+      "date": "2026-12-13",
+      "url": "https://www.cryptotimes.io/2026/12/11/coinbase-wins-washington-staking-case-judge-sets-aside-4m-fine/"
     },
     {
       "id": "coles-cyber-incident-acsc-investigation",
@@ -9746,6 +9757,17 @@
       "fresh": "volatile",
       "date": "2026-12-10",
       "url": "https://pccentral.net/hygon-dcu-4g-domestic-high-end-gpu-super-node-december-2026/"
+    },
+    {
+      "id": "hylo-hyusd-986m-flashloan-10pct-bounty",
+      "t": "솔라나 DeFi 하일로, 12월 11일 플래시론 12초에 hyUSD 986만 달러 소각…공격자에 10% 바운티 제안",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 70,
+      "d": "솔라나 기반 하일로의 Earn Pool에서 hyloSOL 실시간 환율과 저장 환율 격차(약 13%)를 이용한 플래시론 11건이 12초 만에 hyUSD 986만 달러를 소각했고, 하일로는 13분 뒤 긴급 정지 후 48시간 내 90% 반환 조건으로 10% 바운티를 내걸었다.",
+      "fresh": "volatile",
+      "date": "2026-12-13",
+      "url": "https://coingape.com/solana-defi-protocol-hylo-loses-9-86m-in-flash-loan-exploit/"
     },
     {
       "id": "hyperglycemia-igf1-cd8-tcell-tumor-slowdown",
@@ -14863,6 +14885,17 @@
       "url": "https://en.sedaily.com/society/2026/11/05/meta-draws-58-billion-in-orders-for-15-billion-bond-sale-20261105"
     },
     {
+      "id": "meta-cjeu-final-dismissal-c496-23p-rfi",
+      "t": "EU 최고법원, 12월 10일 메타 상고 2건 전부 기각…\"무관한 문서 다수여도 위원회 자료요구 적법\"",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 74,
+      "d": "EU 사법재판소가 2026년 12월 10일 메타 플랫폼스 아일랜드의 상고 C-496/23 P·C-497/23 P를 기각하며 유럽위원회가 키워드 검색으로 추출한 내부 문서를 요구할 수 있고 상당수가 무관해도 적법하다고 판시했고, 이 판결은 상소 불가능한 최종 판결이다.",
+      "fresh": "volatile",
+      "date": "2026-12-13",
+      "url": "https://thenextweb.com/news/meta-eu-top-court-antitrust-data-demands"
+    },
+    {
       "id": "meta-class-c-pause-calstrs-pfa-delaware",
       "t": "메타, 600억 달러 조달용 클래스C 무의결권주 발행 잠정 중단 — CalSTRS·PFA 델라웨어 소송에 4월 재판",
       "c": "경제",
@@ -18482,6 +18515,17 @@
       "url": "https://www.benzinga.com/m-a/26/11/63553801/palo-alto-networks-acquisition-spree-continues-during-44-billion-crowdstrike-zscaler-cybersecurity-megadeal"
     },
     {
+      "id": "panama-canal-neopanamax-draft-49ft-dec27",
+      "t": "파나마운하, 12월 27일부터 네오파나막스 흘수 50→49피트 축소…기록상 가장 건조한 11월",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 83,
+      "d": "파나마운하청이 12월 2일자 Advisory A-44-2026으로 네오파나막스 갑문 최대 허용 흘수를 50피트에서 49피트로 낮춘다고 공지했고, 시행일은 12월 27일이며 사유는 기록상 가장 건조했던 11월 이후의 가툰호 수위다.",
+      "fresh": "volatile",
+      "date": "2026-12-13",
+      "url": "https://www.icis.com/explore/resources/news/2026/12/03/11244524/panama-canal-to-lower-draft-limits-on-27-december-after-dryest-november-on-record/"
+    },
+    {
       "id": "pangram-50m-series-a-a16z-250m",
       "t": "AI 텍스트 탐지 스타트업 팬그램, a16z 주도 5,000만 달러 시리즈A…5개월 만에 기업가치 5배 2억 5,000만 달러",
       "c": "기술",
@@ -20713,6 +20757,17 @@
       "fresh": "volatile",
       "date": "2026-12-05",
       "url": "https://www.financemagnates.com/forex/sec-sues-freedom-holding-and-ceo-timur-turlov-over-alleged-4-billion-stock-execution-scheme-shares-plunge-45/"
+    },
+    {
+      "id": "section122-tariff-refund-class-31bn-cit",
+      "t": "섹션 122 관세 환급 집단소송, 12월 2일 미 국제무역법원 제기…원고 추산 환급 대상 310억 달러",
+      "c": "경제",
+      "ci": "📉",
+      "s": 78,
+      "d": "Liberty Justice Center가 12월 2일 수입업체 2곳을 대리해 1974년 무역법 섹션 122로 2~7월 징수된 10% 관세의 환급을 구하는 집단소송을 국제무역법원에 냈고, 5월 위법 판결의 환급 대상이 제소자 3곳으로 한정됐던 범위를 전체 납부 기업으로 넓히려는 시도다.",
+      "fresh": "volatile",
+      "date": "2026-12-13",
+      "url": "https://www.insurancejournal.com/news/national/2026/12/04/894576.htm"
     },
     {
       "id": "section232-battery-ess-probe-scope-dec11-comments-jan6",
@@ -23487,6 +23542,17 @@
       "url": "https://www.sec.gov/Archives/edgar/data/0001403568/000110465926134325/ulta-ex99d1.htm"
     },
     {
+      "id": "umass-vibrational-engineering-plastic-17pct",
+      "t": "UMass 애머스트, 원자 진동 경로 교란으로 플라스틱 열전도도 17% 저하…기공 없이 난연성까지",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 54,
+      "d": "UMass 애머스트 주도 연구팀이 원자 간 진동 전달 경로를 제한하는 'vibrational engineering'으로 폴리우레탄 하이브리드의 열전도도를 17% 낮추면서 밀도와 기계적 유연성을 유지하고 난연 거동까지 확보했다고 Materials Horizons에 보고했다.",
+      "fresh": "volatile",
+      "date": "2026-12-13",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235654.htm"
+    },
+    {
       "id": "umd-synthetic-dimension-photonic-qubits",
       "t": "메릴랜드대, 광섬유 링 2개로 '합성 차원' 구현 — 물리 구조 하나에 여러 큐비트(Nature Physics)",
       "c": "과학",
@@ -25865,6 +25931,12 @@
       "strength": 1.0
     },
     {
+      "t": "AI 개발 속도를 늦추는 같은 행위가 한쪽에서는 법으로 의무화되고 다른 쪽에서는 담합으로 제소됐다 — 안전 공동성명의 문구와 서명 방식이 반독점 방어를 기준으로 다시 쓰일 전망",
+      "d": "캘리포니아 SB 27이 대형 AI 기업에 의무 대기기간과 연산자원 제한 명령을 부과하려는 사이, N.D. Cal. 집단소송은 앤트로픽·오픈AI·스페이스X AI·구글이 개발 속도를 늦추기로 담합했다고 주장하며 2026년 7월 'Pacing the Frontier' 공개서한을 증거로 든다. 12월 분리 요청 기각으로 4사 공동피고·공동 증거개시가 유지됐고, 같은 달 앤스로픽은 자사 위험등급 상향으로 훈련 런을 실제 연기했다. 자율 속도제한이 규제 의무와 담합 혐의 사이에 동시에 놓이면서, 공동성명의 작성 방식과 랩들의 입법 지지 동기가 안전 논거가 아니라 소송 방어 논거로 설명되기 시작할 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.8
+    },
+    {
       "t": "프런티어 랩의 '속도 제한' 약속이 주법 조문으로 옮겨졌다 — 규제 수단이 모델 평가·공개에서 '연산자원 배분 명령'으로 바뀌고, 기준선(10^25 FLOP) 선택이 랩 간 비대칭 규제로 작동할 전망",
       "d": "캘리포니아 SB 27이 연 10억 달러 이상을 첨단 AI에 쓰는 기업에 신모델의 차세대 개발 투입 전 의무 대기기간을 부과하고 CalOES에 48시간 내 연산자원 제한 명령 권한을 주면서, 앤트로픽의 자체 14일 대기·의회 RSI 60~90일 요청과 오픈AI의 퍼플렉서티 공통선 제안이 처음으로 성문 규범의 형태를 얻었다. 규제의 작용점이 모델 출시 시점의 평가·공개에서 개발 단계의 연산자원 배분으로 이동하므로, 기준선 수치 자체가 랩별로 유불리가 갈리는 경쟁 변수로 다뤄질 가능성을 전망한다.",
       "conf": "중간",
@@ -26427,6 +26499,12 @@
       "d": "유럽 슈퍼마켓 냉장설비 2차 해킹, 재난경보 앱 해킹, 바이낸스 63억 달러 탈취, 대통령 전용기 탑승자 정보 노출, 한양증권 그룹웨어 경유 해킹이 겹치며 공격 표적이 물리·공공 인프라로, 침입 경로가 외부 솔루션으로 확산될 가능성을 전망한다. 2026-12-04 갱신: 국책은행(산업은행)의 퇴직연금·뱅킹 시스템에서 비정상 외부접근이 확인돼 표적이 민간 금융사에서 정책금융기관의 자금·연금 운용계로 올라갔다.",
       "conf": "낮음~중간",
       "strength": 1.0
+    },
+    {
+      "t": "바이아샛의 26억 달러 주계약 뒤에 실제로 들어간 돈은 4억 달러였다 — LEO 성단 계약의 판정 기준이 발표 상한 금액이 아니라 '확정분 대 조건부분 비율'로 옮겨갈 전망",
+      "d": "바이아샛이 D2D 합작사 에콰티스로부터 최대 26억 달러 주계약을 받았으나 양사 초기 출자는 각 2억 달러이고, 초기 160기에서 최대 2,800기로 가는 확장은 제3자 통신사 참여가 전제다. 같은 구조가 아마존 레오의 확정 28회 대 옵션 70회 초과 계약과 세슘아스트로의 737기 성단 발표(궤도 실적 1기)에서도 반복돼, LEO 성단 사업의 평가 단위가 발표된 상한 금액·위성 수에서 확정 재원 비율과 외부 참여자 확보 여부로 내려올 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.7
     },
     {
       "t": "2주 만에 데이터센터 냉각업체 인수가 세 건 — AI 자본지출의 병목이 전력에서 '열'로 옮겨가며 2027년 냉각 캐파가 지분으로 선점될 전망",
@@ -27218,7 +27296,7 @@
       "t": "일본 3대 안보문서 시한은 12월 말인데 멈춘 것은 전략이 아니라 재원이다 — 결과가 '집단적 회복력' 문구가 아니라 방위력정비계획 숫자의 유무에서 갈릴 전망",
       "d": "일본 정부가 국가안전보장전략·국가방위전략·방위력정비계획을 예정보다 수년 앞당겨 2026년 12월 말까지 개정하는데, 전문가 회의 권고 발표가 12월 9~11일께로 밀리고 방위재원 조달을 둘러싼 연립 내 논의가 멈췄다. 같은 내각은 11월 21일 21조 3,000억엔 경기대책을 각의 의결했고 한 보도는 다카이치 총리가 안보문서보다 감세를 우선했다고 규정한다. 비핵 제약 완화 검토 보도에는 중국 국방부가 반발했다. 따라서 남은 3주의 판정이 NSS 문구보다 방위력정비계획에 재원·금액이 들어가는지에서 먼저 날 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.8
+      "strength": 0.9
     },
     {
       "t": "17개 주 실업보험 시스템이 공격받아 7~9개 주 신청 포털이 내려간 주에 신규 청구 19만 3,000건이 찍혔다 — 다음 몇 주의 주간 청구 수치는 노동시장이 아니라 '창구 가동률'을 반영할 전망",
@@ -27356,7 +27434,7 @@
       "t": "12월 임시국회 한 회기에 겹친 수요 규제 만료와 공급 입법 — 결정이 같은 달에 두 방향으로 내려질 전망",
       "d": "10·15 대책으로 지정된 서울 25개 자치구·경기 12개 시군구의 토지거래허가구역이 2026년 12월 31일 만료되고 정부는 이달 중 연장 여부를 결정하는데, 같은 약 30일 회기에서 여당은 도시정비법·도시재정비촉진법의 연내 처리를 추진한다. 수요 억제와 공급 완화가 같은 구역을 대상으로 같은 달에 결정되면서, 정비사업 섹터의 판정 변수가 법안 통과 여부가 아니라 두 결정의 조합으로 좁혀질 가능성을 전망한다.",
       "conf": "낮음~중간",
-      "strength": 0.8
+      "strength": 0.9
     },
     {
       "t": "방산기업이 국방 AI를 '지분으로 사는' 대신 '인프라로 짓는' 쪽을 택했다 — 다음 확인점은 발표 규모가 아니라 민간 구축·군 사용의 계약 형태와 전력 접속 일정에서 나올 전망",
@@ -29257,116 +29335,6 @@
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218378"
     },
     {
-      "t": "사카나 AI, 물리 데이터만 보고 시뮬레이터를 직접 만드는 AI 공개",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 63,
-      "d": "관측된 물리 데이터에서 시뮬레이션 코드를 생성해 실험 없이 예측하게 하는 접근, 로봇·제조 쪽 데이터 부족 문제를 우회하려는 시도",
-      "fresh": "AI타임스",
-      "date": "2026-12-13",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218390"
-    },
-    {
-      "t": "AI 크롤러 탐지량이 검색엔진 크롤러의 약 2배 (2026년 11월)",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 61,
-      "d": "웹디코이 집계에서 AI 학습·검색용 크롤러 탐지가 전통 검색엔진 크롤러를 거의 두 배로 앞질러, 콘텐츠 사업자의 접근 차단·과금 협상 근거로 쓰일 수치",
-      "fresh": "GeekNews",
-      "date": "2026-12-13",
-      "url": "https://news.hada.io/topic?id=38758"
-    },
-    {
-      "t": "CLI-Anything — 소스·API 문서에서 CLI를 자동 생성해 에이전트가 기존 앱을 조작",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "기존 애플리케이션에 명령줄 인터페이스를 만들어 붙여 AI 에이전트가 GUI 없이 제어하게 하는 도구",
-      "fresh": "GeekNews",
-      "date": "2026-12-13",
-      "url": "https://news.hada.io/topic?id=38774"
-    },
-    {
-      "t": "깃허브 코파일럿 코드리뷰에 심각도 필터 추가",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 54,
-      "d": "저장소 설정에서 PR 리뷰 코멘트를 심각도별로 걸러낼 수 있게 돼, 자동리뷰 노이즈로 리뷰가 묻히는 문제를 줄이려는 변경",
-      "fresh": "GeekNews",
-      "date": "2026-12-13",
-      "url": "https://news.hada.io/topic?id=38779"
-    },
-    {
-      "t": "5MB 러스트 단일 바이너리로 10.8ms 만에 에이전트 코드 보안 스캔",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 56,
-      "d": "코드 분석·시크릿 탐지·CVE 점검·에이전트 감사를 한 번의 패스로 처리한다고 주장하는 러스트 도구, AI 에이전트가 쓴 코드 검사 용도",
-      "fresh": "GeekNews",
-      "date": "2026-12-13",
-      "url": "https://news.hada.io/topic?id=38787"
-    },
-    {
-      "t": "SKT, 뉴립스·CIKM에 초개인화 AI 추천 논문 연속 채택",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 52,
-      "d": "통신사 자체 추천모델 연구가 상위 학회에 잇따라 채택, 국내 통신사의 AI 연구 인력·성과 지표로 참고할 신호",
-      "fresh": "AI타임스",
-      "date": "2026-12-13",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218393"
-    },
-    {
-      "t": "거대 파운데이션 모델 속 '잠재 지식'을 끌어내 활용하는 방법 정리",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 57,
-      "d": "모델이 이미 가지고 있으나 겉으로 안 나오는 능력을 추출·활용하는 기법을 종합한 논문, 추가 학습 없이 성능을 올리는 쪽 근거",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-13",
-      "url": "https://huggingface.co/papers/2612.17246"
-    },
-    {
-      "t": "PyRUA-Coder 1.0 — 실시간 오픈월드 로봇 사용 에이전트",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 55,
-      "d": "정해진 환경이 아닌 열린 환경에서 로봇 작업을 실시간 수행하는 에이전트, 피지컬 AI 쪽 코드 생성 접근",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-13",
-      "url": "https://huggingface.co/papers/2612.17172"
-    },
-    {
-      "t": "Qwen-SVG — 코드 표현만으로 영상·언어·오디오 생성을 통합",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 56,
-      "d": "픽셀·파형 대신 순수 코드 표현을 공통 중간언어로 써서 세 양식 생성을 한 모델로 묶으려는 시도",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-13",
-      "url": "https://huggingface.co/papers/2612.15631"
-    },
-    {
-      "t": "세레브라스, 싱킹머신스 '잉클링 2 스몰'을 초당 2,000토큰으로 제공",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 74,
-      "d": "12월 11일 시작된 한정 프리뷰(1월 13일까지)로 출시 당일 기준 최속 GPU 사업자의 6배 속도, 2만 토큰 추론·출력이 약 10초. 가격은 입력 100만 토큰당 0.19달러·출력 1.50달러, OpenAI 호환 API로 텍스트·이미지 에이전트에 연결",
-      "fresh": "Cerebras",
-      "date": "2026-12-13",
-      "url": "https://www.unite.ai/cerebras-starts-limited-cloud-preview-for-inkling-2-small/"
-    },
-    {
-      "t": "구글 \"최신 모델 적용으로 제미나이 노트북 환각 93% 감소\"",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 68,
-      "d": "노트북 계열 제품에 최신 모델을 적용해 근거 없는 서술이 크게 줄었다는 자체 측정치. 사내 문서 요약·RAG 용도로 쓰는 쪽에서 재검증할 만한 수치",
-      "fresh": "AI타임스",
-      "date": "2026-12-13",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218388"
-    },
-    {
       "t": "[AI 모델 신작] 나이언틱 피지컬 AI·구글 실시간 음악 생성 등 4종",
       "c": "기술",
       "ci": "🤖",
@@ -29455,6 +29423,116 @@
       "fresh": "Hugging Face Daily Papers",
       "date": "2026-12-13",
       "url": "https://huggingface.co/papers/2612.17181"
+    },
+    {
+      "t": "구글, 제미나이 4 캐시 저장에 25% 추가 요금…2027년 1월 시행",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "프롬프트 캐싱 저장 비용에 25%를 더 받는 과금 변경. 긴 컨텍스트를 반복 호출하는 서비스는 내년 1월부터 단가 재계산이 필요함",
+      "fresh": "AI타임스",
+      "date": "2026-12-13",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218385"
+    },
+    {
+      "t": "뉴섬, 퇴임 앞두고 AI 규제 강화…재귀적 자기개선 제한·AI 해고 신고 의무화",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 70,
+      "d": "캘리포니아가 재귀적 자기개선(RSI) 제한과 AI로 인한 해고의 신고 의무를 함께 추진. 미국 내 AI 기업 본사가 몰린 주라 컴플라이언스 비용에 직접 작용",
+      "fresh": "AI타임스",
+      "date": "2026-12-13",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218395"
+    },
+    {
+      "t": "앤트로픽, 8월 리스크 리포트의 정렬·AI R&D 위험 평가 갱신",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 68,
+      "d": "자사 모델의 정렬 위험과 AI 연구개발 가속 위험 평가를 8월 보고서 대비 업데이트해 공개. 프런티어 랩이 스스로 밝힌 위험 등급 변화라 규제 논의의 기준선이 됨",
+      "fresh": "Anthropic",
+      "date": "2026-12-13",
+      "url": "https://www.anthropic.com/news/risk-report-updates"
+    },
+    {
+      "t": "\"12시간 만에 3D 게임 제작\"…GPT-6.3 아스트라에 쏟아지는 호평",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 64,
+      "d": "출시 직후 사용자들이 12시간 만에 3D 게임을 완성하는 등 장시간 코딩 과제에서 호평. 실사용 후기로 성능 주장이 1차 확인된 단계",
+      "fresh": "AI타임스",
+      "date": "2026-12-13",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218392"
+    },
+    {
+      "t": "미드저니 V9 출시, 이미지 생성에 '추론 모드' 도입",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "프롬프트를 바로 그리지 않고 먼저 추론해 지시를 해석하는 모드를 넣은 신버전. 복잡한 지시문 처리와 일관성 개선을 노림",
+      "fresh": "AI타임스",
+      "date": "2026-12-13",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218389"
+    },
+    {
+      "t": "Rethinking Search Agents — 가중치 대신 하네스를 재귀적으로 개선하는 탐색 에이전트",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 56,
+      "d": "모델 가중치를 건드리지 않고 에이전트를 감싸는 실행 하네스를 재귀적 자기개선으로 진화시키는 틀. 파인튜닝 없이 성능을 올리려는 접근",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-13",
+      "url": "https://huggingface.co/papers/2612.15230"
+    },
+    {
+      "t": "MiDiVLA — 다중 스케일 분리 잠재행동으로 시각·언어·행동 모델 사전학습",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 55,
+      "d": "로봇 행동을 여러 시간 스케일로 분리한 잠재표현으로 사전학습하는 방법. 행동 데이터가 부족한 로봇 학습의 비용 구조를 겨냥",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-13",
+      "url": "https://huggingface.co/papers/2612.16918"
+    },
+    {
+      "t": "Object Anchor — 객체 단위로 쪼갠 생성형 영상 렌더링의 규모 확장",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 54,
+      "d": "장면 전체가 아니라 개별 객체 인스턴스를 기준으로 영상을 생성해 제어 가능성을 높인 방법. 광고·게임 에셋 제작 쪽 활용을 노림",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-13",
+      "url": "https://huggingface.co/papers/2612.14777"
+    },
+    {
+      "t": "Code as Pixels — 언어모델이 쓴 프로그램으로 이미지 확산모델 품질 개선",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 52,
+      "d": "언어모델에 그림의 구성을 코드로 짜게 한 뒤 그 결과를 확산모델 생성에 끼워 넣는 구조. 구도·배치 오류를 줄이려는 시도",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-13",
+      "url": "https://huggingface.co/papers/2612.17346"
+    },
+    {
+      "t": "코드를 시각화하면 큰 도움이 됨 — Claude Atlas 플러그인 사용기",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 52,
+      "d": "저장소 구조와 컴포넌트 관계를 그림으로 뽑아 보니 텍스트 설명보다 파악이 빨랐다는 실사용 기록. 코딩 에이전트에 코드베이스를 이해시키는 실무 패턴",
+      "fresh": "GeekNews",
+      "date": "2026-12-13",
+      "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot"
+    },
+    {
+      "t": "StruC — 윤곽 잠재 흐름으로 구조화된 SVG 생성",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 50,
+      "d": "픽셀이 아니라 윤곽선의 잠재 흐름을 학습해 편집 가능한 벡터 그래픽을 생성. 로고·아이콘처럼 수정 전제 자산에 맞춤",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-13",
+      "url": "https://huggingface.co/papers/2612.15910"
     }
   ],
   "learn": [
