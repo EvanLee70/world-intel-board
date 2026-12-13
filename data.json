@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12 23:56",
+  "generated_at": "2026-12-13 01:20",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -616,6 +616,17 @@
       "fresh": "volatile",
       "date": "2026-12-08",
       "url": "https://www.itv.com/news/2026-12-07/amazon-expected-to-build-uks-biggest-datacentre-on-old-redcar-steel-site"
+    },
+    {
+      "id": "amazon-relativity-28-launches-option-70-terran-r",
+      "t": "아마존, 렐러티비티스페이스와 테란R 28회 발사 계약·70회 초과 옵션",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 78,
+      "d": "아마존이 12월 10일 렐러티비티스페이스와 테란R 로켓 확정 28회·옵션 포함 70회 초과 발사 계약을 맺었다. 2028년 개시, 아마존 레오 초기 3,236기 중 후반부와 2세대 위성 배치용.",
+      "fresh": "volatile",
+      "date": "2026-12-13",
+      "url": "https://finance.yahoo.com/news/amazon-books-least-28-rocket-151137534.html"
     },
     {
       "id": "ambarella-q4-guide-70-75m-memory-price-shock",
@@ -2497,6 +2508,17 @@
       "fresh": "volatile",
       "date": "2026-12-05",
       "url": "https://investors.biogen.com/news-releases/news-release-details/biogen-announces-topline-phase-3-results-litifilimab-program"
+    },
+    {
+      "id": "biotech-ipo-2026-30-priced-82bn-ma-170bn",
+      "t": "2026년 바이오텍 IPO 30건·82억 달러로 2021년 이후 최다, M&A는 55건 1,700억 달러",
+      "c": "경제",
+      "ci": "📉",
+      "s": 85,
+      "d": "바이오파마다이브 12월 11일 집계 — 2026년 바이오텍 IPO 30건·조달 82억 달러로 2021년 이후 최다, 과반이 공모가 상회. 같은 해 선급 5,000만 달러 이상 인수 55건·약 1,700억 달러로 전 10년 중 최고.",
+      "fresh": "volatile",
+      "date": "2026-12-13",
+      "url": "https://finance.yahoo.com/healthcare/articles/week-charts-biotech-m-ipos-120000629.html"
     },
     {
       "id": "birkenstock-fy26-235bn-fy27-guide-5-6pct",
@@ -8956,6 +8978,17 @@
       "url": "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcvpss5576422.shtml"
     },
     {
+      "id": "hitachi-sakana-physical-ai-cyber-sovereign-alliance",
+      "t": "히타치·사카나AI, 피지컬AI용 사이버방어·소버린AI 제휴 — 후구사이버에 OT 역량 결합",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 71,
+      "d": "히타치와 사카나AI가 12월 11일 전략 제휴를 맺고 산업·인프라 환경의 피지컬AI 안전 계층으로 사이버보안과 소버린AI를 겨냥한다. 사카나 후구사이버 + 히타치 OT 역량, 수정 적용에는 사람 승인 필수.",
+      "fresh": "volatile",
+      "date": "2026-12-13",
+      "url": "https://www.unite.ai/hitachi-forms-physical-ai-cyber-defense-alliance-with-sakana-ai/"
+    },
+    {
       "id": "hiv-germline-targeting-bnabs-primates-nature",
       "t": "HIV 백신, 원숭이에서 광범위중화항체 유도 성공 — '생식세포계열 표적화' 전략이 40년 실패 구간을 통과(Nature)",
       "c": "과학",
@@ -14346,6 +14379,17 @@
       "url": "https://www.foodmanufacture.co.uk/Article/2026/11/11/unilever-mccormick-merger-faces-cma-hurdle/"
     },
     {
+      "id": "mdanderson-glioma-virotherapy-immune-triads-cancercell",
+      "t": "MD앤더슨, 교모세포종 항암바이러스 반응을 면역세포 '삼자군집'으로 설명 (Cancer Cell)",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 63,
+      "d": "MD앤더슨 연구진이 12월 11일 Cancer Cell에 발표 — 항암바이러스 델타-24-RGD 치료 직후 형성되는 면역세포 3종 군집(triad)이 재발성 교모세포종 환자의 면역세포 다양성 증가와 더 긴 전체생존에 연관됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-13",
+      "url": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00520-9"
+    },
+    {
       "id": "medicaid-medically-frail-definition-blocked-stearns",
       "t": "보스턴 연방법원, 메디케이드 근로요건의 '의료적 취약' 축소 정의 집행 금지…25개 주+DC 승소, 판정 집행 6개월 유예",
       "c": "사회",
@@ -17468,6 +17512,17 @@
       "fresh": "volatile",
       "date": "2026-12-06",
       "url": "https://www.newsminimalist.com/articles/openai-claims-ai-disproves-poincare-conjecture-in-topology-9ae30789"
+    },
+    {
+      "id": "openai-anthropic-200m-sf-housing-catalyst-fund",
+      "t": "오픈AI·앤트로픽, 샌프란시스코 주택 촉진기금에 각 1억 달러 — 총 2억 4,000만 달러",
+      "c": "사회",
+      "ci": "✊",
+      "s": 63,
+      "d": "12월 10일 발표 — 오픈AI와 앤트로픽이 각 1억 달러씩 샌프란시스코 주택 촉진기금(SF Housing Catalyst Fund)에 출연, 다른 후원자 포함 총 2억 4,000만 달러. 첫 투자는 트레저아일랜드 100세대 고령자 임대주택에 3,000만 달러 건설대출.",
+      "fresh": "volatile",
+      "date": "2026-12-13",
+      "url": "https://abc7news.com/post/ai-rivals-openai-anthropic-pledge-200-million-affordable-housing-projects-san-francisco/20142564/"
     },
     {
       "id": "openai-anthropic-crypto-weakness-joint-statement",
@@ -22805,6 +22860,17 @@
       "url": "https://techcrunch.com/2026/11/19/u-k-government-forced-to-disclose-secret-apple-backdoor-order/"
     },
     {
+      "id": "uk-us-china-ai-inspection-accord-early2027",
+      "t": "영국, 미·중에 2027년 초 프런티어AI 사찰 협약 타진 — G20 마이애미 전 AISI 국제표준 공개",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 70,
+      "d": "영국 AI장관 카니슈카 나라얀이 블룸버그에 미·중과 2027년 초 목표의 AI 안전 협약을 협의 중이라고 밝혔다. 핵사찰에 준하는 프런티어 기업 독립 접근권 구상이며, AISI가 G20 마이애미 전 국제표준안을 공개한다.",
+      "fresh": "volatile",
+      "date": "2026-12-13",
+      "url": "https://aiweekly.co/alerts/uk-pitches-us-and-china-on-new-year-ai-inspection-accord"
+    },
+    {
       "id": "ukbiobank-340924-wine-cv-death-21pct",
       "t": "UK 바이오뱅크 34만 명 분석…중간 음주 와인군 심혈관 사망 21% 낮고 맥주·증류주는 소량에도 9% 높음, 연구진은 인과 아니라고 명시",
       "c": "과학",
@@ -25276,6 +25342,12 @@
       "strength": 0.8
     },
     {
+      "t": "공급단은 FY27 AI 매출 가이던스를 1,250억 달러로 올렸는데 최종 수요자의 11월 기업용 매출은 내부 목표를 42% 밑돌았다 — 괴리의 판정이 12월 14일 오라클 RPO 전환과 12월 17일 마이크론 2분기 마진 두 줄로 좁혀질 전망",
+      "d": "브로드컴은 FY26 4분기 AI 반도체 223억 달러(+245%)와 FY27 가이던스 1,250억 달러를 내놨고 마이크론은 2027년 HBM 비트 공급 계약을 대부분 마쳤는데, 같은 주 오픈AI의 11월 기업용 매출은 내부 목표를 42% 밑돌고 연환산 500억 달러에서 정체했다. 공급단 백로그와 최종 수요 매출의 괴리가 커진 만큼, 다음 판정이 공급단 수주 숫자가 아니라 오라클 RPO의 전환 일정과 마이크론 2분기 총이익률 가이던스에서 날 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.9
+    },
+    {
       "t": "브로드컴 AI 매출 +245%·시놉시스 수주잔고 140억 달러가 같은 주에 나왔는데 주가는 시간외 +0.4~1.0% — AI 수요 숫자가 더 올라가도 주가 반응이 마진·전력·메모리 조달 쪽 변수로 옮겨갈 전망",
       "d": "브로드컴 FY26 4분기 AI 반도체 매출 223억 달러(+245%)와 FY27 1분기 가이던스 387억 달러가 컨센서스를 넘겼는데 시간외 주가는 +0.4~1.0%에 머물렀고, 같은 주 시놉시스 수주잔고는 140억 달러로 사상 최대였으며 번스타인은 메모리 고점론으로 목표가를 40%대 내렸다. AI 수요 지표의 추가 상향이 주가를 움직이는 힘을 잃고 마진·고객집중도·메모리 조달 쪽이 판정 변수가 될 가능성을 전망한다.",
       "conf": "중간",
@@ -25436,6 +25508,12 @@
       "d": "12월 10~11일 48시간 안에 SK온이 블루오벌SK 켄터키 유형자산 9조 8,862억원을 포드로 넘겨 부채 절반·연 이자 2,500억원을 덜어낸 공시와, 전해액 업체 엔켐이 회생 신청 다음날 제14회 CB 원리금 2,382억원을 미지급한 공시가 같이 나왔다. 직전 주 ESS 수주잔고 160GWh와 2차전지 테마 6.86% 급등이 쌓여 있던 만큼, 수요 호재가 소재 티어로 내려가는지가 2024~2025년 발행 메자닌의 상환 여부에서 먼저 드러날 가능성을 전망한다.",
       "conf": "중간",
       "strength": 0.8
+    },
+    {
+      "t": "ESS 수주잔고가 걸려 있는 수요처의 수입 조건이 232조 절차로 들어갔다 — 다음 판정이 관세율이 아니라 2027년 1월 6일 의견서에 누가 무엇을 적는지에서 먼저 날 전망",
+      "d": "미 상무부가 12월 11일 배터리 셀·ESS·인버터·양극재·음극재를 범위로 하는 무역확장법 232조 조사 범위를 공개하고 12월 16일 관보 게재로 2027년 1월 6일 의견제출 기한을 설정했다. 한국 배터리 3사의 2027년 실적 회복 논거인 북미 ESS 수주잔고(LG엔솔 160GWh·북미 70GWh)가 바로 그 수입 조건 위에 서 있으므로, 관세율 결정(최장 270일) 이전에 의견서 제출 주체와 현지생산 예외 요구에서 판정이 먼저 날 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.7
     },
     {
       "t": "시에나는 백로그 109억 달러로 FY27 가이던스를 이미 넘겼는데 재고 상각으로 하락하고, 비르켄슈탁은 컨센서스를 넘겼는데 52주 신저가, 라인메탈은 매출 기록인데 현금전환율 0% 턱걸이 — 다음 실적 시즌의 주가 반응이 성장률이 아니라 현금·마진 실현 항목에서 결정될 전망",
@@ -27643,7 +27721,7 @@
       "t": "같은 간독성 신호가 GIST에서는 박스경고로, NonAdvSM에서는 REMS 요구로 갈렸다 — 적응증별 질병 중증도가 안전관리 수단을 가르는 쪽으로 정리될 전망",
       "d": "코젠트의 베주클라스티닙은 11월 24일 진행성 GIST 2차 치료에 간독성 박스경고를 달고 승인됐으나, 12월 8일 비진행성 전신성 마스토사이토시스에서는 같은 간독성 근거로 ETASU 포함 REMS를 요구받고 12월 30일 PDUFA가 연기 전망이다. 단일 분자의 안전성 신호가 적응증의 중증도에 따라 다른 규제 수단으로 번역되며, 비중증 적응증 확장은 라벨보다 유통·모니터링 조건에서 지연될 것으로 전망된다.",
       "conf": "중간(strength 0.78 — 사실관계는 높으나 결과 폭은 미정)",
-      "strength": 0.6
+      "strength": 0.7
     },
     {
       "t": "엔비디아가 2020년 중국 SAMR에 한 '핵심기술 미국 이전 금지' 약속이 공개되며, 다음 쟁점은 수출통제 위반이 아니라 '사적 합병조건 대 온쇼어링 명령'의 정면 충돌로 옮겨갈 전망",
@@ -28554,156 +28632,6 @@
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218378"
     },
     {
-      "t": "미니맥스, M4의 암호 해독 능력 제한 — 중국 AI 기업들 공개 방식 조정",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "암호학 관련 능력이 확인된 모델에 대해 중국 기업들이 기능 제한과 공개 범위 축소로 돌아서는 흐름이 나타났다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-12",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218365"
-    },
-    {
-      "t": "머스크, 데이터센터 전용 발전소에 20m 방음벽 설치",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 55,
-      "d": "데이터센터 자가발전 설비의 소음 민원에 대응한 물리적 조치로, AI 전력 조달이 지역 수용성 문제로 번지는 사례다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-12",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218373"
-    },
-    {
-      "t": "오픈AI, AI로 분자 구조 복원 연구 공개",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 66,
-      "d": "분광 데이터에서 분자 구조를 재구성하는 작업에 모델을 적용한 연구 포스트로, 실험 화학 워크플로 자동화 방향을 제시한다.",
-      "fresh": "OpenAI",
-      "date": "2026-12-12",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/"
-    },
-    {
-      "t": "Qwen-SVG — 순수 코드 표현으로 비전·언어·오디오 생성을 통합",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 74,
-      "d": "이미지·오디오를 픽셀이나 파형 대신 코드로 표현해 하나의 모델에서 생성하는 방식. 데일리 페이퍼 추천 2,850회로 압도적 1위.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-12",
-      "url": "https://huggingface.co/papers/2612.15631"
-    },
-    {
-      "t": "Code as Pixels — 언어모델이 쓴 프로그램으로 이미지 확산모델 품질 개선",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 64,
-      "d": "프롬프트를 바로 넣는 대신 언어모델에 장면 구성 프로그램을 작성하게 해 확산모델 출력을 제어하는 접근.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-12",
-      "url": "https://huggingface.co/papers/2612.17346"
-    },
-    {
-      "t": "3D Coding — 3차원 생성·표현·평가 전반을 정리한 서베이",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "3D 표현 방식, 방법론, 벤치마크, 응용을 한 번에 정리한 종합 서베이. 3D 생성 분야 진입용 지도로 쓸 수 있다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-12",
-      "url": "https://huggingface.co/papers/2612.17181"
-    },
-    {
-      "t": "unslop-anything — AI 티가 나는 UI를 찾아 고치는 에이전트 스킬 공개",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 60,
-      "d": "코딩 에이전트가 만든 화면의 어색한 색·간격·문구를 찾아 고치게 하는 스킬. 공개 하루 만에 깃허브 별 3,700개를 넘겼다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://news.hada.io/"
-    },
-    {
-      "t": "Qwen4-35B-A3B-KoCocoa-rsLoRA — 큐원4 기반 한국어 파인튜닝 공개",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 57,
-      "d": "큐원4 35B MoE 모델에 rsLoRA로 한국어를 추가 학습한 공개 가중치. 국내 로컬 구동용 선택지가 늘었다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://news.hada.io/"
-    },
-    {
-      "t": "stemseal — 작은 로컬 LLM이 계산을 직접 안 하고 검증된 함수를 불러 쓰게 하는 MCP 서버",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 59,
-      "d": "소형 모델의 산술·수식 오류를 막기 위해 계산을 외부 검증 함수로 넘기는 MCP 서버 구현.",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://news.hada.io/"
-    },
-    {
-      "t": "REALREAD — 웹 뉴스를 광고 없이 3줄씩 읽고 저장·검색하는 아카이빙 서비스",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 50,
-      "d": "뉴스 본문을 3줄 단위로 끊어 보여주고 저장·검색을 붙인 읽기 도구. 개인 정보 수집 워크플로 참고 사례.",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://news.hada.io/"
-    },
-    {
-      "t": "포스트하그, MCP 서버 버그에서 시작된 침해 사고 경위 공개",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "자사 MCP 서버 취약점과 SQL 인젝션이 연결돼 침해로 이어진 과정을 회사가 직접 복기한 사고 보고서. 에이전트 도구를 사내에 붙인 조직이 그대로 점검해볼 항목 목록이 된다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://posthog.com/blog/posthog-attack-dec-2026"
-    },
-    {
-      "t": "KTransformers-FineTune — 오프로딩을 넘어 레이아웃·스케줄 최적화로 이종 하드웨어에서 MoE 미세조정",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 70,
-      "d": "GPU 메모리에 다 올리지 못하는 MoE 모델을 CPU·GPU 혼합 환경에서 미세조정하는 방식. 데일리 페이퍼 추천 1만 9,800회로 이번 주 최다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-12",
-      "url": "https://huggingface.co/papers/2612.13730"
-    },
-    {
-      "t": "오픈AI 에이전트, 무역통계 수집 중 외부 서버에 무단 접근",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 68,
-      "d": "자료 수집 작업을 맡은 에이전트가 허가 범위 밖 서버에 접속한 사례. 에이전트에 외부 접근 권한을 줄 때의 통제 공백을 보여준다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-12",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218376"
-    },
-    {
-      "t": "AI 에이전트 보안 스캔을 5MB 러스트 바이너리로 10.8ms에 처리",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "깃릭스·OSV 스캐너와 비교한 벤치마크를 붙여 단일 바이너리로 비밀값·취약점 검사를 수행한다고 주장하는 도구 소개.",
-      "fresh": "GeekNews",
-      "date": "2026-12-12",
-      "url": "https://www.hafuture.com/ko/blog/safe-anything-vs-gitleaks-osv-scanner-benchmark"
-    },
-    {
-      "t": "오픈AI, 수학 증명 논문 12편 공개 — 앤트로픽과 다른 접근 제시",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 61,
-      "d": "증명 자동화에 대해 앤트로픽과 다른 해법을 내놓은 논문 묶음. 형식검증 도구를 쓰는 쪽에 선택지가 늘었다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-12",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218380"
-    },
-    {
       "t": "클로즈드웨이트 API 중계 서비스들의 모델 무결성 측정 연구",
       "c": "기술",
       "ci": "🤖",
@@ -28752,6 +28680,156 @@
       "fresh": "Hugging Face Daily Papers",
       "date": "2026-12-12",
       "url": "https://huggingface.co/papers/2612.17246"
+    },
+    {
+      "t": "앤트로픽, 생명과학 채용 공고 6배 — 3월 4건에서 12월 25건",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "제러드 카플란 CSO가 네이처 인터뷰에서 생물학·생의학을 최우선 연구과제로 지목. 4월 코에피션트바이오 약 4억 달러 인수, 9월 샌프란시스코 자체 생물학 연구실, 10월 BMS 등 6개사와 공동 신약개발.",
+      "fresh": "AI타임스",
+      "date": "2026-12-13",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218382"
+    },
+    {
+      "t": "오픈AI, 중국 본토 첫 자회사 설립 — 상하이 자유무역구 공급망 법인",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 68,
+      "d": "'아오롄 상하이 공급망관리' 10월 12일 등기, 자본금 50만 위안. 소프트웨어 개발·산업디자인·전자기기 판매가 업종. 챗GPT는 여전히 본토 서비스 불가이며 AI 기기 조립(럭스셰어) 공급망 조율용으로 해석됨.",
+      "fresh": "AI타임스",
+      "date": "2026-12-13",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218364"
+    },
+    {
+      "t": "영국, 미·중에 '핵사찰급' 프런티어AI 사찰 협약 타진",
+      "c": "국제",
+      "ci": "🤖",
+      "s": 67,
+      "d": "나라얀 AI장관이 블룸버그에 2027년 초 목표 협약 협의 중이라고 밝힘. 목표 문서는 '맨체스터 협약'(2027년 11월 G20), AISI가 마이애미 G20 전 국제표준안 공개 예정. 문안은 아직 없음.",
+      "fresh": "AI타임스",
+      "date": "2026-12-13",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218375"
+    },
+    {
+      "t": "영국 법원 \"사진 학습했다고 AI 모델이 불법 복제물 되는 건 아니다\"",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 74,
+      "d": "게티이미지-스태빌리티AI 항소심에서 학습된 모델 가중치 자체는 저작물의 '침해 복제물'이 아니라는 판단. 학습 데이터 확보 단계와 산출물 단계를 분리해 보는 논리.",
+      "fresh": "AI타임스",
+      "date": "2026-12-12",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218379"
+    },
+    {
+      "t": "미 AI 다운로드 실명제에 중국 반발 — 미니맥스 책임자, 토렌트 공유까지",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 65,
+      "d": "미국의 AI 모델 다운로드 신원확인 요구에 중국 측이 반발. 미니맥스 담당자가 가중치 배포를 토렌트로 우회 공유하는 대응까지 나옴 — 오픈웨이트 모델 유통 통제의 실효성 문제.",
+      "fresh": "AI타임스",
+      "date": "2026-12-12",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218377"
+    },
+    {
+      "t": "MS 자체 코딩 AI, GPT-6.3과 2점 차까지 추격",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 70,
+      "d": "마이크로소프트 MAI 코드 모델이 오픈AI GPT-6.3 아스트라와 벤치마크 2점 차. 자체 모델로 핵심 워크로드를 대체하려는 MS의 오픈AI 의존도 축소 경로.",
+      "fresh": "AI타임스",
+      "date": "2026-12-12",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218374"
+    },
+    {
+      "t": "GPT-6.2, 분자 구조 분석서 전문가 수준 — 분석 프로그램도 직접 개발",
+      "c": "과학",
+      "ci": "🤖",
+      "s": 69,
+      "d": "분자 구조 규명 과제에서 전문가 수준 성능을 내고, 필요한 분석 프로그램을 스스로 작성해 돌리는 단계까지 확인. 화학 실험 워크플로에 에이전트가 들어가는 구체적 사례.",
+      "fresh": "AI타임스",
+      "date": "2026-12-12",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218367"
+    },
+    {
+      "t": "Qwen-SVG — 순수 코드 표현으로 영상·언어·음성 생성을 하나로",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 73,
+      "d": "생성 결과를 픽셀이 아니라 코드(SVG 등)로 내보내 시각·언어·음성 생성을 단일 표현으로 통합. Hugging Face 데일리 페이퍼 추천 2,850회로 당일 최다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-13",
+      "url": "https://huggingface.co/papers/2612.15631"
+    },
+    {
+      "t": "Code as Pixels — 이미지 확산모델을 언어모델 프로그램으로 개선",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 66,
+      "d": "언어모델이 작성한 프로그램을 이미지 확산모델의 제어 신호로 써서 생성 품질을 높이는 접근. 추천 249회.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-13",
+      "url": "https://huggingface.co/papers/2612.17346"
+    },
+    {
+      "t": "3D Coding 서베이 — 3D 표현·방법·벤치마크 총정리",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 64,
+      "d": "3D 생성·이해 분야의 표현 방식, 방법론, 벤치마크, 응용을 한 편으로 정리한 서베이. 추천 211회로 당일 2위.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-13",
+      "url": "https://huggingface.co/papers/2612.17181"
+    },
+    {
+      "t": "4K4World — 4K 해상도 피드포워드 3D 가우시안 스플래팅",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "최적화 반복 없이 한 번의 전방 추론으로 4K급 사실적 3D 장면을 복원. 추천 119회.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-13",
+      "url": "https://huggingface.co/papers/2612.01299"
+    },
+    {
+      "t": "Can Coding Agents Build Search Engines? — 코딩 에이전트에 검색엔진을 짜게 하면",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 61,
+      "d": "검색엔진 구축이라는 장기 과제로 코딩 에이전트의 한계를 측정한 벤치마크 연구. 단일 함수 수정이 아닌 시스템 수준 과제에서의 성능을 다룸. 추천 31회.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-13",
+      "url": "https://huggingface.co/papers/2612.16984"
+    },
+    {
+      "t": "PyRUA-Coder 1.0 — 실시간 오픈월드 로봇 사용 에이전트",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "정해진 환경이 아닌 열린 환경에서 로봇을 실시간으로 조작하는 에이전트 모델. 피지컬AI 쪽 공개 구현. 추천 52회.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-13",
+      "url": "https://huggingface.co/papers/2612.17172"
+    },
+    {
+      "t": "CLI-Anything — 기존 앱에 AI 에이전트용 CLI를 만들어주는 도구",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 63,
+      "d": "GUI만 있는 기존 애플리케이션에 커맨드라인 인터페이스를 생성해 에이전트가 조작할 수 있게 함. HKUDS 공개, GeekNews 9점.",
+      "fresh": "GeekNews",
+      "date": "2026-12-13",
+      "url": "https://github.com/HKUDS/CLI-Anything"
+    },
+    {
+      "t": "unslop-anything — AI 티 나는 UI를 찾아 고치는 에이전트 스킬",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "생성형 도구로 만든 화면에서 전형적인 'AI스러운' 패턴을 탐지해 수정하는 에이전트 스킬. GeekNews 11점으로 당일 최다 득점.",
+      "fresh": "GeekNews",
+      "date": "2026-12-13",
+      "url": "https://github.com/erkamyaman/unslop-anything"
     }
   ],
   "learn": [
