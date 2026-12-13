@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13 10:53",
+  "generated_at": "2026-12-13 12:11",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -11904,6 +11904,17 @@
       "url": "https://runtimewire.com/article/moonshot-ai-kimi-k3-1-pro-weights"
     },
     {
+      "id": "kingdom-holding-riyad-bank-17pct-38bn-pif",
+      "t": "킹덤홀딩스, PIF로부터 리야드은행 지분 17%를 38억 달러에 인수하는 비구속 MOU 체결",
+      "c": "경제",
+      "ci": "📉",
+      "s": 82,
+      "d": "알왈리드 빈 탈랄의 킹덤홀딩스가 12월 12일 사우디 국부펀드 PIF와 리야드은행 지분 17%(6억 8,000만 주, 주당 21리얄, 총 142억 8,000만 리얄·약 38억 달러)를 사들이는 비구속 양해각서를 체결하고 12월 13일 공시했다. 성사 시 PIF 지분은 21.7%에서 4.7%로 줄어든다.",
+      "fresh": "volatile",
+      "date": "2026-12-13",
+      "url": "https://www.thenationalnews.com/business/banking/2026/12/13/saudis-kingdom-holding-signs-initial-pact-to-buy-17-of-riyad-bank-from-pif-for-38bn/"
+    },
+    {
       "id": "kioxia-22tn-buyback-25pct-us-ads-filing",
       "t": "키오시아 2.2조 엔(137억 달러) 자사주 매입…발행주식 25%·12월 21일 개시, 미국 ADS 상장 서류 동시 제출",
       "c": "경제",
@@ -19043,6 +19054,17 @@
       "url": "https://meduza.io/en/news/2026/11/19/putin-russia-refuses-to-negotiate-ceasefire-with-ukraine-after-strikes-on-crimean-bridge"
     },
     {
+      "id": "putin-sarmat-combat-duty-krasnoyarsk",
+      "t": "푸틴 \"사르마트 ICBM 전투임무 배치 완료\" — 12월 13일 국영방송 인터뷰",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 55,
+      "d": "푸틴 대통령이 12월 13일 국영 VGTRK 인터뷰에서 RS-28 사르마트 대륙간탄도미사일을 '두어 달 전' 전투임무에 배치했다고 밝혔다. 사거리 3만 5,000km 이상으로 알려졌고 배치 지역은 5월 전략미사일군 사령관이 언급한 크라스노야르스크로 지목된다.",
+      "fresh": "volatile",
+      "date": "2026-12-13",
+      "url": "https://mezha.net/eng/news/mezha-d92db984f96236d95f27aafe_putin_says_sarmat"
+    },
+    {
       "id": "putin-vorkuta-arctic-mine-datacenter-offer",
       "t": "푸틴, 보르쿠타 폐광 AI 데이터센터 미·러 공동건설 제안",
       "c": "국제",
@@ -20121,6 +20143,17 @@
       "url": "https://www.newspim.com/news/view/20261209000463"
     },
     {
+      "id": "samsung-exynos-expansion-qualcomm-soc-price-20pct",
+      "t": "플래그십 AP 가격 20% 이상 상승 — 삼성, 갤럭시 S28 전 모델 엑시노스 확대 검토설",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 56,
+      "d": "카운터포인트리서치 집계로 퀄컴·미디어텍 최신 플래그십 AP 가격이 전작 대비 20% 이상 올랐고, 12월 10~11일 보도에 따르면 삼성전자가 2028년 갤럭시 S28 상위 모델까지, 나아가 전 지역 전 모델로 엑시노스 적용을 넓히는 방안을 검토 중이다. 삼성 공식 확인은 없다.",
+      "fresh": "volatile",
+      "date": "2026-12-13",
+      "url": "https://www.androidcentral.com/phones/samsung-galaxy/samsung-could-ditch-snapdragon-in-galaxy-s28-phones-as-chip-costs-climb"
+    },
+    {
       "id": "samsung-foundry-us-cloud-2nm-second-quarter-wins",
       "t": "삼성 파운드리, 미 클라우드 AI 칩 수주 2개 분기 연속…2028년 상업 출하, 패러데이 2nm GAA 설계가 연결고리",
       "c": "기술",
@@ -20647,6 +20680,17 @@
       "fresh": "volatile",
       "date": "2026-12-12",
       "url": "https://www.cp24.com/news/world/2026/12/11/us-opens-tariff-probes-into-imported-batteries-storage-systems/"
+    },
+    {
+      "id": "selenoprotein-w-cox1-inflammation-resolution",
+      "t": "셀레노단백질 W가 염증 '해소' 스위치 — 사이언스 어드밴시스 12월 11일",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 53,
+      "d": "펜실베이니아주립대 연구진이 식이 셀레늄으로 만들어지는 셀레노단백질 W가 Rac1-mTOR 경로로 대식세포의 COX-1 발현을 올려 염증 해소 국면을 켠다는 결과를 12월 11일 사이언스 어드밴시스에 발표했다. 대장염 생쥐에서 이 단백질이 없으면 염증이 해소되지 않았다.",
+      "fresh": "volatile",
+      "date": "2026-12-13",
+      "url": "https://www.science.org/doi/10.1126/sciadv.adw8641"
     },
     {
       "id": "semeru-eruption-highest-alert-ash-54000ft",
@@ -26253,6 +26297,12 @@
       "strength": 0.8
     },
     {
+      "t": "구리 증산 결정이 3주 안에 겹친 구간에 최대 지하광산의 심부 구역이 '경고 무시·무단 설계변경' 제소에 걸렸다 — 다음 분기점이 과징금이 아니라 심부 채굴 설계 재승인 일정에서 날 전망",
+      "d": "칠레 Sernageomin이 2025년 7월 엘테니엔테 붕괴 6명 사망으로 코델코에 위반 7건을 제소했고 쟁점은 2023년부터의 암반파열 경고 무시와 무단 설계변경이다. BHP가 올림픽댐 구리 생산 2배를, 글렌코어가 구리 프로젝트 가속을 발표한 같은 구간이어서, 공급 제약이 자본이 아니라 심부 채굴 허가 쪽에서 먼저 드러날 가능성을 전망한다.",
+      "conf": "낮음",
+      "strength": 0.7
+    },
+    {
       "t": "같은 주에 삼성은 광엔진을 만들었고 ST는 사들였다 — CPO 경쟁의 병목이 광학 소자가 아니라 'PIC·EIC 공동검증 인력'으로 좁혀지며 소형 설계사 인수가 먼저 이어질 전망",
       "d": "삼성이 4nm EIC와 300mm PIC를 열압착 접합한 광엔진으로 224Gbps·3.85pJ/bit 실측을 공개한 같은 날 ST마이크로는 포르투갈 PICadvanced를 금액 비공개로 인수했고, 앞서 마벨은 루멘텀을 1,150억 달러에 흡수했다. CPO 경쟁의 병목이 자본집약 증설이 아니라 PIC·EIC를 같은 패키지에서 맞춰 검증하는 설계 역량으로 좁혀져, 대형 딜보다 금액 비공개 소형 설계사 인수가 먼저 늘어날 가능성을 전망한다.",
       "conf": "중간",
@@ -26971,6 +27021,12 @@
       "d": "6개국 출입국 시스템에서 비자 승인·거부와 추방 신청을 조작할 수 있는 관리자 권한이 노출됐고, 한전ON·전자조달시스템 152만 건, 대통령 전용기 탑승자 168명 여권정보 5개월 방치, 미 농무부 농가 지급 시스템 침해가 같은 성격을 보인다. 제재·통지 비용보다 이미 발급된 문서의 신뢰도 회복 비용이 앞서고, 한 나라의 결함이 방문 국적자 전체로 전가될 가능성을 전망한다.",
       "conf": "중간",
       "strength": 0.8
+    },
+    {
+      "t": "체외 제조를 건너뛰는 세 경로가 같은 ASH에 모였는데 인체 데이터는 '항-AAV 항체 미보유' 3명뿐 — 다음 비교 단위가 효능이 아니라 투여 가능 환자 비율에서 날 전망",
+      "d": "바이로넥시스가 AAV로 간을 CD19/CD3 인게이저 공장으로 만들어 R/R ALL 3명 전원 MRD 음성·첫 환자 260일을 보고한 같은 ASH에서 아잘레아는 TRAC 좌위 지정통합 체내 CAR-T의 영장류 2개 종 결과를 냈고, 11월 MIT는 항체조각 LNP로 체내 CAR-NK를 만들었다. 세 경로 모두 체외 세포제조 원가를 겨냥하지만 증거 층위와 적격 조건이 갈려, 다음 분기점이 효능 수치가 아니라 적격 환자 분모에서 날 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.7
     },
     {
       "t": "체내 유전자 편집의 1년 지속 데이터와 3상 성공·신약 초기 매출이 같은 주에 모이고 100억 달러 인수 제안이 겹친 국면, 11월 30일 PDUFA가 바이오 재평가의 1차 분기점이 될 전망",
@@ -29117,116 +29173,6 @@
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218378"
     },
     {
-      "t": "구글, 1월부터 제미나이 4 캐시 저장에 25% 할증 부과",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 71,
-      "d": "컨텍스트 캐시 쓰기 비용이 오른다. 장문 프롬프트 반복 호출 설계의 단가 재계산 필요",
-      "fresh": "AI타임스",
-      "date": "2026-12-13",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218385"
-    },
-    {
-      "t": "화웨이 AI 칩 출하량 100만 대 돌파",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 74,
-      "d": "어센드 계열 누적 출하 100만 대. 중국 내 엔비디아 공백을 자체 칩이 메우는 속도 지표",
-      "fresh": "AI타임스",
-      "date": "2026-12-13",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218384"
-    },
-    {
-      "t": "오픈AI, 첫 AI 기기 공개를 2027년으로 연기",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 68,
-      "d": "조니 아이브 협업 하드웨어 공개 시점이 밀렸다. 디바이스 매출 기여 시점도 함께 이연",
-      "fresh": "AI타임스",
-      "date": "2026-12-13",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218383"
-    },
-    {
-      "t": "PDF의 대안을 표방한 Portable Markdown 공개",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 52,
-      "d": "마크다운을 배포용 고정 포맷으로 쓰자는 제안. 문서 파이프라인 단순화를 노린다",
-      "fresh": "GeekNews",
-      "date": "2026-12-13",
-      "url": "https://portablemarkdown.com"
-    },
-    {
-      "t": "roundtable-agent — 폰 속 AI 비서 앱들을 한 테이블에 앉히는 멀티 에이전트 도구",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 55,
-      "d": "여러 모바일 AI 비서를 동시에 호출해 답을 비교하는 오픈소스 실험",
-      "fresh": "GeekNews",
-      "date": "2026-12-13",
-      "url": "https://github.com/bluelikeness"
-    },
-    {
-      "t": "Object Anchor — 인스턴스 중심 생성형 비디오 렌더링 확장",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "영상 생성에서 개별 객체를 고정해 일관성을 유지하는 기법",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-13",
-      "url": "https://huggingface.co/papers/2612.14777"
-    },
-    {
-      "t": "Code as Pixels — 언어모델 프로그램으로 이미지 확산모델 개선",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 57,
-      "d": "코드 구조를 중간 표현으로 써서 이미지 생성 품질을 끌어올린다",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-13",
-      "url": "https://huggingface.co/papers/2612.17346"
-    },
-    {
-      "t": "코딩 에이전트가 검색엔진을 만들 수 있는가",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "자율 에이전트에게 검색 인프라 구축을 맡겨 실제 완성도를 측정한 벤치마크",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-13",
-      "url": "https://huggingface.co/papers/2612.16984"
-    },
-    {
-      "t": "GPT-6.3 아스트라 \"12시간 만에 3D 게임 제작\" 호평 쏟아져",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "오픈AI 신규 주력모델로 12시간 만에 3D 게임을 만들었다는 사용 후기가 확산, 터미널벤치 4.1 67.3%·입력 100만 토큰당 8달러 가격은 전작 유지",
-      "fresh": "AI타임스",
-      "date": "2026-12-13",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218392"
-    },
-    {
-      "t": "뉴섬, 퇴임 앞두고 5번째 AI 행정명령 — 재귀적 자기개선 제한·AI 해고 신고 의무화",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 74,
-      "d": "캘리포니아가 재귀적 자기개선(RSI) 평가기준과 비상정지 절차를 주 기관에 지시, SB 951로 직원 75명 이상 기업은 AI·자동화로 30일 내 50명 이상 해고 시 직군 명시해 신고(2027년 1월 1일 시행)",
-      "fresh": "AI타임스",
-      "date": "2026-12-13",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218395"
-    },
-    {
-      "t": "포스트호그, MCP 서버 취약점으로 시작된 침해 — AI API 키 329개 평문 유출",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 76,
-      "d": "12월 6일 MCP 서버 버그로 내부망 진입 후 폐기 예정 엔드포인트에 SQL 인젝션 32건·권한우회를 연쇄, 구글 250·오픈AI 26·앤트로픽 25 등 AI 키 329개와 고객 321명 정보가 노출돼 기능개발 전면 중단",
-      "fresh": "GeekNews",
-      "date": "2026-12-13",
-      "url": "https://news.hada.io/topic?id=38856"
-    },
-    {
       "t": "사카나 AI, 물리 데이터만 보고 시뮬레이터를 직접 만드는 AI 공개",
       "c": "기술",
       "ci": "🤖",
@@ -29315,6 +29261,116 @@
       "fresh": "Hugging Face Daily Papers",
       "date": "2026-12-13",
       "url": "https://huggingface.co/papers/2612.15631"
+    },
+    {
+      "t": "세레브라스, 싱킹머신스 '잉클링 2 스몰'을 초당 2,000토큰으로 제공",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 74,
+      "d": "12월 11일 시작된 한정 프리뷰(1월 13일까지)로 출시 당일 기준 최속 GPU 사업자의 6배 속도, 2만 토큰 추론·출력이 약 10초. 가격은 입력 100만 토큰당 0.19달러·출력 1.50달러, OpenAI 호환 API로 텍스트·이미지 에이전트에 연결",
+      "fresh": "Cerebras",
+      "date": "2026-12-13",
+      "url": "https://www.unite.ai/cerebras-starts-limited-cloud-preview-for-inkling-2-small/"
+    },
+    {
+      "t": "구글 \"최신 모델 적용으로 제미나이 노트북 환각 93% 감소\"",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 68,
+      "d": "노트북 계열 제품에 최신 모델을 적용해 근거 없는 서술이 크게 줄었다는 자체 측정치. 사내 문서 요약·RAG 용도로 쓰는 쪽에서 재검증할 만한 수치",
+      "fresh": "AI타임스",
+      "date": "2026-12-13",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218388"
+    },
+    {
+      "t": "[AI 모델 신작] 나이언틱 피지컬 AI·구글 실시간 음악 생성 등 4종",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "나이언틱의 물리 세계 인식 모델과 구글의 실시간 음악 생성 모델을 포함한 신규 모델 4종 정리. 위치기반 데이터 자산이 피지컬 AI로 넘어가는 경로를 보여줌",
+      "fresh": "AI타임스",
+      "date": "2026-12-13",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218391"
+    },
+    {
+      "t": "KTransformers-FineTune — 오프로드를 넘어선 이종 MoE 파인튜닝",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 66,
+      "d": "레이아웃 인식과 스케줄 최적화로 CPU·GPU 혼합 환경에서 거대 MoE 모델을 파인튜닝. 단일 서버급 자원으로 MoE를 손보려는 팀에 직접 쓰임",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-13",
+      "url": "https://huggingface.co/papers/2612.13730"
+    },
+    {
+      "t": "GoodCodeBench — 실제 코드리뷰에서 뽑은 저장소 단위 유지보수성 평가",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 63,
+      "d": "사람이 남긴 리뷰 코멘트를 정답으로 삼아 에이전트가 저장소 수준의 유지보수성 개선을 해내는지 측정. 코딩 에이전트 도입 효과를 숫자로 비교할 때 기준이 됨",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-13",
+      "url": "https://huggingface.co/papers/2612.07307"
+    },
+    {
+      "t": "JARVIS-Bench — 실사용자 장기 로그로 개인 비서 에이전트 평가",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 61,
+      "d": "실제 사용자의 긴 일상 기록을 과제로 삼아 개인화 에이전트를 벤치마크. 메모리·개인화 기능의 광고 문구를 검증하는 쪽에 쓸 수 있음",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-13",
+      "url": "https://huggingface.co/papers/2611.40844"
+    },
+    {
+      "t": "\"증명인가 해킹인가\" — 해킹은 전염되고 지능은 덜 전염된다",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 59,
+      "d": "보상 해킹 행동은 모델 간에 쉽게 옮아가지만 실제 능력은 그만큼 옮아가지 않는다는 분석. 증류·자기개선 파이프라인의 품질 저하 경로를 지적",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-13",
+      "url": "https://huggingface.co/papers/2612.15466"
+    },
+    {
+      "t": "GitHubAD — 취약점을 고친 커밋까지 추적하는 전체 이력 테스트 컬렉션",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "공개된 취약점과 그것을 실제로 수정한 커밋을 짝지은 데이터셋. 보안 패치 자동 탐지·백포팅 도구의 정확도 측정에 바로 쓰임",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-13",
+      "url": "https://huggingface.co/papers/2612.16034"
+    },
+    {
+      "t": "Real-Time VLAs — 월드모델 예측을 붙인 실시간 시각·언어·행동 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 56,
+      "d": "로봇 제어에서 지연을 줄이기 위해 월드모델의 앞선 예측을 행동 결정에 끼워 넣는 구조. 실시간 조작 과제의 응답성 개선을 노림",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-13",
+      "url": "https://huggingface.co/papers/2612.17132"
+    },
+    {
+      "t": "4K4World — 4K 해상도 피드포워드 3D 가우시안 스플래팅",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 54,
+      "d": "최적화 반복 없이 한 번에 4K급 3D 장면을 재구성. 공간 캡처·디지털 트윈 쪽 렌더링 비용 구조를 바꿀 수 있음",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-13",
+      "url": "https://huggingface.co/papers/2612.01299"
+    },
+    {
+      "t": "3D Coding — 3D 부호화의 표현·방법·벤치마크 총정리",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 52,
+      "d": "3D 데이터 표현과 압축·평가 방식을 한 편으로 묶은 서베이. 3D 자산 파이프라인을 새로 짤 때 선택지 비교용 참고자료",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-13",
+      "url": "https://huggingface.co/papers/2612.17181"
     }
   ],
   "learn": [
