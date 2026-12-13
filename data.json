@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13 12:11",
+  "generated_at": "2026-12-13 13:32",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -2871,6 +2871,17 @@
       "fresh": "volatile",
       "date": "2026-12-10",
       "url": "https://www.bankofcanada.ca/2026/12/opening-statement-2026-12-09/"
+    },
+    {
+      "id": "boc-dec2026-hike-275-neutral-midpoint",
+      "t": "캐나다은행 12월 정책금리 2.75%로 25bp 인상 — 2회 연속, 중립금리 중간값 도달",
+      "c": "경제",
+      "ci": "📉",
+      "s": 86,
+      "d": "캐나다은행이 2026년 12월 11일 정책금리를 25bp 인상해 2.75%로 올렸다. 2026년 마지막 결정이자 2회 연속 인상이며, 2.75%는 캐나다은행이 제시하는 중립금리 범위의 중간값이다.",
+      "fresh": "volatile",
+      "date": "2026-12-13",
+      "url": "https://investinglive.com/central-banks/the-full-statement-from-the-december-2026-bank-of-canada-rate-decision/"
     },
     {
       "id": "boe-november-rate-hike-decision-day",
@@ -5909,6 +5920,17 @@
       "url": "https://www.congress.gov/crs-product/R49178"
     },
     {
+      "id": "dprk-targets-japan-type25-hvgp-hokkaido",
+      "t": "북한, 일본 장거리 타격무기 배치지를 전략무기 표적 지정 — 홋카이도 Type-25 활공탄 배치 하루 만에",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 67,
+      "d": "일본이 12월 11일 홋카이도에 사거리 수백 km의 Type-25 극초음속 활공탄을 배치하자, 북한은 12월 12일 KCNA 성명으로 자위대 장거리 공격무기 배치지를 전략무기 표적 좌표에 추가하겠다고 경고했다.",
+      "fresh": "volatile",
+      "date": "2026-12-13",
+      "url": "https://www.koreaherald.com/article/10967710"
+    },
+    {
       "id": "dr-reddys-denosumab-biosimilars-fda-approval",
       "t": "닥터레디스, 데노수맙 바이오시밀러 2종 FDA 승인…알보텍 AVT03을 자체 미국 영업망으로 직접 판매하는 첫 사례",
       "c": "경제",
@@ -8844,6 +8866,17 @@
       "fresh": "volatile",
       "date": "2026-11-20",
       "url": "https://supple.kr/news/cmwoqnlm80roukwp84rfkddsk"
+    },
+    {
+      "id": "h5n1-clade2344b-ha-na-stalk-pairing-embo",
+      "t": "H5N1 2.3.4.4b 포유류 확산 분자 단서 — HA 당부착 부위 1곳 제거가 긴 자루 NA 짝짓기 유도",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 57,
+      "d": "인도과학원 연구진이 EMBO Journal에 H5N1 클레이드 2.3.4.4b가 당부착 부위 6곳의 HA를 긴 자루 NA와 짝지으며, HA 당부착 부위 1곳 제거가 이 조합을 촉진해 포유류 세포·생쥐에서 복제 효율을 높인다고 보고했다.",
+      "fresh": "volatile",
+      "date": "2026-12-13",
+      "url": "https://phys.org/news/2026-12-bird-flu-mammals-molecular-clue.html"
     },
     {
       "id": "hamas-rafah-commander-abu-younis-killed",
@@ -12067,6 +12100,17 @@
       "fresh": "volatile",
       "date": "2026-11-16",
       "url": "https://www.etoday.co.kr/news/view/2648617"
+    },
+    {
+      "id": "korea-2026-net-asset-top20-655pct",
+      "t": "한국 순자산 상위 20%가 전체의 65.5% 보유 — 2026년 가계금융복지조사, 2017년 대비 5.5%p 확대",
+      "c": "사회",
+      "ci": "✊",
+      "s": 72,
+      "d": "통계청 2026년 가계금융복지조사에서 순자산 상위 20% 가구가 전체 순자산의 65.5%를 차지했다. 5분위 평균 순자산은 16억2,914만원이며 점유율은 2017년 60.0%에서 5.5%포인트 올랐다.",
+      "fresh": "volatile",
+      "date": "2026-12-13",
+      "url": "https://www.econovill.com/news/articleView.html?idxno=760609"
     },
     {
       "id": "korea-2027-ai-budget-16tn-fullstack-ax",
@@ -21562,6 +21606,17 @@
       "url": "https://www.tipranks.com/news/spacex-tesla-merger-talks-advance-combined-value-nears-3-4-trillion ; https://www.businesstoday.in/technology/news/story/spacex-and-tesla-merger-elon-musks-trillion-dollar-mega-deal-could-come-as-soon-as-december-2026-567301-2026-11-13 ; https://invezz.com/news/2026/11/13/spacex-tesla-could-announce-historic-merger-as-soon-as-december-report/"
     },
     {
+      "id": "spacexai-sever-denied-ai-slowdown-antitrust",
+      "t": "법원, 스페이스X AI의 'AI 개발 속도 담합' 집단소송 분리 요청 기각 — 4개 랩 공동피고 유지",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 67,
+      "d": "캘리포니아 북부연방지법이 스페이스X AI의 청구 분리 요청을 편견 없이 기각해, 앤트로픽·오픈AI·스페이스X AI·구글이 AI 개발 속도를 늦추기로 담합했다는 반독점 집단소송의 공동피고 구조가 유지됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-13",
+      "url": "https://www.law360.com/technology/articles/2550443"
+    },
+    {
       "id": "spain-poultry-outdoor-ban-bird-flu",
       "t": "스페인, 12월 3일부터 고위험 지역 가금류 야외 사육 금지…AI H5N1 확산 방지",
       "c": "경제",
@@ -24675,6 +24730,17 @@
       "url": "https://blog.mean.ceo/semiconductor-news-november-2026/"
     },
     {
+      "id": "viasat-equatys-26bn-prime-160-satellites",
+      "t": "바이아샛, 에콰티스 LEO 위성 160기 주계약 최대 26억 달러 수주 — 최대 2,800기 확장 구조",
+      "c": "경제",
+      "ci": "📉",
+      "s": 79,
+      "d": "바이아샛이 Space42와 설립한 D2D 합작사 에콰티스로부터 저궤도 위성 160기와 지상망 구축 주계약을 최대 26억 달러에 수주했다. 2029년 말 상용 서비스를 목표로 하며 최대 약 2,800기까지 확장 가능한 개방형 구조다.",
+      "fresh": "volatile",
+      "date": "2026-12-13",
+      "url": "https://www.satellitetoday.com/connectivity/2026/12/09/viasat-and-space42-formally-establish-equatys-name-viasat-prime-contractor/"
+    },
+    {
       "id": "viatris-pacira-165bn-acquisition-complete",
       "t": "바이아트리스, 파시라 바이오사이언스 16.5억 달러 인수 완료 — 비오피오이드 통증 포트폴리오 확보",
       "c": "경제",
@@ -26735,6 +26801,12 @@
       "strength": 1.0
     },
     {
+      "t": "플래그십 BOM 인상이 메모리에서 로직으로 번졌다 — 머천트 AP 20%·D램 20%·기판 15%가 같은 분기에 겹친 국면, 다음 판정은 칩 성능이 아니라 '세트 업체의 자체 AP 비중 공시'에서 날 전망",
+      "d": "카운터포인트 집계 플래그십 AP 가격 +20% 이상, 삼성 4분기 D램 계약가 +20%, DDR5 패키지 기판 +15%(1년 내 두 번째)가 같은 분기에 겹쳤다. 원가 전가가 메모리를 넘어 로직까지 확산되면서 세트 업체의 대응이 가격 인상이 아니라 자체 실리콘 대체로 먼저 나타날 가능성이 있다.",
+      "conf": "중간",
+      "strength": 0.7
+    },
+    {
       "t": "DRAM 증설 대신 플래시 계층으로 용량 병목을 우회하는 시도가 네 건 모였다 — 다음 판정은 용량 숫자가 아니라 '처리량·지연·전력 비교치 공개'에서 날 전망",
       "d": "키오시아·엔비디아가 NVMe SSD 144장으로 GPU 접근 메모리 1.1PB를 실증했으나 처리량·지연·전력 비교 측정치를 공개하지 않았고, AMD MEXT는 플래시 기반으로 서버 DRAM을 20~75% 줄였으며 버티컬컴퓨트는 메모리 수직적층 TSMC 테스트칩을 돌렸고 TSMC는 3D DRAM 진입설을 부인했다. 용량 병목 우회 경로의 경제성이 벤치마크 공개 시점에 처음 가격화될 가능성을 전망한다.",
       "conf": "낮음",
@@ -28445,6 +28517,12 @@
       "strength": 0.7
     },
     {
+      "t": "사흘 안에 국부펀드·사모펀드·전략적 투자자가 각각 지분을 소유 주체에 되넘겼다 — 다음 판정은 거래 규모가 아니라 '가격 비공개 거래의 조달 구조 공시'에서 날 전망",
+      "d": "12월 11~13일 PIF의 리야드은행 17%(38억 달러) 매각, 블랙스톤·CPPIB의 멀린 잔여 52.5% 전량 이탈, 소프트뱅크의 스카이볼트 3개월 만의 전량 되팔기가 겹쳤다. 매도 동기는 다르지만 지분이 운용 주체에서 소유 주체로 이동하는 구조가 같아, 후속 공시는 가격이 아니라 인수자의 조달 구조에서 나올 가능성이 있다.",
+      "conf": "낮음~중간",
+      "strength": 0.7
+    },
+    {
       "t": "앤트로픽이 영국 최대 데이터센터에서 빠진 사유는 전력도 공급망도 아니라 '재무부가 너무 많이 요구했다'였다 — 유치국 조건이 입지를 깨는 변수로 올라서며 랩은 자산 보유 대신 임차로 후퇴할 전망",
       "d": "앤트로픽이 티스사이드 레드카 220에이커 개발에서 철수하고 아마존이 유력 후보가 된 직접 사유는 영국 재무부가 칩 제조설비 제공을 요구하면서 금융 리스크는 보증하지 않으려 한 조건 다툼이었다. 같은 달 솔리다임이 다롄 장비 허가를 조건으로 걸었던 450억 달러 팹을 철회한 건과 묶으면, 유치국이 붙인 대가 조건이 입지 결정을 뒤집는 사례가 늘고 프런티어 랩은 부지 보유보다 하이퍼스케일러 임차를 택할 가능성을 전망한다.",
       "conf": "낮음~중간",
@@ -28461,6 +28539,12 @@
       "d": "아마존이 2026년 12월 6일 시계열 파운데이션 모델 Chronos-3를 Apache 2.0으로 공개해 평문 메모 입력 시 자체 fev-text 벤치마크 예측오차 약 30% 감소를 제시하고, KAIST 최재식 교수팀은 12월 8일 핵심 계산 경로만 남겨 언어모델 98.1%·이미지 모델 96.4%로 기존 판단을 재현하는 원인 경로 추적(CPT)을 공개했다. 재학습 없이 맥락과 경로를 바꿔 출력을 통제하는 수단이 추론 비용 절감 주장으로 확장될 가능성을 전망한다.",
       "conf": "낮음~중간",
       "strength": 0.6
+    },
+    {
+      "t": "연휴 휴전 두 구간과 포로 3,404명 교환 발표 이틀 뒤 사르마트 전투임무 배치 선언이 나왔다 — 다음 판정은 휴전 준수가 아니라 '12월 24~26일 구간이 추가되는지'에서 날 전망",
+      "d": "12월 11일 트럼프-푸틴 통화로 12월 31일~1월 2일·1월 6일~1월 8일 연휴 휴전과 포로 3,404명 교환이 발표되고, 12월 13일 푸틴이 사르마트 ICBM 전투임무 배치를 선언했다. 전술적 중단과 전략무기 과시가 병행되는 구조로, 검증 가능한 다음 분기점은 검토 중인 성탄절 구간의 성사 여부로 보인다.",
+      "conf": "중간",
+      "strength": 0.8
     },
     {
       "t": "메모리 원가는 기판으로 번지고 수량은 보급형에서 깎인다 — 전가 성공 여부가 기판사 2027년 1분기 가이던스에서 먼저 측정될 전망",
