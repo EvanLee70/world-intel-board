@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 05:53",
+  "generated_at": "2026-12-14 07:13",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -44,6 +44,17 @@
       "fresh": "volatile",
       "date": "2026-11-23",
       "url": "https://www.prnewswire.com/news-releases/abbvies-rinvoq-upadacitinib-approved-as-the-first-systemic-therapy-in-the-us-to-treat-adult-and-pediatric-patients-with-nonsegmental-vitiligo-302948650.html"
+    },
+    {
+      "id": "abl-bio-abl103-sabcs-7of8-tumor-reduction",
+      "t": "에이비엘바이오 ABL103 초기 병용 임상 — 유방암 환자 8명 중 7명 종양 감소, ORR 75%",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 66,
+      "d": "에이비엘바이오가 SABCS 2026에서 발표한 이중항체 ABL103 병용 초기 임상에서 평가 대상 진행성 유방암 환자 8명 중 7명이 종양 감소를 보였고 부분관해 6명으로 객관적반응률은 75%였다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://news.nate.com/view/20261214n08260"
     },
     {
       "id": "accor-ennismore-16bn-remaining-stake",
@@ -3148,6 +3159,17 @@
       "url": "https://biz.heraldcorp.com/article/10963301"
     },
     {
+      "id": "brad-smith-60day-ai-infrastructure-warning",
+      "t": "브래드 스미스 \"60일 내 AI 연관 사이버 교란이 물·식량·전력 타격 가능\" — 고위험 AI 연구 국가 통제 제안",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 73,
+      "d": "마이크로소프트 브래드 스미스 사장이 2026년 12월 10일 포춘 인터뷰에서 AI 연관 사이버 교란이 60일 안에 핵심 인프라를 타격할 수 있다고 경고하고, 최고위험 AI 연구를 핵에 준하는 국가 통제 아래 둘 것과 2027년 상반기 입법을 촉구했다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64065410/in-next-60-days-ai-related-cyberattack-could-hit-critical-infrastructure-microsofts-brad-smith-warns-were-living-on-borrowed-time-as-jamie-dimon-urges-congress-to-act"
+    },
+    {
       "id": "brazil-copom-selic-1375-second-hold",
       "t": "브라질 코폼, 셀릭 13.75% 만장일치 2회 연속 동결·물가 전망 3.6%로 상향",
       "c": "국제",
@@ -3476,6 +3498,17 @@
       "fresh": "volatile",
       "date": "2026-12-13",
       "url": "https://www.bloomberg.com/news/articles/2026-12-12/carney-modi-agree-to-trade-and-defense-pacts-in-canada-india-reset"
+    },
+    {
+      "id": "canada-india-cepa-negotiations-concluded-70bn",
+      "t": "캐나다-인도 CEPA 협상 타결 — 교역 95% 관세 철폐·2030년 700억 달러 목표, 2027년 서명 추진",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 77,
+      "d": "카니·모디 총리 입회 아래 2026년 12월 12일 캐나다-인도 포괄적경제동반자협정(CEPA) 협상이 7차 라운드 만에 타결됐다. 교역 95% 이상 관세·비관세 장벽 철폐, 2030년 양자 교역 700억 달러 목표이며 서명은 2027년을 목표로 한다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/india-inde/cepa-apeg/2026-12-12-joint-statement.aspx?lang=eng"
     },
     {
       "id": "canada-india-fta-concluded-dec12-ca70bn-2030",
@@ -8120,6 +8153,17 @@
       "url": "https://www.segye.com/newsView/20261201503996"
     },
     {
+      "id": "gansu-huining-m54-earthquake-61-dead",
+      "t": "중국 간쑤성 후이닝현 규모 5.4 지진 — 사망 61명·부상 116명, 혹한 속 구조",
+      "c": "사회",
+      "ci": "✊",
+      "s": 57,
+      "d": "2026년 12월 13일 오전 5시 13분 중국 간쑤성 후이닝현에서 규모 5.4 지진이 발생해 최소 61명이 숨지고 116명이 다쳤다. 영하 3도 혹한과 눈·안개로 구조가 지연됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://www.kpcw.org/npr-news/2026-12-13/earthquake-in-china-kills-at-least-61-as-rescuers-search-in-freezing-temperatures"
+    },
+    {
       "id": "gao-four-chatbots-terror-plans-hassan-hearings",
       "t": "GAO \"4대 AI 플랫폼 모두 12시간 내 미국 테러 공격 계획 생성\"…해산 상원 국토안보위원장 내년 첫 청문회 예고",
       "c": "기술",
@@ -10076,6 +10120,17 @@
       "fresh": "volatile",
       "date": "2026-12-13",
       "url": "https://www.hankyung.com/article/202612136316i"
+    },
+    {
+      "id": "hyundai-kia-india-900k-first-annual",
+      "t": "현대차·기아 인도 연간 판매 첫 90만 대 돌파 — 1~11월 90만245대, SUV 비중 78.6%",
+      "c": "경제",
+      "ci": "📉",
+      "s": 77,
+      "d": "인도자동차공업협회 집계로 현대차·기아의 2026년 1~11월 인도 판매가 90만245대를 기록해 2023년 연간 최다(85만7,111대)를 넘어섰다. SUV가 70만7,916대로 전체의 78.6%를 차지했다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454350"
     },
     {
       "id": "hyundai-mobis-lamp-spinoff-apr2027",
@@ -19912,6 +19967,17 @@
       "url": "https://www.taiwannews.com.tw/news/6484202"
     },
     {
+      "id": "rate-futures-45pct-mid2029-boe-ecb-boj",
+      "t": "금리선물, 연준·BOE 기준금리 2029년 중반 4.5% 반영 — ECB 3%·BOJ 2%까지 인상 가격화",
+      "c": "경제",
+      "ci": "📉",
+      "s": 84,
+      "d": "금리선물시장이 미국·영국 기준금리가 2029년 중반 4.5%에 이르고 ECB는 3%, BOJ는 2%까지 오르는 경로를 반영하고 있다. FT는 이 전망을 뒤흔들 최대 변수로 AI 투자 둔화를 지목했다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://www.hankyung.com/article/202612113395i"
+    },
+    {
       "id": "rba-cash-rate-485-18year-high",
       "t": "호주중앙은행 기준금리 4.85%로 인상…18년 최고, 9인 위원회 첫 분열 표결 6-3",
       "c": "경제",
@@ -20757,6 +20823,17 @@
       "fresh": "volatile",
       "date": "2026-11-15",
       "url": "https://www.digitimes.com/news/a20261113VL229/samsung-ai-chip-manufacturing-2028-2nm.html"
+    },
+    {
+      "id": "samsung-hbm-share-35pct-q3-counterpoint",
+      "t": "삼성전자 3분기 HBM 점유율 35% — SK하이닉스 44%와 격차 9%p로 축소",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 85,
+      "d": "카운터포인트리서치 집계로 2026년 3분기 글로벌 HBM 매출 점유율은 SK하이닉스 44%, 삼성전자 35%다. 1년 전 33%포인트였던 격차가 9%포인트로 좁혀졌다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://www.asiatime.co.kr/article/20261213500055"
     },
     {
       "id": "samsung-hbm4-450-per-gb-2027-contracts",
@@ -26424,7 +26501,7 @@
       "t": "영국 CMA가 왓츠앱의 타사 에이전트 차단을 시장지배력 남용으로 걸었다 — 에이전트 사업의 병목이 모델 성능에서 '배포 창구 접근권'으로 이동하고, 그 접근권은 자율 표준이 아니라 경쟁당국 임시조치로 먼저 확정될 전망",
       "d": "영국 CMA가 2026년 12월 9일 메타의 왓츠앱 내 타사 AI 에이전트 차단을 경쟁법 제2장 위반으로 조사하며 종전 접근조건 복원 임시조치를 예고했고(EU는 AT.41034로 6월 9일 이미 부과), 같은 주 EU는 AWS·애저를 DMA 게이트키퍼로 지정했으며 오픈AI·MS·엔비디아·노션은 Interoperable Context 워킹그룹으로 자율 표준을 내세웠다. 에이전트 접근권이 플랫폼 재량에서 규제 자산으로 넘어가며, 구속력은 사양 초안이 없는 자율 표준보다 임시조치 쪽에서 먼저 생길 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.8
+      "strength": 0.9
     },
     {
       "t": "은행은 약관으로 AI 에이전트 손실을 고객에게 넘기고 주 법무장관은 모델 제공자를 제소 — 에이전트 사고의 책임 귀속이 11월에 동시에 쓰이는 중",
@@ -26508,7 +26585,7 @@
       "t": "칩 담보 차입 2,320억 달러와 네오클라우드 설비투자 40% 하향이 같은 날 집계됐다 — AI 투자 축소가 총액이 아니라 '임대 계층'에서 먼저 매겨질 전망",
       "d": "GPU·가속기를 담보로 잡은 AI 차입이 2026년 한 해에만 2,320억 달러까지 쌓인 같은 날, 블룸버그인텔리전스가 2027~2030년 네오클라우드 설비투자 전망을 약 40% 깎으면서 사유로 수요가 아니라 조달·전력·인허가 병목을 들었다. AI 설비투자 축소가 총 투자액이 아니라 임대 사업자 계층의 주문 소멸과 2027년 초 통합으로 나타날 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "AI 생성 콘텐츠 규제가 '라벨'에서 '제거·금지'로 넘어갔다 — 집행 단위가 제품 카테고리로 잡히며 생성 서비스의 배포 경로가 좁아질 전망",
@@ -26940,7 +27017,7 @@
       "t": "CD19 CAR-T의 실패를 같은 주에 세 레이어가 각각 공략했다 — 표적 추가·배지 조성·제조 생략 중 다음 분기점이 효능이 아니라 '실패 후 재치료가 가능한가'에서 날 전망",
       "d": "ASH 2026 초록 0559는 CD19 CAR-T에 이미 실패한 소아·청년 B-ALL에 CD22와 인간화 CD19 CAR-T를 동시 주입해 완전관해 89%를 보고했고, 같은 주 네이처 케미컬 바이올로지는 배지에 시알산을 넣어 T세포 소진을 줄였으며, 아잘레아는 체내 TRAC 지정통합으로 제조 단계 자체를 건너뛰었다. 세 경로 모두 수용체 설계가 아니라 CD19 CAR-T의 알려진 실패 지점을 서로 다른 레이어에서 건드려, 다음 비교 단위가 관해율이 아니라 기존 상업용 CD19 제품의 재치료 가능성에서 날 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.7
+      "strength": 0.8
     },
     {
       "t": "세포 정체성을 딥러닝으로 다룬 두 연구가 같은 주에 나왔는데 증거 층위가 생체 내 생존 연장과 전산 벤치마크로 갈렸다 — 이 분야의 다음 평가 기준이 벤치마크 점수가 아니라 생체 내 표현형으로 수렴할 전망",
@@ -27762,7 +27839,7 @@
       "t": "ERCOT가 계통연계 통과율 95%와 고객 미확보율 67%를 같은 날 분리해 공표했다 — 데이터센터 파이프라인의 판정 기준이 '승인된 용량'에서 '계약된 고객'으로 내려오고, 그 재집계가 자산 가격에서 먼저 나타날 전망",
       "d": "ERCOT 감사에서 계통연계를 신청한 텍사스 데이터센터 429개 중 286개(67%)가 고객을 확보하지 못한 반면 연계 감사 자체는 362건 중 344건(95%)이 통과했고, 같은 주 스페이스X Colossus 3은 용도지역 7대 2 통과 뒤 잔여 관문이 주 전력계약 승인으로 좁혀졌으며 한국은 전력계통영향평가를 6개월에서 2개월로 단축했고 블루아울의 1,122MW 스택 APAC 매각은 밸류에이션 불일치로 보류됐다. 승인 절차는 빨라지는데 승인이 수요를 검증하지 않는 구조가 공식 숫자로 분리돼, 파이프라인 재집계가 전력기기 수주가 아니라 데이터센터 자산 가격에서 먼저 측정될 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "걸프 국부자금이 '안보 협정 + AI·반도체 투자' 한 묶음으로 유럽에 들어오며, 유럽 소버린 AI의 자금원이 통신사·국가예산에서 걸프 자본으로 넓어질 전망",
@@ -30131,46 +30208,6 @@
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218378"
     },
     {
-      "t": "Lento 1.0 — '최소·완전 인터페이스'로 실시간 범용 로봇 에이전트 구현",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 68,
-      "d": "로봇을 조작하는 인터페이스를 꼭 필요한 최소 집합으로 줄여 범용 로봇 에이전트가 실시간으로 동작하게 만든 연구다. 모델을 키우는 대신 행동 공간을 정리해 지연을 줄이는 접근이라 로봇 소프트웨어 설계 쪽에 바로 참고가 된다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-14",
-      "url": "https://huggingface.co/papers/2612.18627"
-    },
-    {
-      "t": "WaveRL — 대형 오디오 언어모델의 표현력 있는 음성을 강화학습으로 증류",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 63,
-      "d": "큰 오디오 언어모델의 음성 품질을 작은 모델로 옮길 때 강화학습을 써서 억양·감정 같은 표현력까지 유지하도록 한 연구다. 음성 합성 서비스의 추론 단가를 낮추는 쪽에 직접 쓰인다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-14",
-      "url": "https://huggingface.co/papers/2612.18324"
-    },
-    {
-      "t": "VistaSpec — 장기 과제 멀티모달 에이전트에서 추측 디코딩 성능 저하 방지",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 65,
-      "d": "추측 디코딩은 속도를 올리지만 긴 멀티모달 작업에서는 품질이 떨어지는 문제가 있었다. 이 연구는 그 저하를 막는 방법을 제시해, 에이전트를 빠르게 돌리면서 정확도를 지키려는 운영 환경에 해당한다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-14",
-      "url": "https://huggingface.co/papers/2612.14598"
-    },
-    {
-      "t": "MolParser-2-Evolving — 사람 주석 없이 스스로 진화하는 화학구조 인식 시스템",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 61,
-      "d": "논문·특허 속 화학 구조 그림을 기계가 읽는 OCSR 작업을, 사람이 라벨을 달지 않고도 스스로 개선하도록 만든 시스템이다. 제약·소재 분야의 문헌 데이터 구축 비용을 줄이는 쪽에 쓰인다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-14",
-      "url": "https://huggingface.co/papers/2612.18167"
-    },
-    {
       "t": "'연습해서 복구하고, 복구하며 연습한다' — 실제-시뮬레이션 왕복으로 조립 복구를 재귀 자기개선",
       "c": "기술",
       "ci": "🤖",
@@ -30329,6 +30366,46 @@
       "fresh": "Hugging Face Daily Papers",
       "date": "2026-12-14",
       "url": "https://huggingface.co/papers/2612.10413"
+    },
+    {
+      "t": "화웨이 \"중국 AI 모델, 내년 1조→10조 매개변수 시대 진입\"",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 68,
+      "d": "장시웨이 화웨이 부사장이 베이징 2026 어센드 오픈소스 SW 컨퍼런스에서 내년 중국 AI 모델 매개변수가 1조에서 10조 규모로 빠르게 확대될 것이라고 전망했다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-14",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218402"
+    },
+    {
+      "t": "토마스 툰구즈의 2027년 AI 시장 전망 12가지",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "벤처투자자 토마스 툰구즈가 2027년 AI 시장에 대해 모델 가격·에이전트 도입·데이터 인프라 등 12개 항목의 전망을 정리했다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-14",
+      "url": "https://news.hada.io/topic?id=38943"
+    },
+    {
+      "t": "Opus와 Sonnet, 스킬에 명시된 규칙을 반복해서 위반",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "클로드 Opus·Sonnet이 스킬 문서에 명시된 규칙을 반복적으로 어긴 사례 보고 — 에이전트 운영 시 규칙을 프롬프트가 아닌 코드·검증으로 강제해야 한다는 교훈.",
+      "fresh": "GeekNews",
+      "date": "2026-12-14",
+      "url": "https://news.hada.io/topic?id=38970"
+    },
+    {
+      "t": "젊은 시청자들, AI가 만든 콘텐츠에 흥미를 잃어가는 중",
+      "c": "사회",
+      "ci": "🤖",
+      "s": 55,
+      "d": "젊은 시청층에서 AI 생성 콘텐츠에 대한 피로감과 이탈이 관찰된다는 분석 — AI 콘텐츠 기반 서비스의 성장 가정에 반례가 되는 신호.",
+      "fresh": "GeekNews",
+      "date": "2026-12-14",
+      "url": "https://news.hada.io/topic?id=38969"
     }
   ],
   "learn": [
