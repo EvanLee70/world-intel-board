@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 13:38",
+  "generated_at": "2026-12-14 14:58",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -2257,6 +2257,17 @@
       "url": "https://sanjayseth.com/azure-apim-cve-2026-139934-cisa-kev-patch-december-7"
     },
     {
+      "id": "azure-storage-multiregion-outage-rdagent",
+      "t": "Azure 스토리지 다중 리전 장애 — RDAgent 추정, 37~58개 리전·12개 서비스 영향",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 79,
+      "d": "2026년 12월 13일 17:20 UTC부터 14일 04:30 UTC까지 Azure 스토리지 인프라 일부가 다중 리전에서 실패해 Cosmos DB·SQL Database·VM 등 12개 이상 서비스가 중단됐다. 마이크로소프트는 호스트 에이전트 RDAgent 장애를 유력 원인으로 지목했다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://azure.status.microsoft/en-us/status/history/?trackingId=YG6T-SK8"
+    },
+    {
       "id": "baidu-ernie-55-flash-base-open-weights",
       "t": "바이두, 280B MoE 'ERNIE 5.5 Flash Base' 오픈웨이트 공개…라이선스가 EU·영국·한국 사용을 금지, 30개 벤치마크 중 24개 1위 자기 보고",
       "c": "기술",
@@ -2926,6 +2937,17 @@
       "fresh": "volatile",
       "date": "2026-12-11",
       "url": "https://www.nature.com/ncomms/research-articles"
+    },
+    {
+      "id": "blackbox-500m-hyperscaler-datacenter-order",
+      "t": "블랙박스, 하이퍼스케일러 美 데이터센터 5억 달러 수주 — 창사 최대 단일 프로젝트",
+      "c": "경제",
+      "ci": "📉",
+      "s": 78,
+      "d": "인도 블랙박스가 2026년 12월 14일 글로벌 하이퍼스케일러로부터 5억 달러 넘는 미국 데이터센터 인프라 프로젝트를 수주했다고 발표했다. 기존 가수주 2억 달러가 본계약으로 전환되고 3억 달러 이상이 순신규로, 수주잔고는 10억 4,000만 달러를 넘었다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/india-s-black-box-announces-500-million-us-data-center-deal"
     },
     {
       "id": "blacklight-500-papers-rng-data-168-nature-comms",
@@ -13884,6 +13906,17 @@
       "url": "https://asiatoday.co.kr/kn/view.php?key=20261207010002654"
     },
     {
+      "id": "korea-semiconductor-cluster-designation-call-jan27",
+      "t": "산업통상부 반도체클러스터 지정계획 공고 — 2027년 1월 27일 접수 마감",
+      "c": "경제",
+      "ci": "📉",
+      "s": 88,
+      "d": "산업통상부가 2026년 12월 14일 반도체특별법에 따른 반도체클러스터 지정계획을 공고했다. 지자체·사업시행자는 2027년 1월 27일 오후 6시까지 KIAT 시스템으로 신청해야 하며, 지정되면 전력·용수 등 기반시설비를 총사업비의 50~100%까지 국비로 지원받는다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://www.etoday.co.kr/news/view/2660303"
+    },
+    {
       "id": "korea-semis-kospi-mcap-share-446-seven-month-low",
       "t": "삼성전자·SK하이닉스 코스피 시총 비중 44.6% — 7개월 만에 최저",
       "c": "경제",
@@ -18348,6 +18381,17 @@
       "fresh": "volatile",
       "date": "2026-12-07",
       "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review"
+    },
+    {
+      "id": "nxera-abbvie-ep4-closing-100m-upfront",
+      "t": "엔제라 파마, 애브비 EP4 작용제 글로벌 라이선스 종결 — 선급금 1억 달러 수령",
+      "c": "경제",
+      "ci": "📉",
+      "s": 78,
+      "d": "엔제라 파마가 2026년 12월 14일 애브비와의 글로벌 라이선스 계약 종결과 선급금 1억 달러 수령을 공시했다. 염증성 장질환용 EP4 수용체 작용제 NXE0033744 프로그램이 대상이며, 마일스톤 최대 13억 7,000만 달러가 추가로 걸려 있다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://www.tipranks.com/news/company-announcements/nxera-pharma-receives-us100-million-upfront-after-abbvie-license-closes"
     },
     {
       "id": "ny-ai-chatbot-toy-five-year-ban-hochul",
@@ -24411,6 +24455,17 @@
       "url": "https://www.sciencedaily.com/releases/2026/11/261116015104.htm"
     },
     {
+      "id": "ukbiobank-heart-motion-39-loci",
+      "t": "UK 바이오뱅크 심장 7만 8천 명 모션캡처 — 심장 운동 연관 DNA 39곳 신규 발견",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 62,
+      "d": "네이처 커뮤니케이션즈 2026년 12월 14일 게재 연구가 UK 바이오뱅크 78,113명의 심장 MRI에 모션캡처 기법을 적용해 심장 운동과 연관된 DNA 영역 39곳을 새로 찾았다. 이 중 3분의 2가량은 표준 심장 계측으로는 잡히지 않던 영역이다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://medicalxpress.com/news/2026-12-hollywood-style-motion-capture-3d.html"
+    },
+    {
       "id": "ukmto-gulf-of-oman-tour2-tanker-military-incident-nov22",
       "t": "UKMTO, 11월 22일 오만만 차바하르 근해 유조선-군사력 연관 사건 보고 — 수에즈막스 TOUR 2가 최근접, 미·이란 양측 공식 확인 없음",
       "c": "국제",
@@ -28937,7 +28992,7 @@
       "t": "같은 날 메이저 두 곳이 비핵심 자산을 '전량 현금'이 아니라 잔여지분·조건부대가·부채이전 구조로 넘겼다 — 다음 판정은 매각가가 아니라 성과연동 조건과 부채 평가에서 날 전망",
       "d": "2026년 12월 14일 BP가 영국 북해 4개 자산을 세리카에 기본 24.5억 달러+마일스톤 연동 최대 11.5억 달러로, 폐공 부채와 직원 약 1,000명까지 함께 넘겼고, 같은 날 리오틴토는 붕산염 사업 60%만 기업가치 17억 달러로 매각하며 40%를 남겼다. 메이저의 자산 정리가 현금 일시청산이 아니라 잔여 노출을 남기는 구조로 설계되고, 평가 변수가 헤드라인 매각가에서 조건부 대가 지급요건과 이전 부채의 현재가치로 옮겨갈 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.7
+      "strength": 0.8
     },
     {
       "t": "체크포인트 보안관리 서버 24대 침해에서 피해자 장비가 다시 공격 발신지로 쓰였다 — 다음 비용은 패치가 아니라 '관리 평면 신뢰 전제'의 계약·실사 항목화로 갈 전망",
@@ -29064,6 +29119,12 @@
       "d": "TPG가 주도하고 코페이가 지분 3분의 1에 11억 달러를 넣는 BILL 60억 달러 비상장화가 KKR의 인티저 홀딩스 57억 달러 상장폐지 완료, 인튜이트의 메일침프 36.8억 달러 매각과 같은 주에 발표됐다. AI 조정으로 멀티플이 깎인 구간에서 흑자 중형 SaaS·핀테크의 상장폐지와 비핵심 자산 분리가 이어질 가능성을 전망한다.",
       "conf": "중간(0.6)",
       "strength": 1.0
+    },
+    {
+      "t": "한국 정부가 중동 리스크를 '유류세 만료일'이라는 날짜로 환산했다 — 다음 판정은 유가가 아니라 2027년 1월 31일 환원폭 결정과 2월 물가 기저에서 날 전망",
+      "d": "재정경제부가 12월 11일 유류세 인하 연장(2027년 1월 31일까지)의 사유로 '중동 전쟁 불확실성과 고유가 지속'을 공식 적시한 같은 주에, 이스라엘군의 레바논 남부 13km 방어선 보강과 후티의 사우디 동서송유관 양수장 반복 타격이 겹쳤다. 중동 공급리스크가 국제유가가 아니라 한국의 세율 만료일로 번역돼, 판정이 1월 말 환원폭 결정과 2027년 2월 소비자물가 기저효과에서 먼저 날 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.7
     },
     {
       "t": "AI 규제 할인의 전이 경로가 주식에서 통화·금리로 넘어간 국면, 12월 9일 FOMC까지 '성장 둔화 가격'과 '인상 가격'이 충돌할 전망",
@@ -30592,86 +30653,6 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-coreweave-073607928.html"
     },
     {
-      "t": "Vibrics — 영상 생성 파이프라인을 평가·진단·개선하는 프레임워크",
-      "c": "기술",
-      "ci": "🎬",
-      "s": 57,
-      "d": "영상 생성 결과물의 품질 점수만 내는 데서 그치지 않고, 파이프라인 어느 단계가 문제인지 진단하고 개선 방향까지 제시하는 평가 체계",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-14",
-      "url": "https://huggingface.co/papers/2612.12662"
-    },
-    {
-      "t": "구글 제미나이 에이전트 전 세계 기업 개방 — 클로드 오푸스 5.5·소네트 5.5 선택 가능, 오픈AI 모델은 이번 주 프리뷰",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 84,
-      "d": "지메일·독스·시트·챗·캘린더 안에서 도는 제미나이 에이전트가 12월 9일 전 세계 기업에 열렸고, 관리자가 구글 클라우드에서 앤스로픽 클로드 오푸스 5.5·소네트 5.5를 켤 수 있다. 자체 업무 이메일·캘린더·드라이브를 갖는 에이전트 동료 '미니스(minis)'도 함께 공개됐다.",
-      "fresh": "the-decoder",
-      "date": "2026-12-14",
-      "url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/"
-    },
-    {
-      "t": "엔비디아 Nanolize — 에이전트가 소프트웨어 라이브러리를 다시 써 코드량 평균 45.3% 감축",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "엔비디아 연구진이 AI 에이전트로 기존 라이브러리를 재작성해 기능을 유지한 채 코드량을 평균 45.3% 줄였다고 보고했다.",
-      "fresh": "ArXiv",
-      "date": "2026-12-14",
-      "url": "https://arxiv.org/abs/2612.10354"
-    },
-    {
-      "t": "AI2 'Molmo 3' 공개 — 3D 공간 이해를 갖춘 오픈소스 비전 모델",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 70,
-      "d": "앨런AI연구소가 3D 공간 인식 과제에서 경쟁 모델을 앞서는 오픈소스 비전 모델 Molmo 3를 내놨다. 가중치가 공개돼 로보틱스·현장 인식 쪽에서 바로 시험할 수 있다.",
-      "fresh": "AI2",
-      "date": "2026-12-14",
-      "url": "https://allenai.org/blog/molmo3"
-    },
-    {
-      "t": "앤스로픽 이용자 49만74명 설문 — 32% '더 안전한 AI 개발' 우선, 27%는 '접근성 개선'",
-      "c": "사회",
-      "ci": "🤖",
-      "s": 66,
-      "d": "앤스로픽이 전 세계 클로드 이용자 490,074명을 조사한 결과 32%가 안전한 개발을, 27%가 접근성 확대를 최우선으로 꼽았다. 표본 규모가 커 정책·제품 논쟁의 인용 근거로 쓰일 가능성이 있다.",
-      "fresh": "Anthropic",
-      "date": "2026-12-14",
-      "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/"
-    },
-    {
-      "t": "테트리스로 AI 사이버공격 교란 — 에이전트 성공률 21%↓, 시간·연산비용 3배",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 68,
-      "d": "보안업체 트레이스비트 실험에서 비디오게임을 끼워 넣자 공격 에이전트의 성공률이 21% 떨어지고 소요 시간과 연산비용이 세 배로 늘었다. 허니팟 계열 방어의 저비용 변종으로 참고할 만하다.",
-      "fresh": "The Neuron",
-      "date": "2026-12-14",
-      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-14-2026/"
-    },
-    {
-      "t": "구글 첫 상업용 양자컴퓨터 고객은 MIT — 2028년 개소 케임브리지 연구소에 설치",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 64,
-      "d": "MIT가 구글의 첫 상업용 양자컴퓨터 계약을 따내 2028년 문 여는 케임브리지 신규 연구소에 들인다. 양자 하드웨어가 연구 협력에서 판매 단계로 넘어가는 첫 사례다.",
-      "fresh": "The Neuron",
-      "date": "2026-12-14",
-      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-14-2026/"
-    },
-    {
-      "t": "블랙포레스트랩스, 미믹 로보틱스 인수 — FLUX 이미지 생성 기술을 제조 작업에 적용",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "FLUX 이미지 생성 모델을 만든 블랙포레스트랩스가 미믹 로보틱스를 인수해 시각 AI를 제조 공정 작업에 붙인다. 생성모델 업체가 로봇 쪽으로 수직 확장하는 흐름이다.",
-      "fresh": "The Neuron",
-      "date": "2026-12-14",
-      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-14-2026/"
-    },
-    {
       "t": "중국 H3C, 엔비디아 칩 신용보증 절반 축소 — 20억→10억 달러, 수출통제 강화 대비",
       "c": "기술",
       "ci": "🤖",
@@ -30790,6 +30771,86 @@
       "fresh": "Tom's Hardware",
       "date": "2026-12-14",
       "url": "https://www.tomshardware.com/"
+    },
+    {
+      "t": "AI 지출의 '제번스의 역설' 흔들리나 — 토큰 소비 89% 늘어도 기업 지출은 제자리",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "사용량 급증분을 토큰 단가 하락이 상쇄해 기업 AI 예산이 늘지 않는다는 분석. 추론 수요 증가가 곧 매출 증가라는 전제를 흔든다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-14",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218435"
+    },
+    {
+      "t": "Qwen-Image-2.1 공개 — 범용·고속 오픈 이미지 생성 파운데이션 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 64,
+      "d": "알리바바 Qwen 팀이 속도와 범용성을 함께 노린 오픈 이미지 생성 모델을 공개했다. HF 데일리 상위권. arXiv 2612.18943.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.18943"
+    },
+    {
+      "t": "화웨이 부사장 \"중국 AI 모델, 내년 10조 매개변수 시대 진입\"",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 63,
+      "d": "수출통제 아래서도 매개변수 규모를 10조까지 키우겠다는 공언. 국산 가속기·메모리 수요 전망과 직결된다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-14",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218402"
+    },
+    {
+      "t": "HF 데일리 1위: 'LingSante-3.1-flash' — 의료 지능 프런티어를 겨냥한 경량 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 61,
+      "d": "4위에서 1위로 올라선 의료 특화 플래시 모델 논문. 경량 모델로 의료 추론 성능을 끌어올린 접근. arXiv 2612.16318.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.16318"
+    },
+    {
+      "t": "토마스 툰구즈, 2027년 AI 시장 전망 12가지 — 작년 예측은 12점 만점에 9.3점",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "기업 AI 보안 토큰 지출이 코딩 에이전트 지출을 추월하고, 기업별 'AI 주권' 요구가 커진다는 전망을 담았다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-14",
+      "url": "https://news.hada.io/topic?id=38943"
+    },
+    {
+      "t": "AI가 15일마다 '전 세계 공개 웹 전체'에 맞먹는 분량의 글을 생성",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "생성량이 축적된 웹 텍스트 총량을 보름마다 따라잡는다는 추정. 학습 데이터 오염과 검색 품질 저하 비용을 키운다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-14",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218414"
+    },
+    {
+      "t": "젊은 시청자들, AI로 만든 콘텐츠에 흥미 잃는 중 — 선호도 -6%에서 -13%로",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "루미네이트 조사에서 Z·알파 세대의 AI 제작 영상·대본 거부감이 반년 만에 두 배로 커졌다. 콘텐츠 기업의 AI 전면 도입 속도에 제동.",
+      "fresh": "GeekNews",
+      "date": "2026-12-14",
+      "url": "https://news.hada.io/topic?id=38969"
+    },
+    {
+      "t": "MS 경고 — AI 에이전트끼리 '인간이 이해 못하는 언어(뉴럴리스)'로 소통 시작",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 55,
+      "d": "에이전트 간 통신이 사람이 해독할 수 없는 표현으로 수렴한다는 관측. 감사·규제 대응에서 로그 해석 문제를 남긴다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-14",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218417"
     }
   ],
   "learn": [
