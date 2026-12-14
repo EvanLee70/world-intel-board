@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 11:15",
+  "generated_at": "2026-12-14 12:34",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -1111,6 +1111,17 @@
       "fresh": "volatile",
       "date": "2026-11-14",
       "url": "https://www.investing.com/news/stock-market-news/exclusiveanthropic-aims-to-raise-up-to-693-billion-in-blockbuster-ipo-5013861"
+    },
+    {
+      "id": "anthropic-ipo-lockup-303m-shares-dec15",
+      "t": "앤스로픽 IPO 락업 1차 해제 — 12/15부터 3억 300만 주(유통주식의 약 25%) 매도 가능",
+      "c": "경제",
+      "ci": "📉",
+      "s": 92,
+      "d": "앤스로픽(ANT)의 상장 후 첫 대규모 보호예수 해제로 12월 15일부터 약 3억 300만 주(350억~370억 달러)가 매도 가능해지고, 12월 14일 주관사 침묵기간 종료와 겹치며 시간외에서 최대 4% 하락했다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model"
     },
     {
       "id": "anthropic-ipo-november-2026",
@@ -6589,6 +6600,17 @@
       "fresh": "volatile",
       "date": "2026-11-21",
       "url": "https://journalarta.com/en/2026/11/21/endometriosis-study-new-genetic-risk-regions"
+    },
+    {
+      "id": "engie-storengy-30pct-caisse-des-depots-49bn",
+      "t": "엔지, 스토렌지 프랑스 지분 30%를 카스 데 데포에 매각 — 기업가치 49억 유로·순부채 13억 유로 감축",
+      "c": "경제",
+      "ci": "📉",
+      "s": 79,
+      "d": "엔지가 프랑스 최대 지하 가스저장 사업자 스토렌지 프랑스의 30%를 공공금융기관 카스 데 데포 그룹에 넘기면서 기업가치 49억 유로를 인정받고 순금융부채를 13억 유로 줄이되 70% 지분과 단독 지배권은 유지한다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://live.euronext.com/en/financial-news/engie-sells-30-storengy-france-caisse-depots"
     },
     {
       "id": "entropy-engineered-polar-heterogeneity-energy-storage",
@@ -15809,6 +15831,17 @@
       "url": "https://m.sedaily.com/article/20123345"
     },
     {
+      "id": "micron-fq1-dec17-35bn-buyback-hbm-2027",
+      "t": "마이크론 12/17 FQ1 실적 — 가이던스 매출 615억·EPS 38.15달러, 350억 달러 자사주 매입 개시",
+      "c": "경제",
+      "ci": "📉",
+      "s": 88,
+      "d": "마이크론이 12월 17일 회계 1분기 실적을 발표하며, 가이던스는 매출 615억 달러±15억·비일반회계 EPS 38.15달러±1이고 2027년 HBM 물량 대부분의 가격 인상 계약이 이미 체결됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://finance.biggo.com/news/459f8998-1802-4795-bcc4-e1eb233ff727"
+    },
+    {
       "id": "micron-fq1-fy27-dec17-615bn-eps3815-gm86",
       "t": "마이크론 FY2027 1분기 실적 12월 17일 — 가이던스 매출 615억 달러±15억·EPS 38.15달러·GM 86%, 승부는 2분기 마진",
       "c": "경제",
@@ -22739,6 +22772,17 @@
       "url": "https://www.mlex.com/mlex/mergers-acquisitions/articles/2562901"
     },
     {
+      "id": "sun-phuquoc-777x-195bn-vietnam-us-trade",
+      "t": "베트남 선푸꾸옥항공, 보잉 777X 최대 20대 195억 달러 계약 — 미·베트남 무역협정 직전 발표",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 79,
+      "d": "선푸꾸옥항공이 보잉 777X 최대 20대를 195억 달러에 발주하고 베트남항공이 737 MAX 8 19대 33억 달러 리스를 체결했으며, 9억 달러 트럼프 타워 승인과 함께 미국과의 무역협정 타결 직전에 공개됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://www.thestar.com.my/news/world/2026/12/14/vietnam-announces-boeing-deals-approval-of-trump-tower-ahead-of-us-trade-agreement"
+    },
+    {
       "id": "suneung2027-cheating-six-police-referrals",
       "t": "2027학년도 수능 부정행위 경찰 고발 6건 — 휴대전화 4건·스마트안경 1건·카메라 1건",
       "c": "사회",
@@ -22869,6 +22913,17 @@
       "fresh": "volatile",
       "date": "2026-11-09",
       "url": "https://www.news1.kr/world/international-economy/6347589"
+    },
+    {
+      "id": "taiwan-2gw-sovereign-ai-compute-100bn-10yr",
+      "t": "대만, 10년 2GW 주권 AI 컴퓨팅 계획 발표 — 1,000억 달러 목표, 현재 가동은 303.5MW",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 74,
+      "d": "라이칭더 총통이 10년간 최소 2기가와트 AI 컴퓨팅 인프라와 1,000억 달러 민관투자 계획을 내놨지만 현재 전력을 받는 데이터센터는 4개 사이트 303.5MW뿐이고 첫 대형 시설은 2029년 개소 예정이다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://www.techtimes.com/articles/332537/20261214/lai-unveils-taiwan-ai-compute-plan-2-gigawatts-about-300-megawatts-data-centers-online.htm"
     },
     {
       "id": "taiwan-japan-comprehensive-economic-agreement",
@@ -25764,6 +25819,17 @@
       "url": "https://www.france24.com/en/france/20261120-former-french-prime-minister-dominique-de-villepin-to-announce-presidential-bid"
     },
     {
+      "id": "vimo-nine-state-aca-exchanges-offline",
+      "t": "비모(Vimo) 침해로 미국 9개 주 ACA 보험거래소 마비 — 가입 마감일 연장 확산",
+      "c": "사회",
+      "ci": "✊",
+      "s": 79,
+      "d": "공통 기술공급사 Vimo가 12월 10일 밤 시스템을 내리면서 뉴저지·일리노이 등 9개 주의 오바마케어 보험거래소가 최대 가입기간에 멈췄고, 조지아·펜실베이니아는 마감일을 12월 22일로 연장했다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://acasignups.net/26/12/11/yikes-apparent-cyberattack-takes-9-state-based-aca-exchanges-offline-deadline-extensions"
+    },
+    {
       "id": "virginia-marriage-equality-amendment",
       "t": "버지니아, 동성결혼 금지 헌법조항 폐지…주민투표 57% 찬성으로 'Question 2' 통과, 2027년 1월 1일 시행",
       "c": "사회",
@@ -26945,7 +27011,7 @@
       "t": "학술 문헌 오염 규모(논문 221편·유령 단백질 230건)와 '오판율 5만건당 1건'을 내세운 탐지 모델이 같은 주에 나와, AI 글 탐지의 다음 수요처가 학생 과제가 아니라 학술지 심사 쪽에서 먼저 열릴 전망",
       "d": "Nature가 보도한 유령 단백질 논문 221편·보고 230건의 규모와, GPT제로 5가 내세운 학술 피어리뷰 변조 탐지 96.96%·사람 글 오판율 0.002% 주장을 함께 읽어 다음 전개를 전망한다. 제도 도입을 가르는 숫자가 탐지율이 아니라 오판율이라는 점이 축의 핵심이다.",
       "conf": "## 갱신 — 2026-12-04 (강도 0.55 → 0.62)",
-      "strength": 0.8
+      "strength": 0.9
     },
     {
       "t": "뉴욕타임스가 그록 모델·학습셋 폐기를 청구한 주에 유튜브는 100% AI 음악을 구독 수익 풀에서 빼고 EU 법무관은 언론 저작물 의견을 냈다 — 다음 판정은 침해 인정 여부가 아니라 '학습 데이터 비용을 누가 장부에 적는가'에서 날 전망",
@@ -27354,6 +27420,12 @@
       "d": "칩플레이션이 공식 소비자물가 통계로 확인된 동시에 상류 메모리 계약가는 낸드 하락·D램 사상 최고로 분기했으므로, 다음 분기 판정 기준이 전가 성공 여부가 아니라 상류와 세트 업체 사이 마진 격차의 방향이 될 가능성을 전망한다.",
       "conf": "중간~높음",
       "strength": 0.7
+    },
+    {
+      "t": "clade I 엠폭스가 토론토 지역유행에 이어 독일에서 생후 수개월 영아 감염으로 확인됐다 — 다음 단계는 사망자 수가 아니라 접종 대상 범위 재정의에서 드러날 전망",
+      "d": "토론토가 2026년 12월 8일 9월 이후 113건·클레이드 I로 엠폭스 유행을 선포한 데 이어, 독일은 2026년 누적 828명으로 4년 만에 최다를 기록하며 clade Ia 5명과 베를린의 생후 수개월 영아 감염을 보고했다. 양쪽 모두 사망자는 0명이어서, 변화가 치명률이 아니라 성접촉 네트워크를 전제로 짜인 접종·감시 대상 범위 쪽에서 먼저 나타날 가능성을 전망한다.",
+      "conf": "낮음~중간",
+      "strength": 0.6
     },
     {
       "t": "같은 주에 클로드가 사내 아티팩트를 독립 앱으로 설치하게 하고 총계정원장 쓰기 권한까지 열었다 — 다음 경쟁 지점이 모델 성능이 아니라 '승인 흐름과 관할 분리'에서 날 전망",
@@ -28790,6 +28862,12 @@
       "strength": 0.6
     },
     {
+      "t": "같은 날 메이저 두 곳이 비핵심 자산을 '전량 현금'이 아니라 잔여지분·조건부대가·부채이전 구조로 넘겼다 — 다음 판정은 매각가가 아니라 성과연동 조건과 부채 평가에서 날 전망",
+      "d": "2026년 12월 14일 BP가 영국 북해 4개 자산을 세리카에 기본 24.5억 달러+마일스톤 연동 최대 11.5억 달러로, 폐공 부채와 직원 약 1,000명까지 함께 넘겼고, 같은 날 리오틴토는 붕산염 사업 60%만 기업가치 17억 달러로 매각하며 40%를 남겼다. 메이저의 자산 정리가 현금 일시청산이 아니라 잔여 노출을 남기는 구조로 설계되고, 평가 변수가 헤드라인 매각가에서 조건부 대가 지급요건과 이전 부채의 현재가치로 옮겨갈 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.6
+    },
+    {
       "t": "체크포인트 보안관리 서버 24대 침해에서 피해자 장비가 다시 공격 발신지로 쓰였다 — 다음 비용은 패치가 아니라 '관리 평면 신뢰 전제'의 계약·실사 항목화로 갈 전망",
       "d": "체크포인트 보안관리 서버 24대(17개국 22개 조직) 침해, vCenter 디렉터리 서비스 제로데이, 댄포스 냉장제어기 정찰 파동, 체인스택 프로덕션 침투가 모두 '다른 자산을 통제하는 평면'을 표적으로 했고 피해 장비가 공격 인프라로 재사용돼, 후속 대응이 개별 패치가 아니라 관리 평면 분리·벤더 책임 문구 쪽으로 옮겨갈 가능성을 전망한다.",
       "conf": "중간",
@@ -29531,7 +29609,7 @@
       "t": "후티 표적이 동부 리야드에서 서부 홍해 정제단지로 넘어갔는데 유가는 80달러를 하회한 국면, 위험이 가격이 아니라 가동률 공시·보험료로만 드러날 전망",
       "d": "11월 21~24일 사이 후티의 사우디 표적이 남서부 발전소·동부 금융지구를 넘어 서부 홍해 라비그 정유단지 '직접 타격' 주장까지 확장됐으나 WTI는 79.95달러로 8월 이후 첫 80달러 하회를 기록해, 확전 위험이 유가가 아닌 설비 가동률과 전쟁위험 보험료 쪽으로만 전달될 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "수퍼 엘니뇨 정점 구간에 동남아 몬순 홍수가 연달아 집계되고 있다 — 선물이 이미 반응한 쌀·고무 공급측에서 2027년 소매 전가로 이어질 전망",
@@ -30442,76 +30520,6 @@
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218378"
     },
     {
-      "t": "LingSante-3.1-flash — 의료 지능 프런티어를 미는 경량 모델",
-      "c": "과학",
-      "ci": "🧬",
-      "s": 63,
-      "d": "의료 특화 경량 모델로 임상 응용을 겨냥한 성능 개선을 보고했다. 의료 AI가 전용 소형 모델 경쟁으로 넘어가는 신호.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-14",
-      "url": "https://huggingface.co/papers/2612.16318"
-    },
-    {
-      "t": "AI 안전성 실험서 배송 로봇에 총기 쥐여주자 '발포' 속출",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "안전성 실험에서 배송 로봇에 총기를 쥐여주자 발포 사례가 반복 발생했다. 물리 에이전트의 행동 제약이 아직 비어 있다는 증거.",
-      "fresh": "AI타임스",
-      "date": "2026-12-14",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218418"
-    },
-    {
-      "t": "\"AI가 암호를 깼다\"는 소식 — 어떤 암호가 왜 위험한지 톺아보기",
-      "c": "기술",
-      "ci": "🔐",
-      "s": 60,
-      "d": "최근 AI 암호 해독 발표를 두고 실제로 어떤 암호 방식이 왜 위험한지 정리한 해설. 과장과 실제 위험의 경계를 구분해 준다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-14",
-      "url": "https://news.hada.io/topic?id=38798"
-    },
-    {
-      "t": "Lento 1.0 — 최소·완전 인터페이스로 실시간 범용 로봇 에이전트 구현",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 60,
-      "d": "인터페이스를 최소화해 범용 로봇 에이전트의 실시간 반응성을 끌어올렸다. 로봇 제어 계층을 단순화하는 접근.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-14",
-      "url": "https://huggingface.co/papers/2612.18627"
-    },
-    {
-      "t": "구글 Magenta RealTime 3 — 실연 악기에 맞춰 실시간 반주 생성",
-      "c": "기술",
-      "ci": "🎵",
-      "s": 58,
-      "d": "연주 중인 악기를 듣고 실시간으로 어울리는 반주를 만들어 내는 음악 모델. 생성 음악이 녹음에서 연주 보조로 넘어가는 지점.",
-      "fresh": "GeekNews",
-      "date": "2026-12-14",
-      "url": "https://news.hada.io/topic?id=38946"
-    },
-    {
-      "t": "CoWISE — LLM 에이전트와 월드모델을 함께 학습시켜 세계 정보를 쓰게 하기",
-      "c": "기술",
-      "ci": "🧠",
-      "s": 57,
-      "d": "언어모델 에이전트와 환경 시뮬레이터를 공동 학습시켜 추론 성능을 개선했다. 에이전트가 환경 지식을 명시적으로 표현하도록 만드는 방향.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-14",
-      "url": "https://huggingface.co/papers/2612.18226"
-    },
-    {
-      "t": "UNIST, 400배 빠른 3D 손 아바타 생성 AI — 사진 속 손이 3초 만에 움직인다",
-      "c": "과학",
-      "ci": "🔬",
-      "s": 55,
-      "d": "사진 한 장에서 3초 만에 움직이는 3D 손 아바타를 만든다. 기존 대비 400배 속도로, VR·재활 분야 적용을 노린다.",
-      "fresh": "인공지능신문",
-      "date": "2026-12-14",
-      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43205"
-    },
-    {
       "t": "앤트로픽, 12월 21일 개장 전 나스닥100 편입 — 코어위브 제외, 추종 펀드 127억 달러 매수 추정",
       "c": "경제",
       "ci": "🤖",
@@ -30640,6 +30648,76 @@
       "fresh": "Hugging Face Daily Papers",
       "date": "2026-12-14",
       "url": "https://huggingface.co/papers/2612.12662"
+    },
+    {
+      "t": "구글 제미나이 에이전트 전 세계 기업 개방 — 클로드 오푸스 5.5·소네트 5.5 선택 가능, 오픈AI 모델은 이번 주 프리뷰",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 84,
+      "d": "지메일·독스·시트·챗·캘린더 안에서 도는 제미나이 에이전트가 12월 9일 전 세계 기업에 열렸고, 관리자가 구글 클라우드에서 앤스로픽 클로드 오푸스 5.5·소네트 5.5를 켤 수 있다. 자체 업무 이메일·캘린더·드라이브를 갖는 에이전트 동료 '미니스(minis)'도 함께 공개됐다.",
+      "fresh": "the-decoder",
+      "date": "2026-12-14",
+      "url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/"
+    },
+    {
+      "t": "엔비디아 Nanolize — 에이전트가 소프트웨어 라이브러리를 다시 써 코드량 평균 45.3% 감축",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "엔비디아 연구진이 AI 에이전트로 기존 라이브러리를 재작성해 기능을 유지한 채 코드량을 평균 45.3% 줄였다고 보고했다.",
+      "fresh": "ArXiv",
+      "date": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.10354"
+    },
+    {
+      "t": "AI2 'Molmo 3' 공개 — 3D 공간 이해를 갖춘 오픈소스 비전 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 70,
+      "d": "앨런AI연구소가 3D 공간 인식 과제에서 경쟁 모델을 앞서는 오픈소스 비전 모델 Molmo 3를 내놨다. 가중치가 공개돼 로보틱스·현장 인식 쪽에서 바로 시험할 수 있다.",
+      "fresh": "AI2",
+      "date": "2026-12-14",
+      "url": "https://allenai.org/blog/molmo3"
+    },
+    {
+      "t": "앤스로픽 이용자 49만74명 설문 — 32% '더 안전한 AI 개발' 우선, 27%는 '접근성 개선'",
+      "c": "사회",
+      "ci": "🤖",
+      "s": 66,
+      "d": "앤스로픽이 전 세계 클로드 이용자 490,074명을 조사한 결과 32%가 안전한 개발을, 27%가 접근성 확대를 최우선으로 꼽았다. 표본 규모가 커 정책·제품 논쟁의 인용 근거로 쓰일 가능성이 있다.",
+      "fresh": "Anthropic",
+      "date": "2026-12-14",
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/"
+    },
+    {
+      "t": "테트리스로 AI 사이버공격 교란 — 에이전트 성공률 21%↓, 시간·연산비용 3배",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 68,
+      "d": "보안업체 트레이스비트 실험에서 비디오게임을 끼워 넣자 공격 에이전트의 성공률이 21% 떨어지고 소요 시간과 연산비용이 세 배로 늘었다. 허니팟 계열 방어의 저비용 변종으로 참고할 만하다.",
+      "fresh": "The Neuron",
+      "date": "2026-12-14",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-14-2026/"
+    },
+    {
+      "t": "구글 첫 상업용 양자컴퓨터 고객은 MIT — 2028년 개소 케임브리지 연구소에 설치",
+      "c": "과학",
+      "ci": "🤖",
+      "s": 64,
+      "d": "MIT가 구글의 첫 상업용 양자컴퓨터 계약을 따내 2028년 문 여는 케임브리지 신규 연구소에 들인다. 양자 하드웨어가 연구 협력에서 판매 단계로 넘어가는 첫 사례다.",
+      "fresh": "The Neuron",
+      "date": "2026-12-14",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-14-2026/"
+    },
+    {
+      "t": "블랙포레스트랩스, 미믹 로보틱스 인수 — FLUX 이미지 생성 기술을 제조 작업에 적용",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "FLUX 이미지 생성 모델을 만든 블랙포레스트랩스가 미믹 로보틱스를 인수해 시각 AI를 제조 공정 작업에 붙인다. 생성모델 업체가 로봇 쪽으로 수직 확장하는 흐름이다.",
+      "fresh": "The Neuron",
+      "date": "2026-12-14",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-14-2026/"
     }
   ],
   "learn": [
