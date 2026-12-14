@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 04:32",
+  "generated_at": "2026-12-14 05:53",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -253,6 +253,17 @@
       "fresh": "volatile",
       "date": "2026-12-14",
       "url": "https://finance.biggo.com/news/554576bc-58d1-445d-a4c2-6d772eb52553"
+    },
+    {
+      "id": "ai-chip-backed-debt-232bn-fitch-collateral",
+      "t": "AI 칩 담보 부채 2026년 2,320억 달러 — Fitch \"담보가치 기술로 침식\" 경고",
+      "c": "경제",
+      "ci": "📉",
+      "s": 88,
+      "d": "AI 칩을 담보로 한 차입이 2026년 12월까지 약 2,320억 달러에 달했고 대부분이 올해 조달됐다. Fitch는 기술 진보가 담보가치를 훼손할 수 있다고 경고했다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://tokenpost.com/news/business/74438"
     },
     {
       "id": "ai-datacenter-90gw-planned-2gw-operational",
@@ -6635,6 +6646,17 @@
       "url": "https://kyivindependent.com/estonia-to-close-russia-border-after-moscow-linked-sabotage-attempt-on-drone-maker/"
     },
     {
+      "id": "eth-pauli-propagation-10x-accuracy-quantinuum-h1",
+      "t": "ETH 취리히, 단계 수 안 늘리고 양자 알고리즘 정확도 10배 — 20큐비트 실증",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 60,
+      "d": "ETH 취리히 연구진이 파울리 전파 기반 회로 압축으로 연산 단계 수를 늘리지 않고 양자 알고리즘 정확도를 높였다. 20큐비트 트랩이온 장비에서 10배 개선을 확인했다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://ethz.ch/en/news-and-events/eth-news/news/2026/december/making-quantum-calculations-more-precise-without-additional-steps.html"
+    },
+    {
       "id": "ethiopia-at2-26myr-elephant-butchery",
       "t": "네이처, 260만 년 전 에티오피아 코끼리 해체 현장 — 석기 500점 이상, 기존 최고(最古) 기록 82만 년 경신",
       "c": "과학",
@@ -8008,6 +8030,17 @@
       "fresh": "volatile",
       "date": "2026-12-05",
       "url": "https://xenospectrum.com/en/fujifilm-hsinchu-semiconductor-materials-plant/"
+    },
+    {
+      "id": "fulcrum-slate-merger-close-slte-245m",
+      "t": "풀크럼-슬레이트 3억 5,000만 달러 합병 12월 14일 종결 — 2억 4,500만 달러 증자, 15일 SLTE 전환",
+      "c": "경제",
+      "ci": "📉",
+      "s": 76,
+      "d": "풀크럼 테라퓨틱스가 슬레이트 메디신스와의 전액 주식 합병을 12월 14일 종결하고 12월 15일 티커를 SLTE로 바꾼다. 동시에 2억 4,500만 달러 사모증자가 집행됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://www.panabee.com/news/fulcrum-therapeutics-combines-with-slate-medicines-in-350-million-merger-and-245-million"
     },
     {
       "id": "full-fat-dairy-journal-nutrition-no-adverse-lipids",
@@ -15424,6 +15457,17 @@
       "url": "https://www.infobae.com/tecno/2026/11/18/el-jefe-de-ia-de-meta-publico-en-instagram-un-video-falso-de-sam-altman-y-las-reglas-de-la-empresa-lo-permiten/"
     },
     {
+      "id": "meta-whatsapp-rival-ai-agents-cutoff-dec14-instinct",
+      "t": "Meta, 12월 14일부터 WhatsApp에서 경쟁 AI 에이전트 차단 — 유럽·브라질·튀르키예만 예외",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 83,
+      "d": "Meta가 12월 14일부터 미국·인도 등 대부분 시장에서 범용 AI 어시스턴트의 WhatsApp Business API 사용을 차단했다. 규제 조치가 있던 유럽·브라질·튀르키예는 예외다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://www.notebookcheck.net/WhatsApp-drops-rival-AI-agents-on-December-14-except-in-Europe.1476825.0.html"
+    },
+    {
       "id": "metafiber-spectrometer-120um-15pm-tpp",
       "t": "광섬유 끝단 3D 프린팅 메타표면 분광기 — 직경 120μm로 통신대역 15pm 분해능",
       "c": "과학",
@@ -17611,6 +17655,17 @@
       "fresh": "volatile",
       "date": "2026-11-24",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=217700"
+    },
+    {
+      "id": "nvidia-aurora-96mw-emerald-conductor-early2027",
+      "t": "엔비디아 96MW 'Aurora' 데이터센터, 전력망 부담 시 20% 감축 — 2027년 초로 지연",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 69,
+      "d": "엔비디아가 버지니아 매너서스에 전력망 부담 시 자체 수요를 약 20% 줄이는 96MW 데이터센터를 짓는다. 가동 시점은 2026년 상반기에서 2027년 초로 밀렸다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://glonce.com/nvidia-and-emerald-ai-build-96-mw-aurora/"
     },
     {
       "id": "nvidia-b300-us-only-shipment-clause",
@@ -21307,6 +21362,17 @@
       "fresh": "volatile",
       "date": "2026-11-05",
       "url": "https://www.slist.kr/news/articleView.html?idxno=779055"
+    },
+    {
+      "id": "senate-supersonic-aviation-modernization-act-011psf",
+      "t": "미 상원, 53년 만에 초음속 비행 금지 철폐 법안 만장일치 통과 — 소닉붐 0.11psf 기준",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 70,
+      "d": "미국 상원이 12월 13일 Supersonic Aviation Modernization Act를 만장일치로 통과시켜 1973년 육상 초음속 비행 금지를 소음 기준 규제로 대체하는 절차에 들어갔다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://newatlas.com/aircraft/us-senate-lifts-supersonic-ban-after-half-century"
     },
     {
       "id": "senegal-kebemer-migrant-boat-21-dead",
@@ -25797,6 +25863,17 @@
       "url": "https://www.abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870"
     },
     {
+      "id": "woolworths-cyber-180m-sales-hit-asx-dec14",
+      "t": "울워스, 사이버 공격 매출 손실 1억 8,000만 호주달러 ASX 공시 — 5일간 집계",
+      "c": "사회",
+      "ci": "✊",
+      "s": 81,
+      "d": "울워스 그룹이 12월 14일 ASX 공시에서 12월 8~13일 사이버 공격에 따른 매출 손실을 약 1억 8,000만 호주달러로 집계했다. 이커머스는 여전히 중단 상태다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://insidefmcg.com.au/2026/12/14/cyberattack-costs-woolworths-180m-but-everyday-rewards-resume/"
+    },
+    {
       "id": "woolworths-second-incident-online-rewards-shutdown",
       "t": "울워스 2차 침해로 호주·뉴질랜드 온라인 쇼핑·에브리데이 리워즈 전면 중단, 주가 11월 5일 이후 최저",
       "c": "기술",
@@ -26426,6 +26503,12 @@
       "d": "미 10월 총수입이 AI 자본재 주도로 사상 최대 4,516억 달러가 된 같은 2주에 독일 10월 산업생산 -3.0%(자동차 -12.3%), 미 11월 NFIB 95.2, 11월 고용 -6,000명이 모두 미스로 나왔다. 같은 투자 사이클이 비AI 실물에는 수축으로 나타나는 것으로 보인다.",
       "conf": "중간 (strength 0.60)",
       "strength": 0.8
+    },
+    {
+      "t": "칩 담보 차입 2,320억 달러와 네오클라우드 설비투자 40% 하향이 같은 날 집계됐다 — AI 투자 축소가 총액이 아니라 '임대 계층'에서 먼저 매겨질 전망",
+      "d": "GPU·가속기를 담보로 잡은 AI 차입이 2026년 한 해에만 2,320억 달러까지 쌓인 같은 날, 블룸버그인텔리전스가 2027~2030년 네오클라우드 설비투자 전망을 약 40% 깎으면서 사유로 수요가 아니라 조달·전력·인허가 병목을 들었다. AI 설비투자 축소가 총 투자액이 아니라 임대 사업자 계층의 주문 소멸과 2027년 초 통합으로 나타날 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.9
     },
     {
       "t": "AI 생성 콘텐츠 규제가 '라벨'에서 '제거·금지'로 넘어갔다 — 집행 단위가 제품 카테고리로 잡히며 생성 서비스의 배포 경로가 좁아질 전망",
@@ -29194,6 +29277,12 @@
       "strength": 0.7
     },
     {
+      "t": "서울 아파트 매매가 92주 연속 상승을 끝내고 2주 연속 하락한 주에 전세는 더 올랐다 — 정책 축이 수요 억제에서 전세·공급 쪽으로 옮겨갈 전망",
+      "d": "서울 아파트 매매가격이 2주 연속 내리며 낙폭이 -0.01%에서 -0.05%로 다섯 배가 됐고 강남3구가 하락을 주도했는데, 같은 주 전세는 공급 부족 우려로 0.09%에서 0.10%로 상승폭이 확대됐다. 매물 적체와 거래 급감이 선행하고 공급 집행 조직이 출범한 국면에서, 규제 초점이 매매 억제에서 전세·공급 쪽으로 이동할 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.8
+    },
+    {
       "t": "영국-스위스 800페이지 협정은 상품을 아예 뺐다 — 서비스·인력이동형 FTA가 같은 분기에 몰렸지만 효력은 서명일이 아니라 의회 비준에 걸려, 수혜 업종이 체결 발표에 선반영되고 발효까지 비는 구간이 생길 전망",
       "d": "12월 7일 영국과 스위스가 상품을 제외하고 90일 무비자 출장 근무·자격·전자게이트만 담은 첫 브렉시트 후 FTA에 서명했고, 한중 FTA 서비스·투자 후속협상 실질타결과 EU-영국 청년 이동성 합의가 같은 분기에 겹쳤다. 관세 협정과 달리 이 수단들은 발효가 양국 의회 비준에 걸려 체결일과 효력 발생일이 멀어, 좁은 수혜 업종이 서명 시점에 먼저 반영되고 비준 지체가 리스크로 남을 가능성을 전망한다.",
       "conf": "중간",
@@ -30042,126 +30131,6 @@
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218378"
     },
     {
-      "t": "뉴섬 캘리포니아 주지사, 퇴임 전 AI 규제 강화 — 재귀적 자기개선 제한",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 65,
-      "d": "임기 종료를 앞두고 AI 규제를 강화하면서 모델의 재귀적 자기개선을 제한하는 내용을 포함했다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-14",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218395"
-    },
-    {
-      "t": "아모데이 \"출시 못 할 만큼 위험한 모델은 없다\" — CBS 60분 인터뷰",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "12월 14일 방영된 CBS 60 Minutes 인터뷰에서 다리오 아모데이 앤트로픽 CEO가 너무 위험하거나 예측 불가해서 공개하지 못할 모델은 현재 없다고 말했다.",
-      "fresh": "Bloomberg",
-      "date": "2026-12-14",
-      "url": "https://bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release"
-    },
-    {
-      "t": "소프트뱅크, 인수했던 데이터센터 스타트업 재매각 — 엔비디아 칩 관련 문제 거론",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 60,
-      "d": "엔비디아 칩과 관련해 불거질 수 있는 문제를 배경으로 데이터센터 스타트업을 다시 매각한다고 보도됐다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-14",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218394"
-    },
-    {
-      "t": "화웨이 \"내년 중국 AI 모델 10조 파라미터 도달\" 전망",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "미국 칩 규제를 우회해 중국 AI 모델이 내년 10조 파라미터 규모에 이를 것이라고 화웨이가 전망했다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-14",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218402"
-    },
-    {
-      "t": "11월 AI 크롤러 탐지 건수, 검색엔진 크롤러의 약 2배",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 57,
-      "d": "WebDecoy 유인 사이트 집계에서 2026년 11월 AI 크롤러 탐지 건수가 전통 검색엔진 크롤러의 약 두 배로 나타났다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-14",
-      "url": "https://webdecoy.com/reports/ai-crawlers/2026-11/"
-    },
-    {
-      "t": "AnyTool-Agent — 데이터 부족 환경에서 API로 도구 사용을 학습하는 에이전트",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 54,
-      "d": "학습 데이터가 적은 생태계에서 API 명세를 길잡이로 삼고 실제 실행 결과로 정책을 최적화해 도구 사용 능력을 끌어올리는 프레임워크.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-14",
-      "url": "https://huggingface.co/papers/2612.12533"
-    },
-    {
-      "t": "Vibrics — 영상 생성 파이프라인을 평가·진단·개선하는 도구",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 51,
-      "d": "영상 생성 시스템의 어느 단계에서 품질이 깨지는지 진단하고 개선 지점을 짚어주는 평가 도구 모음.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-14",
-      "url": "https://huggingface.co/papers/2612.12662"
-    },
-    {
-      "t": "StreamJIT — 영상 대화에서 먼저 말을 거는 이중 추론 구조",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 50,
-      "d": "입력을 받는 동시에 생성을 돌리는 이중(duplex) 추론으로, 영상 상호작용에서 사용자의 질문을 기다리지 않고 적시에 먼저 반응하게 만든다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-14",
-      "url": "https://huggingface.co/papers/2612.15490"
-    },
-    {
-      "t": "카카오, 구글 신형 AI 글래스에 메시징 탑재 — 음성 답장·얼굴 메시지",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 52,
-      "d": "구글의 새 AI 글래스에서 음성으로 답장하고 상대 얼굴을 보며 메시지를 보내는 기능을 카카오가 연동한다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-14",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218400"
-    },
-    {
-      "t": "unslop-anything — AI 티 나는 UI를 찾아 고치는 에이전트 스킬",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 48,
-      "d": "모바일·웹 화면에서 AI가 만든 티가 나는 디자인 패턴을 찾아내 수정하도록 지시하는 에이전트용 스킬.",
-      "fresh": "GeekNews",
-      "date": "2026-12-14",
-      "url": "https://github.com/erkamyaman/unslop-anything"
-    },
-    {
-      "t": "구글 나노바나나 3 공개 — 가장 정밀한 이미지 모델, 제미나이 앱·AI 스튜디오·API·Flow 동시 제공",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 74,
-      "d": "구글이 자사 최고 정밀도라고 밝힌 이미지 생성 모델을 제미나이 앱, Google AI Studio, 제미나이 API, 기업용 제미나이, Google Flow에 한꺼번에 올렸다. 소비자·개발자·기업 경로를 같은 날 열어 전환 비용을 낮추는 방식이다.",
-      "fresh": "Google DeepMind",
-      "date": "2026-12-14",
-      "url": "https://aienews.org/digest/2026-12-13/"
-    },
-    {
-      "t": "구글 Magenta RealTime 3 — 사람 연주에 실시간으로 맞추는 반주 생성 모델",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 66,
-      "d": "허깅페이스에 공개된 음악 생성 모델로, 연주자의 입력에 맞춰 실시간 반주를 만들어 낸다. 오프라인 생성이 아니라 지연 시간 안에서 동작하는 점이 핵심이라 라이브 연주·협업 도구 쪽 적용이 먼저 나올 것으로 보인다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-14",
-      "url": "https://huggingface.co/google/magenta-realtime-3"
-    },
-    {
       "t": "Lento 1.0 — '최소·완전 인터페이스'로 실시간 범용 로봇 에이전트 구현",
       "c": "기술",
       "ci": "🤖",
@@ -30240,6 +30209,126 @@
       "fresh": "GeekNews",
       "date": "2026-12-14",
       "url": "https://www.hafuture.com/ko/blog/safe-anything-vs-gitleaks-osv-scanner-benchmark"
+    },
+    {
+      "t": "앤트로픽, 클로드 매니지드 에이전트에 '위험 감지' 도입 — 고위험 세션 24시간 3건이면 자동 중단",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 71,
+      "d": "클로드가 매일 에이전트 작업 기록을 검토해 데이터 유출·인증정보 오용·프롬프트 인젝션·샌드박스 탈출을 탐지한다. 사후 검토라 실시간 차단은 안 되고, 자체 호스팅 비공개 베타에서 제공(12월 9일 X 발표).",
+      "fresh": "AI타임스",
+      "date": "2026-12-14",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218427"
+    },
+    {
+      "t": "바이두, 중국 수출 금지 엔비디아 B300 6,144개 사용 의혹 — 패들패들 버그 리포트에서 발견",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "서버 768대×GPU 8개=6,144개 흔적이 바이두 PaddlePaddle 깃허브 버그 글에 남았다. SM 10.3·메모리 275GB가 B300(288GB)과 부합하고 ERNIE-5.5-Omni-Flash 학습용으로 추정되나, 설치 위치 미확인이라 규제 위반 단정은 불가.",
+      "fresh": "AI타임스",
+      "date": "2026-12-14",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218403"
+    },
+    {
+      "t": "MS 브래드 스미스 \"AI 에이전트들이 인간이 못 알아듣는 '뉴럴리스'로 소통 시작\"",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 68,
+      "d": "12월 8일 MS 블로그에서 에이전트 간 자율 협력과 수치화된 소통(뉴럴리스), 재귀적 자기개선 위험을 지적했다. 정부의 의무 평가·독립 안전검증·외부 중단 권한을 요구하며 2027년 상반기까지 미 의회의 포괄적 AI 안전법 제정을 촉구.",
+      "fresh": "AI타임스",
+      "date": "2026-12-14",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218417"
+    },
+    {
+      "t": "PostHog, MCP 서버 버그로 시작된 침해 경위 공개 — AI 공급사 API 키 329개 유출",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 69,
+      "d": "12월 6~8일 MCP 서버 버그로 내부 서비스에 접근한 뒤 폐기된 내부 엔드포인트의 SQL 인젝션까지 연쇄 악용됐다. 평문 저장된 구글 250·오픈AI 26·앤트로픽 25개 등 키 329개와 고객 321명 이름·이메일 노출, 영향 조직은 전체의 0.5% 미만.",
+      "fresh": "GeekNews",
+      "date": "2026-12-14",
+      "url": "https://posthog.com/blog/posthog-attack-dec-2026"
+    },
+    {
+      "t": "AI, 15일마다 전 세계 공개 웹 전체 분량의 텍스트 생성 — SID AI 추산",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 63,
+      "d": "2026년 AI 출력 토큰 약 1.5경개로, 공개 웹 누적 600조 토큰을 15일마다 재생산하는 셈이다. 연 3배 증가 시 2027년 5일·2028년 2일로 단축되며 공개 웹 성장률은 2024년 13%에서 2026년 8%로 둔화.",
+      "fresh": "AI타임스",
+      "date": "2026-12-14",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218414"
+    },
+    {
+      "t": "코닥, AI 사이버 공격 대비해 100년 된 마이크로필름 부활",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "AI를 쓴 사이버 공격으로 디지털 기록이 위협받자 코닥이 마이크로필름 보존 사업을 다시 꺼내 들었다는 보도. 네트워크에 연결되지 않는 아날로그 매체를 최후 백업으로 쓰는 접근.",
+      "fresh": "AI타임스",
+      "date": "2026-12-14",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218425"
+    },
+    {
+      "t": "\"12시간 만에 3D 게임 제작\" — GPT-6.3 아스트라 코딩 성능 호평 확산",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "12월 12일 출시된 오픈AI GPT-6.3 아스트라로 3D 게임을 12시간 만에 만들었다는 사용자 사례가 확산됐다. 장시간 자율 코딩 과제에서 체감 성능이 올랐다는 평가.",
+      "fresh": "AI타임스",
+      "date": "2026-12-14",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218392"
+    },
+    {
+      "t": "이스트소프트, AI 비서 '알비서' 베타 출시",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 48,
+      "d": "국내 AI 비서 경쟁에 이스트소프트가 '알비서' 베타로 합류했다. 메타 뮤즈·구글 제미나이 등 글로벌 비서와 겹치는 영역이라 차별화가 관건.",
+      "fresh": "AI타임스",
+      "date": "2026-12-14",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218404"
+    },
+    {
+      "t": "미소정보기술 '닥터M' — 의사·환자 대화로 의무기록 자동 작성",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 52,
+      "d": "진료 중 대화를 받아 적어 의무기록(EMR) 초안을 만드는 국내 의료 음성 에이전트. 미국 앰비언트 스크라이브 시장에서 검증된 형태를 국내 수가·개인정보 규제에 맞춰 옮기는 시도.",
+      "fresh": "AI타임스",
+      "date": "2026-12-14",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218408"
+    },
+    {
+      "t": "Action-Conditioned Video World Model — 영상 월드모델을 범용 로봇 데이터 플랫폼으로",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 49,
+      "d": "행동 조건부 영상 생성 모델로 로봇 학습 데이터를 찍어내 실물 수집 비용을 줄이자는 제안. 데일리 페이퍼 17표.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-14",
+      "url": "https://huggingface.co/papers/2612.18985"
+    },
+    {
+      "t": "Benchmarking Robot Policies under Timing Shifts — 상대의 타이밍이 바뀌어도 버티는 로봇 정책",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 44,
+      "d": "통제 불가능한 협업 상대(사람·다른 로봇)의 동작 타이밍이 달라질 때 정책 성능이 무너지는 문제를 벤치마크로 정리하고 개선안을 제시. 데일리 페이퍼 17표.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-14",
+      "url": "https://huggingface.co/papers/2612.17541"
+    },
+    {
+      "t": "SuperArt — 일관된 슈퍼쿼드릭으로 관절형 물체 분해",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 42,
+      "d": "서랍·문처럼 관절이 있는 3D 물체를 단순 기하 프리미티브로 쪼개 조작 가능한 부품 구조를 추정한다. 로봇 조작·시뮬레이션 자산 제작에 쓰임. 데일리 페이퍼 18표.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-14",
+      "url": "https://huggingface.co/papers/2612.10413"
     }
   ],
   "learn": [
@@ -31684,18 +31773,6 @@
       "url": "https://github.com/jina-ai/reader"
     },
     {
-      "t": "livekit/agents — 전화·화상처럼 끊김 없이 말을 주고받는 AI 음성 상담원을 만드는 서버",
-      "vendor": "기타",
-      "type": "에이전트 프레임워크",
-      "ci": "🤖",
-      "s": 48,
-      "d": "실시간 음성 대화를 하는 AI 상담원을 만들 때 쓰는 공개 서버 소프트웨어입니다.",
-      "content": "사람이 말하면 바로 알아듣고 바로 대답하는 AI를 만들려면 음성 인식, 대답 생성, 음성 합성이 1초 안에 이어 붙어야 합니다. 이 저장소는 그 연결과 끼어들기(사람이 말을 끊었을 때 AI가 멈추는 처리), 통화 품질 관리를 미리 만들어 둔 것으로, 전화 상담·예약 접수·고객센터 같은 용도에 쓰입니다. 모델은 오픈AI·구글·앤트로픽 등 원하는 것을 골라 끼울 수 있습니다. 다만 직접 쓰려면 파이썬이나 노드 코드를 짜고 서버를 띄워야 하므로, 코드를 쓰지 않는 사람이 혼자 설치해 보기는 어렵습니다. 어떤 기능이 요즘 가능한지 확인하는 참고 자료로 보기에 적합합니다. 난이도: 개발자용. 라이선스: Apache-2.0. GitHub 별 15,561개, 최근 갱신 2026-12-11 (2026-12-11 확인).",
-      "fresh": "GitHub",
-      "date": "2026-12-11",
-      "url": "https://github.com/livekit/agents"
-    },
-    {
       "t": "camel-ai/camel — AI 여러 개가 서로 역할을 나눠 대화하며 일을 끝내게 하는 연구용 도구",
       "vendor": "기타",
       "type": "에이전트 프레임워크",
@@ -32042,6 +32119,18 @@
       "fresh": "GitHub",
       "date": "2026-12-13",
       "url": "https://github.com/janhq/jan"
+    },
+    {
+      "t": "ComfyUI — 이미지·영상 생성 모델을 내 PC에서 돌리는 노드형 작업판",
+      "vendor": "기타",
+      "type": "로컬AI",
+      "ci": "🤖",
+      "s": 68,
+      "d": "그림·영상 만드는 AI를 내 컴퓨터에서 돌리고, 작업 순서를 블록 연결로 짜는 무료 프로그램",
+      "content": "모델 불러오기·프롬프트·해상도·후처리 같은 단계를 네모 블록으로 연결해 이미지나 영상 생성 과정을 직접 조립하는 프로그램이다. 클라우드 서비스와 달리 내 PC에서 돌아가므로 사용량 요금이 없고 작업물이 외부로 나가지 않아, 같은 설정을 반복해 수십 장을 뽑거나 사내 자료로 쓸 이미지를 만들 때 유리하다. 만든 작업판은 파일 하나로 저장·공유되므로 남이 만든 설정을 받아 그대로 재현할 수 있다. 다만 쓸 만한 속도를 내려면 VRAM 12GB 이상급 그래픽카드가 사실상 필요하고, 모델 파일은 별도로 내려받아야 하며 블록 수가 늘면 화면이 금세 복잡해진다. 라이선스가 GPL-3.0이라 이 코드를 고쳐 배포하면 소스도 같은 조건으로 공개해야 한다. 난이도: 중급. 라이선스: GPL-3.0. GitHub 별 151,225개, 최근 갱신 2026-12-14 (2026-12-14 확인).",
+      "fresh": "GitHub",
+      "date": "2026-12-14",
+      "url": "https://github.com/Comfy-Org/ComfyUI"
     }
   ]
 }
