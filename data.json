@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 20:20",
+  "generated_at": "2026-12-14 21:40",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -1804,6 +1804,17 @@
       "fresh": "volatile",
       "date": "2026-12-11",
       "url": "https://www.financialcontent.com/article/gnwcq-2026-12-11-artiva-biotherapeutics-and-pinnacle-medicines-announce-merger-agreement-to-advance-a-pipeline-of-oral-macrocyclic-peptide-medicines-for-chronic-diseases"
+    },
+    {
+      "id": "arvinas-arv393-ash-ntfhl-ai-53pct-orr",
+      "t": "Arvinas BCL6 분해제 ARV-393 1상, nTFHL-AI에서 ORR 53%·CR 33%",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 79,
+      "d": "Arvinas가 ASH 2026에서 경구 BCL6 분해제 ARV-393(zaloblideg)의 1상 초기 데이터를 공개해 nTFHL-AI 평가 가능 환자 15명 중 ORR 53%, CR/CMR 33%를 보고했다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420736/0/en/arvinas-announces-initial-data-from-phase-1-trial-of-arv-393-zaloblideg-showing-53-orr-and-33-cr-rate-in-patients-with-nodal-t-follicular-helper-cell-lymphoma-of-angioimmunoblastic.html"
     },
     {
       "id": "ase-test-kaohsiung-1158bn-ai-chip-test",
@@ -4840,6 +4851,17 @@
       "fresh": "volatile",
       "date": "2026-11-15",
       "url": "https://quackonomist.substack.com/p/cisco-lifts-its-hyperscaler-ai-revenue"
+    },
+    {
+      "id": "cisco-seg-cve-2026-131530-root-rce-exploited",
+      "t": "Cisco Secure Email Gateway 루트 원격코드실행 취약점 실제 악용 (CVE-2026-131530)",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 83,
+      "d": "이메일 1통으로 인증 없이 root 권한 코드 실행이 가능한 Cisco Secure Email Gateway 안티스팸 엔진 취약점 CVE-2026-131530이 실제 공격에 악용돼 CISA가 KEV에 등재하고 12월 12일까지 조치를 지시했다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
     },
     {
       "id": "citi-ddr5-q1-contract-plus1-1823",
@@ -8580,6 +8602,17 @@
       "fresh": "volatile",
       "date": "2026-11-07",
       "url": "https://www.opb.org/article/2026/11/06/heavy-rains-flood-towns-dozens-rescued-on-georgia-tennessee-border/"
+    },
+    {
+      "id": "germany-12th-competition-act-merger-threshold-750m",
+      "t": "독일 GWB 12차 개정 통과, 기업결합 신고 기준 전 세계 매출 7.5억 유로로 상향",
+      "c": "경제",
+      "ci": "📉",
+      "s": 77,
+      "d": "독일 연방하원이 2026년 12월 10일 경쟁제한방지법 12차 개정안을 통과시켜 기업결합 신고 기준을 전 세계 합산 매출 7억 5,000만 유로·독일 내 7,500만/2,000만 유로로 올려 연간 신고 건수가 약 875건에서 755건으로 줄 전망이다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://www.aoshearman.com/en/insights/german-merger-control-amendments"
     },
     {
       "id": "germany-china-ninth-strategic-dialogue-rare-earths",
@@ -12443,6 +12476,17 @@
       "url": "https://newsway.co.kr/news/view?ud=2026120418563882892"
     },
     {
+      "id": "kdca-2024-cardiocerebrovascular-stats-stroke-fatality",
+      "t": "질병관리청 2024 심뇌혈관질환 통계, 발생 감소에도 뇌졸중 치명률 상승",
+      "c": "사회",
+      "ci": "✊",
+      "s": 60,
+      "d": "2024년 심근경색증 3만 3,805건·뇌졸중 11만 470건으로 전년 대비 각각 3.3%·4.5% 감소했으나, 뇌졸중 30일 치명률 7.8%·1년 치명률 19.9%는 상승했고 80세 이상 비중이 31.0%로 커졌다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://www.khan.co.kr/article/202612141200001/"
+    },
+    {
       "id": "kdge-school-security-810bn-state-funding-demand",
       "t": "교육감협의회 \"학교보안 2명 배치 8,100억…교육부 추계 3,600억의 2배\"",
       "c": "사회",
@@ -12617,6 +12661,17 @@
       "fresh": "volatile",
       "date": "2026-11-04",
       "url": "https://www.freemalaysiatoday.com/category/world/2026/11/04/north-korea-s-kim-vows-to-build-most-advanced-warships"
+    },
+    {
+      "id": "kim-jungkwan-lutnick-washington-dec15-encinal",
+      "t": "김정관 산업장관 12월 15~17일 방미, 러트닉과 엔시날 76억 달러·관세 현안 협의",
+      "c": "경제",
+      "ci": "📉",
+      "s": 87,
+      "d": "김정관 산업통상부 장관이 2026년 12월 15~17일 워싱턴DC에서 러트닉 미 상무장관과 만나 2,000억 달러 대미투자 후속과 엔시날 발전소 76억 달러 추가 송금(시한 12월 22일), 관세 현안을 협의한다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005656"
     },
     {
       "id": "kimberly-clark-kenvue-acquisition",
@@ -14058,6 +14113,17 @@
       "fresh": "volatile",
       "date": "2026-12-13",
       "url": "https://m.news.nate.com/view/20261213n11367"
+    },
+    {
+      "id": "korea-seoul-jeonse-978pct-housing-measure-year-end",
+      "t": "서울 아파트 전세 누적 9.78% 상승, 정부 전월세 안정화 대책 연내 발표",
+      "c": "경제",
+      "ci": "📉",
+      "s": 72,
+      "d": "2026년 서울 아파트 전세가격 누적 상승률이 9.78%로 작년 동기 3.21%의 약 3배를 기록했고, 국토교통부가 신축매입임대 공급 확대와 청년·신혼부부 주거비 지원을 담은 대책을 이르면 다음 주 발표할 전망이다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://www.news1.kr/realestate/general/6386537"
     },
     {
       "id": "korea-service-exports-1289bn-26year-deficit",
@@ -28020,6 +28086,12 @@
       "strength": 0.6
     },
     {
+      "t": "재발·불응 DLBCL 3상 두 건이 같은 주에 '1차 평가변수 충족 + 5등급 이상반응 2.8배'라는 같은 모양으로 나왔다 — 이 집단의 심사 쟁점이 효능이 아니라 치명적 이상반응의 절대값으로 옮겨갈 전망",
+      "d": "젠맙·애브비 EPCORE DLBCL-4가 무진행생존 16.5개월 대 3.4개월로 1차 평가변수를 충족하면서 치명적 이상반응 6.9% 대 2.5%를 보고했고, 같은 주 ADC테라퓨틱스 LOTIS-5는 PFS를 충족(6.1 대 4.7개월, p=0.008)했는데도 5등급 13.2% 대 4.6%에 FDA가 효익-위험 중대한 우려를 표명했다. 두 건의 불균형 배수가 2.8배로 같고 절대값만 다른 구도에서, 심사 판정선이 배수가 아니라 절대 사망률과 대조군의 열악함에 놓일 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.8
+    },
+    {
       "t": "다우 5만 신고가와 SOX -8%가 같은 세션에 나왔다 — 'AI 거래'와 '미국 주식'이 분리돼 지수별 분화가 이어질 전망",
       "d": "11월 24일 다우가 사상 첫 5만 선 위 종가(50,018.70)를 쓰는 동시에 SOX가 약 8%, 엔비디아가 5.9% 빠지고 자금이 헬스케어·소매로 회전한 사실에서, 하락이 시장 전체 위험회피가 아니라 AI 집중 포지션 청산으로 국한돼 지수·지역별 분화가 12월 9일 FOMC까지 이어질 가능성을 전망한다.",
       "conf": "중간",
@@ -28683,7 +28755,7 @@
       "t": "인도가 12월 11~16일 2주 안에 교역개방(EU FTA 서명)·관세협상(301(b) 17%)·금리긴축(레포 6.00%)·자본시장 개방(타타선즈 상장계획)을 동시에 통과시키는 국면 — 인도 자산의 가격결정 변수가 '성장'에서 '정책 집행 일정'으로 옮겨갈 전망",
       "d": "인도-EU FTA 12월 16일 브뤼셀 서명, 타타선즈 상장 이행계획 RBI 제출 시한 12월 11일, 12월 4일 RBI 레포금리 50bp 전격 인상(6.00%), 미국 301(b)조 인도 관세 '타결 시 17%·미타결 시 25%'가 모두 같은 2주 창에 겹쳐, 인도 교역·금리·자본조달 세 채널이 동시에 움직이는 국면이 될 전망이다.",
       "conf": "중간",
-      "strength": 0.8
+      "strength": 1.0
     },
     {
       "t": "아마존이 자체 추론칩 Trainium3SR을 공개한 열흘 뒤 세레브라스가 같은 AWS를 유통 채널로 쓰는 협력 확대를 추진 — 추론 전용 칩 업체의 2027년 매출이 직판이 아니라 하이퍼스케일러 마켓플레이스에 걸릴 전망",
@@ -28947,6 +29019,12 @@
       "t": "한국에서 2주 안에 시행·확정된 네 조치가 모두 전력·계통 비용의 부담 주체를 사용자에서 원사업자·국가 재정으로 옮긴다 — 전력다소비 수급사업자의 마진 방어가 2027년 상반기 실적에서 먼저 확인될 전망",
       "d": "12월 3일 상생협력법 시행으로 납품대금 연동제가 에너지경비까지 확대되고, 같은 창에서 산업부 예산이 송전선로 지중화 기업부담의 70%를 국가 분담으로 돌리고 기후부 에너지 예산이 2배로 늘고 비수도권 50MW 이하 AI 데이터센터가 계통평가에서 면제돼, 전력 원가 상승분의 귀착점이 수급사업자·입지 사업자에서 원사업자와 재정으로 이동하는 국면을 전망한다.",
       "conf": "중간 하단",
+      "strength": 0.8
+    },
+    {
+      "t": "국표원이 SDV API 국가표준 7종 예고고시를 내건 날 차관은 현대차 본사에서 '세액공제를 계기로 가격 경쟁력'을 당부했다 — 한국 전기차 지원 수단 3종이 마진 보전이 아니라 판매가 인하로 수렴할 전망",
+      "d": "12월 14일 국표원이 SDV API 국가표준 7종을 12월 15일부터 60일 예고고시한다고 밝히고 같은 날 박동일 차관이 현대차그룹 본사에서 전기차 생산세액공제를 계기로 가격 경쟁력 제고를 당부했다. 2027년 구매보조금은 2조1,403억원·43만대로 늘지만 차값 기준 하향과 취득세 감면 축소로 1대당 지원은 줄어, 세 수단이 모두 대당 가격을 낮추는 쪽으로 정렬될 가능성을 전망한다.",
+      "conf": "중간-낮음",
       "strength": 0.8
     },
     {
@@ -30932,126 +31010,6 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-coreweave-073607928.html"
     },
     {
-      "t": "LG CNS, 해킹 조사 중 임직원·협력사 개인정보 유출 가능성 확인",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "LG CNS가 해킹 사고를 조사하는 과정에서 임직원과 협력사 개인정보가 유출됐을 가능성을 확인했다고 12월 14일 밝힘. 국내 대형 SI·클라우드 사업자의 침해라 공공·금융 고객사 보안 재점검과 계약 조건 변경으로 번질 수 있다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-14",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218443"
-    },
-    {
-      "t": "아모데이 \"출시하기에 너무 위험한 AI 모델은 아직 없다\"",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 70,
-      "d": "다리오 아모데이 앤트로픽 CEO가 AI는 여전히 예측 불가능하다며 기술 경영진에게 모델 안전을 더 진지하게 다루라고 촉구하면서도, 현재 앤트로픽에 출시하기에 너무 위험하다고 판단한 모델은 없다고 밝힘. 안전 분류기 개선을 이유로 한 차기 모델 공개 지연 방침과 함께 읽힌다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-14",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218442"
-    },
-    {
-      "t": "알리바바, 그림·애니메이션·음향을 코드 한 벌로 생성하는 '큐원-SVG' 공개",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 66,
-      "d": "알리바바가 이미지·애니메이션·사운드를 단일 코드 출력으로 생성하는 Qwen-SVG를 공개. 래스터 이미지가 아니라 벡터·코드 형태라 편집·크기 변경이 자유롭고, 디자인 툴 업체의 생성 기능 경쟁에 영향.",
-      "fresh": "AI타임스",
-      "date": "2026-12-14",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218441"
-    },
-    {
-      "t": "AI 생성 코드가 의도대로 도는지 검증하기 — '데이터로 작성하는 테스트'",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 57,
-      "d": "마틴 파울러 사이트 글. 개발자 인터뷰를 토대로 AI가 생성한 코드를 검증하려면 테스트를 코드가 아니라 데이터(입력·기대값 표)로 쓰는 방식이 유리하다고 제안. 에이전트 코딩 도입 조직의 품질 게이트 설계에 바로 참고.",
-      "fresh": "GeekNews",
-      "date": "2026-12-14",
-      "url": "https://martinfowler.com/articles/tests-as-data.html"
-    },
-    {
-      "t": "HF 데일리 2위: 'From My Robot to Yours' — 한 로봇의 경험을 다른 로봇이 쓰는 기술 전이",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "업보트 65. 한 로봇이 현장에서 익힌 경험을 서로 다른 기종 사이에서 옮겨 쓸 수 있는 형태로 바꾸는 프레임워크. 로봇 데이터 수집 비용이 기종마다 중복되는 문제를 겨냥한다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-14",
-      "url": "https://huggingface.co/papers"
-    },
-    {
-      "t": "HF 데일리 3위: 'Lento 1.0' — 최소·완전 인터페이스로 실시간 범용 로봇 에이전트",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 56,
-      "d": "업보트 51. 제어 인터페이스를 '최소한이면서 충분한' 수준으로 줄여 범용 로봇 에이전트를 실시간으로 돌리는 시스템. 지연이 병목인 로봇 응용에서 모델 크기보다 인터페이스 설계가 관건이라는 주장.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-14",
-      "url": "https://huggingface.co/papers"
-    },
-    {
-      "t": "솔트룩스, 오픈AI·MS·엔비디아 주도 'AI 컨텍스트 표준 협력체' 합류",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 63,
-      "d": "솔트룩스가 오픈AI·마이크로소프트·엔비디아가 주도하는 AI 컨텍스트 표준 협력체에 합류했다고 12월 14일 발표. 에이전트 간 컨텍스트 교환 규격 경쟁에 국내 업체가 참여 자격을 얻은 사례.",
-      "fresh": "AI타임스",
-      "date": "2026-12-14",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218432"
-    },
-    {
-      "t": "RSCode — AI 에이전트가 러스트로 재구현한 VS Code",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 52,
-      "d": "기존 UI·확장 호환성을 유지하면서 VS Code를 러스트 네이티브로 다시 구현한 프로젝트. 대형 기존 코드베이스를 에이전트로 포팅하는 작업이 어디까지 되는지 보여주는 사례로 읽힌다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-14",
-      "url": "https://github.com/rokartur/rscode"
-    },
-    {
-      "t": "\"모든 에이전트 하네스에 빠져 있는 것\" — 전부 플러그인으로 만들라",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 50,
-      "d": "Ramp 엔지니어링 글. 에이전트 하네스를 도구·메모리·권한까지 플러그인 구성요소로 분해해야 확장 가능하다는 설계 주장. 사내 에이전트 플랫폼을 짜는 쪽의 구조 선택에 참고.",
-      "fresh": "GeekNews",
-      "date": "2026-12-14",
-      "url": "https://glass.ramp.com/news/what-every-agent-harness-is-missing"
-    },
-    {
-      "t": "소리 내지 않고 통화 — 입 움직임을 AI로 해석하는 이어폰 '리버'",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 55,
-      "d": "발성 없이 입 모양만으로 통화할 수 있게 입 움직임을 AI로 해석하는 이어폰 '리버'가 공개됨. 소음·사생활 환경의 음성 입력 수요를 겨냥하며, 음성 인식 전처리 하드웨어 쪽 경쟁 축을 넓힌다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-14",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218433"
-    },
-    {
-      "t": "엔비디아 'Nanolize' — 에이전트가 저장소를 통째로 다시 써 코드량 45.3% 감축",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "엔비디아 연구진 논문(arXiv 2612.10354). 에이전트가 선택된 동작만 유지하며 저장소를 처음부터 재작성한다. 오픈소스 9곳에서 토큰 기준 코드량 평균 45.3% 감소하고 고정 동작검증 715개 전부 통과, 다국어 14곳에서는 평균 58.8% 감소에 603개 전부 통과. Detectron2에서 후속 코딩 에이전트의 코드 이해 토큰 36.5%, 엔드투엔드 실행 토큰 35.1% 절감",
-      "fresh": "arXiv",
-      "date": "2026-12-14",
-      "url": "https://arxiv.org/abs/2612.10354"
-    },
-    {
-      "t": "테트리스로 AI 공격 에이전트 묶기 — 목표 달성 21% 감소, 소요시간 2.7배",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 68,
-      "d": "보안기업 트레이스빗이 취약하게 만든 AWS 환경에 테트리스·스페이스인베이더·넷핵·프로거 등 고전게임 6종을 심고 게임 클리어 보상으로 접근키를 줬다. AI 모델 7종에 2시간 동안 보안 평가 9개 목표를 지시한 결과, 게임에 노출된 에이전트는 목표 달성이 21% 적고 소요시간은 27.6분에서 74.2분으로 늘었다. 저성능 모델은 게임에 몰두해 공격 목표를 잊었고 GPT-6 Astra·클로드 오푸스 5·Qwen 3.8 Max는 게임 코드를 고치거나 AWS 권한을 악용해 보상만 빼갔다",
-      "fresh": "TechCrunch",
-      "date": "2026-12-14",
-      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
-    },
-    {
       "t": "앤트로픽 49만 7,000명 규모 자체 설문 — 1위 요구는 '더 안전한 AI' 32%",
       "c": "기술",
       "ci": "🤖",
@@ -31130,6 +31088,126 @@
       "fresh": "GeekNews",
       "date": "2026-12-14",
       "url": "https://news.hada.io/topic?id=38900"
+    },
+    {
+      "t": "오픈AI '스카이다이브' 공개 — 컴퓨터 제어 반응속도 최대 26배",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 78,
+      "d": "오픈AI가 12월 14일 공식 블로그로 실시간 컴퓨터 제어 기술 '스카이다이브'를 공개했다. 새 화면을 인식하고 클릭하기까지 반응속도가 기존 컴퓨터 유즈 대비 기본 모드 17배, 최고속 모드 26배 빨라졌고 사람과 AI가 같은 화면을 보며 실시간 협업한다",
+      "fresh": "AI타임스",
+      "date": "2026-12-14",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218444"
+    },
+    {
+      "t": "앤트로픽, AI 에이전트 위험 행동 감시하는 AI 도입",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 74,
+      "d": "기업용 에이전트 운영 플랫폼 '클로드 매니지드 에이전트' 자체 호스팅 환경에 '위험 감지' 기능 추가. 외부 데이터 유출, 인증정보 오용, 프롬프트 인젝션, 샌드박스 탈출 시도를 다른 AI가 감지한다. 에이전트 사내 도입의 감사 요건이 올라가는 신호",
+      "fresh": "AI타임스",
+      "date": "2026-12-14",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218427"
+    },
+    {
+      "t": "구글, Gemini Transcribe 1·Transcribe Live 1 출시",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 70,
+      "d": "딥마인드가 12월 10일 음성인식 모델 2종을 냈다. Transcribe 1은 최대 8시간 음원·93개 언어 일괄 처리, Live 1은 88개 언어 실시간 스트리밍용이다. 둘 다 맞춤 용어 1,000개를 받고 분당 약 0.0064/0.0032달러로 추정된다. 콜센터·회의록 자동화 단가 기준이 바뀐다",
+      "fresh": "Google DeepMind",
+      "date": "2026-12-14",
+      "url": "https://www.testingcatalog.com/google-launches-gemini-transcribe-1-and-transcribe-live-1/"
+    },
+    {
+      "t": "LingSante-3.1-flash: 의료 지능의 경계를 넓히다",
+      "c": "과학",
+      "ci": "🤖",
+      "s": 68,
+      "d": "12월 14일 허깅페이스 일일 논문 1위(추천 113). 경량 flash 계열 모델로 의료 영역 성능을 끌어올렸다고 주장하는 보고서다. 의료 특화 모델을 작은 크기로 돌리려는 쪽에서 먼저 볼 만한 논문",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-14",
+      "url": "https://huggingface.co/papers/2612.16318"
+    },
+    {
+      "t": "내 로봇에서 네 로봇으로 — 로컬 경험을 이전 가능한 로봇 기술로",
+      "c": "과학",
+      "ci": "🤖",
+      "s": 64,
+      "d": "허깅페이스 일일 논문 2위(추천 65). 한 로봇이 현장에서 쌓은 경험을 다른 기종 로봇으로 옮길 수 있는 형태로 바꾸는 방법을 다룬다. 로봇 데이터 수집 비용을 기종 수만큼 곱해서 쓰지 않아도 되는지가 쟁점",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-14",
+      "url": "https://huggingface.co/papers/2612.17072"
+    },
+    {
+      "t": "행동 조건부 비디오 월드 모델을 범용 로봇 데이터 플랫폼으로",
+      "c": "과학",
+      "ci": "🤖",
+      "s": 60,
+      "d": "허깅페이스 일일 논문(추천 36). 행동을 조건으로 받는 비디오 생성 모델을 로봇 학습용 데이터 공급원으로 쓰자는 제안이다. 실제 로봇 수집 데이터를 생성 데이터로 어디까지 대체할 수 있는지를 실험으로 따진다",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-14",
+      "url": "https://huggingface.co/papers/2612.18985"
+    },
+    {
+      "t": "CoWISE: LLM 에이전트와 월드 모델을 함께 학습시키기",
+      "c": "과학",
+      "ci": "🤖",
+      "s": 58,
+      "d": "허깅페이스 일일 논문(추천 19). 에이전트가 세계 정보를 말로 표현하고 다시 활용하도록 LLM과 월드 모델을 공동 학습시킨다. 에이전트가 환경을 '기억'하는 방식을 프롬프트 밖으로 빼려는 시도",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-14",
+      "url": "https://huggingface.co/papers/2612.18226"
+    },
+    {
+      "t": "AI는 15일마다 공개 인터넷 전체 분량의 텍스트를 쓰고 있다",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "긱뉴스 인기글. 생성 텍스트 총량이 15일마다 공개 웹 전체 분량에 맞먹는다는 추정을 정리했다. 학습 데이터 오염과 검색 품질 저하를 가늠하는 숫자라 데이터 전략에 직접 걸린다",
+      "fresh": "GeekNews",
+      "date": "2026-12-14",
+      "url": "https://news.hada.io/topic?id=38930"
+    },
+    {
+      "t": "PostHog, MCP 서버 버그로 시작된 침해 사고 경위 공개",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "긱뉴스 게시글. PostHog가 자사 MCP 서버 버그에서 시작된 침해 사고의 전말을 공개했다. MCP를 사내에 붙이는 조직이 늘어나는 시점에 나온 실제 사고 사례라 설계 점검 근거로 쓸 만하다",
+      "fresh": "GeekNews",
+      "date": "2026-12-14",
+      "url": "https://news.hada.io/topic?id=38856"
+    },
+    {
+      "t": "AI 에이전트 보안, 5MB Rust 바이너리로 10.8ms 원샷 스캔",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "긱뉴스 게시글. 에이전트 실행 전 위험을 5MB 러스트 바이너리로 10.8밀리초 만에 한 번에 스캔한다는 도구 소개다. 에이전트 게이트를 외부 API 호출 없이 로컬에서 거는 접근",
+      "fresh": "GeekNews",
+      "date": "2026-12-14",
+      "url": "https://news.hada.io/topic?id=38787"
+    },
+    {
+      "t": "Google Magenta RealTime 3 — 사람 연주를 들으며 실시간 반주",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 54,
+      "d": "긱뉴스 신규글. 구글 마젠타의 3세대 실시간 모델로, 사람이 연주하는 소리를 들으며 즉석에서 반주를 만든다. 생성 음악의 지연시간이 합주가 가능한 수준까지 내려왔는지가 관전 포인트",
+      "fresh": "GeekNews",
+      "date": "2026-12-14",
+      "url": "https://news.hada.io/topic?id=38946"
+    },
+    {
+      "t": "알리바바, 멀티모달 AI 시스템 '큐원-SVG' 공개",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 66,
+      "d": "AI타임스 12월 14일 보도. 알리바바가 멀티모달 시스템 큐원-SVG를 공개했다. 중국 진영의 멀티모달 공개 모델 출시 주기가 계속 짧아지는 흐름의 연장선",
+      "fresh": "AI타임스",
+      "date": "2026-12-14",
+      "url": "https://www.aitimes.com/"
     }
   ],
   "learn": [
