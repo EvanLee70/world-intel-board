@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 08:33",
+  "generated_at": "2026-12-14 09:55",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -7262,6 +7262,17 @@
       "url": "https://cybernews.com/security/expedia-customer-data-leak/"
     },
     {
+      "id": "expro-baker-hughes-ssps-35bn-47pct-stake",
+      "t": "Expro, 베이커휴스 해저생산·플렉시블 파이프 사업 35억 달러 인수 — 매도자가 합병법인 47% 보유",
+      "c": "경제",
+      "ci": "📉",
+      "s": 88,
+      "d": "베이커휴스가 해저생산시스템(SSPS)·플렉시블 파이프 사업을 시가총액 약 13억 달러의 Expro에 35억 달러 현금·주식 혼합으로 매각하기로 2026년 12월 13일 합의했고, 그 대가로 확대된 Expro 지분 약 47%를 갖는다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://splash247.com/expro-makes-3-5bn-move-for-baker-hughes-subsea-operations/"
+    },
+    {
       "id": "f5-zenity-700m-ai-agent-security",
       "t": "F5, AI 에이전트 보안 기업 제니티 7억 달러 현금 인수…FY2027 매출성장 가이던스 8~9%→9~10% 상향",
       "c": "기술",
@@ -8151,6 +8162,17 @@
       "fresh": "volatile",
       "date": "2026-12-12",
       "url": "https://www.bloomberg.com/news/articles/2026-12-11/gamestop-shares-plummet-on-plans-to-offer-600-million-shares"
+    },
+    {
+      "id": "ganges-treaty-lapse-dry-season-jan1",
+      "t": "인도-방글라데시 갠지스강 물 분배 조약 30년 만에 만료 — 대체 협정 없이 1월 1일 건기 진입",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 71,
+      "d": "1996년 체결된 인도-방글라데시 갠지스강 물 분배 조약이 2026년 12월 12일 만료됐으나 자동연장도 잠정협정도 없어, 2027년 1월 1일 시작되는 건기 배분 구간에 구속력 있는 합의가 없는 상태가 됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://www.outlookindia.com/international/india-bangladesh-ganga-water-treaty-expiry-2026-farakka-barrage-water-sharing-dispute-december-12"
     },
     {
       "id": "gangjin-county-ai-administration-72pct",
@@ -9405,6 +9427,17 @@
       "fresh": "volatile",
       "date": "2026-12-14",
       "url": "https://www.newspim.com/news/view/20261213000093"
+    },
+    {
+      "id": "hd-hyundai-labor-inspection-798-violations",
+      "t": "고용노동부 HD현대중공업 특별감독 — 안전보건 위반 798건, 사법처리 493건·과태료 5억8,100만 원",
+      "c": "사회",
+      "ci": "✊",
+      "s": 74,
+      "d": "고용노동부가 노동자 5명 사망 이후 2026년 8월 18일부터 11월 말까지 HD현대중공업 울산·군산조선소를 특별감독해 위반 798건을 적발하고 493건 사법처리, 305건 과태료 5억8,100만 원 부과 방침을 12월 14일 발표했다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://www.ngonews.kr/news/articleView.html?idxno=245992"
     },
     {
       "id": "hd-ksoe-samho-3-lngc-989bn-won",
@@ -13398,6 +13431,17 @@
       "fresh": "volatile",
       "date": "2026-12-06",
       "url": "https://www.etoday.co.kr/news/view/2657277"
+    },
+    {
+      "id": "korea-nov-ict-exports-7789bn-chip-518pct",
+      "t": "11월 ICT 수출 778.9억 달러 역대 최대, 반도체가 한국 전체 수출의 51.8%로 사상 첫 절반 돌파",
+      "c": "경제",
+      "ci": "📉",
+      "s": 89,
+      "d": "과기정통부 집계 결과 2026년 11월 ICT 수출이 778.9억 달러(전년 동월 대비 +206.2%)로 역대 최대를 기록했고, 반도체 수출 630억 달러가 한국 전체 수출의 51.8%를 차지해 처음으로 절반을 넘었다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=645674"
     },
     {
       "id": "korea-nov-semiconductor-exports-record-6298",
@@ -23267,6 +23311,17 @@
       "url": "https://spacenews.com/tianwen-2-collects-first-samples-from-tiny-asteroid-kamooalewa/"
     },
     {
+      "id": "tirzepatide-bmj-claims-infection-death-60pct",
+      "t": "BMJ 보험청구 연구 — 티르제파타이드 복용군 감염 사망 위험 60%·심혈관 사건 약 3분의 1 낮아",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 70,
+      "d": "The BMJ에 실린 미국 보험청구 코호트 연구에서 티르제파타이드 투여군의 1년 심혈관 사망·심근경색·뇌졸중 발생률이 2.9%로 시타글립틴군 4.4%보다 낮았고, 중증 감염 입원 36%·감염 사망 위험은 최대 60% 낮게 나타났다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm"
+    },
+    {
       "id": "tmtg-tae-fusion-merger-shareholder-vote-dec14",
       "t": "트럼프미디어(DJT), 12월 14일 주총서 TAE 테크놀로지스 핵융합 합병 표결 — 전액 주식교환 60억 달러 이상",
       "c": "경제",
@@ -23760,6 +23815,17 @@
       "fresh": "volatile",
       "date": "2026-11-20",
       "url": "https://focustaiwan.tw/business/202611190023"
+    },
+    {
+      "id": "tsmc-a14-nanoflex-pro-iedm-sram-0017um2",
+      "t": "TSMC, IEDM 2026에서 1.4나노 A14 '나노플렉스 프로' 첫 공개 — SRAM 셀 0.017µm² 미만, 2028년 양산",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 84,
+      "d": "TSMC가 현지시간 2026년 12월 14일 IEDM 2026에서 1.4나노급 A14 공정의 핵심 기술을 처음 공개해 N2 대비 속도 10~15% 향상·전력 25~30% 절감·집적도 20% 향상과 SRAM 셀 0.017µm² 미만을 제시했고, 양산 목표는 2028년이다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://www.solnews.co.kr/news/articleView.html?idxno=85293"
     },
     {
       "id": "tsmc-arizona-fab5-groundbreaking-14nm-265bn",
@@ -26567,7 +26633,7 @@
       "t": "영국 CMA가 왓츠앱의 타사 에이전트 차단을 시장지배력 남용으로 걸었다 — 에이전트 사업의 병목이 모델 성능에서 '배포 창구 접근권'으로 이동하고, 그 접근권은 자율 표준이 아니라 경쟁당국 임시조치로 먼저 확정될 전망",
       "d": "영국 CMA가 2026년 12월 9일 메타의 왓츠앱 내 타사 AI 에이전트 차단을 경쟁법 제2장 위반으로 조사하며 종전 접근조건 복원 임시조치를 예고했고(EU는 AT.41034로 6월 9일 이미 부과), 같은 주 EU는 AWS·애저를 DMA 게이트키퍼로 지정했으며 오픈AI·MS·엔비디아·노션은 Interoperable Context 워킹그룹으로 자율 표준을 내세웠다. 에이전트 접근권이 플랫폼 재량에서 규제 자산으로 넘어가며, 구속력은 사양 초안이 없는 자율 표준보다 임시조치 쪽에서 먼저 생길 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "은행은 약관으로 AI 에이전트 손실을 고객에게 넘기고 주 법무장관은 모델 제공자를 제소 — 에이전트 사고의 책임 귀속이 11월에 동시에 쓰이는 중",
@@ -27083,7 +27149,7 @@
       "t": "CD19 CAR-T의 실패를 같은 주에 세 레이어가 각각 공략했다 — 표적 추가·배지 조성·제조 생략 중 다음 분기점이 효능이 아니라 '실패 후 재치료가 가능한가'에서 날 전망",
       "d": "ASH 2026 초록 0559는 CD19 CAR-T에 이미 실패한 소아·청년 B-ALL에 CD22와 인간화 CD19 CAR-T를 동시 주입해 완전관해 89%를 보고했고, 같은 주 네이처 케미컬 바이올로지는 배지에 시알산을 넣어 T세포 소진을 줄였으며, 아잘레아는 체내 TRAC 지정통합으로 제조 단계 자체를 건너뛰었다. 세 경로 모두 수용체 설계가 아니라 CD19 CAR-T의 알려진 실패 지점을 서로 다른 레이어에서 건드려, 다음 비교 단위가 관해율이 아니라 기존 상업용 CD19 제품의 재치료 가능성에서 날 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.8
+      "strength": 0.9
     },
     {
       "t": "세포 정체성을 딥러닝으로 다룬 두 연구가 같은 주에 나왔는데 증거 층위가 생체 내 생존 연장과 전산 벤치마크로 갈렸다 — 이 분야의 다음 평가 기준이 벤치마크 점수가 아니라 생체 내 표현형으로 수렴할 전망",
@@ -28476,6 +28542,12 @@
       "d": "교육부가 12월 6일 미래대응기금 200억원으로 2027년 3월부터 대학생 생성형 AI 공동구독을 지원한다고 발표했고, 같은 주 2027년 정부 R&D 39조 4천억원(AI 4조원) 국회 확정과 K-뉴딜 아카데미 예산 5배 증액(4,895억원)이 겹쳤다. 2027년 1분기에 세 입찰·계약 일정이 몰려 국내 AI 공급사 매출의 선행지표가 공공 조달 쪽으로 이동할 가능성을 전망한다.",
       "conf": "중간 하단(0.55)",
       "strength": 0.7
+    },
+    {
+      "t": "국산 AI반도체의 병목이던 '레퍼런스 부재'를 같은 주에 수요(공공 우선구매 법제화)와 공급(파운드리의 지분 투자)이 동시에 건드렸다 — 다음 판정은 '100곳' 목표가 아니라 반도체특별법 개정안 조항 문언과 리벨리온 공모가에서 날 전망",
+      "d": "산업통상부가 2026년 12월 10일 2030년까지 공공기관 100곳 국산 AI반도체 도입과 반도체특별법상 우선구매·수의계약 특례 신설을 발표했고, 같은 주 삼성전자는 NPU 설계사 리벨리온에 기업가치 5조 원 기준 약 3,000억 원 투자를 검토 중이라고 보도됐다. 공공 조달 AI 칩의 99%가 엔비디아인 상태에서 수요와 공급이 같은 방향으로 움직여, 다음 측정점이 도입 기관 수가 아니라 법 조항의 구속력과 IPO 공모가에서 날 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.6
     },
     {
       "t": "6주 사이 국내 공공 인프라 계획 총액이 연달아 배수로 늘었는데 수요가 확인된 사업은 또 '시기 검토'로 남았다 — 수주 판정 지점이 계획 총액이 아니라 공구별 발주 공고로 옮겨갈 전망",
@@ -30292,26 +30364,6 @@
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218378"
     },
     {
-      "t": "SuperArt — 일관된 슈퍼쿼드릭으로 관절형 물체 분해",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 42,
-      "d": "서랍·문처럼 관절이 있는 3D 물체를 단순 기하 프리미티브로 쪼개 조작 가능한 부품 구조를 추정한다. 로봇 조작·시뮬레이션 자산 제작에 쓰임. 데일리 페이퍼 18표.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-14",
-      "url": "https://huggingface.co/papers/2612.10413"
-    },
-    {
-      "t": "화웨이 \"중국 AI 모델, 내년 1조→10조 매개변수 시대 진입\"",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 68,
-      "d": "장시웨이 화웨이 부사장이 베이징 2026 어센드 오픈소스 SW 컨퍼런스에서 내년 중국 AI 모델 매개변수가 1조에서 10조 규모로 빠르게 확대될 것이라고 전망했다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-14",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218402"
-    },
-    {
       "t": "토마스 툰구즈의 2027년 AI 시장 전망 12가지",
       "c": "기술",
       "ci": "🤖",
@@ -30490,6 +30542,26 @@
       "fresh": "인공지능신문",
       "date": "2026-12-14",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43205"
+    },
+    {
+      "t": "앤트로픽, 12월 21일 개장 전 나스닥100 편입 — 코어위브 제외, 추종 펀드 127억 달러 매수 추정",
+      "c": "경제",
+      "ci": "🤖",
+      "s": 92,
+      "d": "연례 리밸런싱으로 앤트로픽(ANT)이 상장 몇 주 만에 나스닥100에 들어가고 코어위브가 빠진다. 12월 15일 최대 3억 300만 주 락업 해제가 겹쳐 12월 14일 주가는 장중 4%까지 하락했다.",
+      "fresh": "Bloomberg / Yahoo Finance",
+      "date": "2026-12-14",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-coreweave-073607928.html"
+    },
+    {
+      "t": "오픈AI, 수학 논문 12편 공개 — 확장 리만 가설·abc 추측·샤뉘엘 추측 증명 주장",
+      "c": "과학",
+      "ci": "🤖",
+      "s": 62,
+      "d": "약 150쪽짜리 확장 리만 가설 증명안을 포함한 원고 12편을 한꺼번에 냈다. 11월 20일 앤트로픽 수학자 레벤트 알푀게가 클로드와 리만 가설을 증명했다고 밝힌 문제들과 상당수 겹친다. 동료심사 전이라 검증은 남아 있다.",
+      "fresh": "OpenAI",
+      "date": "2026-12-14",
+      "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-14-2026-openai-drops-12-math-proofs-anthropic-joins-the-nasdaq-100-and-4j0p"
     }
   ],
   "learn": [
