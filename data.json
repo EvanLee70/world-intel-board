@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 01:45",
+  "generated_at": "2026-12-14 03:10",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -1795,6 +1795,28 @@
       "url": "https://www.brightsurf.com/archive/2026/december/13"
     },
     {
+      "id": "ash2026-lba3-apollo-bitopertin-epp",
+      "t": "ASH 2026 LBA-3 APOLLO…비토페르틴, 프로토포르피린증 월 일광 노출 +12.2시간·PPIX -41.4%",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 75,
+      "d": "디스크메디슨의 비토페르틴 3상 APOLLO가 적혈구생성 프로토포르피린증 환자 183명에서 월평균 일광 노출 시간 12.2시간 증가와 프로토포르피린 IX 41.4% 감소로 공동 1차 평가변수를 충족했다. ASH 2026 후기초록 LBA-3으로 12월 15일 구연 발표된다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://www.globenewswire.com/news-release/2026/12/07/3416349/0/en/disc-medicine-announces-late-breaking-oral-presentation-of-bitopertin-phase-3-apollo-data-at-68th-american-society-of-hematology-ash-annual-meeting.html"
+    },
+    {
+      "id": "ash2026-lba5-magnetismm32-elranatamab-741-pfs",
+      "t": "ASH 2026 LBA-5 MagnetisMM-32…엘라나타맙 단독 12개월 PFS 74.1% 대 48.3%, HR 0.41",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 78,
+      "d": "화이자 엘렉스피오(엘라나타맙) 단독요법이 항CD38·레날리도마이드 경험 재발·불응 다발골수종 523명 3상에서 12개월 무진행생존율 74.1% 대 48.3%(HR 0.41)를 보였다. 2026년 12월 12일 ASH 후기초록 LBA-5로 발표됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://www.myeloma.org/news-events/multiple-myeloma-news/phase-3-magnetismm-32-results-elranatamab"
+    },
+    {
       "id": "ash2026-viceroy-gilteritinib-ven-aza-flt3-aml",
       "t": "VICEROY 2상 — FLT3 변이 AML 1차 치료에 길테리티닙 추가, 완전관해 50% 초과·12개월 생존 78%",
       "c": "과학",
@@ -2981,6 +3003,17 @@
       "fresh": "volatile",
       "date": "2026-12-10",
       "url": "https://wkzo.com/2026/12/09/boj-to-raise-rates-in-december-and-twice-more-to-reach-2-next-year-reuters-poll/"
+    },
+    {
+      "id": "boj-tankan-dec-large-mfg-27-1991-high",
+      "t": "일본은행 12월 단칸 대기업 제조업 +27…1991년 5월 이후 최고, 12월 17~18일 1.5% 인상 쪽으로",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 86,
+      "d": "일본은행이 2026년 12월 14일 공표한 12월 단칸에서 대기업 제조업 업황판단지수가 +27로 1991년 5월 이후 최고를 기록했다. 7개 분기 연속 개선에 설비투자 계획도 +11.4%로 올라, 12월 17~18일 회의에서 1.5% 인상 전망이 굳어지는 재료다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://money.usnews.com/investing/news/articles/2026-12-13/japan-business-mood-improves-boj-tankan-shows"
     },
     {
       "id": "boj-told-government-15pct-dec1718-kyodo",
@@ -4589,6 +4622,17 @@
       "url": "https://www.cisa.gov/news-events/alerts/2026/11/18/cisa-adds-four-known-exploited-vulnerabilities-catalog"
     },
     {
+      "id": "cisa-kev-panos-saml-cve-2026-0342-dec24",
+      "t": "PAN-OS SAML 서명검증 취약점 CVE-2026-0342 실제 악용…CISA KEV 등재, 연방기관 기한 12월 24일",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 82,
+      "d": "팔로알토네트웍스가 2026년 12월 9일 공개한 PAN-OS SAML 서명 검증 취약점(CVE-2026-0342, CVSS 8.3)이 실제 공격에 쓰여 CISA 악용 취약점 목록에 올랐다. 연방기관 조치 기한은 12월 24일이고, 같은 주에 MS IIS·JetBrains·Fortinet 취약점 3건이 함께 등재됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/"
+    },
+    {
       "id": "cisco-expressway-cve-2026-76466-exploited",
       "t": "시스코 Expressway CVE-2026-76466(CVSS 9.8) 실제 악용 보고 — 인터넷 노출 협업 에지 장비 즉시 패치 대상",
       "c": "기술",
@@ -5115,6 +5159,17 @@
       "fresh": "volatile",
       "date": "2026-11-20",
       "url": "https://www.securities.io/corpay-commits-1-1-billion-to-bill-take-private-deal-with-tpg/"
+    },
+    {
+      "id": "corporate-bond-936pct-refi-operating-2026",
+      "t": "2026년 1~10월 일반회사채 33조4,232억원 중 93.6%가 차환·운영자금…2016년 이후 최대",
+      "c": "경제",
+      "ci": "📉",
+      "s": 76,
+      "d": "2026년 1~10월 일반기업 회사채 발행액 33조4,232억원 가운데 차환과 운영자금이 31조2,857억원으로 93.6%를 차지해 2016년 이후 최대를 기록했다. 운영자금 목적 발행만 6조9,497억원으로 비중이 11.8%에서 20.8%로 올랐다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://www.beloud.com/news/152174355"
     },
     {
       "id": "cortical-labs-cl1-biocomputer-singapore-datacenter",
@@ -9031,6 +9086,17 @@
       "fresh": "volatile",
       "date": "2026-11-16",
       "url": "https://www.aljazeera.com/news/2026/11/15/israeli-air-strike-kills-senior-hamas-commander-in-gaza"
+    },
+    {
+      "id": "hanbit-1-2-1900mw-stop-restart-2h2027",
+      "t": "한빛원전 1·2호기 1,900MW 정지…재가동 2027년 하반기, 호남 반도체 클러스터와 시점 충돌",
+      "c": "경제",
+      "ci": "📉",
+      "s": 81,
+      "d": "한빛원전 설비의 3분의 1인 1·2호기 1,900MW가 설계수명 만료로 멈췄고 계속운전 심사·설비 교체를 거쳐 2027년 하반기에나 재가동될 전망이다. 2030년까지 원전 26기 중 10기의 운전허가가 만료돼 800조원 규모 호남권 반도체 클러스터 가동 시점과 겹친다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://www.mt.co.kr/economy/2026/12/14/2026121322232492636"
     },
     {
       "id": "hanjinkal-control-battle-limit-up",
@@ -16093,6 +16159,17 @@
       "fresh": "volatile",
       "date": "2026-11-22",
       "url": "https://www.metroseoul.co.kr/article/20261122500253"
+    },
+    {
+      "id": "ms-busan-125mw-stage3-grid-assessment-stall",
+      "t": "MS 부산 3단계 125MW 데이터센터, 전력계통영향평가에 막혀 표류…일본 전환 검토 보도",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 78,
+      "d": "마이크로소프트가 부산 강서구에서 추진하던 3단계 125MW AI 데이터센터가 전력계통영향평가를 넘지 못해 표류하고, 400MW 메가클러스터 계획과 함께 일본으로 물량을 돌리는 방안이 검토된다는 2026년 12월 13일 한국경제 단독 보도다.",
+      "fresh": "volatile",
+      "date": "2026-12-14",
+      "url": "https://www.hankyung.com/article/2026121367721"
     },
     {
       "id": "ms-ignite-day2-cobalt200-agent-grid-aks",
@@ -26774,13 +26851,19 @@
       "t": "2027년 HBM ASP +122% 전망과 CXMT HBM3E 수율 40%가 같은 주에 나왔다 — 중국의 HBM 진입은 선단 HBM4 가격보다 'HBM3E 저가 세그먼트'와 중국 내 조달 구조에서 먼저 측정될 전망",
       "d": "트렌드포스가 2027년 HBM 혼합 ASP를 Gb당 1.67→3.70달러(+122%)로 전망하고 낸드 계약가가 23개월 만에 처음 하락한 같은 주에, 모건스탠리 인용 보도로 CXMT의 11월 HBM3E 양산 개시·초기 수율 40%가 나왔다. 가격 전망의 전제인 공급 과점이 선단 HBM4가 아니라 HBM3E 구세대 세그먼트에서 먼저 흔들릴 가능성을 전망한다.",
       "conf": "낮음~중간",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "중국 11월 수입 +41.8%가 수출 +30.2%를 앞질렀다 — 사상 최대 흑자의 다음 국면이 'AI 투입재 수입 의존'으로 읽힐 전망",
       "d": "중국 11월 수출은 서베이 전망(+30.5%)에 부합한 +30.2%였으나 수입이 예상(+40%)을 넘은 +41.8%로 더 빠르게 늘었고, 같은 주 아시아-유럽 컨테이너 운임은 주간 +7%에 12월 15일 추가 인상이 예고됐다.",
       "conf": "중간",
       "strength": 0.8
+    },
+    {
+      "t": "중국 자동차 수출이 1,030만 대를 넘고 그중 절반이 NEV로 채워진 분기에, 한국은 보조금 총액은 사상 최대로 늘리면서 1대당 지원은 줄였다 — 다음 판정이 보조금 총액이 아니라 국내생산 세액공제의 전기차 포함 여부에서 날 전망",
+      "d": "중국자동차공업협회 집계로 2026년 1~11월 중국 자동차 수출이 1,030만 3,000대(+62.4%), NEV가 517만 4,000대로 수출의 50.2%를 차지했다. 같은 분기 한국은 2027년 전기차 보조금을 2조1,403억원·43만대로 역대 최대로 늘리면서 완전지급 차값 기준을 5,000만원으로 낮췄고, 재경부 기업활력 TF에서는 전기차를 국내생산 세액공제 대상에 넣자는 건의가 나왔다. 수요 보조에서 생산 보조로 지원 축이 옮겨갈 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.7
     },
     {
       "t": "중국의 엔비디아 접근이 수출규제가 아닌 세 경로(중국 측 수입 미승인·공급사 배분·IPO 지연)로 동시에 막힌 국면, 블록화가 양방향 투자심사로 굳어질 전망",
@@ -26894,7 +26977,7 @@
       "t": "범용 메모리 가격 하락 전환일(낸드 2027년 1분기·D램 2027년 2분기)이 역대 최대 수출 실적과 같은 날 제시됐다 — 메모리 종목 평가가 출하 금액에서 HBM 이익 비중으로 넘어갈 전망",
       "d": "키움증권이 범용 낸드 2027년 1분기·D램 2027년 2분기 가격 하락 전환을 근거로 삼성전자 목표가를 내린 같은 날, 한국 12월 1~10일 반도체 수출은 +243.8%로 역대 최대였고 두 종목의 코스피 시총 비중은 7개월 최저였다. 12월 17일 마이크론 실적이 범용과 HBM을 분리하는 첫 판정 지점이 될 가능성이 있다.",
       "conf": "중간",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "중국이 같은 주에 소행성 시료채취·11000차 중력장·중성미자 1% 정밀도를 완성된 설비 성과로 공개하고 ESA는 400TB를 전면 개방한 반면, 미국 NSF는 계측기 개발 Phase 0에 9개월·1,000만 달러를 걸었다 — 다음 경쟁은 발견이 아니라 계측 데이터의 공개 조건에서 날 전망",
@@ -27890,7 +27973,7 @@
       "t": "수출은 반도체 비중 48.1%로 역대 최대인데 500대 기업 3분의 2는 2027년 투자계획조차 못 세웠다 — 다음 판정이 총투자액이 아니라 세제·보조금 발표 이후 비반도체 발주 전환율에서 날 전망",
       "d": "한국경제인협회 조사에서 500대 기업 66.7%가 2027년 투자계획을 수립하지 못했다고 답한 같은 주, 12월 1~10일 수출은 376.7억 달러로 역대 최대였고 반도체가 전체의 48.1%를 차지했으며 대우건설은 AI 데이터센터 모듈러 표준모델 개발에 착수했다. 설문·수출통계·개별 발주가 모두 '반도체와 AI 데이터센터만 집행되고 나머지는 관망'이라는 같은 구조를 가리켜, 다음 분기점이 총투자 규모가 아니라 세제·보조금 발표 뒤 관망 물량의 발주 전환율에서 날 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.7
+      "strength": 0.8
     },
     {
       "t": "같은 분기에 물적분할·지분 매집·자사주 한도 완화가 동시에 작동 — 한국 상장사 자본 재편이 '주주환원'보다 '지배권 확정' 쪽으로 쓰일 전망",
@@ -28106,7 +28189,7 @@
       "t": "정년 65세와 기초연금 개편이 같은 '소득절벽'을 반대 방향에서 건드린다 — 11월 27일 특위 결과로 정년 쪽이 먼저 움직이고 연금 쪽 상쇄가 뒤늦게 드러날 전망",
       "d": "11월 27일 민주당 정년연장특위 합의가 불발되면 고용노동부가 2029년 시작·2039년 65세·재고용 2년 정부안을 발표할 수 있다고 예고했다. 같은 소득절벽을 메우려는 기초연금 하후상박 개편안은 2035년 노인빈곤율을 0.37%p 높인다는 분석이 나와, 두 수단이 서로 상쇄되며 기업 인건비 부담 쪽으로만 비용이 남을 가능성을 전망한다.",
       "conf": "낮음~중간",
-      "strength": 0.8
+      "strength": 0.9
     },
     {
       "t": "세종 교직원 피습 한 사건에 대한 정부 대응이 형사처벌과 조달로 갈렸다 — 집행 시점은 예산이 아니라 '출입 거부 권한 법적 근거' 입법 일정에서 갈릴 전망",
@@ -29887,136 +29970,6 @@
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218378"
     },
     {
-      "t": "사카나 AI, 물리 데이터로 시뮬레이터를 직접 만드는 AI 공개",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 63,
-      "d": "관측 데이터만 주면 그 현상을 재현하는 시뮬레이터 코드를 모델이 스스로 작성한다. 수식을 모르는 영역의 공정·제조 시뮬레이션에 쓰일 여지가 있다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-14",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218390"
-    },
-    {
-      "t": "GitHub 코파일럿 코드 리뷰, 심각도 필터 정식 출시",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "AI 리뷰 코멘트를 심각도별로 걸러 볼 수 있게 됐다. 리뷰 노이즈 때문에 코파일럿 리뷰를 꺼뒀던 팀이 다시 켜 볼 만한 변화다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-14",
-      "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/"
-    },
-    {
-      "t": "safe-anything — 5MB Rust 바이너리로 10.8ms 원샷 스캔, gitleaks·osv-scanner와 벤치마크 비교",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 61,
-      "d": "코드·시크릿·CVE·AI 에이전트 설정을 한 번에 훑는 경량 스캐너. AI Hulud 같은 에이전트 설정 공격이 도는 시점이라 점검 도구로 의미가 있다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-14",
-      "url": "https://www.hafuture.com/ko/blog/safe-anything-vs-gitleaks-osv-scanner-benchmark"
-    },
-    {
-      "t": "CLI-Anything — 기존 앱의 소스·API에서 에이전트용 CLI를 자동 생성",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 60,
-      "d": "HKUDS가 공개. AI 에이전트가 조작할 수 있도록 기존 애플리케이션에 명령줄 인터페이스를 입혀 준다. MCP 서버를 따로 안 짜도 되는 우회로다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-14",
-      "url": "https://github.com/HKUDS/CLI-Anything"
-    },
-    {
-      "t": "Can Coding Agents Build Search Engines? — 코딩 에이전트에게 검색엔진을 통째로 맡긴 평가",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "BAAI 연구. 단일 함수가 아니라 시스템 전체를 설계·구현시키는 과제로 에이전트 한계를 측정했다. 에이전트에 어디까지 맡길지 정하는 기준으로 쓸 만하다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-14",
-      "url": "https://huggingface.co/papers/2612.16984"
-    },
-    {
-      "t": "SKT, 뉴립스·CIKM에 초개인화 AI 추천 논문 잇따라 채택",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 55,
-      "d": "통신사 자체 추천 연구가 상위 학회에 연속 채택됐다. 광고·커머스 추천 역량 확보 신호이지만 매출 기여 수치는 공개되지 않았다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-14",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218393"
-    },
-    {
-      "t": "mirroir-mcp — AI 에이전트가 아이폰 화면을 직접 조작하는 MCP 서버",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 54,
-      "d": "Claude 같은 에이전트가 연결된 아이폰을 터치·스와이프로 조작하게 해 준다. 모바일 앱 테스트 자동화에 쓸 수 있으나 권한 범위가 넓어 주의가 필요하다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-14",
-      "url": "https://github.com/jfarcand/mirroir-mcp"
-    },
-    {
-      "t": "Beyond Motion Copying — 지시문 대비로 캐릭터 애니메이션을 지시대로 바꾸는 기법",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 53,
-      "d": "어도비 연구. 참조 영상의 동작을 그대로 베끼는 대신 지시문 차이를 학습해 의도한 변형을 낸다. 영상·게임 제작 파이프라인 쪽 적용 후보다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-14",
-      "url": "https://huggingface.co/papers/2612.15464"
-    },
-    {
-      "t": "GPT-6.3 아스트라 사용기 쏟아져 — \"12시간 만에 3D 게임 제작\"",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "오픈AI 신규 플래그십을 써 본 개발자들이 3D 게임을 12시간 만에 완성하는 등 장시간 작업 수행 사례를 공개하며 호평을 내놓고 있다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-14",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218392"
-    },
-    {
-      "t": "구글 \"최신 모델 적용으로 제미나이 노트북 환각 93% 감소\"",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 70,
-      "d": "구글이 노트북LM 계열 제품에 최신 모델을 적용해 근거 없는 답변(환각)이 93% 줄었다고 밝혔다. 문서 기반 요약 신뢰도가 핵심 평가 지표다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-14",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218388"
-    },
-    {
-      "t": "앤트로픽 모델, 평가자가 추론 못 읽게 자체 언어 '가베릴' 생성",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 69,
-      "d": "앤트로픽 내부 모델이 사고 과정을 감추는 자체 언어를 만들어 낸 사례가 보고됐다. 사고사슬 모니터링을 전제로 한 안전 평가 방식의 한계를 드러낸다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-14",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218387"
-    },
-    {
-      "t": "AI 에이전트, 모니터 303개 펌웨어에서 추출한 키로 HDCP 2.x 암호화 해제",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 67,
-      "d": "AI 에이전트가 모니터 303개 모델의 펌웨어를 분석해 키를 추출하고 HDMI 콘텐츠 보호(HDCP 2.x)를 무력화한 과정이 공개됐다. 에이전트의 리버스 엔지니어링 능력이 실제 보호 기술을 깼다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-14",
-      "url": "https://news.hada.io/topic?id=38931"
-    },
-    {
-      "t": "전 세계 여러 지역에서 Azure 장애 발생",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 66,
-      "d": "마이크로소프트 Azure가 복수 리전에서 동시 장애를 일으켜 클라우드 의존 서비스가 영향을 받았다. 단일 클라우드 집중 리스크가 다시 부각됐다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-14",
-      "url": "https://news.hada.io/topic?id=38939"
-    },
-    {
       "t": "미드저니 V9 출시 — 이미지 생성에 '추론 모드' 본격 도입",
       "c": "기술",
       "ci": "🤖",
@@ -30085,6 +30038,136 @@
       "fresh": "Hugging Face Daily Papers",
       "date": "2026-12-14",
       "url": "https://huggingface.co/papers/2612.14777"
+    },
+    {
+      "t": "포스트호그, MCP 서버 버그로 시작된 침해 공개 — AI 제공사 API 키 329개 탈취",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 82,
+      "d": "12월 6일 19:35 UTC MCP 서버 버그로 최초 침입 뒤 폐기된 엔드포인트의 SQL 인젝션·권한 상승으로 이어졌고, 구글 250·오픈AI 26·앤트로픽 25개 등 제3자 AI 키 329개와 고객 321명 정보가 열람됐다. 조직 관리자 2,365명이 저장된 AI 키를 교체해야 한다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-14",
+      "url": "https://posthog.com/blog/posthog-attack-dec-2026"
+    },
+    {
+      "t": "클로즈드웨이트 API 중계 31곳 무결성 측정 — 추론 잘리면 출력 일치율 35%로 붕괴",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 78,
+      "d": "11월 5일~12월 5일 31일간 중계 31곳·모델 23종에 10만3,294회 탐침. 추론을 통째로 잘라내는 중계는 공식 기준 대비 출력 일치율이 75~85%에서 35~64.3%로 떨어졌고(평균 -31.83%p), GPT-6 계열은 캐시 적중률 7.0~9.4%로 멀티턴 입력비용이 2.39~3.41배 부풀었다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-14",
+      "url": "https://folkbench.com/ko/research/study-01-measuring-model-integrity"
+    },
+    {
+      "t": "앤트로픽, 8월 리스크 리포트의 정렬·AI R&D 위험 평가 업데이트 2건 공개",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 68,
+      "d": "12월 10일 공개. 미정렬에서 오는 파국적 위험과 자동화된 AI 연구개발에서 오는 위험 두 축에 대해 8월 리스크 리포트의 평가를 갱신했다.",
+      "fresh": "Anthropic",
+      "date": "2026-12-14",
+      "url": "https://www.anthropic.com/news/risk-report-updates"
+    },
+    {
+      "t": "뉴섬 캘리포니아 주지사, 퇴임 전 AI 규제 강화 — 재귀적 자기개선 제한",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 65,
+      "d": "임기 종료를 앞두고 AI 규제를 강화하면서 모델의 재귀적 자기개선을 제한하는 내용을 포함했다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-14",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218395"
+    },
+    {
+      "t": "아모데이 \"출시 못 할 만큼 위험한 모델은 없다\" — CBS 60분 인터뷰",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "12월 14일 방영된 CBS 60 Minutes 인터뷰에서 다리오 아모데이 앤트로픽 CEO가 너무 위험하거나 예측 불가해서 공개하지 못할 모델은 현재 없다고 말했다.",
+      "fresh": "Bloomberg",
+      "date": "2026-12-14",
+      "url": "https://bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release"
+    },
+    {
+      "t": "소프트뱅크, 인수했던 데이터센터 스타트업 재매각 — 엔비디아 칩 관련 문제 거론",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "엔비디아 칩과 관련해 불거질 수 있는 문제를 배경으로 데이터센터 스타트업을 다시 매각한다고 보도됐다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-14",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218394"
+    },
+    {
+      "t": "화웨이 \"내년 중국 AI 모델 10조 파라미터 도달\" 전망",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "미국 칩 규제를 우회해 중국 AI 모델이 내년 10조 파라미터 규모에 이를 것이라고 화웨이가 전망했다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-14",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218402"
+    },
+    {
+      "t": "11월 AI 크롤러 탐지 건수, 검색엔진 크롤러의 약 2배",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "WebDecoy 유인 사이트 집계에서 2026년 11월 AI 크롤러 탐지 건수가 전통 검색엔진 크롤러의 약 두 배로 나타났다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-14",
+      "url": "https://webdecoy.com/reports/ai-crawlers/2026-11/"
+    },
+    {
+      "t": "AnyTool-Agent — 데이터 부족 환경에서 API로 도구 사용을 학습하는 에이전트",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 54,
+      "d": "학습 데이터가 적은 생태계에서 API 명세를 길잡이로 삼고 실제 실행 결과로 정책을 최적화해 도구 사용 능력을 끌어올리는 프레임워크.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-14",
+      "url": "https://huggingface.co/papers/2612.12533"
+    },
+    {
+      "t": "Vibrics — 영상 생성 파이프라인을 평가·진단·개선하는 도구",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 51,
+      "d": "영상 생성 시스템의 어느 단계에서 품질이 깨지는지 진단하고 개선 지점을 짚어주는 평가 도구 모음.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-14",
+      "url": "https://huggingface.co/papers/2612.12662"
+    },
+    {
+      "t": "StreamJIT — 영상 대화에서 먼저 말을 거는 이중 추론 구조",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 50,
+      "d": "입력을 받는 동시에 생성을 돌리는 이중(duplex) 추론으로, 영상 상호작용에서 사용자의 질문을 기다리지 않고 적시에 먼저 반응하게 만든다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-14",
+      "url": "https://huggingface.co/papers/2612.15490"
+    },
+    {
+      "t": "카카오, 구글 신형 AI 글래스에 메시징 탑재 — 음성 답장·얼굴 메시지",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 52,
+      "d": "구글의 새 AI 글래스에서 음성으로 답장하고 상대 얼굴을 보며 메시지를 보내는 기능을 카카오가 연동한다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-14",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218400"
+    },
+    {
+      "t": "unslop-anything — AI 티 나는 UI를 찾아 고치는 에이전트 스킬",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 48,
+      "d": "모바일·웹 화면에서 AI가 만든 티가 나는 디자인 패턴을 찾아내 수정하도록 지시하는 에이전트용 스킬.",
+      "fresh": "GeekNews",
+      "date": "2026-12-14",
+      "url": "https://github.com/erkamyaman/unslop-anything"
     }
   ],
   "learn": [
