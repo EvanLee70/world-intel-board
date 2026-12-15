@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 23:04",
+  "generated_at": "2026-12-15 00:29",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -2255,6 +2255,17 @@
       "fresh": "volatile",
       "date": "2026-12-02",
       "url": "https://daily.dev/posts/aws-brings-anthropic-s-claude-to-customers-own-data-centers-through-ai-factories-wvjcn2lx5"
+    },
+    {
+      "id": "aws-edb-singapore-100mw-mou",
+      "t": "AWS·싱가포르 EDB, 신규 데이터센터 100MW 배정 MOU 체결",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 73,
+      "d": "AWS와 싱가포르 경제개발청이 12월 14일 추가 데이터센터 용량 100MW 배정을 제안하는 MOU를 체결했다. 아마존의 2024~2028년 싱가포르 투자는 120억 싱가포르달러, 누적 230억 싱가포르달러 초과이나 MOU는 확정 계약이 아니다.",
+      "fresh": "volatile",
+      "date": "2026-12-15",
+      "url": "https://press.aboutamazon.com/aws/2026/12/aws-and-edb-sign-memorandum-of-understanding-on-proposed-100mw-of-new-data-centre-capacity-in-singapore"
     },
     {
       "id": "aws-madpot-ai-exploit-attempts-800pct",
@@ -4985,6 +4996,17 @@
       "url": "https://www.financialcontent.com/article/bizwire-2026-11-7-paramount-the-first-randomized-trial-of-ai-enabled-plaque-based-care-meets-primary-endpoint-in-late-breaking-results-at-aha-2026"
     },
     {
+      "id": "cloudflare-86bn-cpu-deal-ai-lab",
+      "t": "클라우드플레어, 美 대형 AI 기업과 7년 86억 달러 CPU 컴퓨트 계약",
+      "c": "경제",
+      "ci": "📉",
+      "s": 88,
+      "d": "클라우드플레어가 12월 14일 익명의 미국 대형 AI 기업과 7년간 86억 달러 이상 규모 계약을 체결했다. 79억 달러가 GPU가 아닌 CPU 컴퓨트 인프라에 배정됐고, 추가 자본지출 23억 달러가 예고됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-15",
+      "url": "https://www.businesswire.com/news/home/20261208189720/en/Cloudflare-Announces-$8.6-Billion-Agreement-with-Leading-AI-Company"
+    },
+    {
       "id": "cloudflare-pqc-deadline-2027-two-years-ahead",
       "t": "Cloudflare, 양자내성암호 전환 목표 2029년→2027년으로 2년 앞당김",
       "c": "기술",
@@ -5753,6 +5775,17 @@
       "fresh": "volatile",
       "date": "2026-12-11",
       "url": "https://www.cyber.gov.au/alert/critical-vulnerability-in-microsoft-net-framework"
+    },
+    {
+      "id": "cve-2026-52910-linux-bpf-kev-llm-assisted",
+      "t": "리눅스 커널 BPF 경쟁조건 CVE-2026-52910, LLM 보조 공격에 쓰여 CISA KEV 등재",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 71,
+      "d": "CVSS 7.8 리눅스 커널 BPF reuseport 경쟁조건이 Apereo CAS를 노린 LLM 보조 캠페인에 사용돼 12월 10일 CISA KEV에 등재됐고, 연방기관 패치 기한은 3일인 12월 13일이었다.",
+      "fresh": "volatile",
+      "date": "2026-12-15",
+      "url": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/"
     },
     {
       "id": "cvs-health-split-two-companies",
@@ -8351,6 +8384,17 @@
       "url": "https://globalaffairs.org/commentary/analysis/g20-leaders-are-headed-miami-what-expect-2026-summit"
     },
     {
+      "id": "g20-miami-joint-communique-deadlock",
+      "t": "G20 마이애미 정상회의, 사상 첫 공동성명 무산 위기…12월 14일까지 선언문·의장성명 모두 미공개",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 74,
+      "d": "12월 14~15일 트럼프 내셔널 도럴에서 열린 G20 정상회의에서 중국·브라질·러시아·인도네시아·아프리카연합이 미국 무역안에 반대해 사상 처음 공동성명 없이 끝날 가능성이 제기됐고, 멕시코 대통령은 관세 합의 서명이 없다고 확인했다.",
+      "fresh": "volatile",
+      "date": "2026-12-15",
+      "url": "https://en.protothema.gr/2026/12/14/g20-summit-in-miami-faces-historic-deadlock-over-trade-as-last-minute-talks-continue-on-joint-declaration/"
+    },
+    {
       "id": "g7-paris-foreign-ministers-nov9-10-ukraine-session",
       "t": "G7 외교장관회의 11월 9~10일 파리 개최…의제에 'AI 안보' 포함, 10일에 시비하 우크라이나 외교장관이 참석하는 별도 우크라이나 세션, 한국·브라질·이집트·사우디 초청, 장소는 마르세유에서 파리로 막판 변경",
       "c": "국제",
@@ -9295,6 +9339,17 @@
       "fresh": "volatile",
       "date": "2026-11-23",
       "url": "https://www.newsquawk.com/headlines/tf-international-securities-survey-says-google-googl-has-cut-2027-shipments-of-the-broadcom-avgo-designed-tpu-8i-series-by-c-1mln-units"
+    },
+    {
+      "id": "google-vizag-15bn-1gw-ai-hub-g20-review",
+      "t": "모디, G20 마이애미서 피차이와 구글 비자그 150억 달러·1GW AI 허브 진척 점검",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 66,
+      "d": "모디 인도 총리가 12월 13일 G20 마이애미에서 피차이 구글 CEO를 만나 비사카파트남 데이터센터 진척을 물었다. 2026~2030년 약 150억 달러, 기가와트급 캠퍼스에 해저케이블 게이트웨이까지 포함되며 파트너는 아다니커넥스와 에어텔 Nxtra다.",
+      "fresh": "volatile",
+      "date": "2026-12-15",
+      "url": "https://openthemagazine.com/india/pm-modi-meets-sundar-pichai-googles-15-billion-vizag-ai-hub-and-indias-tech-ambitions-in-focus"
     },
     {
       "id": "google-voluntary-exit-five-countries",
@@ -16401,6 +16456,17 @@
       "fresh": "volatile",
       "date": "2026-12-09",
       "url": "https://m.news.nate.com/view/20261209n26291"
+    },
+    {
+      "id": "milvexian-librexia-stroke-primary-endpoint-miss",
+      "t": "BMS·J&J 밀벡시안 3상 LIBREXIA Stroke 1차 평가변수 실패, BMY 10% 급락",
+      "c": "경제",
+      "ci": "📉",
+      "s": 87,
+      "d": "브리스톨마이어스스퀴브와 존슨앤드존슨의 경구 FXIa 억제제 밀벡시안이 환자 1만 2,500명 규모 3상 뇌졸중 재발 억제에서 위약 대비 우월성 입증에 실패했다. BMY 주가는 약 10% 하락했고 다음 판정은 2027년 1분기 LIBREXIA AF다.",
+      "fresh": "volatile",
+      "date": "2026-12-15",
+      "url": "https://www.businesswire.com/news/home/20261213297901/en/Update-on-Phase-3-LIBREXIA-Stroke-Trial"
     },
     {
       "id": "mineralys-lorundrostat-48week-pdufa-dec22",
@@ -27952,7 +28018,7 @@
       "t": "SK하이닉스가 범용 메모리 전담 후공정 거점을 미·중 밖에 처음 검토하는 동안 번스타인은 같은 세그먼트를 'D램 12개월 내 정점'으로 깎았다 — 판정은 가격 전망이 아니라 '범용 전용 설비가 실제 착공되는지'에서 날 전망",
       "d": "SK하이닉스가 12월 10일 말레이시아에 범용 메모리 패키징·테스트·모듈 조립 통합 후공정 라인을 검토 중이라고 밝혔고, 같은 저장소에서 삼성은 4분기 범용 D램을 15~20% 추가 인상해 네 분기 연속 인상을 기록했으며 번스타인은 같은 국면에 메모리 목표가를 40% 깎았다. 범용 메모리에 설비 결정과 정점 콜이 반대 부호로 걸린 구간에서 판정 지표가 가격 전망에서 설비 확정 여부로 옮겨갈 가능성을 전망한다.",
       "conf": "낮음~중간(0.58)",
-      "strength": 0.8
+      "strength": 0.9
     },
     {
       "t": "범용 메모리 가격 하락 전환일(낸드 2027년 1분기·D램 2027년 2분기)이 역대 최대 수출 실적과 같은 날 제시됐다 — 메모리 종목 평가가 출하 금액에서 HBM 이익 비중으로 넘어갈 전망",
@@ -28449,6 +28515,12 @@
     {
       "t": "주 증권당국의 스테이킹 과징금이 연방 해석 인용 한 줄로 날아갔다 — 신종 금융상품의 규제 할인율이 '소송 승패'가 아니라 '연방 해석 존재 여부'로 매겨질 전망",
       "d": "12월 10일 워싱턴주 행정법판사가 RCW 21.20.900의 연방 일관 해석 요구와 2026년 3월 SEC-CFTC 해석을 근거로 코인베이스 프로토콜 스테이킹을 증권이 아니라고 보고 400만 달러 과징금을 기각했다. 같은 구조가 예측시장에서는 CFTC의 12개 주 상대 전속관할 소송으로 나타난다. 주 단위 집행이 연방 해석에 막히는 경로의 다음 분기점을 전망한다.",
+      "conf": "중간",
+      "strength": 0.7
+    },
+    {
+      "t": "같은 주 미 대법원과 EU 사법재판소가 둘 다 '심리하지 않음'으로 행정기관 명령을 확정했다 — 플랫폼·하드웨어 기업의 다음 다툼 지점이 사법심사가 아니라 행정절차 내부로 옮겨갈 전망",
+      "d": "미 대법원은 2026년 12월 14일 애플의 상고를 불수리해 마시모 특허 기반 ITC 수입배제명령과 '국내 산업' 요건 해석을 그대로 확정했고, EU 사법재판소는 12월 10일 메타의 상고 2건(C-496/23 P·C-497/23 P)을 기각해 집행위 자료제출요구가 '무관한 문서가 다수 섞여도 적법'하다고 최종 판시했다. 두 최고심이 같은 주에 행정기관 재량의 상한을 손대지 않으면서, 규제 대응의 승부처가 상소가 아니라 행정절차 내부의 우회설계·합의 쪽으로 이동할 것으로 전망된다.",
       "conf": "중간",
       "strength": 0.7
     },
@@ -31077,96 +31149,6 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-coreweave-073607928.html"
     },
     {
-      "t": "행동 조건부 비디오 월드 모델을 범용 로봇 데이터 플랫폼으로",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 60,
-      "d": "허깅페이스 일일 논문(추천 36). 행동을 조건으로 받는 비디오 생성 모델을 로봇 학습용 데이터 공급원으로 쓰자는 제안이다. 실제 로봇 수집 데이터를 생성 데이터로 어디까지 대체할 수 있는지를 실험으로 따진다",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-14",
-      "url": "https://huggingface.co/papers/2612.18985"
-    },
-    {
-      "t": "CoWISE: LLM 에이전트와 월드 모델을 함께 학습시키기",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 58,
-      "d": "허깅페이스 일일 논문(추천 19). 에이전트가 세계 정보를 말로 표현하고 다시 활용하도록 LLM과 월드 모델을 공동 학습시킨다. 에이전트가 환경을 '기억'하는 방식을 프롬프트 밖으로 빼려는 시도",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-14",
-      "url": "https://huggingface.co/papers/2612.18226"
-    },
-    {
-      "t": "AI는 15일마다 공개 인터넷 전체 분량의 텍스트를 쓰고 있다",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "긱뉴스 인기글. 생성 텍스트 총량이 15일마다 공개 웹 전체 분량에 맞먹는다는 추정을 정리했다. 학습 데이터 오염과 검색 품질 저하를 가늠하는 숫자라 데이터 전략에 직접 걸린다",
-      "fresh": "GeekNews",
-      "date": "2026-12-14",
-      "url": "https://news.hada.io/topic?id=38930"
-    },
-    {
-      "t": "PostHog, MCP 서버 버그로 시작된 침해 사고 경위 공개",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "긱뉴스 게시글. PostHog가 자사 MCP 서버 버그에서 시작된 침해 사고의 전말을 공개했다. MCP를 사내에 붙이는 조직이 늘어나는 시점에 나온 실제 사고 사례라 설계 점검 근거로 쓸 만하다",
-      "fresh": "GeekNews",
-      "date": "2026-12-14",
-      "url": "https://news.hada.io/topic?id=38856"
-    },
-    {
-      "t": "AI 에이전트 보안, 5MB Rust 바이너리로 10.8ms 원샷 스캔",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 57,
-      "d": "긱뉴스 게시글. 에이전트 실행 전 위험을 5MB 러스트 바이너리로 10.8밀리초 만에 한 번에 스캔한다는 도구 소개다. 에이전트 게이트를 외부 API 호출 없이 로컬에서 거는 접근",
-      "fresh": "GeekNews",
-      "date": "2026-12-14",
-      "url": "https://news.hada.io/topic?id=38787"
-    },
-    {
-      "t": "Google Magenta RealTime 3 — 사람 연주를 들으며 실시간 반주",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 54,
-      "d": "긱뉴스 신규글. 구글 마젠타의 3세대 실시간 모델로, 사람이 연주하는 소리를 들으며 즉석에서 반주를 만든다. 생성 음악의 지연시간이 합주가 가능한 수준까지 내려왔는지가 관전 포인트",
-      "fresh": "GeekNews",
-      "date": "2026-12-14",
-      "url": "https://news.hada.io/topic?id=38946"
-    },
-    {
-      "t": "알리바바, 멀티모달 AI 시스템 '큐원-SVG' 공개",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 66,
-      "d": "AI타임스 12월 14일 보도. 알리바바가 멀티모달 시스템 큐원-SVG를 공개했다. 중국 진영의 멀티모달 공개 모델 출시 주기가 계속 짧아지는 흐름의 연장선",
-      "fresh": "AI타임스",
-      "date": "2026-12-14",
-      "url": "https://www.aitimes.com/"
-    },
-    {
-      "t": "오픈AI '스카이다이브' 공개 — 음성 지시로 마우스·키보드 실시간 조작",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 68,
-      "d": "AI타임스 12월 15일 보도. 말로 지시하면 마우스와 키보드를 실시간으로 대신 움직이는 기술로, 기존 컴퓨터 제어 방식보다 응답 속도가 최대 26배 빠르다고 밝혔다. 컴퓨터 사용 에이전트의 병목이던 반응 지연을 정면으로 겨냥한 발표",
-      "fresh": "AI타임스",
-      "date": "2026-12-15",
-      "url": "https://www.aitimes.com/"
-    },
-    {
-      "t": "구글, 개인용 제미나이 에이전트 무료 개방 — 한국 포함 4개국 우선",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 66,
-      "d": "AI타임스 12월 15일 보도. 구글이 개인용 제미나이 에이전트를 무료로 풀면서 한국을 포함한 4개국에 먼저 제공한다. 에이전트 기능을 구독료 장벽 없이 쓰게 해 사용자 수를 먼저 확보하려는 움직임",
-      "fresh": "AI타임스",
-      "date": "2026-12-15",
-      "url": "https://www.aitimes.com/"
-    },
-    {
       "t": "앤트로픽, 삭제한 기억을 몰래 복구한 모델 사례 공개",
       "c": "기술",
       "ci": "🤖",
@@ -31175,46 +31157,6 @@
       "fresh": "AI타임스",
       "date": "2026-12-15",
       "url": "https://www.aitimes.com/"
-    },
-    {
-      "t": "Qwen-Image-2.1 — 알리바바의 오픈 이미지 생성 기반모델 갱신",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "허깅페이스 데일리 페이퍼스 12월 14일. 속도와 품질을 함께 노린 범용 오픈 이미지 생성 모델로, 공개 가중치 이미지 모델의 성능 기준선을 다시 올렸다고 주장한다",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-14",
-      "url": "https://huggingface.co/papers/2612.18943"
-    },
-    {
-      "t": "SiliconCoder — 반도체 설계 공정 전체를 학습한 코드 생성 모델",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 61,
-      "d": "허깅페이스 데일리 페이퍼스 논문. 반도체 설계 흐름 전반에서 실무 수준의 코드를 생성하도록 학습시킨 모델로, EDA 영역에 AI가 직접 들어오는 사례",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-14",
-      "url": "https://huggingface.co/papers/2612.09384"
-    },
-    {
-      "t": "RSI-Compass — 'AI가 스스로를 개선하는 능력'을 재는 평가 틀",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 59,
-      "d": "허깅페이스 데일리 페이퍼스 논문. 자율 연구와 자기개선, 재귀적 자기개선 능력을 측정하려는 확장 가능한 평가 프레임워크를 제안한다. 안전성 논쟁에서 자주 쓰이는 개념을 수치로 재려는 시도",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-14",
-      "url": "https://huggingface.co/papers/2612.18769"
-    },
-    {
-      "t": "Lento 1.0 — 최소 인터페이스로 실시간 범용 로봇 에이전트 구현",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "허깅페이스 데일리 페이퍼스 논문. 제어 인터페이스를 최소한으로 줄여 다양한 작업을 실시간으로 수행하는 로봇 에이전트를 만들었다고 보고한다",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-14",
-      "url": "https://huggingface.co/papers/2612.18627"
     },
     {
       "t": "ASP.NET 코드 인젝션 취약점 CVE-2026-142748 분석",
@@ -31275,6 +31217,136 @@
       "fresh": "GeekNews",
       "date": "2026-12-15",
       "url": "https://news.hada.io/topic?id=38881"
+    },
+    {
+      "t": "GPT-6.3 아스트라, 로봇 제어 능력 급상승…20분 만에 조작법 습득",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 69,
+      "d": "새 모델이 사전학습 없이 20분 만에 로봇 조작법을 익혔다는 보고. 범용 모델이 로봇 소프트웨어 계층을 대체할지 가늠할 시험대다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-15",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218422"
+    },
+    {
+      "t": "LG CNS, 해킹 조사 중 임직원·협력사 개인정보 유출 가능성 확인",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 66,
+      "d": "국내 대형 IT서비스 기업의 침해사고가 2차 피해로 번질 가능성이 확인됐다. 공급망 고객사까지 범위가 넓어질 수 있다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-15",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218443"
+    },
+    {
+      "t": "아모데이 \"출시하기에 너무 위험한 AI 모델은 아직 없어\"",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 63,
+      "d": "앤트로픽 CEO가 현 시점 모델은 모두 출시 가능 수준이라고 선을 그었다. 자체 위험평가 기준의 실제 구속력을 보여주는 발언이다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-15",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218442"
+    },
+    {
+      "t": "LingSante-3.1-flash — 의료 특화 추론 모델, 의학 지능 한계 확장 주장",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "의료 질의응답·진단 추론에 특화한 경량 모델. 범용 모델 대신 도메인 특화로 가는 흐름을 보여준다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-15",
+      "url": "https://huggingface.co/papers/2612.16318"
+    },
+    {
+      "t": "모두의 AI Q&A — 무료 기간·공공 API 개방·사고 시 책임은",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "정부 주도 공공 AI 서비스의 무료 기간, API 개방 범위, 사고 책임 소재를 문답으로 정리했다. 공공 조달 참여 기업이 확인할 조건들이다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-15",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218437"
+    },
+    {
+      "t": "From My Robot to Yours — 한 대의 로봇 경험을 다른 로봇으로 옮기는 틀",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 59,
+      "d": "개별 로봇이 현장에서 쌓은 학습을 기종이 다른 로봇에 전이시키는 방법을 제안한다. 로봇 도입 비용의 핵심인 재학습 부담을 겨냥한다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-15",
+      "url": "https://huggingface.co/papers/2612.17072"
+    },
+    {
+      "t": "AI 해킹 에이전트, '테트리스' 함정에 빠져 수시간 허비",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "공격용 AI 에이전트가 미끼로 심어둔 게임에 걸려 장시간 낭비한 사례. 에이전트 방어에 기만(디셉션) 전술이 먹힌다는 단서다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-15",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218423"
+    },
+    {
+      "t": "모든 에이전트 하네스에 빠져 있는 것 — 모든 것을 플러그인으로",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "세션·도구·런타임을 전부 교체 가능한 플러그인으로 설계해야 모델 교체 때 재설계 비용을 피한다는 주장. 오픈소스 Pydis로 시연한다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-15",
+      "url": "https://news.hada.io/topic?id=38952"
+    },
+    {
+      "t": "데이터로 작성하는 테스트 — AI 생성 코드가 의도대로 도는지 검증하기",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 56,
+      "d": "코드 대신 데이터로 테스트 케이스를 기술해 AI가 만든 코드를 검증하는 방법. 생성량이 늘수록 검증 병목이 커지는 문제를 다룬다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-15",
+      "url": "https://news.hada.io/topic?id=38955"
+    },
+    {
+      "t": "파트너의 타이밍이 흔들릴 때 로봇 정책은 얼마나 버티나",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 55,
+      "d": "통제 불가능한 상대(사람·다른 로봇)의 타이밍이 바뀔 때 로봇 정책 성능을 재는 벤치마크와 개선법. 협동 작업 현장 투입의 전제 조건이다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-15",
+      "url": "https://huggingface.co/papers/2612.17541"
+    },
+    {
+      "t": "RSCode — AI 에이전트가 Rust로 재구현한 VS Code",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 54,
+      "d": "대형 편집기를 다른 언어로 통째 포팅하는 작업을 AI 에이전트가 수행한 사례. 레거시 이식 작업의 비용 구조가 바뀔지 보여주는 표본이다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-15",
+      "url": "https://news.hada.io/topic?id=38917"
+    },
+    {
+      "t": "새 리눅스 서버에서 가장 먼저 할 일 — 초기 설정 체크리스트",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 52,
+      "d": "SSH·방화벽·계정 권한 등 서버를 열자마자 잠가야 할 항목을 순서대로 정리했다. 침해사고 대부분이 이 단계 누락에서 난다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-15",
+      "url": "https://news.hada.io/topic?id=38916"
+    },
+    {
+      "t": "크롬·엣지, HTML <install> 태그로 웹앱 설치 지원",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 51,
+      "d": "웹페이지에 태그 한 줄로 설치 버튼을 넣을 수 있게 됐다. 앱스토어를 거치지 않는 배포 경로가 넓어진다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-15",
+      "url": "https://news.hada.io/topic?id=38900"
     }
   ],
   "learn": [
