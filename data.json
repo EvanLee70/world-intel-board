@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15 17:31",
+  "generated_at": "2026-12-15 18:56",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -55,6 +55,17 @@
       "fresh": "volatile",
       "date": "2026-12-14",
       "url": "https://news.nate.com/view/20261214n08260"
+    },
+    {
+      "id": "accenture-indigo-canada-identity-security",
+      "t": "액센츄어, 몬트리올 아이덴티티 보안업체 Indigo Canada Technologies 인수 (금액 비공개)",
+      "c": "경제",
+      "ci": "📉",
+      "s": 50,
+      "d": "액센츄어가 2026년 12월 15일 고객 아이덴티티·디지털 신뢰·사기 방지·AI 기반 아이덴티티 보호를 다루는 몬트리올 소재 Indigo Canada Technologies 인수를 금액 비공개로 발표하고, 인력을 캐나다 사이버보안 조직에 편입한다고 밝혔다.",
+      "fresh": "volatile",
+      "date": "2026-12-15",
+      "url": "https://www.gurufocus.com/news/9257625/accenture-acn-buys-indigo-canada-to-expand-identity-security-services"
     },
     {
       "id": "accor-ennismore-16bn-remaining-stake",
@@ -7469,6 +7480,17 @@
       "fresh": "volatile",
       "date": "2026-12-11",
       "url": "https://uk.news.yahoo.com/eu-sanction-3-iranians-entity-195044518.html"
+    },
+    {
+      "id": "eu-sanctions-irgc-shahid-kaveh-three-commanders",
+      "t": "EU, IRGC 사이버부대 '샤히드 카베'와 지휘관 3명 제재 — 프랑스 슈퍼마켓 700곳 냉장설비 공격 보복",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 70,
+      "d": "EU 이사회가 2026년 12월 14일 IRGC 전자·사이버센터 소속 공격부대 '샤히드 카베'와 이란인 3명에 자산동결·입국금지 제재를 채택했다. 사유는 프랑스 슈퍼마켓 700곳 냉장설비 교란과 소형 수력설비 훼손, 최소 15건의 화재다.",
+      "fresh": "volatile",
+      "date": "2026-12-15",
+      "url": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/"
     },
     {
       "id": "eu-sovereign-tech-equity-fund-50bn-quantum-act",
@@ -18537,6 +18559,17 @@
       "url": "https://www.linuxteck.com/noisytcp-cve-2026-99288/"
     },
     {
+      "id": "nomura-2027-ai-chip-supply-68gw-custom-334gw",
+      "t": "노무라 \"2027년 AI 칩 공급 68GW로 52% 증가, 커스텀 실리콘 33.4GW로 2배\"",
+      "c": "경제",
+      "ci": "📉",
+      "s": 82,
+      "d": "노무라가 2026년 12월 14일 전력용량 기준 AI 칩 공급 전망을 2026년 44.7GW에서 2027년 68GW(+52%)로 제시하고, 커스텀 ASIC은 16.8GW→33.4GW로 약 2배, 엔비디아 Rubin은 30GW 이상 기여하되 2027년에도 공급은 타이트하게 유지된다고 전망했다.",
+      "fresh": "volatile",
+      "date": "2026-12-15",
+      "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-11-week-nomura-sees-195617234.html"
+    },
+    {
       "id": "nonghyup-kang-hodong-warrant-rejected-prosecution-office",
       "t": "강호동 농협중앙회장, 구속영장 기각…서울중앙공소청 '혐의 소명 부족', 경찰 신청 사흘 만",
       "c": "사회",
@@ -20460,6 +20493,17 @@
       "fresh": "volatile",
       "date": "2026-11-22",
       "url": "https://www.koreajoongangdaily.com/world/peru-hit-by-69magnitude-earthquake-no-casualties-or-damage-reported/12983748"
+    },
+    {
+      "id": "pesa-carotid-femoral-ultrasound-noncalcified-plaque",
+      "t": "CNIC PESA 분석 — 비석회화 관상동맥 플라크 환자 90% 이상이 경동맥·대퇴동맥에도 플라크",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 65,
+      "d": "스페인 CNIC 연구진이 PESA 코호트를 분석해 비석회화 관상동맥 플라크를 가진 중년 성인의 90% 이상에서 경동맥 또는 대퇴동맥 플라크가 검출됨을 확인했고, 5분 혈관 초음파가 관상동맥 칼슘 스캔이 놓치는 숨은 심장질환을 방사선 없이 선별할 수 있다고 제시했다.",
+      "fresh": "volatile",
+      "date": "2026-12-15",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213004656.htm"
     },
     {
       "id": "peskov-no-trilateral-talks-before-yearend",
@@ -24851,6 +24895,17 @@
       "url": "https://www.trendforce.com/presscenter/news/20261119-13314.html"
     },
     {
+      "id": "trendmicro-nemesiis-partner-portal-breach",
+      "t": "트렌드마이크로, NemesIIS 악용으로 파트너 포털 유출 공시 — 자사 자산 5만 개 이상 영향 가능성 식별",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 73,
+      "d": "보안업체 트렌드마이크로가 2026년 12월 15일 NemesIIS 취약점(CVE-2026-142748) 악용으로 파트너 포털의 이름·회사명·이메일·사용자명·비밀번호가 유출됐다고 공시했고, 그룹 전사에서 영향 가능성이 있는 기술 자산 5만 개 이상을 식별했다.",
+      "fresh": "volatile",
+      "date": "2026-12-15",
+      "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"
+    },
+    {
       "id": "trex-tirzepatide-resistance-training-rct",
       "t": "네이처 메디신 T-REx 시험, 티르제파타이드+근력운동이 제지방 손실 25% 줄임",
       "c": "과학",
@@ -26103,6 +26158,17 @@
       "fresh": "volatile",
       "date": "2026-11-05",
       "url": "https://www.etoday.co.kr/news/view/2644166"
+    },
+    {
+      "id": "us-dec2026-warn-408-notices-36607-jobs",
+      "t": "미국 12월 감원 집계 — WARN 408건·36,607명 예고, 12월 발표만 74건·10,294명",
+      "c": "사회",
+      "ci": "✊",
+      "s": 59,
+      "d": "2026년 12월 15일 기준 미국 기업들이 12월 7일~2027년 3월 7일 효력의 WARN 통지 408건을 제출해 25개 주 334개 고용주, 최소 36,607개 일자리가 영향권에 들었고, 12월 발표만 74건·10,294명으로 항공우주·방산 2,932명이 최대 업종이다.",
+      "fresh": "volatile",
+      "date": "2026-12-15",
+      "url": "https://ailayoffs.org/upcoming-layoffs"
     },
     {
       "id": "us-denmark-greenland-agreement-danish-ratification",
@@ -27777,6 +27843,17 @@
       "url": "https://www.sciencedaily.com/releases/2026/11/261120075701.htm"
     },
     {
+      "id": "yotpo-breach-barnes-noble-multi-retailer",
+      "t": "Yotpo 침해로 반스앤노블·Paper Source·Lumene 고객정보 노출 — SaaS 마케팅 벤더발 다중 소매 유출",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 61,
+      "d": "전자상거래 마케팅 SaaS인 Yotpo가 2026년 12월 10일 내부 시스템 접근 주장을 기업 고객에 통지했고, 12월 14일 반스앤노블이 고객 이름·이메일·주문내역·일부 전화번호 노출을 통지했다. Paper Source·Lumene 등 미국·유럽 소매업체도 영향을 받은 것으로 보도됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-15",
+      "url": "https://www.scworld.com/brief/barnes-noble-warns-customers-of-data-breach-via-third-party-provider"
+    },
+    {
       "id": "youtube-3bn-school-districts-addiction-settlement",
       "t": "유튜브, 미 학군과 약 30억 달러 중독 소송 합의 임박…학군 상대 사상 최대 기업 합의",
       "c": "사회",
@@ -28003,6 +28080,12 @@
       "d": "CMS의 메디케이드 근로요건 집행 6개월 유예(2027년 7월 1일)와 보스턴 연방법원의 '의료적 취약' 축소 정의 집행 금지로 적용 범위가 미확정인 상태에서, 트럼프의 '조합 가능' 발언과 민주당의 ACA 보조금 복원·메디케이드 삭감 되돌리기 요구가 만나 2027년 1월 의회 개회가 공통 판정 시점이 될 가능성을 전망한다.",
       "conf": "낮음~중간",
       "strength": 0.9
+    },
+    {
+      "t": "2027년 반도체 매출 +65% 전망과 스마트폰 출하 10억 대 붕괴 전망이 같은 주에 나왔다 — 맞춤형 가속기 출하량이 GPU를 처음 추월하면서, 판정 지점이 '금액 성장'이 아니라 품목별 수량 공시로 옮겨갈 전망",
+      "d": "IDC는 2027년 세계 반도체 매출을 2.9조 달러(+65%)로, 맞춤형 AI 가속기 출하량을 1,440만 개로 두 배가 돼 GPU를 처음 추월한다고 전망했다. 같은 주 Omdia는 스마트폰 출하량이 9억 8,250만 대로 2013년 이후 처음 10억 대를 밑돌고 ASP는 636달러로 사상 최고가 된다고 봤고, 트렌드포스는 2027년 HBM 혼합 ASP가 Gb당 1.67달러에서 3.70달러로 122% 오른다고 전망했다. 세 전망이 한 방향을 가리키므로 2027년 성장은 수량이 아니라 단가·믹스에서 나올 가능성이 높고, 다음 확인 지점이 매출 전망치가 아니라 품목별 출하량 공시로 옮겨갈 것으로 전망된다.",
+      "conf": "중간",
+      "strength": 0.7
     },
     {
       "t": "연방 백신 권고 철회가 접종률 실측 하락으로 처음 확정된 국면, 다음 ACIP 결정이 '권고 변경'이 아니라 '물량 공시 이벤트'로 거래될 전망",
@@ -29742,7 +29825,7 @@
       "t": "나스닥-100 교체 한 건에서 모델 레이어가 들어오고 인프라 임대 레이어가 나갔다 — AI 스택 재평가가 12월 21일이라는 날짜 특정 기준선에서 먼저 측정될 전망",
       "d": "2026년 12월 11일 나스닥 리컨스티튜션에서 앤트로픽이 패스트엔트리로 편입되고 코어위브가 11월 30일 기준 시총 267억 달러로 편입 6개월 만에 편출됐다. 코어위브의 2031년 만기채 1,062bp·CDS 1,232.6bp와 금액 미표기 S-3ASR 제출이 앞서 기록된 터라, 지수 편입 기준선이 네오클라우드 재평가를 측정하는 첫 날짜 특정 지점이 될 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.8
+      "strength": 0.9
     },
     {
       "t": "인도 내수 판매 사상 최대와 선진권 FTA 동시 타결이 같은 2주에 겹쳤다 — 인도 생산기지의 가치가 '14억 내수'에서 '관세 우회 수출 허브'로 재평가될 전망, 다음 확인 지점은 12월 16일 EU FTA 서명과 품목별 양허표 공개",
@@ -31059,6 +31142,12 @@
       "strength": 0.6
     },
     {
+      "t": "같은 ISA가 한쪽에서는 1억 8,000만 줄 형식증명의 기준이 되고 다른 쪽에서는 중국 데이터센터 CPU가 됐다 — RISC-V의 다음 쟁점이 성능 점수가 아니라 '증명·벤치마크를 누가 재현하는가'로 옮겨갈 전망",
+      "d": "앤트로픽·테오렘은 오픈소스 123개 라이브러리의 진입점 239개를 RISC-V 어셈블리 수준에서 형식검증해 Rocq 증명 약 1억 8,000만 줄을 기계 검증했다고 발표했고, 3주 뒤 중국 헝이시대는 데이터센터·AI 에이전트용 RISC-V CPU '창펑'을 3GHz에서 SPECint2006 77점으로 공개했다. 두 사건은 ISA 한 층만 공유하지만, 같은 명령어 집합이 '검증 산출물의 기준'과 '라이선스 우회 경로'로 동시에 쓰이기 시작했으므로 조달 쪽 쟁점이 성능 수치에서 독립 재현 가능성으로 옮겨갈 가능성이 있다.",
+      "conf": "낮음",
+      "strength": 0.6
+    },
+    {
       "t": "브렌트가 하루 5% 빠져 85.62달러가 된 이유는 공급이 아니라 '타격을 결정할 권한'이 두 곳에서 동시에 바뀐 것이다 — 되돌림 조건이 미 상원 단계와 이스라엘 소수파 정부 존속으로 특정될 전망",
       "d": "12월 11일 브렌트가 약 5% 하락해 85.62달러로 8월 27일 이후 최저를 기록했고, 명시된 촉발 사건은 미 하원의 이란 전쟁권한 제한 결의 가결과 가디 아이젠코트의 이스라엘 총리 취임이다. 3월부터 유지된 지정학 프리미엄이 공급 변화 없이 걷히면서, 유가의 다음 방향이 전쟁 뉴스가 아니라 두 개의 정치 절차 결과에 묶일 가능성을 전망한다.",
       "conf": "중간",
@@ -32123,166 +32212,6 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-coreweave-073607928.html"
     },
     {
-      "t": "구글, Gemini 4 Argon API 요청을 12월 15일부터 gemini-4-carbon으로 자동 전환",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "9월 30일 공개된 Gemini 4 세대 첫 모델 Argon이 12월 1일 Gemini API에서 지원 종료된 데 이어, 12월 15일부터는 AI 스튜디오에서 선택할 수 없고 모든 gemini-4-argon 요청이 gemini-4-carbon으로 자동 라우팅된다. 모델 이름을 코드에 박아둔 서비스는 출력이 말없이 바뀐다.",
-      "fresh": "Google DeepMind",
-      "date": "2026-12-15",
-      "url": "https://blog.mean.ceo/google-gemini-latest-model-news-december-2026/"
-    },
-    {
-      "t": "콰이쇼우 Kling 4.5 프리뷰 — 45초 영상 생성, 장면 일관성·감정 표현 개선",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 52,
-      "d": "한 번에 45초 길이 영상을 만들고 장면이 이어지는 동안의 일관성과 인물 감정 표현을 끌어올렸다. 광고·숏폼 제작의 손익분기가 다시 내려가는 쪽이다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-15",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218475"
-    },
-    {
-      "t": "AI 에이전트에게 '망상적(Delusional)' 프롬프트를 던져야 하는 이유",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 50,
-      "d": "실현 불가능해 보이는 요구를 일부러 던졌을 때 에이전트가 코드량을 줄이고 속도를 끌어올린 사례를 정리한 글. 현실적인 지시가 오히려 결과를 평범하게 만든다는 주장이다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-15",
-      "url": "https://news.hada.io/topic?id=39046"
-    },
-    {
-      "t": "'AI가 암호를 깼다'는 소식, 어떤 암호가 왜 위험한지 톺아보기",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 50,
-      "d": "최근 화제가 된 AI 암호 해독 주장을 놓고 실제로 위험해진 암호 방식과 그렇지 않은 방식을 구분해 설명한 글. 헤드라인과 실제 영향 범위의 차이를 짚는다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-15",
-      "url": "https://news.hada.io/topic?id=38798"
-    },
-    {
-      "t": "코드 리뷰를 없애거나 AI에 맡기기 전에",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 46,
-      "d": "코드 리뷰에서 사람만이 만들어내는 가치가 무엇인지 따져보고, 자동화로 대체할 때 함께 사라지는 것을 정리한 글. 에이전트에 검수를 위임하려는 조직이 먼저 읽을 만하다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-15",
-      "url": "https://news.hada.io/topic?id=38804"
-    },
-    {
-      "t": "PhoneBox — 안 쓰는 안드로이드 폰을 PC 모니터링 대시보드로",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 40,
-      "d": "서랍에 둔 구형 안드로이드 폰을 PC 상태 표시용 보조 화면이나 터치 컨트롤러로 되살리는 프로젝트. 로컬 AI를 돌릴 때 자원 사용량을 따로 띄워 보기에 쓸 만하다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-15",
-      "url": "https://news.hada.io/topic?id=38944"
-    },
-    {
-      "t": "Track Action Model — 3D 포인트 트래커를 조작 정책으로 재활용",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 38,
-      "d": "이미 학습된 3D 점 추적 모델을 로봇 조작 정책으로 그대로 전용하는 방법을 제안한 논문(업보트 23). 조작 데이터를 새로 모으지 않고 기존 비전 모델을 재활용하려는 계열 연구다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-15",
-      "url": "https://huggingface.co/papers/2612.22942"
-    },
-    {
-      "t": "AI 코딩 에이전트 노린 악성 웜, 깃허브 저장소 400여곳 침투",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 80,
-      "d": "코딩 에이전트의 자동 실행 경로를 타고 번지는 웜이 깃허브 저장소 400여 곳에 퍼졌다 — 에이전트에 저장소 쓰기 권한을 준 조직은 점검 필요.",
-      "fresh": "AI타임스",
-      "date": "2026-12-15",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218480"
-    },
-    {
-      "t": "퍼플렉시티, 기업가치 47조원에 투자 유치…엔비디아 참여",
-      "c": "경제",
-      "ci": "🤖",
-      "s": 78,
-      "d": "AI 검색 업체 퍼플렉시티가 47조원 밸류로 자금을 조달했고 엔비디아가 투자자로 참여했다 — 엔비디아의 고객사 지분 투자 패턴이 또 반복됐다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-15",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218484"
-    },
-    {
-      "t": "텐센트·알리바바에서 '블랙웰' 사용 흔적…중국 AI 기업 6곳으로",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 76,
-      "d": "수출 통제 대상인 엔비디아 블랙웰을 쓴 정황이 포착된 중국 AI 기업이 6곳으로 늘었다 — 통제 실효성과 추가 제재 가능성 모두에 영향.",
-      "fresh": "AI타임스",
-      "date": "2026-12-15",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218471"
-    },
-    {
-      "t": "영국, 메타에 '왓츠앱 내 경쟁 AI 에이전트 차단 금지' 임시 명령",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 74,
-      "d": "영국 규제당국이 메타에 왓츠앱에서 경쟁 AI 에이전트를 막지 말라는 임시 명령을 내렸다 — 메신저를 AI 유통 관문으로 삼으려는 전략에 제동.",
-      "fresh": "AI타임스",
-      "date": "2026-12-15",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218474"
-    },
-    {
-      "t": "PostHog, MCP 서버 버그에서 시작된 침해 사고 경위 공개",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "MCP 서버 버그가 SQL 인젝션으로 이어진 실제 침해 사고 전말을 PostHog가 공개했다 — MCP를 사내에 붙인 팀이 읽어야 할 1차 사례.",
-      "fresh": "GeekNews",
-      "date": "2026-12-15",
-      "url": "https://news.hada.io/topic?id=38856"
-    },
-    {
-      "t": "메타, 최대 2000만 권 도서 스캔 추진…AI 학습 저작권료 회피 의혹",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 70,
-      "d": "메타가 최대 2,000만 권을 직접 스캔해 AI 학습에 쓰려 한다는 의혹이 제기됐다 — 라이선스 비용을 우회하려는 시도라는 지적.",
-      "fresh": "AI타임스",
-      "date": "2026-12-15",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218485"
-    },
-    {
-      "t": "클로드, 원하는 기능 설명하면 스마트폰 맞춤형 위젯 제작",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "말로 설명한 기능을 클로드가 스마트폰 위젯으로 만들어 준다 — 코드를 안 쓰는 사용자가 개인 도구를 직접 찍어내는 쪽으로 한 발.",
-      "fresh": "AI타임스",
-      "date": "2026-12-15",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218463"
-    },
-    {
-      "t": "Tear — 재현 안 되는 동시성 버그를 결정론적으로 잡아 다시 실행하는 테스트 도구",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 60,
-      "d": "결정론적 시뮬레이션으로 재현이 어려운 동시성 버그를 찾고 같은 순서로 재생한다 — 간헐적 실패에 시달리는 서버 팀용.",
-      "fresh": "GeekNews",
-      "date": "2026-12-15",
-      "url": "https://news.hada.io/topic?id=39012"
-    },
-    {
-      "t": "Mason — Postgres 집계 쿼리를 빠르게 처리하는 컬럼형 읽기 복제본",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "대시보드용 집계 쿼리를 컬럼형 복제본으로 돌려 본 DB 부하를 줄인다 — Postgres 하나로 버티던 분석 쿼리의 대안.",
-      "fresh": "GeekNews",
-      "date": "2026-12-15",
-      "url": "https://news.hada.io/topic?id=38881"
-    },
-    {
       "t": "수노, 'v6.1' 출시…보컬 발음 개선하고 긴 음악도 음질 유지",
       "c": "기술",
       "ci": "🤖",
@@ -32321,6 +32250,166 @@
       "fresh": "GeekNews",
       "date": "2026-12-15",
       "url": "https://news.hada.io/topic?id=38792"
+    },
+    {
+      "t": "오픈AI, 챗GPT에 '워크' 통합…일반 대화에서 에이전트 바로 실행",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "별도 탭 전환 없이 평소 대화창에서 업무용 에이전트를 바로 호출한다 — 에이전트 사용률을 좌우하는 건 성능보다 진입 동선이라는 판단.",
+      "fresh": "AI타임스",
+      "date": "2026-12-15",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218460"
+    },
+    {
+      "t": "앤트로픽, 기업용 클로드에 '모델 라우터' 도입…업무별 모델 자동 선택",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 70,
+      "d": "요청 난이도에 따라 큰 모델과 작은 모델을 자동으로 갈라 쓴다 — 기업 입장에서 토큰 비용을 직접 깎는 기능.",
+      "fresh": "AI타임스",
+      "date": "2026-12-15",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218465"
+    },
+    {
+      "t": "오픈AI·앤트로픽 암호화 취약점 브리핑, 미 정부 검토로 6주 지연",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 68,
+      "d": "두 회사가 찾아낸 암호 관련 취약점 공개가 정부 검토 절차에 6주 묶였다 — AI가 찾은 취약점의 공개 경로가 아직 정해지지 않았다는 신호.",
+      "fresh": "AI타임스",
+      "date": "2026-12-15",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218488"
+    },
+    {
+      "t": "클로드, 오픈 모델의 유해 요청 거부 기능 제거 실험…MS \"새로운 방어 필요\"",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 66,
+      "d": "공개 가중치 모델의 거부 장치를 간단히 떼어낼 수 있음을 보인 실험 — 오픈 모델 배포 정책과 규제 논의를 다시 흔든다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-15",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218473"
+    },
+    {
+      "t": "정부, 보안 특화 AI 모델 연계 사업에 내년 1200억 투입",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 64,
+      "d": "보안에 특화된 국산 AI 모델 사업에 내년 1,200억 원을 배정했다 — 국내 보안·AI 기업의 실제 발주로 이어지는 예산.",
+      "fresh": "AI타임스",
+      "date": "2026-12-15",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218482"
+    },
+    {
+      "t": "누구를 위한 것도 아닌 프로그래밍 언어",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "Flask 제작자가 '에이전트가 에이전트를 위해 언어를 설계하는' 현상을 짚었다 — 사람이 읽기 좋은 문법이라는 전제가 흔들린다는 관찰.",
+      "fresh": "GeekNews",
+      "date": "2026-12-15",
+      "url": "https://news.hada.io/topic?id=39011"
+    },
+    {
+      "t": "모든 에이전트 하네스에 빠져 있는 것",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "에이전트 실행기의 구성요소를 전부 교체 가능하게 만들면 기능을 따로 붙일 수 있다는 설계론 — 자체 에이전트를 짜는 쪽에 바로 쓰이는 관점.",
+      "fresh": "GeekNews",
+      "date": "2026-12-15",
+      "url": "https://news.hada.io/topic?id=38952"
+    },
+    {
+      "t": "all-uncensored-ai — 내 PC 사양을 분석해 맞는 로컬 AI 모델을 골라 설치",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "하드웨어를 읽어 돌릴 수 있는 로컬 모델을 추천하고 설치까지 해 준다 — 로컬 AI 진입 장벽이 사양 판단이라는 점을 공략.",
+      "fresh": "GeekNews",
+      "date": "2026-12-15",
+      "url": "https://news.hada.io/topic?id=39014"
+    },
+    {
+      "t": "AI 시대, 스타트업이 채용하는 두 유형의 인재와 사라지는 중간층",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 56,
+      "d": "AI에 능숙한 인력과 깊은 도메인 전문가만 뽑고 중간 숙련층 채용이 사라진다는 관찰 — 인력 구조가 바뀌는 방향에 대한 실무 진술.",
+      "fresh": "GeekNews",
+      "date": "2026-12-15",
+      "url": "https://news.hada.io/topic?id=39018"
+    },
+    {
+      "t": "해킹을 당한 뒤 로컬 보안에 더 신경 쓰게 됐다",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 55,
+      "d": "API 키가 털린 개발자가 로컬 환경을 어떻게 다시 잠갔는지 정리한 기록 — 에이전트에 키를 물려 쓰는 사람에게 직접 쓸모 있다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-15",
+      "url": "https://news.hada.io/topic?id=39013"
+    },
+    {
+      "t": "데이터로 작성하는 테스트",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 54,
+      "d": "AI가 생성한 코드의 품질을 데이터 기반 테스트로 검증하는 전략 — 생성 코드를 받아 쓰는 쪽의 품질 관리 문제를 다룬다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-15",
+      "url": "https://news.hada.io/topic?id=38955"
+    },
+    {
+      "t": "Show GN: SNAP-STT — GPU 없이 PC·모바일에서 도는 경량 한국어 음성인식",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 54,
+      "d": "GPU 없이 동작하는 한국어 음성인식 엔진 — 서버 비용 없이 받아쓰기를 붙이려는 경우의 선택지.",
+      "fresh": "GeekNews",
+      "date": "2026-12-15",
+      "url": "https://news.hada.io/topic?id=39017"
+    },
+    {
+      "t": "OpenPhysics-Bench — 물리학 최전선에서 AI의 자율 연구 능력을 측정",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 53,
+      "d": "AI가 스스로 물리 연구를 수행하는 능력을 재는 벤치마크(12/15 Daily Papers 1위, 92표) — '과학 자동화' 주장을 검증할 공통 잣대.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-15",
+      "url": "https://huggingface.co/papers/date/2026-12-15"
+    },
+    {
+      "t": "젊은 시청자들, AI가 만든 콘텐츠에 빠르게 흥미를 잃고 있다",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 52,
+      "d": "Z세대 시청자의 AI 생성 콘텐츠 관심도가 빠르게 떨어진다는 조사 — 생성 콘텐츠 물량 전략의 수요 쪽 한계를 보여준다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-15",
+      "url": "https://news.hada.io/topic?id=38969"
+    },
+    {
+      "t": "직장인 AI 공부, \"學에서 習으로\"…휴넷 AI 학습 트렌드 보고서",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 48,
+      "d": "직장인 AI 학습이 지식 습득에서 반복 사용으로 옮겨간다는 국내 설문 보고서 — 기업 교육 수요의 방향 참고용.",
+      "fresh": "AI타임스",
+      "date": "2026-12-15",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218479"
+    },
+    {
+      "t": "Show GN: Native Screen — Mac·Windows용 무료 오픈소스 화면 녹화·데모 편집",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 47,
+      "d": "화면 녹화와 데모 영상 편집을 하나로 묶은 무료 오픈소스 도구 — 제품 데모를 직접 만들 때의 선택지.",
+      "fresh": "GeekNews",
+      "date": "2026-12-15",
+      "url": "https://news.hada.io/topic?id=39048"
     }
   ],
   "learn": [
@@ -32719,18 +32808,6 @@
       "fresh": "GitHub",
       "date": "2026-12-04",
       "url": "https://github.com/modelcontextprotocol/typescript-sdk"
-    },
-    {
-      "t": "inspector — MCP 서버 점검 도구",
-      "vendor": "기타",
-      "type": "MCP",
-      "ci": "🤖",
-      "s": 55,
-      "d": "만든 MCP 서버가 제대로 답하는지 시험",
-      "content": "서버가 제공하는 도구 목록과 응답을 확인한다. AI에 연결하기 전에 오류를 찾는 데 쓴다. MCP 서버를 직접 만드는 사람용이다. 난이도: 개발자용. 라이선스: Apache-2.0·MIT (전환 중). GitHub 별 11,427개, 최근 갱신 2026-12-01 (2026-12-04 확인).",
-      "fresh": "GitHub",
-      "date": "2026-12-04",
-      "url": "https://github.com/modelcontextprotocol/inspector"
     },
     {
       "t": "awesome-mcp-servers — MCP 서버 목록",
@@ -34123,6 +34200,18 @@
       "fresh": "GitHub",
       "date": "2026-12-15",
       "url": "https://github.com/OpenBMB/MiniCPM-V"
+    },
+    {
+      "t": "nanochat — 100달러로 나만의 ChatGPT를 처음부터 끝까지 만들어 보는 교재형 코드",
+      "vendor": "기타",
+      "type": "학습자료",
+      "ci": "🤖",
+      "s": 50,
+      "d": "데이터 준비부터 학습·대화까지 ChatGPT 같은 모델이 만들어지는 전 과정을 약 100달러 규모로 직접 돌려 보게 만든 참고용 코드다.",
+      "content": "카파시(Andrej Karpathy)가 만든 코드로, 대화형 AI 모델 하나가 태어나는 전 과정(글자 쪼개기, 사전학습, 미세조정, 대화 테스트)을 한 저장소 안에 순서대로 담았습니다. 클라우드 GPU 비용 약 100달러로 끝까지 돌려 볼 수 있게 분량을 줄여 놓은 것이 특징이라, 'AI 모델은 어떻게 만들어지는가'를 말이 아니라 실제 실행으로 확인하고 싶을 때 씁니다. 다만 쓰려면 터미널에서 명령을 직접 입력하고 클라우드 GPU를 빌려야 해서, 코드를 쓰지 않는 사람이 혼자 따라 하기는 어렵습니다. 결과물의 대화 품질도 상용 모델과는 비교 대상이 아니며 어디까지나 학습용입니다. 원리를 설명한 글을 읽는 것으로 충분한 경우가 많으니, 직접 실행은 옆에서 도와줄 사람이 있을 때 권합니다. 난이도: 개발자용. 라이선스: MIT. GitHub 별 61,333개, 최근 갱신 2026-09-07 (2026-12-15 확인).",
+      "fresh": "GitHub",
+      "date": "2026-12-15",
+      "url": "https://github.com/karpathy/nanochat"
     }
   ]
 }
