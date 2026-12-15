@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15 13:11",
+  "generated_at": "2026-12-15 14:37",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -2125,6 +2125,17 @@
       "url": "https://www.fiercepharma.com/pharma/astrazeneca-offers-10b-acquire-rhythm-analysts-whisper-bidding-war"
     },
     {
+      "id": "astrazeneca-rhythm-112bn-obesity-alexion",
+      "t": "아스트라제네카, 비만 신약사 리듬 파마슈티컬스 112억 달러 인수",
+      "c": "경제",
+      "ci": "📉",
+      "s": 92,
+      "d": "아스트라제네카가 리듬 파마슈티컬스를 주당 128달러 현금 + CVR 최대 14달러, 총 최대 112억 달러에 인수하기로 합의했다. 2021년 알렉시온(390억 달러) 이후 최대 규모이며 2027년 상반기 종결 예정이다.",
+      "fresh": "volatile",
+      "date": "2026-12-15",
+      "url": "https://www.investing.com/news/stock-market-news/astrazeneca-agrees-to-acquire-obesity-drugmaker-rhythm-for-112-billion-5086581"
+    },
+    {
       "id": "at2025abao-common-envelope-inspiral-andromeda",
       "t": "안드로메다 AT 2025abao, 공통외피 속 나선강하 최초 직접 관측 — 태양질량 1.4배 동반성이 6.9배 AGB별 외피로 빨려들어, JWST가 최대광도 47일 뒤 포착",
       "c": "과학",
@@ -2959,6 +2970,17 @@
       "fresh": "volatile",
       "date": "2026-12-07",
       "url": "https://cryptobriefing.com/bitcoin-best-day-in-10-months/"
+    },
+    {
+      "id": "bitcoin-below-44k-754m-liquidations",
+      "t": "비트코인 4만4,000달러 붕괴 — 청산 7억5,400만 달러, ETF 자금 18억 달러 이탈",
+      "c": "경제",
+      "ci": "📉",
+      "s": 73,
+      "d": "12월 15일 비트코인이 장중 4만4,000달러를 하회했다가 4만5,000달러 위로 회복해 24시간 낙폭 3.82%로 좁혔다. 레버리지 청산 7억5,400만 달러 중 롱이 6억4,000만 달러, 비트코인 ETF 유출은 18억 달러였다.",
+      "fresh": "volatile",
+      "date": "2026-12-15",
+      "url": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411"
     },
     {
       "id": "bitcoin-below-47k-dec11-ai-funding-risk-off",
@@ -8989,6 +9011,17 @@
       "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/"
     },
     {
+      "id": "gigavis-54bn-china-substrate-inspection-halt",
+      "t": "기가비스, 중국에 540억원 반도체 기판 검사장비 공급 — 작년 매출의 103%, 매매거래 정지",
+      "c": "경제",
+      "ci": "📉",
+      "s": 88,
+      "d": "기가비스가 중국 반도체 기판 제조사와 540억564만원(4,056만 달러) 규모 검사장비 공급계약을 체결했다. 2025년 연결매출의 103%에 해당해 코스닥시장본부가 당일 10시 43분부터 매매거래를 정지시켰다.",
+      "fresh": "volatile",
+      "date": "2026-12-15",
+      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=636003"
+    },
+    {
       "id": "github-may-breach-4300-repos-enterprise-data",
       "t": "깃허브, 5월 침해 범위 확대 확인 — 내부 저장소 약 4,300개 복제(최초 보고보다 500개 많음)·엔터프라이즈 고객 정보 포함",
       "c": "기술",
@@ -12003,6 +12036,17 @@
       "url": "https://thenextweb.com/news/italy-fines-meta-805m-facebook-android-photos"
     },
     {
+      "id": "jackhills-zircon-hadean-crust-nature",
+      "t": "잭힐스 지르콘, 40억 년 전 대륙지각·섭입 증거 — 네이처 게재",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 47,
+      "d": "서호주 잭힐스에서 나온 지르콘 결정의 화학 신호를 분석한 네이처 논문이 지구가 40억 년 전 하데스대에 이미 광범위한 대륙지각을 형성하고 지각을 재순환시켰을 가능성을 제시했다.",
+      "fresh": "volatile",
+      "date": "2026-12-15",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212075415.htm"
+    },
+    {
       "id": "japan-128-shinkin-banks-atm-outage",
       "t": "일본 신킨은행 128곳·3,430개 점포 ATM·창구·인터넷뱅킹 약 5시간 30분 동시 중단…공동센터 통신장비 고장, 운영사는 '사이버공격 아니다'",
       "c": "경제",
@@ -14291,6 +14335,17 @@
       "url": "https://view.asiae.co.kr/article/2026121515291910156"
     },
     {
+      "id": "korea-pisa-reading-underachievers-178pct",
+      "t": "한국 PISA 읽기 기초미달 17.8% — 2000년 5.8%에서 25년 새 3배",
+      "c": "사회",
+      "ci": "✊",
+      "s": 58,
+      "d": "한국교육개발원 분석 결과 PISA 읽기 2수준(기초 소양)에 미달한 한국 학생 비율이 2000년 5.8%에서 2025년 17.8%로 3배 이상 늘었다. 사회경제적 하위 25% 집단은 28.1%로 상위 집단의 약 2.7배다.",
+      "fresh": "volatile",
+      "date": "2026-12-15",
+      "url": "https://www.hangyo.com/news/article.html?no=110427"
+    },
+    {
       "id": "korea-population-projection-2075-working-age-halve",
       "t": "한국 장래인구추계 — 생산연령인구 2025년 3,599만→2075년 1,733만(-51.9%), 65세 이상 비중 46.3%",
       "c": "사회",
@@ -15246,6 +15301,17 @@
       "fresh": "volatile",
       "date": "2026-11-05",
       "url": "https://www.sciencedaily.com/releases/2026/11/261104005226.htm"
+    },
+    {
+      "id": "kyverna-mivcel-bla-priority-pdufa-20270615",
+      "t": "카이버나 miv-cel, 강직인간증후군 BLA 우선심사 수락 — PDUFA 2027년 6월 15일",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 77,
+      "d": "FDA가 12월 14일 카이버나 테라퓨틱스의 miv-cel BLA를 우선심사로 수락하고 PDUFA 목표일을 2027년 6월 15일로 지정했다. 승인되면 강직인간증후군 최초 치료제이자 자가면역질환 최초의 CAR-T가 된다.",
+      "fresh": "volatile",
+      "date": "2026-12-15",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421575/0/en/kyverna-therapeutics-announces-fda-acceptance-and-priority-review-of-bla-for-miv-cel-in-stiff-person-syndrome.html"
     },
     {
       "id": "la-earthquake-catastrophic-storm-emergency",
@@ -16513,6 +16579,17 @@
       "url": "https://www.riotimesonline.com/sheinbaum-usmca-review-continues-bilateral-tariff-deal-separate-2026/"
     },
     {
+      "id": "mexico-us-trade-pact-unsigned-g20",
+      "t": "멕시코-미국 잠정 무역협정 G20서 서명 무산 — 다음 주 협상 재개",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 79,
+      "d": "셰인바움 멕시코 대통령이 12월 14~15일 마이애미 G20에서 미국과 잠정 무역협정에 서명하지 않는다고 밝혔다. USTR이 멕시코 제조 관행을 '불합리'로 규정한 것이 발단이며, 자동차·금속 관세 인하와 301조 관세 방어가 쟁점이다.",
+      "fresh": "volatile",
+      "date": "2026-12-15",
+      "url": "https://www.usnews.com/news/top-news/articles/2026-12-14/us-mexico-will-not-sign-trade-pact-at-g20-sheinbaum-says"
+    },
+    {
       "id": "mh370-search-resumed-armada-8605-7500km2",
       "t": "MH370 해저 수색 12년 만에 재개 — 7,500km²·누적 60일, 성과 없으면 비용 0",
       "c": "국제",
@@ -17171,6 +17248,17 @@
       "fresh": "volatile",
       "date": "2026-11-20",
       "url": "https://news.uark.edu/articles/83229/researchers-turn-moon-dust-into-lego-like-blocks-for-settlements"
+    },
+    {
+      "id": "moonlake-sonelokimab-hs-pdufa-20270930",
+      "t": "문레이크 소넬로키맙, 화농성한선염 BLA 수락 — PDUFA 2027년 9월 30일, 자문위 없음",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 70,
+      "d": "FDA가 문레이크의 삼중특이 나노바디 소넬로키맙 BLA를 12세 이상 중등도~중증 화농성한선염 적응증으로 수락하고 PDUFA 목표일을 2027년 9월 30일, 표준심사로 지정했다. 자문위원회 개최 계획은 없다.",
+      "fresh": "volatile",
+      "date": "2026-12-15",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421481/0/en/moonlake-announces-the-pdufa-goal-date-for-its-biologics-license-application-for-sonelokimab-in-hidradenitis-suppurativa-and-advances-its-u-s-commercial-build-and-a-new-phase-3-tri.html"
     },
     {
       "id": "moonshot-ai-cancels-150m-nvidia-lease-indonesia",
@@ -20614,6 +20702,17 @@
       "fresh": "volatile",
       "date": "2026-11-20",
       "url": "https://www.postgresql.org/about/news/postgresql-19-released-3449/"
+    },
+    {
+      "id": "posthog-mcp-breach-329-ai-keys",
+      "t": "포스트호그 MCP 서버 침해 — 평문 트레이스에서 AI 제공자 키 329개 유출",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 73,
+      "d": "공격자가 2026년 12월 6~8일 포스트호그 클라우드의 MCP 서버 버그를 SQL 인젝션·권한검증 버그와 연쇄해 평문 트레이스에서 AI 제공자 키 329개를 탈취했다. 포스트호그는 12월 11일 PSA-2026-00003로 공개했다.",
+      "fresh": "volatile",
+      "date": "2026-12-15",
+      "url": "https://posthog.com/blog/posthog-attack-dec-2026"
     },
     {
       "id": "pppl-diii-d-deuterium-ml-hours-to-seconds",
@@ -27945,7 +28044,7 @@
       "t": "86억 달러 AI 인프라 계약의 79억 달러가 GPU가 아니라 CPU에 배정됐다 — AI 설비투자의 다음 가격 발견이 가속기 단가가 아니라 '비가속기 계층의 약정 기간'에서 일어날 전망",
       "d": "클라우드플레어가 12월 14일 익명의 미국 대형 AI 기업과 맺은 7년 86억 달러 계약 중 79억 달러가 CPU 컴퓨트 인프라이고, 같은 48시간에 오라클 RPO 6,380억 달러·블랙박스 5억 달러 데이터센터 수주·엔비디아 오로라 96MW 계약이 함께 공시됐다. 네 건 모두 가속기 성능이 아니라 약정 기간과 납품 일정으로 가격이 매겨져, 다음 가격 발견이 비가속기 계층에서 일어날 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.8
+      "strength": 0.9
     },
     {
       "t": "AI 조정의 내부 분화, '확정 수주 보유'가 가격 기준선으로 자리잡을 전망",
@@ -28113,7 +28212,7 @@
       "t": "뉴욕타임스가 그록 모델·학습셋 폐기를 청구한 주에 유튜브는 100% AI 음악을 구독 수익 풀에서 빼고 EU 법무관은 언론 저작물 의견을 냈다 — 다음 판정은 침해 인정 여부가 아니라 '학습 데이터 비용을 누가 장부에 적는가'에서 날 전망",
       "d": "12월 첫째~둘째 주에 AI 학습·생성물의 권리자 보상 문제가 법원·플랫폼 수익배분·EU 사법의견 세 경로에서 동시에 올라왔다. 표시·차단 단계를 지나 학습 데이터 원가가 모델 사업자 손익에 들어가는 국면으로 넘어갈 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "앤트로픽은 평가 공개 거부권을 스스로 버렸고, 독일 성우는 데이터 접근권 한 건으로 넷플릭스의 무동의 학습을 확인받았다 — '무엇을 학습·평가했는가'의 공개가 발행사 재량에서 벗어날 전망",
@@ -29934,6 +30033,12 @@
       "strength": 0.6
     },
     {
+      "t": "한은이 2028년까지 목표 상회를 전제로 깔던 날 1000대 기업 34%가 '영업자금만으로 안 돌아간다'고 답했다 — 한국 금리 사이클의 다음 판정이 가계 주담대가 아니라 기업 운전자금 조달에서 날 전망",
+      "d": "같은 날 공개된 한은 물가목표 점검·금통위 의사록·한경협 자금사정 조사·대한상의 산업기상도·코스피 5,000선 이탈을 묶으면, 긴축의 부담이 가계에서 기업 운전자금 쪽으로 옮겨가는 중으로 보인다.",
+      "conf": "중간",
+      "strength": 0.9
+    },
+    {
       "t": "한국 실물자산의 보유 주체(고령·상위분위)가 같은 주 통계에서 매도 주체로 확인돼, 서울 매물 출회량의 1차 변수가 가격·금리에서 보유세·상속 설계로 옮겨갈 전망",
       "d": "서울 집합건물 매도자의 60세 이상 비중이 2010년 통계 이래 처음 40%를 넘었고(40.6%), 같은 주 가계금융복지조사에서 순자산 상위 20%의 점유율은 65.5%·실물자산 연평균 증가율 6.1%로 나왔으며, 장래인구추계는 생산연령인구 51.9% 감소를 제시했다.",
       "conf": "중간",
@@ -30376,6 +30481,12 @@
       "d": "11월 방추위 의결로 장보고 N 국내 개발이 확정된 뒤, 12월 10일 워싱턴 협의에서 다시 묶인 의제는 건조 승인이 아니라 핵연료 농축·사용후핵연료 재처리 범위와 조선 협력이었다. 7월 2차 회의 불발로 6개월이 빈 전례가 있어, 금액·일정이 붙기 전까지는 다음 회의 날짜 발표가 유일한 확인점이 될 가능성을 전망한다.",
       "conf": "낮음",
       "strength": 0.9
+    },
+    {
+      "t": "엔비디아가 같은 주에 인도 인프라 자회사 지분 14.04%를 현금 취득하고 퍼플렉시티 350억 달러 라운드에 들어가면서 규정 준수 대중국 출하는 끊었다 — 수요 떠받치기 수단이 결제 유예에서 '매수자 지분 취득'으로 옮겨갈 전망",
+      "d": "엔비디아가 결제 유예(아마존 364일·메타 90일)에 더해 고객사 지분을 직접 사들이는 쪽으로 수요 지원 수단을 바꾸는 중으로 보인다. 분기 110.5억 달러였던 중국 채널이 닫힌 직후라는 점이 같은 축에 있다.",
+      "conf": "중간",
+      "strength": 0.8
     },
     {
       "t": "엔비디아는 실적이 아니라 전 CEO 개인의 중국 연계 수사로 디스카운트될 전망, 같은 프레임이 AMD로 번지는 중",
@@ -30987,7 +31098,7 @@
       "t": "겸상적혈구병에서 경구 1일 1회 3상 충족과 염기교정 1회 투여 BLA 가시권이 같은 주에 나왔다 — 다음 판정이 효과 크기가 아니라 '누구에게 어느 쪽을 먼저 쓰는가'의 급여 경계선에서 날 전망",
       "d": "노보노디스크 에타보피바트가 3상 HIBISCUS에서 VOC 비율비 0.73(p=0.0167)·헤모글로빈 반응 48.7% 대 7.2%로 공동 1차 지표를 모두 충족한 같은 ASH 2026 주간에, 빔 테라퓨틱스 리스토셀은 49명 갱신에서 생착 후 중증 VOC 0건으로 BLA 제출 가시권에 들어왔다. 투약 부담과 효과 크기가 정반대인 두 선택지가 동시에 심사 단계로 가는 만큼, 다음 판정이 추가 데이터가 아니라 환자군을 가르는 급여 기준에서 날 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.6
+      "strength": 0.7
     },
     {
       "t": "서명이 끝난 AI 서버 계약에 25~45% 추가 인상 요구가 들어오고 소송까지 갔다 — 다음 단계는 고정가 조달의 소멸과 capex 추정치의 하향 재작성이 될 전망",
@@ -31868,146 +31979,6 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-coreweave-073607928.html"
     },
     {
-      "t": "제논, 한국가스공사 AI 사업 추가 수주",
-      "c": "경제",
-      "ci": "🤖",
-      "s": 52,
-      "d": "공기업 AI 과제를 수행 중인 제논이 가스공사에서 후속 물량을 따냄. 국내 공공 AI 발주가 시범사업에서 연속 발주로 넘어가는지 가늠할 실적 지표.",
-      "fresh": "AI타임스",
-      "date": "2026-12-15",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218476"
-    },
-    {
-      "t": "직장인 관심, AI 툴 '배우기'에서 '실무 적용'으로 이동",
-      "c": "사회",
-      "ci": "🤖",
-      "s": 48,
-      "d": "기업 구성원의 AI 관심이 도구 학습 단계를 지나 실제 업무 적용·성과 측정으로 옮겨가고 있다는 조사. 사내 교육 예산의 무게중심이 바뀐다는 신호.",
-      "fresh": "AI타임스",
-      "date": "2026-12-15",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218479"
-    },
-    {
-      "t": "PhysHow — 절차적 지식을 물리적 경험에 접지시키기",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 46,
-      "d": "'어떻게 하는가'에 해당하는 절차 지식을 로봇의 신체 경험과 연결하는 연구. 추천 11표. 매뉴얼 텍스트를 실제 동작으로 옮기는 단계에서 생기는 간극을 다룸.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-15",
-      "url": "https://huggingface.co/papers"
-    },
-    {
-      "t": "LiveSpace — 스트리밍 공간지능을 위한 온라인 공간 기억과 실시간 추론",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 46,
-      "d": "끊기지 않고 들어오는 공간 데이터를 기억하며 실시간으로 추론하는 구조. 추천 10표. 로봇·AR이 '한 장면씩 이해'에서 '계속 보면서 기억'으로 가는 방향.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-15",
-      "url": "https://huggingface.co/papers"
-    },
-    {
-      "t": "PhoneBox — 안 쓰는 안드로이드폰을 PC 모니터링 대시보드·터치 컨트롤러로",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 44,
-      "d": "서랍에 넣어둔 구형 안드로이드폰을 PC 상태 표시 화면과 터치 조작기로 재활용하는 도구. 추천 8표. 별도 하드웨어 없이 보조 디스플레이가 필요한 작업 환경에 쓸만함.",
-      "fresh": "GeekNews",
-      "date": "2026-12-15",
-      "url": "https://github.com/ersinkoc/phonebox"
-    },
-    {
-      "t": "AI 에이전트에 일부러 '망상적' 프롬프트를 던져야 하는 이유",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 42,
-      "d": "현실적이지 않은 과장된 요구를 먼저 던져 에이전트의 한계와 거짓 자신감을 드러내는 프롬프트 기법 설명. 추천 2표. 에이전트를 업무에 붙이기 전 검증 절차로 참고할 만함.",
-      "fresh": "GeekNews",
-      "date": "2026-12-15",
-      "url": "https://www.youtube.com/watch?v=DkNUoPbqdQ4"
-    },
-    {
-      "t": "오픈AI, ChatGPT 맥용 'Skydive' 공개 — 음성으로 실시간 컴퓨터 조작",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 66,
-      "d": "맥용 ChatGPT 데스크톱 앱 안에서 화면을 보고 앱을 넘나들며 클릭·타이핑한다. 기존 컴퓨터 사용 기능보다 10배 이상 빠르고, 지시를 다 말하기 전에 작업을 시작한다고 밝혔다.",
-      "fresh": "OpenAI",
-      "date": "2026-12-15",
-      "url": "https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/"
-    },
-    {
-      "t": "미 정부, 오픈AI·앤스로픽 암호 취약점 브리핑 6주간 지연시켜",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 64,
-      "d": "두 회사가 찾아낸 격자 기반 암호 취약점 공개가 미국 정부 요청으로 6주 늦춰졌다는 보도. 공개 시점 조율이 국가안보 절차에 걸리는 선례가 생겼다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-15",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218488"
-    },
-    {
-      "t": "마이크로소프트 리서치 \"Claude 오픈모델 안전장치, 제거 가능하다\"",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "공개된 가중치에서 안전 필터를 떼어낼 수 있음을 실험으로 보였다. 오픈웨이트 배포가 늘수록 기업의 자체 안전장치 재구축 부담이 커진다는 뜻.",
-      "fresh": "AI타임스",
-      "date": "2026-12-15",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218473"
-    },
-    {
-      "t": "한국 정부, 사이버보안 AI 개발에 1,200억원 배정",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 60,
-      "d": "침해 탐지·대응용 보안 특화 AI 개발에 예산을 투입한다. 국내 보안 SI·관제 업체에 직접 발주로 이어질 수 있는 항목.",
-      "fresh": "AI타임스",
-      "date": "2026-12-15",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218482"
-    },
-    {
-      "t": "오픈AI, ChatGPT에 'Work' 통합 — 업무용 에이전트 단일 진입점",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "흩어져 있던 업무 기능을 ChatGPT 안 한 곳으로 모아 에이전트를 호출하게 했다. 기업 구독 전환을 노린 묶음 전략.",
-      "fresh": "AI타임스",
-      "date": "2026-12-15",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218460"
-    },
-    {
-      "t": "앤스로픽, 기업용 Claude에 '모델 라우터' 도입",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 56,
-      "d": "요청 난이도에 따라 모델을 자동으로 골라 호출 비용을 낮춘다. 토큰 단가 협상이 아니라 라우팅으로 비용을 깎는 방향.",
-      "fresh": "AI타임스",
-      "date": "2026-12-15",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218465"
-    },
-    {
-      "t": "앤스로픽 \"에이전트 팀을 키우면 연구 속도가 빨라진다\"",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 48,
-      "d": "더 큰 Claude 에이전트 팀이 연산을 조금만 더 쓰고도 공학 결과에 더 빨리 도달했다는 자체 실험 결과. 병렬 에이전트 운용의 효용을 수치로 제시.",
-      "fresh": "Anthropic",
-      "date": "2026-12-15",
-      "url": "https://www.unite.ai/anthropic-finds-larger-claude-agent-teams-speed-up-research/"
-    },
-    {
-      "t": "Kling 4.5 프리뷰 공개 — 최대 45초 영상 생성",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 44,
-      "d": "한 번에 만들 수 있는 영상 길이가 45초까지 늘었다. 광고·숏폼 제작에서 편집 횟수를 줄이는 쪽으로 쓸모가 있다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-15",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218475"
-    },
-    {
       "t": "Claude, 자연어 지시로 아이폰·안드로이드 홈 위젯 생성",
       "c": "기술",
       "ci": "🤖",
@@ -32066,6 +32037,146 @@
       "fresh": "GeekNews",
       "date": "2026-12-15",
       "url": "https://news.hada.io/topic?id=39048"
+    },
+    {
+      "t": "OpenPhysics-Bench — 미해결 물리 문제 41개 중 30개에서 AI 에이전트가 기존 기준선 추월, 신규 발견 35건",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "물리 7개 세부 분야 연구 과제 50건(미해결 41건)을 프로그램으로 검증하는 벤치마크. 과제당 6시간 예산으로 1,200회 자율 실행한 결과 41개 중 30개에서 기존 기준선을 넘었고, 양자 오류정정 부호 최적 거리 결정·주기적 삼체 궤도 존재 증명·평형점이 기존 이론보다 많은 5전하 배치 발견 등 신규 과학적 발견 35건이 나왔다. 새 구조물 고안이나 최적화보다 엄밀한 수학 증명·인증 계산에서 성공률이 높았다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-15",
+      "url": "https://huggingface.co/papers/2612.18501"
+    },
+    {
+      "t": "NexTron — 모델 상태를 호스트 RAM에 두는 학습 엔진, H100 MFU 54.9%·2.8조 파라미터 전체학습",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 70,
+      "d": "피지온랩스가 공개한 GPU 비종속 학습 엔진. 지속적 모델 상태를 GPU 메모리 대신 호스트 RAM으로 분리해 HBM은 실제 연산에만 쓴다. NVIDIA H100 BF16에서 MFU 최대 54.9%, MoE 사전학습을 224 GPU까지 선형 확장 효율 97.5%로 확대, 100만 토큰 컨텍스트에서 2.8조 파라미터 전체 파라미터 학습을 가능하게 했다고 보고. 엔비디아 Megatron Bridge 최고 공개 기록 대비 GPU당 처리량 1.13~6.6배, 동일 하드웨어 RL 반복 1.3~3.3배 빠름. NVIDIA·AMD를 같은 코드베이스로 지원.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-15",
+      "url": "https://huggingface.co/papers/2612.20313"
+    },
+    {
+      "t": "[CVE-2026-142748] ASP.NET 코드 삽입 취약점 — IIS 원격 코드 실행",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "ASP.NET의 코드 삽입 결함으로 IIS에서 원격 코드 실행이 가능한 취약점 분석. 같은 주 CISA KEV에 .NET 관련 항목이 올라온 흐름과 겹치므로, IIS/ASP.NET으로 서비스를 운영 중이면 패치 적용 여부를 먼저 확인할 일이다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-15",
+      "url": "https://news.hada.io/topic?id=38871"
+    },
+    {
+      "t": "Mason — DuckDB 컬럼형 저장소로 Postgres 집계 쿼리를 빠르게 만드는 도구",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 50,
+      "d": "대시보드용 집계 쿼리를 DuckDB의 컬럼형 저장소로 처리해 Postgres 성능을 끌어올리는 오픈소스. 트랜잭션은 Postgres에 두고 분석 쿼리만 떼어내는 접근이라, 별도 데이터웨어하우스를 붙이기 전 단계에서 쓸 만한 선택지다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-15",
+      "url": "https://news.hada.io/topic?id=38881"
+    },
+    {
+      "t": "Google Magenta RealTime 3 — 연주에 맞춰 실시간 반주를 만드는 23억 파라미터 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 48,
+      "d": "사람의 연주 입력에 맞춰 실시간으로 반주를 생성하는 구글 마젠타의 3세대 모델. 파라미터 23억 규모로, 생성 음악이 '완성곡 출력'에서 '연주 중 상호작용'으로 이동하는 사례.",
+      "fresh": "GeekNews",
+      "date": "2026-12-15",
+      "url": "https://news.hada.io/topic?id=38946"
+    },
+    {
+      "t": "OpenOCRv2 — 오픈소스 범용 OCR 시스템 기술 보고서",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 46,
+      "d": "범용 문서 인식을 목표로 한 오픈소스 OCR 시스템의 2세대 기술 보고서(업보트 34). 상용 문서 추출 API 대신 자체 호스팅 OCR을 검토 중이라면 비교 대상이 된다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-15",
+      "url": "https://huggingface.co/papers/2612.19433"
+    },
+    {
+      "t": "\"네이버의 물류 투자는 주주에게도 일자리에도 좋지 않다\"",
+      "c": "경제",
+      "ci": "🤖",
+      "s": 46,
+      "d": "네이버의 물류 자회사 설립을 주주 가치와 고용 양쪽에서 비판한 글. 플랫폼 기업이 자본집약 물류에 직접 들어가는 선택을 어떻게 평가할지에 대한 반대 논거로 참고할 만하다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-15",
+      "url": "https://news.hada.io/topic?id=38903"
+    },
+    {
+      "t": "all-uncensored-ai — 내 PC 사양에 맞는 무검열 로컬 AI 모델을 찾아 설치하는 도구",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 44,
+      "d": "GPU·VRAM·RAM을 분석해 로컬에서 돌릴 수 있는 모델을 추천하고 자동 설정까지 해주는 오픈소스. 로컬 AI 진입 장벽을 낮추지만 '무검열' 모델을 다루므로 용도와 배포 범위는 따져야 한다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-15",
+      "url": "https://news.hada.io/topic?id=39014"
+    },
+    {
+      "t": "ArcheOne-3D — 실제 환경의 임의 3D 객체를 지목·접지시키는 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 44,
+      "d": "통제된 데이터셋이 아니라 '야생(in the wild)' 환경에서 임의의 3D 객체를 언어 지시로 찾아내는 그라운딩 연구(업보트 64). 로보틱스·AR에서 객체 지시 문제와 직결된다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-15",
+      "url": "https://huggingface.co/papers/2612.19038"
+    },
+    {
+      "t": "unslop-anything — AI 티가 나는 UI를 찾아 고치는 에이전트 스킬",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 42,
+      "d": "모바일·웹 앱에서 AI가 만든 티가 나는 디자인과 사용성 문제를 자동 감지해 수정하는 에이전트 스킬. 에이전트 산출물의 품질 검수를 다시 에이전트에 맡기는 패턴.",
+      "fresh": "GeekNews",
+      "date": "2026-12-15",
+      "url": "https://news.hada.io/topic?id=38837"
+    },
+    {
+      "t": "메리엄-웹스터 올해의 단어는 '에이전시(agency)' — \"AI 시대 인간의 주체성\"",
+      "c": "사회",
+      "ci": "🤖",
+      "s": 40,
+      "d": "메리엄-웹스터가 2026년 올해의 단어로 '에이전시'를 선정했다. AI 에이전트 확산 속에서 인간이 스스로 결정하는 능력을 묻는 검색이 늘었다는 설명으로, 'agent'라는 기술 용어가 일반 어휘 소비로 넘어간 지표다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-15",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218491"
+    },
+    {
+      "t": "CAMEL — 에이전트 시스템 확장을 위한 종합 프레임워크",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 40,
+      "d": "다중 에이전트 시스템을 규모 있게 운영하기 위한 프레임워크를 정리한 논문(업보트 28). 에이전트 수를 늘릴 때 생기는 조정·통신 비용 문제를 다룬다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-15",
+      "url": "https://huggingface.co/papers/2612.18082"
+    },
+    {
+      "t": "AuxGeoWAM — 월드 액션 모델을 위한 보조 기하 디노이징",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 38,
+      "d": "행동을 예측하는 월드 모델 학습에 보조 기하 정보 디노이징을 더해 성능을 올리는 기법(업보트 42). 로보틱스 정책 학습 쪽 연구.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-15",
+      "url": "https://huggingface.co/papers/2612.21728"
+    },
+    {
+      "t": "SENS — 필요 기반 합성으로 스스로 진화하는 LLM",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 38,
+      "d": "모델이 부족한 부분을 스스로 진단해 그에 맞는 학습 데이터를 합성하며 진화하는 방식을 제안한 논문(업보트 26). 데이터 수집 없이 성능을 올리려는 자기개선 계열 연구.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-15",
+      "url": "https://huggingface.co/papers/2612.20551"
     }
   ],
   "learn": [
@@ -32572,18 +32683,6 @@
       "fresh": "GitHub",
       "date": "2026-12-04",
       "url": "https://github.com/huggingface/smolagents"
-    },
-    {
-      "t": "mastra — TypeScript 에이전트 틀",
-      "vendor": "기타",
-      "type": "에이전트 프레임워크",
-      "ci": "🤖",
-      "s": 55,
-      "d": "웹 개발자용 AI 앱·에이전트 틀",
-      "content": "에이전트, 작업 흐름, 기억 기능을 TypeScript로 구성한다. 웹 서비스에 AI를 넣을 때 적합하다. 일부 기업용 기능은 라이선스가 다르다. 난이도: 개발자용. 라이선스: Apache-2.0 (ee 폴더는 별도 라이선스). GitHub 별 30,009개, 최근 갱신 2026-12-04 (2026-12-04 확인).",
-      "fresh": "GitHub",
-      "date": "2026-12-04",
-      "url": "https://github.com/mastra-ai/mastra"
     },
     {
       "t": "ai — 웹앱용 AI 연결 도구",
@@ -33522,18 +33621,6 @@
       "url": "https://github.com/erkamyaman/unslop-anything"
     },
     {
-      "t": "DSPy — 프롬프트를 손으로 고치지 않고 코드로 최적화하는 프레임워크",
-      "vendor": "기타",
-      "type": "에이전트 프레임워크",
-      "ci": "🤖",
-      "s": 55,
-      "d": "프롬프트 문구를 사람이 다듬는 대신, 목표 지표를 정해두면 프레임워크가 프롬프트와 예시를 자동으로 바꿔가며 성능을 올려준다.",
-      "content": "스탠퍼드 NLP 연구실이 만든 파이썬 프레임워크로, LLM을 쓰는 작업을 '프롬프트 문장'이 아니라 입력·출력 형식을 선언한 모듈로 작성하게 한다. 평가 지표와 예시 데이터를 주면 옵티마이저가 프롬프트 문구와 few-shot 예시를 자동으로 탐색해 점수를 올리므로, 프롬프트를 감으로 고치며 반복하는 작업이 줄어든다. 분류·추출·RAG 답변처럼 정답을 채점할 수 있는 작업에서 특히 효과가 크고, 반대로 채점 기준을 못 만드는 창작성 작업에는 쓸 이유가 없다. 주의할 점은 최적화 과정에서 모델 호출이 수십~수백 번 발생해 API 비용이 들고, 파이썬 코드와 평가 데이터셋을 직접 준비해야 한다는 것이다. 난이도: 개발자용. 라이선스: MIT. GitHub 별 39496개, 최근 갱신 2026-12-12 (2026-12-12 확인).",
-      "fresh": "GitHub",
-      "date": "2026-12-12",
-      "url": "https://github.com/stanfordnlp/dspy"
-    },
-    {
       "t": "nanochat — 100달러로 ChatGPT 비슷한 모델을 처음부터 만들어 보는 코드",
       "vendor": "기타",
       "type": "학습자료",
@@ -33868,6 +33955,30 @@
       "fresh": "GitHub",
       "date": "2026-12-15",
       "url": "https://github.com/SakanaAI/SakanaCode"
+    },
+    {
+      "t": "VibeVoice — 여러 화자가 나오는 긴 음성을 만드는 오픈소스 TTS",
+      "vendor": "기타",
+      "type": "로컬AI",
+      "ci": "🤖",
+      "s": 62,
+      "d": "대본을 넣으면 화자 여러 명이 번갈아 말하는 긴 오디오를 만들어 주는 마이크로소프트의 음성합성 모델.",
+      "content": "글로 쓴 대본을 넣으면 사람 목소리로 읽어 주는 음성합성(TTS) 모델이다. 한 문장짜리 안내음이 아니라 여러 화자가 번갈아 말하는 팟캐스트 길이의 긴 오디오를 만드는 데 초점이 맞춰져 있어, 사내 교육 자료나 회의록 요약을 귀로 듣는 형태로 바꿀 때 쓸 만하다. 다만 웹에서 바로 쓰는 서비스가 아니라 본인 PC나 서버에 설치해 돌려야 하고, 실용적인 속도를 내려면 외장 그래픽카드가 필요하다. 실존 인물 목소리를 흉내 내는 용도로 쓰면 법적 문제가 생길 수 있으니 합성 음성임을 밝히고 쓰는 편이 안전하다. 난이도: 중급. 라이선스: MIT. GitHub 별 57,837개, 최근 갱신 2026-10-08 (2026-12-15 확인).",
+      "fresh": "GitHub",
+      "date": "2026-12-15",
+      "url": "https://github.com/microsoft/VibeVoice"
+    },
+    {
+      "t": "LightRAG — 문서를 지식 그래프로 엮어 질문에 답하게 하는 경량 RAG",
+      "vendor": "기타",
+      "type": "데이터·RAG",
+      "ci": "🤖",
+      "s": 52,
+      "d": "내 문서를 쪼개 저장만 하는 게 아니라 개념 사이 관계까지 그래프로 엮어 검색 품질을 올리는 오픈소스 RAG 도구.",
+      "content": "내가 가진 문서를 AI가 찾아 읽고 답하게 만드는 RAG 도구다. 보통의 RAG가 문서를 토막 내 비슷한 조각을 찾아오는 데 그친다면, 이 도구는 문서에서 인물·조직·개념과 그 관계를 뽑아 지식 그래프로 엮어 두기 때문에 '여러 문서에 흩어진 내용을 종합해야 하는 질문'에 상대적으로 강하다. 사내 규정집이나 연구 자료 뭉치를 대상으로 질의응답을 붙일 때 후보가 된다. 다만 파이썬으로 설치해 코드로 연결해야 하고 그래프를 만드는 과정에서 LLM 호출 비용이 따로 드니, 코드를 직접 다루지 않는다면 완제품 형태의 도구를 먼저 보는 편이 낫다. 난이도: 개발자용. 라이선스: MIT. GitHub 별 41,182개, 최근 갱신 2026-12-15 (2026-12-15 확인).",
+      "fresh": "GitHub",
+      "date": "2026-12-15",
+      "url": "https://github.com/HKUDS/LightRAG"
     }
   ]
 }
