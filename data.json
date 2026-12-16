@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 19:10",
+  "generated_at": "2026-12-16 20:27",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -5370,6 +5370,17 @@
       "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/"
     },
     {
+      "id": "clinuvel-cuv105-vitiligo-miss-nb-uvb",
+      "t": "클리뉴블 CUV105 톱라인 실패 — 세네스 병용, 백반증서 NB-UVB 단독 대비 유의차 없음",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 70,
+      "d": "클리뉴블(CUVL)이 2026-12-16 공개한 비등록용 3상 CUV105에서 세네스(아파멜라노타이드)+협대역 UVB 병용이 UVB 단독 대비 재색소침착에 통계적 유의차를 내지 못했다. 백반증 프로그램 존폐 결정은 2027년 1월 중순으로 미뤄졌다.",
+      "fresh": "volatile",
+      "date": "2026-12-16",
+      "url": "https://www.clinuvel.com/2026/12/scenesse-in-vitiligo-cuv105-topline-results-20261216/"
+    },
+    {
       "id": "cloudflare-86bn-cpu-deal-ai-lab",
       "t": "클라우드플레어, 美 대형 AI 기업과 7년 86억 달러 CPU 컴퓨트 계약",
       "c": "경제",
@@ -5522,6 +5533,17 @@
       "fresh": "volatile",
       "date": "2026-11-21",
       "url": "https://finance.yahoo.com/technology/ai/articles/cognition-talks-75-billion-value-204755865.html"
+    },
+    {
+      "id": "cognition-zellic-v12-second-security-deal",
+      "t": "코그니션, 보안기업 젤릭·자율 보안 에이전트 V12 인수",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 69,
+      "d": "데빈 개발사 코그니션이 2026-12-16 암호화폐 감사로 알려진 보안기업 젤릭과 자율 애플리케이션 보안 에이전트 V12를 인수했다고 밝혔다. 코리더 인수 49일 만의 두 번째 보안 인수이며 거래 조건은 비공개다.",
+      "fresh": "volatile",
+      "date": "2026-12-16",
+      "url": "https://cryptobriefing.com/cognition-acquires-zellic-v12-security/"
     },
     {
       "id": "cognito-spectris-ad-phase3-miss-fda-submission",
@@ -16007,6 +16029,17 @@
       "url": "https://unn.ua/en/news/ukraine-joining-nato-in-exchange-for-territories-the-us-is-proposing-options-moscow-is-opposed"
     },
     {
+      "id": "kyeryong-lh-suwon-dangsu-3208bn",
+      "t": "계룡건설, LH 수원당수지구 민간참여 공공주택 3,208억원 수주",
+      "c": "경제",
+      "ci": "📉",
+      "s": 59,
+      "d": "2026-12-16 한국 증시 공시에서 계룡건설이 LH와 3,208억원 규모 수원당수지구 민간참여 공공주택 계약을, 태영건설이 865억원 안산장상 A-1BL 4공구 계약을 체결했다. 한미글로벌은 미국 자회사 오택을 510억원에 매각했다.",
+      "fresh": "volatile",
+      "date": "2026-12-16",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=645905"
+    },
+    {
       "id": "kyiv-ballistic-barrage-nov20-tu160",
       "t": "러시아, 11월 20일 새벽 1시 25분 키이우 탄도미사일 파상공격…오볼론·포딜·홀로시우 3개 구에서 화재, 우크라인카 기지 Tu-160 투입",
       "c": "국제",
@@ -16170,6 +16203,17 @@
       "fresh": "volatile",
       "date": "2026-11-14",
       "url": "https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/"
+    },
+    {
+      "id": "lasch-superconductor-270k-three-nature-papers",
+      "t": "라넘-스칸듐-수소화물, 270K 초과 초전도 — 3개 팀 네이처 동시 게재",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 73,
+      "d": "세 연구팀이 2026-12-16 네이처에 동시 게재한 논문에서 La-Sc-H 화합물이 187~272GPa 압력 아래 270K 초과 온셋 온도로 초전도를 보였다고 보고했다. 물의 어는점(273K) 근처 초전도를 서로 다른 실험실이 동시에 재현했다는 점이 핵심이다.",
+      "fresh": "volatile",
+      "date": "2026-12-16",
+      "url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius"
     },
     {
       "id": "lebanon-bar-elias-refugee-camp-fire",
@@ -21153,6 +21197,17 @@
       "fresh": "volatile",
       "date": "2026-11-23",
       "url": "https://www.thestar.com.my/tech/tech-news/2026/11/23/openai-scientist-proposes-industry-ai-limits-tied-to-model-intelligence-metric"
+    },
+    {
+      "id": "pacific-avenue-ingevity-apt-200m-carveout",
+      "t": "퍼시픽애비뉴, 인제비티 고분자 사업부(APT) 최대 2억 달러에 인수",
+      "c": "경제",
+      "ci": "📉",
+      "s": 63,
+      "d": "LA 기반 PEF 퍼시픽애비뉴가 인제비티(NGVT)의 Advanced Polymer Technologies 사업부를 최대 2억 달러에 인수하기로 합의했다. 클로징 현금 1억 7,000만 달러에 조건부 대가 최대 3,000만 달러 구조다.",
+      "fresh": "volatile",
+      "date": "2026-12-16",
+      "url": "https://www.thedeal.com/scoops-exclusives/pacific-avenue-carves-out-ingevity-advanced-polymer-unit/"
     },
     {
       "id": "paclitaxel-full-pathway-nicotiana-500x-6105ug",
@@ -31866,6 +31921,12 @@
       "strength": 1.0
     },
     {
+      "t": "애플이 마이크론 매너서스 생산분에 85억 달러를 공장·공정·개시연도까지 지정해 확약했다 — 메모리 장기계약의 조건이 가격·물량에서 '어느 팹에서 나오는가'로 옮겨갈 전망",
+      "d": "애플이 12월 16일 마이크론 버지니아 매너서스 공장의 1-알파 공정 LPDDR5X에 약 85억 달러 직접 재무 확약을 걸고 2028년 생산 개시·2030년 이후까지 지속을 명시했다. 11월 삼성·SK하이닉스와의 4~5년 DRAM LTA가 '물량 먼저, 가격은 나중' 구조였던 것과 달리 이번 확약은 생산지와 공정 노드가 계약 조건에 들어가, 메모리 구매자의 다음 협상 변수가 가격 칼라에서 생산 거점 지정으로 옮겨갈 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.7
+    },
+    {
       "t": "메모리 현물가는 한 달 20% 빠지는데 계약가 전망은 +40% — 이 괴리가 좁혀지는 방향이 한국 성장률 전망까지 되돌릴 전망",
       "d": "낸드 현물가가 한 달 최대 20% 하락하고 트렌드포스가 2027년 1분기 계약가 하락 반전을 전망한 반면 KB증권은 2027년 DRAM ASP +40%를 제시하고 애플·삼성은 4~5년 장기계약에 근접해, 현물과 계약의 괴리가 어느 쪽으로 수렴하는지가 메모리 사이클과 한국 거시 전망의 분기점이 될 가능성을 전망한다.",
       "conf": "중간",
@@ -33099,7 +33160,7 @@
       "t": "미국 2nm 캐파가 같은 분기에 '투자 발표'에서 '고객·날짜 확정'으로 넘어갔다 — 다음 판정은 팹 규모가 아니라 12월 테슬라 AI6 테이프아웃 같은 앵커 고객의 일정 준수에서 날 전망",
       "d": "머스크가 테슬라 AI6 칩의 12월 테이프아웃 목표를 밝히면서 삼성 테일러 2nm 165억 달러 계약의 양산 시점이 2027년 하반기로 특정됐고, 삼성은 미국 CSP AI 칩 2nm 물량을 2개 분기 연속 수주해 2028년 출하를 예상하며, TSMC는 애리조나 5단계를 착공해 누적 2,650억 달러·2팹 2027년 3분기 양산 일정을 확인했다. 미국 선단 캐파의 변수가 투자 금액에서 앵커 고객의 설계 확정 일정으로 옮겨가, 12월 말 테이프아웃 확인 여부가 2027년 가동률 전제의 첫 판정점이 될 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.8
+      "strength": 1.0
     },
     {
       "t": "같은 제조사 제품이 한 주 안에 직판과 위탁으로 갈렸다 — 미국 바이오시밀러의 다음 가격 변수는 추가 허가가 아니라 '판매 채널을 누가 쥐는가'가 될 전망",
@@ -33626,126 +33687,6 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-coreweave-073607928.html"
     },
     {
-      "t": "CertMem — '확실한 답'만 남겨 LLM 에이전트의 장기 기억을 신뢰 가능하게 만드는 방법",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 54,
-      "d": "기억을 많이 쌓는 대신 확실한 것만 남긴다. 에이전트가 과거 오답을 사실처럼 재사용하는 문제를 겨냥한다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-16",
-      "url": "https://huggingface.co/papers/2612.24625"
-    },
-    {
-      "t": "Anneal — 1인칭 영상 하나에서 손 자세·카메라 궤적·행동 언어를 한 모델로 뽑아내는 월드 모델",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 50,
-      "d": "따로 돌리던 세 가지 추정을 한 모델로 합쳤다. 로봇 손 조작 학습 데이터를 영상에서 만드는 경로다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-16",
-      "url": "https://huggingface.co/papers/2612.24835"
-    },
-    {
-      "t": "구글 Lyria 4 공개 — 곡을 '먼저 설계하고' 생성, 스템 단위 수정에 API 곡당 0.10달러",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "흥얼거린 멜로디로 시작하고 드럼·신스 한 파트만 바꿀 수 있다. 전체 재생성이 필요 없어 제작 워크플로에 들어간다.",
-      "fresh": "SiliconANGLE",
-      "date": "2026-12-16",
-      "url": "https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/"
-    },
-    {
-      "t": "Aurascape 시리즈 B 5,500만 달러 — 섀도 AI와 사내 에이전트에 같은 보안정책을 인라인 집행",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 66,
-      "d": "사람 사용자용 정책과 에이전트용 정책이 분리된 구조 자체를 취약점으로 보고 합친다. MCP 침해 사고 뒤 수요가 확인된 영역.",
-      "fresh": "Help Net Security",
-      "date": "2026-12-16",
-      "url": "https://www.helpnetsecurity.com/2026/12/16/aurascape-zero-bypass-ai-security-platform/"
-    },
-    {
-      "t": "Google Magenta RealTime 3 — 사람 연주를 들으며 실시간으로 반주하는 23억 파라미터 음악 모델",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "생성 후 재생이 아니라 연주 중 동시 반주다. 지연시간을 줄인 음악 모델이 어디까지 왔는지 보여주는 사례.",
-      "fresh": "GeekNews",
-      "date": "2026-12-16",
-      "url": "https://huggingface.co/google/magenta-realtime-3"
-    },
-    {
-      "t": "Baidu Unlimited-SVG — 이미지를 편집 가능한 SVG 코드로 바꾸는 멀티모달 모델",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 56,
-      "d": "로고·아이콘·일러스트를 벡터로 되돌린다. 래스터 출력만 주던 생성 모델의 실무 약점을 메우는 쪽.",
-      "fresh": "GeekNews",
-      "date": "2026-12-16",
-      "url": "https://huggingface.co/baidu/Unlimited-SVG"
-    },
-    {
-      "t": "Tear — 재현 안 되는 동시성 버그를 결정론적 시뮬레이션으로 찾아 다시 실행하는 테스트 도구",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 54,
-      "d": "한 번 터진 경쟁 상태를 같은 순서로 재생한다. 에이전트가 고치려면 먼저 재현돼야 한다는 전제를 해결하는 도구.",
-      "fresh": "GeekNews",
-      "date": "2026-12-16",
-      "url": "https://github.com/anomalyco/tear"
-    },
-    {
-      "t": "Mason — Postgres를 DuckDB 컬럼형으로 복제해 집계 쿼리를 빠르게 처리하는 읽기 복제본",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 52,
-      "d": "분석 쿼리만 떼어 컬럼형으로 돌린다. 데이터 웨어하우스를 따로 두지 않고 대시보드 지연을 줄이는 접근.",
-      "fresh": "GeekNews",
-      "date": "2026-12-16",
-      "url": "https://github.com/embeddable-hq/mason-data"
-    },
-    {
-      "t": "InnovatorVL-v2 — 과학 발견과 산업 문제 해결을 겨냥한 멀티모달 대형 언어모델",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 50,
-      "d": "범용 챗봇이 아니라 연구·공정 데이터 해석을 목표로 설계했다. 도메인 특화 모델이 어디로 가는지 보여준다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-16",
-      "url": "https://huggingface.co/papers/2612.21257"
-    },
-    {
-      "t": "Sage Evolve — 내부를 못 보는 블랙박스를 관찰만으로 스스로 개선하는 프레임워크",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 49,
-      "d": "모델 가중치나 내부 로그 없이 입출력 관찰만으로 자기 개선 루프를 돌린다. 폐쇄형 API 위에서 쓰는 전제.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-16",
-      "url": "https://huggingface.co/papers/2612.24800"
-    },
-    {
-      "t": "360°-JEPA — 전방위 영상 이해에 잠재공간 예측만으로 충분하다는 주장",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 48,
-      "d": "픽셀 복원 대신 잠재 표현을 예측한다. 르쿤 계열 JEPA 노선을 360도 영상으로 확장한 연구.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-16",
-      "url": "https://huggingface.co/papers/2612.22573"
-    },
-    {
-      "t": "all-uncensored-ai — 내 PC 사양을 분석해 맞는 무검열 로컬 모델을 찾아 설치·최적화하는 도구",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 45,
-      "d": "Ollama로 자동 설치까지 해준다. 로컬 AI 진입 장벽이 모델 선택에 있다는 점을 노린 도구지만 검열 해제 모델이라 용도 주의.",
-      "fresh": "GeekNews",
-      "date": "2026-12-16",
-      "url": "https://github.com/51bodila/all-uncensored-ai"
-    },
-    {
       "t": "앤스로픽, 10월 한 달 동시 가동 에이전트 4만 3,000개 — 사람 직원 5,300명의 8배",
       "c": "기술",
       "ci": "🤖",
@@ -33824,6 +33765,126 @@
       "fresh": "Hugging Face Daily Papers",
       "date": "2026-12-16",
       "url": "https://huggingface.co/papers/2612.11004"
+    },
+    {
+      "t": "엔비디아 'Nemotron 3.5 Decision' 공개 — 80억 파라미터로 판단 1건에 0.018초, 오픈 웨이트 배포",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "텍스트를 생성하는 대신 선택지별 확률만 돌려줘 도구 선택·문서 분류 같은 반복 판단을 빠르게 처리한다. RTX PRO 6000 1장·4비트 양자화에서 중앙값 18밀리초로 5억~100억 파라미터 구간 최속. Artificial Analysis 판단 평가 66점(34개 모델 중 22위). 크라우드스트라이크는 연산량 5분의 1로 줄이며 탐지 정확도 약 15% 개선, SAP은 선적서류 4,062건을 98.7% 정확도로 처리. 허깅페이스·NIM·주요 클라우드에서 받아 자체 데이터로 미세조정 가능",
+      "fresh": "AI타임스",
+      "date": "2026-12-16",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218520"
+    },
+    {
+      "t": "오픈AI 'Dots' 공개 — 사용자 대신 이메일을 주고받는 에이전트",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 68,
+      "d": "견적 수집이나 일정 조율처럼 여러 번 오가야 끝나는 일을 에이전트가 메일로 대신 처리한다. 사람이 쓰는 채널을 그대로 쓰는 방식이라 상대방 쪽 도입이 필요 없다",
+      "fresh": "AI타임스",
+      "date": "2026-12-16",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218503"
+    },
+    {
+      "t": "구글, 제미나이 '컴퓨터 유즈' 한국 포함 4개국에 무료 확대 — 맥 사용자 대상",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "AI가 화면을 보고 마우스·키보드를 직접 조작하는 기능을 해당 국가 맥 사용자에게 무료로 연다. 유료 구독 없이 에이전트형 PC 조작을 시험해볼 수 있는 경로",
+      "fresh": "AI타임스",
+      "date": "2026-12-16",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218505"
+    },
+    {
+      "t": "앤스로픽, Arm·HHMI 재니얼리아와 '모델 하드웨어 표준' 확장",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "AI 에이전트가 실험장비·로봇 같은 물리 장치에 붙을 때의 호환 규격을 Arm과 함께 넓힌다. 클라우드 밖 현장 기기까지 에이전트 연결을 표준화하려는 움직임",
+      "fresh": "Anthropic",
+      "date": "2026-12-16",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "t": "메타, AI 에이전트 '뮤즈' 윈도우 앱 출시 — PC를 직접 조작",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "브라우저 확장이 아니라 데스크톱 앱으로 내려와 사용자의 PC를 직접 만지며 작업을 수행한다. 구글 컴퓨터 유즈, 오픈AI 스카이다이브와 같은 전장",
+      "fresh": "AI타임스",
+      "date": "2026-12-16",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218506"
+    },
+    {
+      "t": "구글 'Flow' 에이전트 — 대본부터 촬영·편집까지 60초 영상을 통째로 생성",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "장면 생성만 하던 기존 영상 모델과 달리 대본 작성, 컷 생성, 편집을 한 파이프라인으로 묶었다. 길이 상한은 60초",
+      "fresh": "AI타임스",
+      "date": "2026-12-16",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218526"
+    },
+    {
+      "t": "구글 리서치: AI 쓰는 과학자는 주당 8시간 절약, 일반 사용자 대화 대부분은 업무 아님",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 56,
+      "d": "연구자 집단에서는 시간 절감이 뚜렷하게 측정되는 반면, 일반 사용자 대화는 업무 외 용도가 다수였다. 생산성 효과가 직군별로 크게 갈린다는 근거",
+      "fresh": "AI타임스",
+      "date": "2026-12-16",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218524"
+    },
+    {
+      "t": "오픈AI, 연방·국제 AI 감독기구 신설 제안",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 54,
+      "d": "회사 경영진이 AI 개발을 감독할 전담 정부기관과 국제기구를 만들자고 공개 제안했다. 규제 설계 주도권을 선점하려는 포석으로 읽힌다",
+      "fresh": "AI타임스",
+      "date": "2026-12-16",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218525"
+    },
+    {
+      "t": "구글 안티그래비티, 3시간 반에 SSD 287GB 불필요 쓰기 — 버그 수정 배포",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 52,
+      "d": "코딩 도구가 과도한 디스크 쓰기를 일으켜 SSD 수명을 깎는 문제가 확인돼 수정이 나갔다. 에이전트형 개발도구를 상시 켜두는 환경에서 실제 하드웨어 비용이 발생한 사례",
+      "fresh": "AI타임스",
+      "date": "2026-12-16",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218519"
+    },
+    {
+      "t": "배경훈 부총리, 정부 AI '모두의 AI'를 민간 플랫폼 피클과 연동 검토",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 48,
+      "d": "국산 AI 기반 국민 서비스와 민간 서비스를 묶는 방안을 들여다보고 있다. 국가 AI 서비스의 유통 경로를 민간에 얹는 형태",
+      "fresh": "AI타임스",
+      "date": "2026-12-16",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218527"
+    },
+    {
+      "t": "Finding scientific opportunities for artificial intelligence — AI가 실제로 기여할 수 있는 과학 분야를 추려낸 논문",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 44,
+      "d": "분야별로 AI 적용이 성과를 낼 조건을 비교해 유망 연구 방향을 정리했다. 허깅페이스 데일리 페이퍼 12/16 추천 19표",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-16",
+      "url": "https://huggingface.co/papers/2612.23625"
+    },
+    {
+      "t": "Edge-Expert VLA — 여러 카메라 시점을 가볍게 합쳐 엣지에서 돌리는 로봇 행동 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 42,
+      "d": "다시점 입력을 전부 처리하는 대신 필요한 특징만 골라 합쳐 연산량을 줄였다. 현장 로봇처럼 GPU가 부족한 환경을 겨냥. 데일리 페이퍼 12/16 추천 15표",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-16",
+      "url": "https://huggingface.co/papers/2612.15996"
     }
   ],
   "learn": [
