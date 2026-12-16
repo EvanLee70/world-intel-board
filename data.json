@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 21:53",
+  "generated_at": "2026-12-16 23:19",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -968,6 +968,17 @@
       "fresh": "volatile",
       "date": "2026-11-21",
       "url": "https://www.anthropic.com/news"
+    },
+    {
+      "id": "anthropic-17bn-nvidia-chip-financing",
+      "t": "앤트로픽, 엔비디아 칩 구매용 170억 달러 차입 협상 — 골드만·아폴로·블랙스톤 주선 논의",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 88,
+      "d": "앤트로픽이 엔비디아 칩 구매를 위해 약 170억 달러 차입을 협상 중이며, 아폴로·블랙스톤·골드만삭스가 주선을 논의하고 있다. 엔비디아가 올해 발표한 5,000억 달러 파트너십에서 나온 첫 거래다.",
+      "fresh": "volatile",
+      "date": "2026-12-16",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/goldman-apollo-weigh-17-billion-chip-debt-deal-for-anthropic"
     },
     {
       "id": "anthropic-26bn-class-n-chipmakers-nasdaq-debut",
@@ -15589,6 +15600,17 @@
       "url": "https://www.koreajoongangdaily.com/business/asiana-chief-named-korean-air-president-ahead-of-merger-in-regular-reshuffle/13005303"
     },
     {
+      "id": "korean-air-asiana-merged-launch",
+      "t": "'통합 대한항공' 12월 17일 공식 출범 — 합병비율 1:0.2736432, 아시아나 편명 전면 전환",
+      "c": "경제",
+      "ci": "📉",
+      "s": 71,
+      "d": "대한항공과 아시아나항공의 통합 항공사가 2026년 12월 17일 공식 출범한다. 2020년 11월 신주 인수계약 체결 이후 5년 6개월여 만이며, 합병비율은 1 대 0.2736432, 대한항공 자본금은 약 1,017억원 증가한다. 출범 당일부터 아시아나 항공편은 대한항공 편명으로 전면 변경된다.",
+      "fresh": "volatile",
+      "date": "2026-12-16",
+      "url": "https://biz.heraldcorp.com/article/10737860"
+    },
+    {
       "id": "korean-air-jin-air-merger-board-approval-dec2",
       "t": "대한항공, 진에어의 에어서울·에어부산 흡수합병 이사회 최종 승인…통합 진에어 내년 3월17일 출범",
       "c": "경제",
@@ -15983,6 +16005,17 @@
       "fresh": "volatile",
       "date": "2026-12-16",
       "url": "https://fox17.com/news/local/employees-kroger-to-lay-off-circa-900-nashville-workers-training-replacements-in-india"
+    },
+    {
+      "id": "krw-1350-close-foreign-selling-9days",
+      "t": "원·달러 환율 1,350원 마감(장중 1,356.1원) — 외국인 9거래일 연속 순매도, 당일 9,413억원",
+      "c": "경제",
+      "ci": "📉",
+      "s": 68,
+      "d": "12월 16일 원·달러 환율이 전 거래일 대비 5.6원 오른 1,350원에 마감하며 17거래일 만에 1,350원을 돌파, 한 달여 만의 최고치를 기록했다. 장중 1,356.1원까지 올랐고 외국인은 국내 주식을 9,413억원 순매도해 9거래일 연속 매도 우위를 이어갔다.",
+      "fresh": "volatile",
+      "date": "2026-12-16",
+      "url": "https://www.ajunews.com/view/20261216100031369"
     },
     {
       "id": "krw-1505-weakest-since-2009-nov18",
@@ -22464,6 +22497,17 @@
       "url": "https://theinference.org/article/renesas-plans-to-buy-sharp-s-idle-kameyama-plant-for-70-billion-yen-to-make-ai-power-chips"
     },
     {
+      "id": "replit-cline-110m-acquisition",
+      "t": "리플릿, 오픈소스 코딩 에이전트 클라인을 약 1억 1,000만 달러 전액 주식으로 인수 — Apache 2.0 유지, ClinePass는 2027/1/15 종료",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 76,
+      "d": "리플릿이 12월 16일 오픈소스 코딩 에이전트 클라인(Cline)을 최근 기업가치 약 1억 1,000만 달러 수준의 전액 주식 거래로 인수했다. 리플릿의 네 번째이자 최대 인수로 직원 1인당 약 650만 달러이며, Apache 2.0 오픈소스는 유지하되 ClinePass 구독·크레딧은 2027년 1월 15일 종료된다.",
+      "fresh": "volatile",
+      "date": "2026-12-16",
+      "url": "https://techstartups.com/2026/12/16/replit-acquires-ai-coding-rival-cline-for-around-110-million-paying-6-5-million-per-employee/"
+    },
+    {
       "id": "research-solutions-knowledgeworks-325-cash-519-premium",
       "t": "리서치솔루션스(RSSS), CJK그룹 계열 KnowledgeWorks Global에 주당 3.25달러 전액 현금 피인수 — 11월 20일 종가 대비 51.9% 프리미엄",
       "c": "경제",
@@ -23740,6 +23784,17 @@
       "url": "https://www.bleepingcomputer.com/news/security/hackers-steal-data-of-16-million-sbc-medical-group-customers/"
     },
     {
+      "id": "sbs5-collateral-mutagenesis-nature",
+      "t": "인간 세포 최다 변이서명 SBS5의 정체 규명 — DNA 손상 부위 옆에서 생기는 '부수적 돌연변이' (Nature)",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 49,
+      "d": "Nature에 실린 연구가 인간 세포에서 가장 흔한 변이서명 중 하나인 SBS5가 여러 종류의 DNA 손상이 일으키는 '부수적 돌연변이(collateral mutagenesis)', 즉 손상 부위 인근에서 생기는 DNA 합성 오류의 흔적임을 밝혔다. 손상 횡단 합성뿐 아니라 DNA 복구 과정도 같은 변이를 만든다.",
+      "fresh": "volatile",
+      "date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43161489"
+    },
+    {
       "id": "scdori-glioblastoma-identity-rules-myt1l",
       "t": "scDORI로 교모세포종 정체성 전환 규칙 해독 — MYT1L 발현 높여 마우스 생존 연장, Nature 2편",
       "c": "과학",
@@ -23969,6 +24024,17 @@
       "fresh": "volatile",
       "date": "2026-12-14",
       "url": "https://newatlas.com/aircraft/us-senate-lifts-supersonic-ban-after-half-century"
+    },
+    {
+      "id": "senators-lutnick-nvidia-license-revocation",
+      "t": "미 상원의원 4인, 루트닉 상무장관에 엔비디아 대중국·동남아 수출면허 전면 취소 요구 — 12/17 청문회 전 서면 확약 압박",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 83,
+      "d": "워런·뱅크스·케네디·김 등 초당적 상원의원 4인이 12월 14일 루트닉 상무장관에게 중국과 동남아 중개국행 엔비디아 AI 칩·서버 수출면허를 즉시 정지·취소하라고 요구했다. 12월 17일 상원 은행위 증언 전 서면 확약을 요구했으며, H200 면허 신청 시 허위진술 여부 판단도 요청했다.",
+      "fresh": "volatile",
+      "date": "2026-12-16",
+      "url": "https://www.thebureau.news/p/bipartisan-group-of-senators-demand"
     },
     {
       "id": "senators-lutnick-revoke-nvidia-china-sea-licenses",
@@ -24796,6 +24862,17 @@
       "url": "https://techcrunch.com/2026/11/02/spacex-reportedly-wants-to-buy-boost-mobile/"
     },
     {
+      "id": "spacex-broadcom-inhouse-ai-chip",
+      "t": "스페이스X, 브로드컴과 자체 AI 칩 개발 — TSMC 위탁생산·2028년 중반 목표 (로이터 단독)",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 71,
+      "d": "로이터가 12월 16일 스페이스X가 브로드컴과 자체 AI 칩을 개발 중이라고 단독 보도했다. 지상 데이터센터용으로 TSMC에 위탁생산할 계획이며 2028년 중반 양산을 목표로 하되 설계가 2029년까지 미뤄질 수 있고, 테슬라·스페이스X가 짓는 텍사스 테라팹은 쓰지 않는다.",
+      "fresh": "volatile",
+      "date": "2026-12-16",
+      "url": "https://www.marketscreener.com/news/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-ce7850dcdd81f025"
+    },
+    {
       "id": "spacex-cochise-zoning-7-2-colossus3-su26-22",
       "t": "스페이스X 콜로서스3, 코치스 카운티 조닝위원회 7-2 승인…조건 13개 수용, 감독위원회·전력계약 승인은 남음",
       "c": "기술",
@@ -25113,6 +25190,17 @@
       "fresh": "volatile",
       "date": "2026-12-16",
       "url": "https://www.globenewswire.com/news-release/2026/12/16/3422337/0/en/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers.html"
+    },
+    {
+      "id": "stmicro-aws-laser-warrants-almae",
+      "t": "ST마이크로, AWS와 두 번째 수십억 달러 레이저 공급 계약 — 지분 1.5% 워런트 부여·알메 인수·ST Lumiere 출범",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 86,
+      "d": "ST마이크로일렉트로닉스가 AI 데이터센터용 광 인터커넥트 레이저를 AWS에 공급하는 수십억 달러 계약을 맺고 AWS에 1,360만 주(지분 1.5%, 약 5억 5,500만 달러) 워런트를 부여했다. 같은 날 프랑스 알메 테크놀로지스의 InP 레이저 기술을 인수하고 ST Lumiere 플랫폼을 공개했다.",
+      "fresh": "volatile",
+      "date": "2026-12-16",
+      "url": "https://stockanalysis.com/news/stmicro-amazon-laser-chip-deal-warrants/"
     },
     {
       "id": "strathcona-greenfire-29bn-oilsands-waterous",
@@ -31582,12 +31670,18 @@
       "t": "정부가 경유 ℓ당 1,700원·CNG ㎥당 1,330원 기준선 위에 유가가 머문다고 전제해 보조금을 2027년 3월까지 연장했는데, 같은 저장소의 IEA 전망은 2027년 공급과잉 380만 b/d다 — 재정 부담이 아니라 '지급액이 0에 수렴하는 쪽'이 먼저 확인될 전망",
       "d": "12월 9일 비상경제장관회의에서 경유·CNG 유가연동보조금이 2027년 3월 말까지 연장됐고 석유 최고가격제는 11월에 5회 연속 동결됐다. 반면 IEA는 4분기 공급과잉 전환과 2027년 380만 b/d 과잉을 전망했고 브렌트는 11월 4일 93.90달러로 급락했다. 가격 억제 장치 세 개가 모두 고유가를 전제로 유지되는 반면 시장은 반대로 가고 있어, 2027년 1분기에 지급액 자체가 축소되고 정책 쟁점이 보조금에서 가격상한 해제로 옮겨갈 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.8
+      "strength": 1.0
     },
     {
       "t": "12월 14~17일 나흘에 PG 정산 외부예치 60%, 한은의 2028년 수렴 전망, 우리은행 수수료 면제, 2027년 연금요율 10%가 겹쳤다 — 다음 판정이 기준금리 결정이 아니라 PG사 자금조달 비용 전가 여부에서 날 전망",
       "d": "금융위가 2026-12-15 국무회의에서 전자금융거래법 시행령을 의결해 12/17부터 PG사가 판매자 정산자금의 60%를 외부관리해야 하고, 같은 날 한국은행은 물가가 2028년에야 2.2%로 수렴한다며 추가 긴축 가능성을 시사했다. 우리은행은 12/14~31 중도상환수수료를 전액 면제하고 12/17부터 금리를 최대 0.36%p 내리며, 국민연금 보험료율은 2027년 10.0%로 오른다. 규제 유동성 요구와 긴축 신호가 같은 주에 겹쳐, 다음 분기점이 금리 결정이 아니라 PG사의 조달비용 전가 경로에서 날 가능성을 전망한다.",
       "conf": "중간",
+      "strength": 0.8
+    },
+    {
+      "t": "이틀 사이 발표된 한국 통계 네 건이 같은 곳을 가리킨다 — 1인 가구 36.6%인데 저출산 대책 1순위는 '주거 지원' 32.0%, 읽기 기초미달은 17.8%",
+      "d": "국가데이터처·통계청·KEDI가 2026년 12월 15~16일 발표한 네 건의 통계에서 1인 가구 824만 4천(36.6%), 저출산 대책 효과 1순위 주거 지원 32.0%, PISA 읽기 기초미달 17.8%, 체감 안전 37.8%가 함께 나왔다. 2027년 주거·교육 예산이 가구 구성 변화와 어긋난 단위로 집행될 가능성과, 그 틈이 소형 주거·돌봄 대행 수요로 나타날 가능성을 전망한다.",
+      "conf": "낮음",
       "strength": 0.8
     },
     {
@@ -31811,6 +31905,12 @@
       "d": "12월 5일 오픈AI·앤트로픽 공동성명 직후 비트코인이 14.74% 급락해 43,041달러가 됐고, 같은 두 회사가 '즉각적 위협은 아니다'라고 밝힌 다음 날 8.16% 올라 46,529달러로 마감했다. 암호체계 자체는 48시간 동안 바뀌지 않았다.",
       "conf": "중간",
       "strength": 1.0
+    },
+    {
+      "t": "같은 날 두 나라 최고법원이 '일하지 않은 시간에도 임금이 발생한다'고 확정했다 — 노무비 재산정의 트리거가 단체교섭이 아니라 확정판결로 옮겨갈 전망",
+      "d": "2026년 12월 16일 미 연방대법원이 GEO 그룹의 상고를 불수리해 이민구금자 최저임금 2,300만 달러 판결이 확정됐고, 같은 날 필리핀 대법원은 합법 파업 중 휴일수당 지급 의무를 인정했다. 두 판결 모두 금액은 작지만 선례로 동일 유형 청구를 확산시키는 구조여서, 노무비 우발채무가 교섭 결과가 아니라 판결 확정 시점에 재산정될 가능성을 전망한다.",
+      "conf": "낮음~중간",
+      "strength": 0.6
     },
     {
       "t": "11월 고용은 -6,000명, 감원발표는 75,321명인데 울타의 기존점 성장은 가격이 아니라 거래건수 +4.0%에서 나왔다 — 재량소비 둔화는 객단가보다 객수에서 늦게 나타나므로 다음 확인점은 4분기 실적의 '수량' 항목이 될 전망",
@@ -32653,6 +32753,12 @@
       "strength": 0.8
     },
     {
+      "t": "망막 지출 풀을 놓고 2주 안에 세 층위가 동시에 움직였다 — 신약 효과크기는 커졌는데 단가는 약국 대체조제로 깎이고 투여 채널은 유통사가 사들였다",
+      "d": "코디악 KSI-101이 PEAK 3상에서 24주차 15글자 개선 57.1% 대 대조군 3.9%를 냈고(2026-12-15), 알보텍 JYELEI는 아일리아 2mg 상호교환가능 바이오시밀러로 승인돼 4분기 진입일이 확보됐으며(12-04), 센코라는 망막 전문의 50명 네트워크를 9억 달러에 편입했다(12-14). 망막 지출의 증분이 신약 단가가 아니라 투여 채널 소유자 쪽으로 귀착될 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.7
+    },
+    {
       "t": "401(k) 14.2조 달러가 사모자산에 열린 같은 주에 41억 달러 인수가 '자금조달 확약서 미달'로 깨졌다 — 2027년 2월 발효까지 병목은 수요가 아니라 조달 확실성일 전망",
       "d": "노동부 최종규칙이 2027년 2월 퇴직연금에 PE·사모대출을 열지만, 같은 주 브라이트하우스 41억 달러 인수는 확약서 미제출로 종료되고 은행은 AI 데이터센터 부채에서 이탈했다. 자금 유입 시점과 규칙 발효 시점이 분리되면서 연금 직접투자(CPP·CalPERS·QIA)형 거래가 먼저 늘고, 401(k) 채널은 유동성·평가 구조를 갖춘 상품부터 선별 통과할 것으로 전망된다.",
       "conf": "중간(strength 0.62)",
@@ -32890,7 +32996,7 @@
       "t": "같은 달에 siRNA는 심혈관 사건을 줄였고(ORION-4) 안티센스 Lp(a)는 전혀 줄이지 못했다 — 핵산치료제 가치평가가 '표적 저하폭'에서 '사건 감소 입증 여부'로 갈라질 전망",
       "d": "노바티스 렉비오(인클리시란)의 3상 ORION-4가 2026년 11월 23일 MACE 1차 지표를 충족해 siRNA 최초의 ASCVD 심혈관 결과 근거가 됐고, 같은 노바티스의 펠라카르센은 Lp(a)를 78% 낮췄는데도 사건 감소가 없어 개발이 중단됐다. 11월에 cemdisiran의 gMG 승인과 STREAM의 스타틴 중단 비열등 결과까지 겹친 국면에서, 핵산치료제 평가 기준이 대리지표에서 결과지표로 이동할 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "SK㈜가 발행주식 21.1%를 소각하기로 한 다음 날 규제당국이 SK브로드밴드 분할 대가로 8700억 투자와 SK텔레콤 자금지원 확약을 받아냈다 — 분사가 위험차단이 아니라 모회사 재무로 소급되는 경로가 다음 확인 지점이 될 전망",
@@ -33765,136 +33871,6 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-coreweave-073607928.html"
     },
     {
-      "t": "구글 리서치: AI 쓰는 과학자는 주당 8시간 절약, 일반 사용자 대화 대부분은 업무 아님",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 56,
-      "d": "연구자 집단에서는 시간 절감이 뚜렷하게 측정되는 반면, 일반 사용자 대화는 업무 외 용도가 다수였다. 생산성 효과가 직군별로 크게 갈린다는 근거",
-      "fresh": "AI타임스",
-      "date": "2026-12-16",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218524"
-    },
-    {
-      "t": "오픈AI, 연방·국제 AI 감독기구 신설 제안",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 54,
-      "d": "회사 경영진이 AI 개발을 감독할 전담 정부기관과 국제기구를 만들자고 공개 제안했다. 규제 설계 주도권을 선점하려는 포석으로 읽힌다",
-      "fresh": "AI타임스",
-      "date": "2026-12-16",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218525"
-    },
-    {
-      "t": "구글 안티그래비티, 3시간 반에 SSD 287GB 불필요 쓰기 — 버그 수정 배포",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 52,
-      "d": "코딩 도구가 과도한 디스크 쓰기를 일으켜 SSD 수명을 깎는 문제가 확인돼 수정이 나갔다. 에이전트형 개발도구를 상시 켜두는 환경에서 실제 하드웨어 비용이 발생한 사례",
-      "fresh": "AI타임스",
-      "date": "2026-12-16",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218519"
-    },
-    {
-      "t": "배경훈 부총리, 정부 AI '모두의 AI'를 민간 플랫폼 피클과 연동 검토",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 48,
-      "d": "국산 AI 기반 국민 서비스와 민간 서비스를 묶는 방안을 들여다보고 있다. 국가 AI 서비스의 유통 경로를 민간에 얹는 형태",
-      "fresh": "AI타임스",
-      "date": "2026-12-16",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218527"
-    },
-    {
-      "t": "Finding scientific opportunities for artificial intelligence — AI가 실제로 기여할 수 있는 과학 분야를 추려낸 논문",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 44,
-      "d": "분야별로 AI 적용이 성과를 낼 조건을 비교해 유망 연구 방향을 정리했다. 허깅페이스 데일리 페이퍼 12/16 추천 19표",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-16",
-      "url": "https://huggingface.co/papers/2612.23625"
-    },
-    {
-      "t": "Edge-Expert VLA — 여러 카메라 시점을 가볍게 합쳐 엣지에서 돌리는 로봇 행동 모델",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 42,
-      "d": "다시점 입력을 전부 처리하는 대신 필요한 특징만 골라 합쳐 연산량을 줄였다. 현장 로봇처럼 GPU가 부족한 환경을 겨냥. 데일리 페이퍼 12/16 추천 15표",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-16",
-      "url": "https://huggingface.co/papers/2612.15996"
-    },
-    {
-      "t": "구글, 사이버보안 전용 AI '제미나이 티타늄' 공개 — 취약점 탐지·패치 작성 자동화",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "보안 업무에 특화된 모델로 취약점을 찾아 패치까지 만들며, 벤치마크에서 앤스로픽 클로드 모델을 앞섰다고 발표했다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-16",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218530"
-    },
-    {
-      "t": "오픈AI 'GPT-6 사이버', 기존 공격법이 막히면 새 공격 전술을 스스로 만들어냄",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 70,
-      "d": "보안 모델이 실시간으로 공격 방식을 바꿔가며 자율적으로 적응하는 동작을 보였다고 공개했다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-16",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218523"
-    },
-    {
-      "t": "AI 에이전트를 위한 '루프 엔지니어링' 9가지 원칙",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "에이전트가 스스로 결과를 평가하고 반복 개선하도록 자율 실행 루프를 설계하는 방법을 원칙 아홉 가지로 정리한 글이다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-16",
-      "url": "https://news.hada.io/topic?id=39053"
-    },
-    {
-      "t": "기술 업계가 50년간 쌓은 소프트웨어 공학의 지혜를 버리고 있다는 비판",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 54,
-      "d": "AI를 기술부채 해소에 쓰는 대신 품질 낮은 코드를 기존 문제 위에 더 쌓고 있다는 지적이다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-16",
-      "url": "https://news.hada.io/topic?id=39038"
-    },
-    {
-      "t": "AI 에이전트에게 '망상적' 프롬프트를 던져야 하는 이유",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 52,
-      "d": "학습 데이터가 보수적인 탓에 모델이 소극적으로 고치려 하므로, 과감한 대규모 리팩터링을 끌어내려면 일부러 과한 요구를 하라는 주장이다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-16",
-      "url": "https://news.hada.io/topic?id=39046"
-    },
-    {
-      "t": "메이커의 시간표 vs 에이전트의 시간표 — 코딩은 빨라졌는데 왜 더 바빠졌나",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 51,
-      "d": "에이전트가 하루 중 사람의 개입을 자주 요구해 집중 시간이 잘게 쪼개진다는 분석이다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-16",
-      "url": "https://news.hada.io/topic?id=39082"
-    },
-    {
-      "t": "AI 시대 스타트업이 뽑는 두 유형의 인재, 그리고 사라지는 중간층",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 49,
-      "d": "스스로 일을 만드는 AI 네이티브 인력과 깊은 도메인 전문가만 남고 중간 숙련층 채용이 줄고 있다는 관찰이다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-16",
-      "url": "https://news.hada.io/topic?id=39018"
-    },
-    {
       "t": "AI 시대에 웹어셈블리를 다시 주목해야 하는 이유",
       "c": "기술",
       "ci": "🤖",
@@ -33963,6 +33939,136 @@
       "fresh": "AI타임스",
       "date": "2026-12-16",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218522"
+    },
+    {
+      "t": "앤트로픽, 엔비디아 칩 구매용 170억 달러 차입 협상 — 골드만·아폴로·블랙스톤 주선 논의",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 88,
+      "d": "엔비디아가 올해 발표한 5,000억 달러 파트너십에서 나온 첫 실행 건으로, 앤트로픽에겐 6월 350억 달러 TPU 거래에 이은 올해 두 번째 칩 담보 금융이다. 금액은 확정 아닌 작업 숫자.",
+      "fresh": "Bloomberg",
+      "date": "2026-12-16",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/goldman-apollo-weigh-17-billion-chip-debt-deal-for-anthropic"
+    },
+    {
+      "t": "오픈AI, 맥을 직접 조작하는 음성 에이전트 '스카이다이브' 출시",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 68,
+      "d": "말로 지시하면 맥 화면을 대신 조작해주는 에이전트로 ChatGPT Plus 이상에 열렸고, 가장 빠른 설정은 월 500달러 Pro 등급에만 제공된다.",
+      "fresh": "AI Weekly",
+      "date": "2026-12-16",
+      "url": "https://aiweekly.co/ai-news-today/edition/2026-12-16"
+    },
+    {
+      "t": "리플릿, 오픈소스 코딩 에이전트 클라인 인수 — Apache 2.0 유지, ClinePass는 2027/1/15 종료",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 66,
+      "d": "전액 주식 약 1억 1,000만 달러 규모의 리플릿 최대 인수다. 오픈소스는 유지되지만 유료 ClinePass 구독·크레딧은 내년 1월 15일 끝나므로 쓰던 사람은 대체재를 정해야 한다.",
+      "fresh": "Tech Startups",
+      "date": "2026-12-16",
+      "url": "https://techstartups.com/2026/12/16/replit-acquires-ai-coding-rival-cline-for-around-110-million-paying-6-5-million-per-employee/"
+    },
+    {
+      "t": "앤트로픽, Arm을 모델 하드웨어 표준(MHS) 주요 공동개발사로 발표",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "1년간의 협업 끝에 Arm이 HHMI 재닐리아에 이어 MHS 공동개발 주체로 합류했다. AI 모델과 칩 설계를 맞추는 규격 쪽 움직임.",
+      "fresh": "Anthropic",
+      "date": "2026-12-16",
+      "url": "https://sixsixai.com/news/2026-12-16-ai-news/"
+    },
+    {
+      "t": "구글 딥마인드 '제미나이 디시전 2' — 답변 대신 확률을 돌려주는 특화 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "정형화된 질문에 문장 대신 확률값을 내놓도록 만든 모델로, 판단·예측을 수치로 받아 쓰려는 용도에 맞춰져 있다.",
+      "fresh": "Google DeepMind",
+      "date": "2026-12-17",
+      "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-17-2026-deepmind-ships-gemini-titanium-replit-buys-cline-and-samsung-4498"
+    },
+    {
+      "t": "네이버, AI 에이전트 서비스 '버드(eBird)' 출시",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "국내 사용자용 AI 에이전트 서비스로 네이버가 공개했다. 국산 에이전트 경쟁에 대형 플랫폼이 직접 들어온 사례.",
+      "fresh": "GeekNews",
+      "date": "2026-12-17",
+      "url": "https://ebird.ai/about/"
+    },
+    {
+      "t": "오픈AI, 100만 달러 현상 수학 문제를 풀었다고 주장",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 56,
+      "d": "상금이 걸린 미해결 수학 문제의 해를 모델이 찾아냈다는 주장으로, 검증 결과에 따라 추론 능력 평가가 달라질 수 있다.",
+      "fresh": "The Neuron",
+      "date": "2026-12-16",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/"
+    },
+    {
+      "t": "Clipy — 버그를 화면 녹화로 보여주면 AI 코딩 에이전트가 알아듣는 도구",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 54,
+      "d": "글로 설명하기 번거로운 버그를 영상으로 찍어 넘기면 에이전트가 재현 조건을 파악하도록 돕는다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-17",
+      "url": "https://github.com/clipy-recorder/clipy"
+    },
+    {
+      "t": "ACE Music V1 Flash — 노트북에서 최대 10분짜리 곡을 만드는 음악 생성 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 50,
+      "d": "서버 없이 개인 노트북에서 돌아가는 음악 생성 모델로, 긴 길이의 곡을 한 번에 뽑는 것을 목표로 한다.",
+      "fresh": "Hugging Face",
+      "date": "2026-12-17",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+    },
+    {
+      "t": "Baidu Unlimited-SVG — 이미지를 편집 가능한 SVG 코드로 바꾸는 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 48,
+      "d": "그림을 픽셀이 아니라 수정 가능한 벡터 코드로 변환해, 로고·아이콘 작업을 사람이 이어서 고칠 수 있게 한다.",
+      "fresh": "Hugging Face",
+      "date": "2026-12-17",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG"
+    },
+    {
+      "t": "구글 마젠타 리얼타임 3 — 사람 연주를 들으며 실시간으로 반주하는 AI",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 46,
+      "d": "연주를 입력으로 받아 지연 없이 함께 반주를 만들어내는 모델로, 합주 상황을 겨냥했다.",
+      "fresh": "Hugging Face",
+      "date": "2026-12-17",
+      "url": "https://huggingface.co/google/magenta-realtime-3"
+    },
+    {
+      "t": "360°-JEPA — 전방위 영상을 잠재 공간 예측만으로 이해하는 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 44,
+      "d": "픽셀 복원 대신 잠재 표현을 예측하는 방식으로 여러 시점의 360도 영상을 함께 다룬다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-17",
+      "url": "https://huggingface.co/papers"
+    },
+    {
+      "t": "AV-DuplexBench — 말이 겹치는 음성·영상 대화를 평가하는 벤치마크",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 42,
+      "d": "서로 동시에 말하는 상황까지 포함해 음성과 영상이 섞인 대화 모델의 상호작용 능력을 재도록 설계됐다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-17",
+      "url": "https://huggingface.co/papers"
     }
   ],
   "learn": [
