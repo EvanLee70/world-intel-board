@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 09:20",
+  "generated_at": "2026-12-16 10:45",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -1166,6 +1166,17 @@
       "fresh": "volatile",
       "date": "2026-12-04",
       "url": "https://www.bloomberg.com/news/articles/2026-12-03/anthropic-to-open-ai-lab-in-india-to-work-with-government"
+    },
+    {
+      "id": "anthropic-institute-43000-agents-8to1-scaling",
+      "t": "앤트로픽, 내부 AI 에이전트 4만 3,000개로 직원 5,300명의 8배…10월 산출물 70%가 '사람 1주일' 이상 과제",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 81,
+      "d": "앤트로픽 인스티튜트 보고서에 따르면 10월 기준 내부 플랫폼에서 동시 가동된 에이전트가 4만 3,000개로 직원 5,300명의 약 8배였고, 에이전트 작업시간은 1년 만에 약 500배 늘었다.",
+      "fresh": "volatile",
+      "date": "2026-12-16",
+      "url": "https://officechai.com/ai/anthropic-says-it-now-has-43000-ai-agents-and-5300-human-employees/"
     },
     {
       "id": "anthropic-ipo-anchor-nvidia-alphabet-10bn-each",
@@ -6327,6 +6338,17 @@
       "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926131741/de-ex99d1.htm"
     },
     {
+      "id": "defense-ma-record-744bn-dealogic-2026",
+      "t": "2026년 방산 M&A 744억 달러로 사상 최대…전년 400억 달러 대비 86% 급증",
+      "c": "경제",
+      "ci": "📉",
+      "s": 79,
+      "d": "딜로직 집계로 2026년 발표된 방산업계 M&A가 744억 달러에 달해 2025년 연간 400억 달러의 약 1.86배가 됐고, 드론·AI·자율무기·위성감시·사이버 기술기업이 주 인수 대상으로 꼽혔다.",
+      "fresh": "volatile",
+      "date": "2026-12-16",
+      "url": "https://1news.az/en/news/20261213132509119-FT-Defense-deal-volume-hits-a-record-74-4-billion-in-2026"
+    },
+    {
       "id": "defiance-antc-antq-2x-anthropic-etf",
       "t": "앤트로픽(ANT) 2배 레버리지·2배 인버스 ETF ANTC·ANTQ 나스닥 상장 — 11월 23일 거래 개시",
       "c": "경제",
@@ -7150,6 +7172,17 @@
       "fresh": "volatile",
       "date": "2026-12-13",
       "url": "https://www.bloomberg.com/news/articles/2026-12-13/emerging-market-rally-has-room-to-run-wall-street-banks-say"
+    },
+    {
+      "id": "emperador-luxury-wave-loro-piana-gucci-prada-fannie-mae",
+      "t": "엠페라도르 랜섬웨어, 로로피아나·구찌·프라다·브루넬로쿠치넬리·패니메이 유출 목록 등재",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 68,
+      "d": "네슬레에 8,000만 달러를 요구했던 엠페라도르가 12월 15일 LVMH 산하 로로피아나를 유출 사이트에 올려 직원 계정 5,899건과 30만 달러를 요구했고, 구찌·프라다·브루넬로쿠치넬리·패니메이도 같은 목록에 등재됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-16",
+      "url": "https://www.hookphish.com/blog/ransomware-group-emperador-hits-loro-piana/"
     },
     {
       "id": "enchem-rehabilitation-cb-2382bn-default",
@@ -10703,6 +10736,17 @@
       "fresh": "volatile",
       "date": "2026-11-16",
       "url": "https://straits.live/briefs/2026-11-16"
+    },
+    {
+      "id": "hormuz-tanker-mine-dec16-pourdastan-preemptive-threat",
+      "t": "호르무즈 동쪽서 유조선 기뢰 피격·화재…이란 장성 '미 함정 선제타격' 위협",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 76,
+      "d": "이란 육군이 12월 16일 호르무즈 해협 동쪽에서 유조선 1척이 기뢰에 맞아 화재로 항행 불능이 됐다고 밝혔고, 같은 날 푸르다스탄 장군은 미국이 해상봉쇄를 계속하면 미 함정에 선제타격할 수 있다고 위협했다.",
+      "fresh": "volatile",
+      "date": "2026-12-16",
+      "url": "https://tass.com/world/2236067"
     },
     {
       "id": "hormuz-three-tankers-mine-projectiles-nov21",
@@ -15675,6 +15719,17 @@
       "fresh": "volatile",
       "date": "2026-11-10",
       "url": "https://www.aljazeera.com/news/2026/11/7/casualties-reported-after-shooting-in-polands-krakow"
+    },
+    {
+      "id": "kroger-900-nashville-bengaluru-dol-perm-halt",
+      "t": "크로거, 내슈빌 약 900명 감원하며 인도 벵갈루루 대체인력 교육 요구…노동부는 영주권 신청 중단·형사조사",
+      "c": "사회",
+      "ci": "✊",
+      "s": 69,
+      "d": "크로거가 내슈빌 회계센터 약 900명을 감원하면서 퇴직금 조건으로 벵갈루루 글로벌역량센터와 딜로이트 대체인력 교육을 요구했고, 미 노동부는 12월 10일 크로거의 영주권(PERM) 신청을 중단하고 형사조사에 착수했다.",
+      "fresh": "volatile",
+      "date": "2026-12-16",
+      "url": "https://fox17.com/news/local/employees-kroger-to-lay-off-circa-900-nashville-workers-training-replacements-in-india"
     },
     {
       "id": "krw-1505-weakest-since-2009-nov18",
@@ -27744,6 +27799,17 @@
       "url": "https://www.trialfriend.com/fda-calendar/imsidolimab-generalized-pustular-psoriasis"
     },
     {
+      "id": "vanta-16pct-layoff-315-jobs-400m-arr",
+      "t": "반타, ARR 4억 달러 달성 직후 인력 16%·315명 감원…1인당 매출 30만→20만 3,000달러",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 74,
+      "d": "컴플라이언스 자동화 기업 반타가 연간반복매출 4억 달러를 찍은 직후 전체 인력의 16%인 315명 이상을 감원했고, CEO는 1인당 매출이 약 30만 달러에서 20만 3,000달러로 떨어진 것을 이유로 들었다.",
+      "fresh": "volatile",
+      "date": "2026-12-16",
+      "url": "https://theterminal.space/startups/vanta-layoffs-315-jobs-revenue-per-employee"
+    },
+    {
       "id": "var-energi-conocophillips-norway-4425m-ekofisk",
       "t": "바르에네르기, 코노코필립스 노르웨이 상류부문·영국 인프라 지분을 기업가치 44억 2,500만 달러에 인수 — 에코피스크 광구군·티사이드 터미널 포함",
       "c": "경제",
@@ -28501,6 +28567,17 @@
       "fresh": "volatile",
       "date": "2026-11-07",
       "url": "https://www.aljazeera.com/news/2026/11/6/yemeni-govt-forces-houthis-trade-blame-for-deadly-strikes-on-taiz-market"
+    },
+    {
+      "id": "yen-below-162-katayama-intervention-boj-dec18",
+      "t": "엔/달러 162엔 하회, 7월 공동개입 이후 최저…가타야마 '단호한 조치' 경고와 18일 BOJ 결정",
+      "c": "경제",
+      "ci": "📉",
+      "s": 88,
+      "d": "엔화가 12월 16일 이틀째 162엔을 밑돌아 7월 미·일 공동개입 이후 가장 약해졌고, 가타야마 재무상이 구두 개입 경고를 반복한 가운데 18일 BOJ가 1.25%→1.50% 인상을 96.8% 확률로 앞두고 있다.",
+      "fresh": "volatile",
+      "date": "2026-12-16",
+      "url": "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention"
     },
     {
       "id": "yeoksam-serial-arson-suspect-disclosed",
@@ -30108,7 +30185,7 @@
       "t": "유럽 방산 매출은 사상 최대(100대 기업 7,660억 달러)인데 라인메탈 현금전환율 전망은 40%에서 0% 턱걸이로 무너졌고 EU는 같은 주 수송 허가를 5일로 묶었다 — 2027년 변수가 수주에서 인도·허가로 옮겨갈 전망",
       "d": "SIPRI가 12월 9일 100대 방산기업 2025년 매출 7,660억 달러 사상 최대·유럽 27곳 전부 증가를 발표한 같은 주에, EU 이사회·의회는 군사 수송 허가를 평시 5역일·위기 48시간으로 묶는 규정에 잠정 합의했다. 한편 라인메탈은 박서 선수금이 2027년으로 밀려 현금전환율 전망이 0% 턱걸이로 떨어졌다. 병목이 예산이 아니라 인도·허가·현금흐름 쪽으로 옮겨갈 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.8
+      "strength": 0.9
     },
     {
       "t": "유럽 대러 조치가 국경·해상에서 국내 동원 역량으로 넘어가는 전환 전망",
@@ -31629,6 +31706,12 @@
       "strength": 1.0
     },
     {
+      "t": "오라클이 고객 선수금 133억 달러를 토해내는 같은 분기에 공급사한테서 157억 달러를 빌렸다 — AI 설비자금의 조달원이 '고객'에서 '공급사'로 바뀌며 다음 판정이 RPO가 아니라 선수금 잔액에서 날 전망",
+      "d": "오라클이 중국 AI 고객 계약 파기로 선수금 400억 달러의 33%인 133억 달러를 환불하게 된 같은 시점에, 약정 공급자금융 250억 달러의 63%에 해당하는 157억 달러를 엔비디아에서 조달했다. 설비자금의 조달원이 선불 고객에서 장비 공급사로 교체된 만큼, 다음 판정이 RPO 6,380억 달러가 아니라 선수금 잔액과 공급자금융 잔액의 교차에서 날 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.9
+    },
+    {
       "t": "8일 사이 경구 GLP-1 두 건이 모두 '2형 당뇨 적응증·월 25달러'로 승인됐다 — 다음 경쟁은 감량 폭이 아니라 같은 알약에 적응증을 몇 개까지 붙이는가에서 갈릴 전망",
       "d": "12월 2~3일 경구 세마글루타이드 25mg, 12월 11일 릴리 Foundayo(오르포글리프론)가 모두 2형 당뇨 적응증으로 승인되며 자가부담 월 25달러를 함께 제시했다. 가격점이 같아진 이상 다음 차별화가 적응증 적층과 PBM 커버 확대에서 날 가능성을 전망한다.",
       "conf": "중간",
@@ -32466,7 +32549,7 @@
       "t": "영국 10월 성장 정지와 물가 재가속이 같은 분기에 겹쳐 — 영란은행 12월 판단이 한쪽으로 정리되지 않을 전망",
       "d": "영란은행이 11월 5일 8-1로 4.00%까지 올리며 2027년 2분기 CPI 전망을 약 5%로 상향한 뒤, 10월 CPI는 3.6%로 1년 최고치에 올라갔고 10월 월간 GDP는 0.0%로 멈춰, 물가와 성장이 반대로 벌어진 상태에서 12월 결정이 만장일치로 정리되기 어려울 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.8
+      "strength": 0.9
     },
     {
       "t": "국부펀드가 영국 쇼핑센터 3곳을 무차입·무금융조달로 9억 파운드에 사들였다 — 비미국 방어자산 회전이 상장 주식에서 사모 실물자산으로 넓어지며 리테일 리츠의 NAV 할인 논쟁이 비교거래로 판정될 전망",
