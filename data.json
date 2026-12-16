@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 15:03",
+  "generated_at": "2026-12-16 16:26",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -539,6 +539,17 @@
       "fresh": "volatile",
       "date": "2026-11-14",
       "url": "https://coinpaper.com/38804/alibaba-and-tencent-lose-75-b-as-nvidia-crisis-sends-chinese-ai-stocks-down-nearly-20"
+    },
+    {
+      "id": "alkermes-alixorexton-vibrance3-ih-ess53",
+      "t": "알커미스 알릭소렉스톤, 특발성 과다수면 2상 성공 — ESS 위약 대비 5.3점 개선, 주가 12% 상승",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 80,
+      "d": "알커미스가 12월 16일 특발성 과다수면 환자 141명 대상 Vibrance-3 2상에서 알릭소렉스톤이 1·2차 평가변수를 모두 충족했다고 발표했고, 24mg 분할투여군이 ESS 위약 대비 5.3점·IHSS 8.5점 개선을 보였다.",
+      "fresh": "volatile",
+      "date": "2026-12-16",
+      "url": "https://investor.alkermes.com/news-releases/news-release-details/alkermes-announces-positive-topline-results-vibrance-3-phase-2"
     },
     {
       "id": "allstate-sec-filing-ai-cyberattack-nov18-outage",
@@ -11761,6 +11772,17 @@
       "url": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua"
     },
     {
+      "id": "indonesia-us-reciprocal-tariff-19to18-amendment",
+      "t": "인도네시아-미국 상호관세 19%→18% 수정합의 서명 — 섬유·신발 보호 목표, 발효 시점은 미공개",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 74,
+      "d": "인도네시아와 미국이 12월 15일 마이애미 G20 계기에 상호무역협정 수정안에 서명해 인도네시아산 상호관세를 19%에서 18%로 낮추기로 했으나, 무역부는 어떤 목표가 관철됐는지와 발효 시점을 공개하지 않았다.",
+      "fresh": "volatile",
+      "date": "2026-12-16",
+      "url": "https://en.antaranews.com/news/450251/indonesia-secures-us-market-access-through-trade-agreement-amendment"
+    },
+    {
       "id": "indonesia-vp-gibran-resigns-eligibility-dispute",
       "t": "인도네시아 부통령 지브란, 자격·학력 논란 속 사임…수하르토 이후 첫 임기 중 부통령 사임",
       "c": "국제",
@@ -17437,6 +17459,17 @@
       "url": "https://cryptobriefing.com/micron-35-billion-stock-buyback-december/"
     },
     {
+      "id": "micron-8high-hybrid-bonding-hbm-sample",
+      "t": "마이크론, 8단 하이브리드 본딩 HBM 샘플 개발·내부 품질 테스트 착수 — 실적 발표 하루 전",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 80,
+      "d": "ZDNet 보도에 따르면 마이크론이 DRAM 다이 2개씩 하이브리드 본딩으로 붙인 뒤 TCB로 쌓는 '2-2-2-2' 구조의 8단 HBM 샘플을 개발해 내부 품질 테스트에 들어갔고, 발표는 12월 17일 회계 1분기 실적 하루 전에 나왔다.",
+      "fresh": "volatile",
+      "date": "2026-12-16",
+      "url": "https://www.newsquawk.com/headlines/micron-mu-has-reportedly-developed-an-8-layer-hybrid-bonding-based-hbm-sample-and-has-begun-internal-quality-testing-zdnet-reports"
+    },
+    {
       "id": "micron-automotive-lpddr6-first-qualified-samples",
       "t": "마이크론, 업계 최초 차량용 LPDDR6 인증 샘플 출하…15패키지 2TB/s, LPDDR5X 대비 대역폭 80%↑",
       "c": "기술",
@@ -20295,6 +20328,17 @@
       "fresh": "volatile",
       "date": "2026-11-24",
       "url": "https://www.sciencedaily.com/news/"
+    },
+    {
+      "id": "omdia-dram-price-decline-2028-supply-overtake",
+      "t": "옴디아, D램 2028년 12% 하락·2029년 30% 하락 전망 — 삼성·SK 공급부족론과 정면 충돌",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 70,
+      "d": "옴디아가 D램 가격을 2026년 +32%·2027년 +30% 뒤 2028년 -12%·2029년 -30%로 전망하며 2028년부터 공급이 수요를 추월한다고 봤는데, 이는 2028~2030년까지 공급부족 지속을 보는 삼성전자·SK하이닉스 전망과 상반된다.",
+      "fresh": "volatile",
+      "date": "2026-12-16",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218518"
     },
     {
       "id": "omdia-idc-smartphone-below-1bn-2027-asp-636",
@@ -25060,6 +25104,17 @@
       "url": "https://www.gurufocus.com/news/9246208/synopsys-inc-snps-q4-2026-earnings-call-highlights-record-14-billion-backlog-and-39-revenue-surge-set-stage-for-strong-fy2027"
     },
     {
+      "id": "sysco-jetro-291bn-close-syy-holdings",
+      "t": "시스코, 제트로 레스토랑디포 291억 달러 인수 종결 — 신설 지주사로 12/17부터 SYY 거래",
+      "c": "경제",
+      "ci": "📉",
+      "s": 87,
+      "d": "시스코가 12월 16일 규제 승인 완료 후 제트로 레스토랑디포 인수를 종결했고, 현금 216억 달러와 주식 9,150만 주로 총 약 291억 달러, 신설 시스코홀딩스가 12월 17일부터 NYSE에서 SYY로 거래된다.",
+      "fresh": "volatile",
+      "date": "2026-12-16",
+      "url": "https://finance.yahoo.com/small-business/articles/sysco-completes-acquisition-jetro-restaurant-133000018.html"
+    },
+    {
       "id": "t2d-alzheimer-53pct-meta-40studies",
       "t": "2형 당뇨병, 알츠하이머 위험 53% 상승 — 12개국 40개 연구·2,710만 건 메타분석, 연 1,000명당 약 5명 신규 발생",
       "c": "과학",
@@ -27117,6 +27172,17 @@
       "url": "https://www.etoday.co.kr/news/view/2644166"
     },
     {
+      "id": "us-dec-flash-composite-pmi-513-nine-month-low",
+      "t": "미국 12월 플래시 종합 PMI 51.3 — 9개월 최저, 공장 산출 1년 반 만에 첫 감소",
+      "c": "경제",
+      "ci": "📉",
+      "s": 90,
+      "d": "S&P글로벌 12월 16일 발표 미국 12월 플래시 종합 PMI가 11월 53.7에서 51.3으로 떨어져 3월 이후 최저를 기록했고, 서비스업 51.7·제조업 52.2 모두 예상을 2~3포인트 밑돌며 공장 산출이 1년 반 만에 처음 감소했다.",
+      "fresh": "volatile",
+      "date": "2026-12-16",
+      "url": "https://stockanalysis.com/news/sp-global-flash-us-pmi-december-2026/"
+    },
+    {
       "id": "us-dec2026-warn-408-notices-36607-jobs",
       "t": "미국 12월 감원 집계 — WARN 408건·36,607명 예고, 12월 발표만 74건·10,294명",
       "c": "사회",
@@ -29091,7 +29157,7 @@
       "t": "메디케이드 근로요건이 집행 유예와 법원 금지로 미확정인 채 2027년으로 넘어가고 양원을 장악한 민주당이 ACA 보조금 복원을 최소 요구로 건 국면, 2027년 의료 입법은 메디케어 확대가 아니라 '되돌리기' 범위에서 먼저 결판날 전망",
       "d": "CMS의 메디케이드 근로요건 집행 6개월 유예(2027년 7월 1일)와 보스턴 연방법원의 '의료적 취약' 축소 정의 집행 금지로 적용 범위가 미확정인 상태에서, 트럼프의 '조합 가능' 발언과 민주당의 ACA 보조금 복원·메디케이드 삭감 되돌리기 요구가 만나 2027년 1월 의회 개회가 공통 판정 시점이 될 가능성을 전망한다.",
       "conf": "낮음~중간",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "2027년 반도체 매출 +65% 전망과 스마트폰 출하 10억 대 붕괴 전망이 같은 주에 나왔다 — 맞춤형 가속기 출하량이 GPU를 처음 추월하면서, 판정 지점이 '금액 성장'이 아니라 품목별 수량 공시로 옮겨갈 전망",
@@ -31035,7 +31101,7 @@
       "t": "이틀 사이 KEV에 오른 두 취약점이 모두 CWE-863 권한부여 오류이고 모두 관리·백업 평면이어서 — 연방 조치 기한이 등재 후 2주 이내로 압축되고 '패치 완료'가 사고 종결로 인정되지 않는 쪽으로 옮겨갈 전망",
       "d": "Azure API Management의 CVE-2026-139934(CVSS 9.8, 기한 12월 7일)와 아크로니스 백업 플러그인의 CVE-2026-87887(기한 12월 17일)이 12월 3~4일 이틀 사이 CISA KEV에 등재됐다. 둘 다 CWE-863 권한부여 오류로 인증 없이 관리 작업과 시크릿에 도달하는 구조여서, 대응의 초점이 패치 적용에서 노출 기간 중 유출된 자격증명 교체로 옮겨갈 전망이다.",
       "conf": "중간",
-      "strength": 0.7
+      "strength": 0.8
     },
     {
       "t": "같은 날 KEV에 오른 두 건이 모두 서버가 아니라 애플리케이션·개발 계층이고 패치는 이미 나와 있었다 — KEV 대응의 병목이 '패치 배포'에서 '노출 자산 식별'로 옮겨갈 전망",
@@ -31366,6 +31432,12 @@
       "d": "서울 집합건물 매도자의 60세 이상 비중이 2010년 통계 이래 처음 40%를 넘었고(40.6%), 같은 주 가계금융복지조사에서 순자산 상위 20%의 점유율은 65.5%·실물자산 연평균 증가율 6.1%로 나왔으며, 장래인구추계는 생산연령인구 51.9% 감소를 제시했다.",
       "conf": "중간",
       "strength": 0.9
+    },
+    {
+      "t": "같은 날 한은은 영업이익률 역대 최고 18.2%를, 금감원은 부실징후기업 17년 최다 308곳을 발표했다 — 다음 판정이 거시지표가 아니라 부동산업 2금융권의 2027년 대손에서 먼저 날 전망",
+      "d": "한국은행 3분기 기업경영분석은 매출액영업이익률 18.2%·부채비율 80.5%로 둘 다 역대 기록인데 반도체 2사를 빼면 제조업은 5.4%이고, 같은 날 금감원 신용위험평가는 부실징후기업 308곳으로 금융위기 이후 최다에 증가분 절반가량이 부동산업이었다. 두 통계가 서로 다른 모집단을 보고 있어 판정이 평균값이 아니라 업종·금융권역별 대손에서 날 것으로 전망한다.",
+      "conf": "중간",
+      "strength": 0.6
     },
     {
       "t": "18년 멈춰 있던 정비구역이 '선급금 없는 분양수입금 연동' 조건으로 풀렸다 — 12월 임시국회 주택공급 입법의 효과가 수주 건수가 아니라 대금 구조에서 먼저 측정될 전망",
@@ -33398,146 +33470,6 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-coreweave-073607928.html"
     },
     {
-      "t": "구글 '안티그래비티', SSD 수명 단축 오류 수정 — 3시간 반 동안 287GB 기록",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "에이전트 개발환경이 과도한 디스크 쓰기를 일으켜 SSD 수명을 깎던 버그를 고쳤다. 로컬 에이전트의 자원 부작용 사례.",
-      "fresh": "AI타임스",
-      "date": "2026-12-16",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218519"
-    },
-    {
-      "t": "Baidu Unlimited-SVG — 이미지를 편집 가능한 SVG 코드로 바꾸는 모델",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 55,
-      "d": "비트맵을 손으로 고칠 수 있는 벡터 코드로 변환해, 디자인 결과물을 그대로 수정·재사용할 수 있게 한다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-16",
-      "url": "https://huggingface.co/baidu/Unlimited-SVG"
-    },
-    {
-      "t": "Google Magenta RealTime 3 — 사람 연주를 들으며 실시간 반주하는 모델",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 52,
-      "d": "입력 연주에 맞춰 지연 없이 반주를 생성하는 실시간 음악 모델로, 합주 상황을 전제로 설계됐다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-16",
-      "url": "https://news.hada.io/topic?id=25320"
-    },
-    {
-      "t": "Touch in the Loop — 촉각을 섞어 접촉이 많은 조작을 학습하는 월드·행동 모델",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 50,
-      "d": "시각만으로는 놓치는 접촉 정보를 촉각 피드백으로 보완해 로봇의 정밀 조작 성공률을 끌어올리는 계층적 모델이다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-16",
-      "url": "https://huggingface.co/papers/2612.13532"
-    },
-    {
-      "t": "AI가 기여할 과학 분야를 골라내는 연구 — '어디에 쓸 것인가'의 지도",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 48,
-      "d": "AI와 과학 분야의 유망한 접점을 체계적으로 찾아낸 연구로, 연구 자원 배분의 근거로 쓰일 수 있다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-16",
-      "url": "https://huggingface.co/papers/2612.23625"
-    },
-    {
-      "t": "Edge-Expert VLA — 여러 시점 영상을 적은 비용으로 합치는 시각·언어·행동 모델",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 45,
-      "d": "다중 카메라 입력을 효율적으로 통합해 엣지 환경에서도 돌아가는 체화형 AI 구조를 제안한다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-16",
-      "url": "https://huggingface.co/papers/2612.15996"
-    },
-    {
-      "t": "TileStream — 녹화본과 실시간 영상을 같은 모델로 이해하는 코덱 기반 구조",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 43,
-      "d": "코덱 정보를 활용해 오프라인 영상과 스트리밍 영상을 하나의 모델로 처리하는 영상 이해 모델이다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-16",
-      "url": "https://huggingface.co/papers/2612.24502"
-    },
-    {
-      "t": "구글 딥마인드 '제미나이 디시전 2' 공개 — 답변 대신 확률값을 돌려주는 모델, 100만 토큰당 0.10달러",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 74,
-      "d": "구조화된 질문에 문장이 아니라 확률을 반환하는 특화 모델. 텍스트·이미지·음성·영상 라우팅용이며 입력 100만 토큰당 0.10달러로 책정됐다.",
-      "fresh": "Google DeepMind",
-      "date": "2026-12-16",
-      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/"
-    },
-    {
-      "t": "구글 딥마인드 '리리아 4' — 사용자 녹음을 중심에 두고 곡을 만들고 특정 구간·악기 트랙만 다시 쓰는 음악 모델",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 68,
-      "d": "타임스탬프 곡 구성안을 먼저 짜고 생성하며, 손대지 않은 구간은 그대로 보존한다. 48kHz 출력, 구간 재작성·스템 교체·장르 전환을 지원하고 Flow Music·AI Studio·Gemini API·Gemini에서 쓸 수 있다.",
-      "fresh": "Google DeepMind",
-      "date": "2026-12-16",
-      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/"
-    },
-    {
-      "t": "앤트로픽 '클로드 코드 보이스' 베타 — 코딩 작업을 말로 설명해 지시",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 66,
-      "d": "음성으로 코딩 작업을 기술하면 처리하는 기능으로 Pro·Max·Ultra·Team 요금제에 베타로 열렸다.",
-      "fresh": "Anthropic",
-      "date": "2026-12-16",
-      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/"
-    },
-    {
-      "t": "구글, AI 사용 실태 공개 — 과학자는 주 8시간 절약, 일반 대화 10건 중 9건은 업무와 무관",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 65,
-      "d": "AI를 쓰는 과학자는 주당 평균 8시간을 아꼈지만 일반 사용자 대화의 90%는 업무와 관련이 없었다. 생산성 효과가 직군별로 크게 갈린다는 자체 집계다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-16",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218524"
-    },
-    {
-      "t": "플로리다 법무장관, 메타 '뮤즈' AI 에이전트 데이터 수집에 소환장 — 개인 메시지 접근·보관 의혹",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 64,
-      "d": "개인용 AI 에이전트가 기기 권한만으로 비공개 메시지에 닿는 문제를 주 정부가 조사 단계로 끌어올렸다. 에이전트 제품의 권한 설계가 규제 대상이 되는 첫 사례군이다.",
-      "fresh": "The Neuron",
-      "date": "2026-12-16",
-      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/"
-    },
-    {
-      "t": "오픈AI 기업 도입 보고서 — 선도 조직은 브라우저·컴퓨터 조작 에이전트를 7배 더 쓴다",
-      "c": "산업",
-      "ci": "🤖",
-      "s": 63,
-      "d": "일반 기업의 AI 사용량은 1년 새 2배 넘게 늘었지만, 상위 조직과의 격차는 '에이전트에게 화면을 맡기는가'에서 벌어졌다.",
-      "fresh": "OpenAI",
-      "date": "2026-12-16",
-      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/"
-    },
-    {
-      "t": "360°-JEPA — 복원 없이 잠재공간 예측만으로 학습하는 자기지도 모델, HF 데일리 1위(169표)",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "출력을 픽셀로 되살리지 않고 잠재 표현만 맞히도록 학습한다. 12월 16일 허깅페이스 데일리 페이퍼 1위.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-16",
-      "url": "https://huggingface.co/papers/2612.22573"
-    },
-    {
       "t": "Just-in-Time Worlds — 에이전트가 가는 곳에서만 세계를 넓히는 월드 모델",
       "c": "기술",
       "ci": "🤖",
@@ -33596,6 +33528,146 @@
       "fresh": "GeekNews",
       "date": "2026-12-16",
       "url": "https://writing.nikunjk.com/p/the-amplification-gap"
+    },
+    {
+      "t": "오픈AI '닷츠' 이메일 에이전트 — 사용자 대신 외부에 메일 보내고 답장 받아 후속 업무까지",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "초안 작성이 아니라 발송·수신·후속 처리까지 맡는 에이전트로, 서울 성수에 12월 20일까지 체험 팝업도 열었다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-16",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218503"
+    },
+    {
+      "t": "구글, 제미나이 '컴퓨터 사용' 무료 개방 — 한국 포함 4개국으로 맥 조작 기능 확대",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 74,
+      "d": "맥 화면을 직접 조작하는 기능을 한국 등 4개국에서 무료로 풀어, 유료 구독 전용이던 오픈AI 스카이다이브와 정면으로 붙는다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-16",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218505"
+    },
+    {
+      "t": "메타 '뮤즈' 윈도우 앱 출시 — PC를 직접 조작하는 개인용 에이전트",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 68,
+      "d": "맥 중심이던 컴퓨터 조작 에이전트 경쟁이 윈도우로 넘어왔다. 설치 기반이 가장 큰 OS라 확산 속도가 변수다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-16",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218506"
+    },
+    {
+      "t": "엔비디아 '디시전' 모델 공개 — 80억 파라미터로 의사결정 한 건을 약 0.018초에 처리",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 70,
+      "d": "대형 추론모델 대신 작은 모델로 실시간 판단을 돌리는 쪽. 광고 입찰·추천처럼 지연이 돈인 영역을 겨냥한다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-16",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218520"
+    },
+    {
+      "t": "GPT-6 기반 보안 모델, 첫 공격이 막히면 실시간으로 공격 방식을 바꾼다",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 66,
+      "d": "모의 침투에서 초기 경로가 실패하면 스스로 수법을 교체한다는 보고. 방어 쪽 탐지 규칙의 전제가 흔들린다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-16",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218523"
+    },
+    {
+      "t": "오픈AI, 연방·국제 AI 규제기구 신설 제안",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 64,
+      "d": "자사 모델을 규율할 공적 감독기구를 직접 제안했다. 규제 설계에 선제적으로 올라타려는 움직임으로 읽힌다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-16",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218525"
+    },
+    {
+      "t": "딥시크, '재귀적 자기개선' 공식 목표로 천명",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 63,
+      "d": "AI가 AI를 개선하는 경로를 중국 업체가 공개 목표로 내걸었다. 앤트로픽의 같은 주장과 경쟁 구도가 생긴다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-16",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218521"
+    },
+    {
+      "t": "구글 'Flow' 영상 에이전트 — 최대 60초 영상의 기획부터 편집까지 자동화",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "컷 구성과 편집까지 한 번에 돌린다. 짧은 광고·소셜 영상 외주 단가에 직접 압력이 된다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-16",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218526"
+    },
+    {
+      "t": "PostHog, MCP 서버 버그로 시작된 침해 사고 경위 공개 — 12월 6일 내부 서비스 접근",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 61,
+      "d": "에이전트 연결용 MCP 서버가 침투 경로가 됐다. MCP를 붙인 조직이면 권한 범위를 당장 점검할 근거다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-16",
+      "url": "https://news.hada.io/topic?id=38856"
+    },
+    {
+      "t": "ACE Music V1 Flash — 노트북에서 최대 10분짜리 노래를 만드는 음악 생성 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "텍스트 설명과 가사만으로 곡을 만들고, 서버 없이 로컬에서 돌아간다는 점이 차별점이다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-16",
+      "url": "https://news.hada.io/topic?id=39081"
+    },
+    {
+      "t": "Clipy — 버그를 화면 녹화로 보여주면 코딩 에이전트가 이해하는 형태로 바꿔주는 도구",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 55,
+      "d": "말로 설명하기 어려운 재현 절차를 녹화로 넘긴다. 버그 리포트 작성 시간을 줄이는 쪽 접근.",
+      "fresh": "GeekNews",
+      "date": "2026-12-16",
+      "url": "https://news.hada.io/topic?id=39079"
+    },
+    {
+      "t": "'AI 에이전트에게 망상적 프롬프트를 던져야 하는 이유' — 코드 26만 줄 삭제·속도 8배 사례",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 52,
+      "d": "불가능해 보이는 목표를 먼저 주문했더니 대규모 정리와 성능 개선이 나왔다는 실무 기록.",
+      "fresh": "GeekNews",
+      "date": "2026-12-16",
+      "url": "https://news.hada.io/topic?id=39046"
+    },
+    {
+      "t": "CertMem — '확실한 답'만 남겨 LLM 에이전트의 장기 기억을 신뢰 가능하게 만드는 방법",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 54,
+      "d": "기억을 많이 쌓는 대신 확실한 것만 남긴다. 에이전트가 과거 오답을 사실처럼 재사용하는 문제를 겨냥한다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-16",
+      "url": "https://huggingface.co/papers/2612.24625"
+    },
+    {
+      "t": "Anneal — 1인칭 영상 하나에서 손 자세·카메라 궤적·행동 언어를 한 모델로 뽑아내는 월드 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 50,
+      "d": "따로 돌리던 세 가지 추정을 한 모델로 합쳤다. 로봇 손 조작 학습 데이터를 영상에서 만드는 경로다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-16",
+      "url": "https://huggingface.co/papers/2612.24835"
     }
   ],
   "learn": [
@@ -34644,18 +34716,6 @@
       "url": "https://github.com/exo-explore/exo"
     },
     {
-      "t": "skills — 코딩 에이전트에게 작업 규칙을 파일로 알려주는 스킬 묶음",
-      "vendor": "기타",
-      "type": "Skill",
-      "ci": "🤖",
-      "s": 58,
-      "d": "모호한 요구를 에이전트가 따라갈 수 있는 지시문으로 바꿔 두는 스킬 모음집.",
-      "content": "타입스크립트 교육으로 알려진 맷 포콕이 자신이 실제로 쓰는 에이전트 지시문(.agents 디렉터리)을 그대로 공개한 저장소입니다. 각 스킬은 '테스트를 먼저 쓴다', '명세를 먼저 확정한다' 같은 작업 규칙을 마크다운 파일 하나로 적어 둔 것이고, 클로드 코드나 커서 같은 코딩 에이전트가 그 파일을 읽고 같은 절차를 반복합니다. 매번 같은 설명을 다시 입력하지 않으려는 사람에게 쓸모가 있고, 스킬 파일이 어떻게 생겼는지 보는 예제로도 좋습니다. 다만 내용이 소프트웨어 개발 작업 전제로 쓰여 있어 코드를 다루지 않으면 바로 적용할 곳이 적습니다. 난이도: 개발자용. 라이선스: MIT. GitHub 별 343007개, 최근 갱신 2026-12-08 (2026-12-09 확인).",
-      "fresh": "GitHub",
-      "date": "2026-12-09",
-      "url": "https://github.com/mattpocock/skills"
-    },
-    {
       "t": "nanobot — 내 PC에서 돌아가는 가벼운 개인 AI 에이전트",
       "vendor": "기타",
       "type": "로컬AI",
@@ -35398,6 +35458,18 @@
       "fresh": "GitHub",
       "date": "2026-12-16",
       "url": "https://github.com/e2b-dev/E2B"
+    },
+    {
+      "t": "unslop-anything — AI가 만든 티가 나는 화면을 찾아 고쳐주는 에이전트 스킬",
+      "vendor": "Claude",
+      "type": "Skill",
+      "ci": "🤖",
+      "s": 68,
+      "d": "AI로 만든 앱·웹의 '기계가 만든 듯한' 디자인을 찾아내 고치도록 지시하는 클로드 코드용 스킬.",
+      "content": "AI에게 앱이나 웹사이트를 만들게 하면 글꼴, 여백, 문구가 어딘가 획일적인 '티'가 나는데, 이 스킬은 그런 부분을 찾아내 고치라고 지시하는 규칙 묶음입니다. 클로드 코드에 스킬로 설치하면 '화면을 점검해 달라'는 한 마디로 색·간격·문구·접근성 문제를 순서대로 짚어 줍니다. 리액트 네이티브, 플러터, 스위프트UI, 웹 등 화면을 다루는 코드면 종류를 가리지 않습니다. 주의할 점은 코드를 직접 고치는 도구라 결과를 사람이 확인해야 하고, 디자인 취향이 섞인 판단이라 모든 수정안을 그대로 받아들일 필요는 없다는 것입니다. 난이도: 중급. 라이선스: MIT. GitHub 별 3981개, 최근 갱신 2026-12-16 (2026-12-16 확인).",
+      "fresh": "GitHub",
+      "date": "2026-12-16",
+      "url": "https://github.com/erkamyaman/unslop-anything"
     }
   ]
 }
