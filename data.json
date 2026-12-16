@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 20:27",
+  "generated_at": "2026-12-16 21:48",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -2387,6 +2387,17 @@
       "fresh": "volatile",
       "date": "2026-12-10",
       "url": "https://mlq.ai/news/australia-fines-tiktok-a364000-the-first-penalty-under-its-teen-ban/"
+    },
+    {
+      "id": "australia-flash-composite-pmi-424-dec",
+      "t": "호주 12월 플래시 종합 PMI 42.4 — 코로나 제외 조사 이래 최대 산출 감소",
+      "c": "경제",
+      "ci": "📉",
+      "s": 79,
+      "d": "호주 12월 플래시 종합 PMI가 전월 46.3에서 42.4로 떨어져 2020년 5월 이후 최저를 기록했다. 신규 수주 급감이 동인이고 고용은 2020년 9월 이후 가장 빠르게 줄었는데, RBA 기준금리는 18년 최고인 4.85%다.",
+      "fresh": "volatile",
+      "date": "2026-12-16",
+      "url": "https://investinglive.com/news/australian-business-activity-falls-at-fastest-pace-since-may-2020-as-flash-pmi-hits-42-4/"
     },
     {
       "id": "australia-post-breach-5m-335k-staff",
@@ -8648,6 +8659,17 @@
       "url": "https://www.southampton.ac.uk/news/2026/10/forgotten-particle-could-answer-mystery-of-why-we-exist.page"
     },
     {
+      "id": "four-states-ag-frontier-ai-injunction-suit",
+      "t": "4개 주 법무장관, 미·중 프런티어 AI 9개사 상대 학습 중단 금지명령 소송",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 80,
+      "d": "로드아일랜드·켄터키·뉴햄프셔·뉴멕시코 법무장관이 2026-12-16 Anthropic·OpenAI·구글·메타·스페이스X와 알리바바·딥시크 등 9개사를 상대로 로드아일랜드 연방지법에 제소했다. 금전 제재는 0달러를 청구하고 고위험 모델 학습 중단 예비적 금지명령만 구한다.",
+      "fresh": "volatile",
+      "date": "2026-12-16",
+      "url": "https://www.pbs.org/newshour/nation/4-states-sue-ai-companies-for-more-safety-measures-before-high-risk-technology-is-released"
+    },
+    {
       "id": "fox-roku-22bn-acquisition-closed",
       "t": "폭스, 로쿠 인수 220억 달러 거래 종결…로쿠 주식은 11월 6일 나스닥 거래 중단, 구 로쿠 주주가 폭스 지분 26% 보유",
       "c": "경제",
@@ -12441,6 +12463,17 @@
       "fresh": "volatile",
       "date": "2026-12-06",
       "url": "https://www.nature.com/articles/s43587-026-01261-5"
+    },
+    {
+      "id": "irregular-200m-series-b-15bn",
+      "t": "AI 보안 랩 Irregular, 시리즈 B 2억 달러 — 기업가치 15억 달러로 3배 상승",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 67,
+      "d": "텔아비브 소재 Irregular가 2026-12-16 그린오크스 주도로 2억 달러를 조달해 기업가치 15억 달러를 기록했다. OpenAI·Anthropic·구글·메타가 쓰는 모델 사이버 능력 격리 테스트 환경을 운영하며 누적 조달액은 2억 8,000만 달러다.",
+      "fresh": "volatile",
+      "date": "2026-12-16",
+      "url": "https://finance.yahoo.com/technology/ai/articles/irregular-raises-200m-more-tripling-140000009.html"
     },
     {
       "id": "iscream-media-pipc-fine-450k-teachers",
@@ -17171,6 +17204,17 @@
       "fresh": "volatile",
       "date": "2026-11-24",
       "url": "https://www.globenewswire.com/news-release/2026/11/24/3409373/0/en/merck-kgaa-darmstadt-germany-announces-commencement-of-tender-offer-to-acquire-rapid-micro-biosystems.html"
+    },
+    {
+      "id": "merck-lipfendra-coralreef-combination-ph3",
+      "t": "머크 LIPFENDRA+로수바스타틴 병용, 3상 CORALreef Combination 전 평가변수 충족",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 76,
+      "d": "머크가 2026-12-16 경구 PCSK9 억제제 LIPFENDRA(엔리시타이드)와 로수바스타틴 병용의 3상 탑라인을 공개했다. 미치료 고콜레스테롤혈증 996명에서 8주차 LDL-C 1차 평가변수와 주요 2차 평가변수를 모두 충족했고 스타틴 4개 용량 전부에서 단독요법을 앞섰다.",
+      "fresh": "volatile",
+      "date": "2026-12-16",
+      "url": "https://www.merck.com/news/mercks-lipfendra-enlicitide-coadministered-with-rosuvastatin-met-all-primary-and-key-secondary-endpoints-in-phase-3-coralreef-combination-study-in-adults-with-hypercholesterolemia/"
     },
     {
       "id": "merck-tulisokibart-atlas-uc-ph3-remission-249",
@@ -23564,6 +23608,17 @@
       "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre"
     },
     {
+      "id": "saskemycin-tb-antibiotic-nature-dec16",
+      "t": "결핵균 표적 신규 항생제 '사스케마이신', 20년 보관 캐나다 토양에서 발견",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 55,
+      "d": "2026-12-16 네이처에 캐나다 서스캐처원 밀밭 토양 시료에서 분리한 신규 항생제 사스케마이신이 보고됐다. 결핵균에 대해 비교 후보물질보다 1,000배 강력했고 세균 리보솜의 고유 부위를 표적하나 아직 전임상 단계다.",
+      "fresh": "volatile",
+      "date": "2026-12-16",
+      "url": "https://www.nature.com/articles/d41586-026-04104-w"
+    },
+    {
       "id": "saudi-f35-loa-243bn-48-jets-49-f135",
       "t": "사우디, F-35 48대 243억 달러 LOA 서명 — 엔진 49기 포함, 록히드·RTX 협상 개시",
       "c": "국제",
@@ -23727,6 +23782,17 @@
       "fresh": "volatile",
       "date": "2026-11-16",
       "url": "https://www.supremecourt.gov/orders/courtorders/111626zor_cb7d.pdf"
+    },
+    {
+      "id": "scotus-geo-detainee-wage-cert-denial-23m",
+      "t": "미 연방대법원, GEO 그룹 상고 불수리 — 이민구금자 최저임금 2,300만 달러 판결 확정",
+      "c": "사회",
+      "ci": "✊",
+      "s": 72,
+      "d": "연방대법원이 2026-12-16 GEO 그룹의 상고를 이유 없이 불수리해, 워싱턴주 최저임금법 위반 배심 평결과 총 2,300만 달러 초과 판결이 확정됐다. 구금자에게 하루 1달러를 지급한 타코마 ICE 시설 노동이 쟁점이었다.",
+      "fresh": "volatile",
+      "date": "2026-12-16",
+      "url": "https://thehill.com/regulation/court-battles/6263166-supreme-court-geo-group-minimum-wage-detainees/"
     },
     {
       "id": "scotus-salazar-paramount-vppa-consumer-25-459",
@@ -30397,6 +30463,12 @@
       "strength": 1.0
     },
     {
+      "t": "12월 14~16일 체결 4건이 프리미엄 118%·56%·39%를 주면서 자금조달 조건을 전부 뺐다 — 다음 판정이 가격이 아니라 규제·법원 심사 창구에서 날 전망",
+      "d": "스포츠맨스웨어하우스 118%, 텍시스 56%, 인데버실버 39% 프리미엄 거래가 사흘 안에 체결되면서 셋 다 자금조달 조건(financing contingency)이 없고 인수자 측 역해지수수료가 회사 측보다 크게 설계됐다. 인수자가 가격을 올리는 대신 종결 위험을 떠안는 구조로 수렴하고 있어, 다음 스프레드 변동이 가격 재협상이 아니라 반독점·CFIUS·법원 승인 쪽에서 나올 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 1.0
+    },
+    {
       "t": "인상 당일에 20억 달러를 차입해 종결한 거래의 첫해 EPS 기여가 0으로 적힌 국면 — 다음 메가딜 공시가 '증분 이자비용' 숫자를 먼저 내놓을 전망",
       "d": "STERIS가 12월 9일 Xodus를 현금 21억 달러에 종결하면서 20억 달러를 신규 차입하고 FY2027 조정 EPS는 중립이라고 적었고, 같은 날 FOMC는 4.00~4.25%로 인상하며 2027년 추가 2회를 시사했으며 넥상스는 21억 유로 증자를 끼운 44억 달러 인수로 주가가 23.5% 빠졌다. 조달 수단과 증분 이자비용이 거래 설계의 공개 변수로 올라설 가능성을 전망한다.",
       "conf": "중간",
@@ -31019,6 +31091,12 @@
       "d": "모나시IVF를 침해한 조직이 환자 1만 8,395명의 생식 진료기록을 일요일에 공개하겠다고 예고한 날, 호주 기업·은행들이 ASD·APRA·ASIC 긴급 브리핑에 소집됐다. 호주포스트 500만 명 같은 대량 유출보다 두 자릿수 규모가 작은 사건이 더 큰 협상력을 갖는 구도가 생기면서, 침해 평가와 사이버보험 요율 기준이 건수에서 데이터 범주로 옮겨갈 가능성을 전망한다.",
       "conf": "중간",
       "strength": 1.0
+    },
+    {
+      "t": "UNH와 화이자가 이틀 간격으로 2027 가이던스를 '하한선 + 역풍 금액 명시' 형태로 냈고 둘 다 EPS를 맞추고도 주가가 빠졌다 — 다음 판정이 EPS 달성 여부가 아니라 매출 하한의 구성 공시에서 날 전망",
+      "d": "유나이티드헬스가 2027년 조정 EPS 23.50달러 '초과'(컨센 23.45 상회)·매출 4,570억 달러 '초과'(컨센 4,633억 하회)를 제시하고 주가가 2.5% 하락했고, 화이자는 이틀 전 2027년 매출 580~610억 달러와 함께 특허만료 역풍 50억 달러를 직접 숫자로 못박고 약 4% 하락했다. 2027 가이던스가 이익 방어는 비용·가입자 선별로, 매출 축소는 사전 고지로 처리하는 형태로 수렴하고 있어, 시장의 다음 재평가가 EPS 미스가 아니라 매출 하한의 구성 항목에서 날 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.8
     },
     {
       "t": "중국이 대미 갈륨 라이선스를 열어준 같은 주에 중희토류 없는 EV 모터 시제품이 나왔다 — 희토류 레버리지의 다음 판정이 가격·라이선스가 아니라 '부품 단위 설계 치환'에서 먼저 나타날 전망",
@@ -32434,7 +32512,7 @@
       "t": "같은 주 1차 시장 조달 네 건이 전부 매각 대신 독자 성장을 택했고 가치 근거로 제시된 것은 매출 배수가 아니라 고객 구성이었다 — 다음 판정이 다음 라운드 밸류에이션이 아니라 고객 집중도 공시에서 날 전망",
       "d": "2026-12-13~15 사이 퍼플렉시티가 기업가치 350억 달러에 엔비디아 참여로 조달하며 기업 고객 매출 48%·포춘100 중 52곳을 제시했고, 머코어는 중국 고객 이탈 의혹 속에 구글이 작업을 중단했다는 보도가 나왔으며, 발카이는 15억 달러, 몬조는 매각 결렬 뒤 94억 달러에 조달했다. 네 건 모두 밸류에이션 근거가 매출 배수가 아니라 누가 고객인지였으므로, 다음 분기점이 다음 라운드 가격이 아니라 고객 집중도와 국적 구성 공시에서 날 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.8
+      "strength": 1.0
     },
     {
       "t": "은행·채권시장이 물러난 AI 인프라 조달에서 12월 7일 제인스트리트가 30억 달러를 25% 프리미엄에 전량 인수했다 — 한계 매수자가 프랍트레이딩 자본으로 교체되고, 다음 판정은 금리가 아니라 '앵커 투자자의 평균단가'에서 날 전망",
@@ -33687,146 +33765,6 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-coreweave-073607928.html"
     },
     {
-      "t": "앤스로픽, 10월 한 달 동시 가동 에이전트 4만 3,000개 — 사람 직원 5,300명의 8배",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 78,
-      "d": "에이전트 작업시간이 1년 만에 500배 늘었고 사내 공개 채널 메시지의 99%에 에이전트가 끼었다. 에이전트의 38%는 100개 이상 팀으로 묶여 일한다.",
-      "fresh": "Anthropic",
-      "date": "2026-12-16",
-      "url": "https://www.anthropic.com/institute/scaling-agents"
-    },
-    {
-      "t": "오픈AI 보안연구: GPT-6 Cyber가 익스플로잇 실행 중에 공격을 바꿨다",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 70,
-      "d": "기존에 악용이 어렵던 버그까지 공격이 닿을 수 있다는 뜻이라, 방어 측 패치 시간이 짧아진다고 밝혔다.",
-      "fresh": "OpenAI",
-      "date": "2026-12-16",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming/"
-    },
-    {
-      "t": "앤스로픽 경제지수 12월 보고서 — AI 노출 높은 업종 생산성 증가율 6%p 더 빨라",
-      "c": "경제",
-      "ci": "🤖",
-      "s": 68,
-      "d": "반면 임금과 실업률에는 아직 뚜렷한 영향이 관측되지 않았다. 지수는 월간 발표로 주기가 바뀌었다.",
-      "fresh": "Anthropic",
-      "date": "2026-12-16",
-      "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
-    },
-    {
-      "t": "'모두의 AI' 15일 출시 — 배경훈 부총리 \"해외 유료 AI 성능의 90% 수준, 추론은 아직\"",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "국산 AI 기반 국민 서비스를 정부가 직접 내놓고 성능 격차를 수치로 인정했다. 추론 영역은 미달이라고 밝혔다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-16",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=217986"
-    },
-    {
-      "t": "앤스로픽·오픈AI·메타, 모스크바발 허위 구인 작전 공동 적발",
-      "c": "사회",
-      "ci": "🤖",
-      "s": 60,
-      "d": "비전투 일자리를 미끼로 구직자를 모았고 실제로는 전선 투입이 목적이었다고 한다. 세 회사가 같은 네트워크를 각자 차단했다.",
-      "fresh": "Anthropic",
-      "date": "2026-12-16",
-      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
-    },
-    {
-      "t": "Just-in-Time Worlds — 에이전트가 간 곳만 그때그때 생성하는 월드 모델",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 50,
-      "d": "세계를 통째로 미리 만들지 않고 이동 경로를 따라 확장한다. 메모리·연산을 아끼는 방향.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-16",
-      "url": "https://huggingface.co/papers/2612.22951"
-    },
-    {
-      "t": "Touch in the Loop — 촉각과 시각을 계층으로 합친 로봇 조작 모델",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 48,
-      "d": "접촉이 많은 작업에서 눈만으로는 부족한 부분을 촉각 센서로 메운다. 조립·집기 작업 겨냥.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-16",
-      "url": "https://huggingface.co/papers/2612.13532"
-    },
-    {
-      "t": "AV-DuplexBench — 서로 동시에 말하는 음성·영상 대화를 평가하는 벤치마크",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 46,
-      "d": "한 명씩 번갈아 말하는 가정을 깨고 끼어들기·겹침을 측정한다. 음성 에이전트 비교 기준이 생긴다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-16",
-      "url": "https://huggingface.co/papers/2612.11004"
-    },
-    {
-      "t": "엔비디아 'Nemotron 3.5 Decision' 공개 — 80억 파라미터로 판단 1건에 0.018초, 오픈 웨이트 배포",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "텍스트를 생성하는 대신 선택지별 확률만 돌려줘 도구 선택·문서 분류 같은 반복 판단을 빠르게 처리한다. RTX PRO 6000 1장·4비트 양자화에서 중앙값 18밀리초로 5억~100억 파라미터 구간 최속. Artificial Analysis 판단 평가 66점(34개 모델 중 22위). 크라우드스트라이크는 연산량 5분의 1로 줄이며 탐지 정확도 약 15% 개선, SAP은 선적서류 4,062건을 98.7% 정확도로 처리. 허깅페이스·NIM·주요 클라우드에서 받아 자체 데이터로 미세조정 가능",
-      "fresh": "AI타임스",
-      "date": "2026-12-16",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218520"
-    },
-    {
-      "t": "오픈AI 'Dots' 공개 — 사용자 대신 이메일을 주고받는 에이전트",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 68,
-      "d": "견적 수집이나 일정 조율처럼 여러 번 오가야 끝나는 일을 에이전트가 메일로 대신 처리한다. 사람이 쓰는 채널을 그대로 쓰는 방식이라 상대방 쪽 도입이 필요 없다",
-      "fresh": "AI타임스",
-      "date": "2026-12-16",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218503"
-    },
-    {
-      "t": "구글, 제미나이 '컴퓨터 유즈' 한국 포함 4개국에 무료 확대 — 맥 사용자 대상",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "AI가 화면을 보고 마우스·키보드를 직접 조작하는 기능을 해당 국가 맥 사용자에게 무료로 연다. 유료 구독 없이 에이전트형 PC 조작을 시험해볼 수 있는 경로",
-      "fresh": "AI타임스",
-      "date": "2026-12-16",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218505"
-    },
-    {
-      "t": "앤스로픽, Arm·HHMI 재니얼리아와 '모델 하드웨어 표준' 확장",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 60,
-      "d": "AI 에이전트가 실험장비·로봇 같은 물리 장치에 붙을 때의 호환 규격을 Arm과 함께 넓힌다. 클라우드 밖 현장 기기까지 에이전트 연결을 표준화하려는 움직임",
-      "fresh": "Anthropic",
-      "date": "2026-12-16",
-      "url": "https://www.anthropic.com/news"
-    },
-    {
-      "t": "메타, AI 에이전트 '뮤즈' 윈도우 앱 출시 — PC를 직접 조작",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 60,
-      "d": "브라우저 확장이 아니라 데스크톱 앱으로 내려와 사용자의 PC를 직접 만지며 작업을 수행한다. 구글 컴퓨터 유즈, 오픈AI 스카이다이브와 같은 전장",
-      "fresh": "AI타임스",
-      "date": "2026-12-16",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218506"
-    },
-    {
-      "t": "구글 'Flow' 에이전트 — 대본부터 촬영·편집까지 60초 영상을 통째로 생성",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "장면 생성만 하던 기존 영상 모델과 달리 대본 작성, 컷 생성, 편집을 한 파이프라인으로 묶었다. 길이 상한은 60초",
-      "fresh": "AI타임스",
-      "date": "2026-12-16",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218526"
-    },
-    {
       "t": "구글 리서치: AI 쓰는 과학자는 주당 8시간 절약, 일반 사용자 대화 대부분은 업무 아님",
       "c": "기술",
       "ci": "🤖",
@@ -33885,6 +33823,146 @@
       "fresh": "Hugging Face Daily Papers",
       "date": "2026-12-16",
       "url": "https://huggingface.co/papers/2612.15996"
+    },
+    {
+      "t": "구글, 사이버보안 전용 AI '제미나이 티타늄' 공개 — 취약점 탐지·패치 작성 자동화",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "보안 업무에 특화된 모델로 취약점을 찾아 패치까지 만들며, 벤치마크에서 앤스로픽 클로드 모델을 앞섰다고 발표했다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-16",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218530"
+    },
+    {
+      "t": "오픈AI 'GPT-6 사이버', 기존 공격법이 막히면 새 공격 전술을 스스로 만들어냄",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 70,
+      "d": "보안 모델이 실시간으로 공격 방식을 바꿔가며 자율적으로 적응하는 동작을 보였다고 공개했다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-16",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218523"
+    },
+    {
+      "t": "AI 에이전트를 위한 '루프 엔지니어링' 9가지 원칙",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "에이전트가 스스로 결과를 평가하고 반복 개선하도록 자율 실행 루프를 설계하는 방법을 원칙 아홉 가지로 정리한 글이다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-16",
+      "url": "https://news.hada.io/topic?id=39053"
+    },
+    {
+      "t": "기술 업계가 50년간 쌓은 소프트웨어 공학의 지혜를 버리고 있다는 비판",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 54,
+      "d": "AI를 기술부채 해소에 쓰는 대신 품질 낮은 코드를 기존 문제 위에 더 쌓고 있다는 지적이다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-16",
+      "url": "https://news.hada.io/topic?id=39038"
+    },
+    {
+      "t": "AI 에이전트에게 '망상적' 프롬프트를 던져야 하는 이유",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 52,
+      "d": "학습 데이터가 보수적인 탓에 모델이 소극적으로 고치려 하므로, 과감한 대규모 리팩터링을 끌어내려면 일부러 과한 요구를 하라는 주장이다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-16",
+      "url": "https://news.hada.io/topic?id=39046"
+    },
+    {
+      "t": "메이커의 시간표 vs 에이전트의 시간표 — 코딩은 빨라졌는데 왜 더 바빠졌나",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 51,
+      "d": "에이전트가 하루 중 사람의 개입을 자주 요구해 집중 시간이 잘게 쪼개진다는 분석이다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-16",
+      "url": "https://news.hada.io/topic?id=39082"
+    },
+    {
+      "t": "AI 시대 스타트업이 뽑는 두 유형의 인재, 그리고 사라지는 중간층",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 49,
+      "d": "스스로 일을 만드는 AI 네이티브 인력과 깊은 도메인 전문가만 남고 중간 숙련층 채용이 줄고 있다는 관찰이다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-16",
+      "url": "https://news.hada.io/topic?id=39018"
+    },
+    {
+      "t": "AI 시대에 웹어셈블리를 다시 주목해야 하는 이유",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 47,
+      "d": "툴체인 설정과 언어 연동을 AI가 대신 처리해주면서 웹어셈블리 개발의 진입 장벽이 낮아졌다는 설명이다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-16",
+      "url": "https://news.hada.io/topic?id=39060"
+    },
+    {
+      "t": "Tear — 재현하기 어려운 동시성 버그를 찾아 다시 실행해주는 테스트 도구",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 45,
+      "d": "결정론적 시뮬레이션과 모델 기반 테스트로 동시성 버그를 발견하고 같은 순서로 재현한다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-16",
+      "url": "https://news.hada.io/topic?id=39012"
+    },
+    {
+      "t": "Just-in-Time Worlds — 에이전트가 간 곳만 그때그때 만들어 넓혀가는 세계 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 44,
+      "d": "세계 전체를 미리 만들지 않고 탐색 경로를 따라 필요한 부분만 생성해 확장하는 방식이다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-16",
+      "url": "https://huggingface.co/papers/2612.22951"
+    },
+    {
+      "t": "InnovatorVL-v2 — 과학 연구와 산업 현장을 겨냥한 멀티모달 대형 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 43,
+      "d": "논문·도표·실험 데이터를 함께 읽도록 설계해 연구 발견과 상용 적용 양쪽을 목표로 한 모델이다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-16",
+      "url": "https://huggingface.co/papers/2612.21257"
+    },
+    {
+      "t": "Sage Evolve — 블랙박스 환경을 관찰하며 스스로 고쳐나가는 자기진화 프레임워크",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 42,
+      "d": "내부를 모르는 대상에 대해 실시간 피드백만으로 자기 동작을 다듬는 구조를 제안했다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-16",
+      "url": "https://huggingface.co/papers/2612.24800"
+    },
+    {
+      "t": "Touch in the Loop — 시각에 촉각을 더한 계층형 로봇 조작 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 41,
+      "d": "접촉이 많은 조작 작업에서 보는 정보와 만지는 정보를 함께 써 동작을 계획한다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-16",
+      "url": "https://huggingface.co/papers/2612.13532"
+    },
+    {
+      "t": "플랜티넷, 불법 사이트 추적 AI 기술 개발 사업 참여",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 38,
+      "d": "도박·착취 사이트를 찾아내는 AI 기술 개발 과제에 국내 기업이 참여한다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-16",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218522"
     }
   ],
   "learn": [
