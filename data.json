@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 19:03",
+  "generated_at": "2026-12-17 20:28",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -11233,6 +11233,17 @@
       "url": "https://gcaptain.com/lng-tanker-ablaze-after-projectile-strike-in-strait-of-hormuz/"
     },
     {
+      "id": "hormuz-flows-105mbd-brent-8869-worst-day",
+      "t": "호르무즈 통과량 11.8 → 10.5백만 배럴/일로 감소, 브렌트 88.69달러 — 하루 최다 7척 피격",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 77,
+      "d": "12월 16일 최소 7척(일부 보도 8척) 피격으로 이란전 개전 이후 하루 최다 기록이 나왔고, 호르무즈 통과 물량이 11월 하루 1,180만 배럴에서 12월 1,050만 배럴로 줄며 브렌트가 2.9% 오른 88.69달러로 마감했다.",
+      "fresh": "volatile",
+      "date": "2026-12-17",
+      "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html"
+    },
+    {
       "id": "hormuz-flows-95mbd-brent-9063-nov23",
       "t": "호르무즈 통과 원유 일 950만 배럴로 축소(10월 평균 1,220만) — 브렌트 11월 23일 90.63달러(-2.09%), 11월 들어 20% 이상 하락",
       "c": "국제",
@@ -16876,6 +16887,17 @@
       "url": "https://www.epnc.co.kr/news/articleView.html?idxno=409433"
     },
     {
+      "id": "lg-quad-color-micro-rgb-ai-116",
+      "t": "LG전자, 청록색 더한 4색 광원 116형 '쿼드 컬러 마이크로 RGB AI' 공개 — CES 2027 출품",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 63,
+      "d": "LG전자가 기존 적·녹·청 3색 광원에 청록색을 더하고 전용 필터를 결합한 116형 마이크로 RGB TV를 12월 16일 공개했으며, LED 크기를 직전 모델보다 33% 줄이고 CES 2027에서 선보인다.",
+      "fresh": "volatile",
+      "date": "2026-12-17",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650098.html"
+    },
+    {
       "id": "lg-uplus-ai-infra-platform-reorg",
       "t": "LG유플러스 조직개편 — 기업부문을 AI인프라사업단·AI플랫폼사업단으로 재편",
       "c": "기술",
@@ -16973,6 +16995,17 @@
       "fresh": "volatile",
       "date": "2026-12-16",
       "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=498880"
+    },
+    {
+      "id": "lig-dna-kompsat8-sar-payload-2337bn",
+      "t": "LIG디펜스앤에어로스페이스, 아리랑위성 8호 SAR 탑재체 2,337억 원 수주 — 2032년까지 6년 계약",
+      "c": "경제",
+      "ci": "📉",
+      "s": 78,
+      "d": "LIG D&A가 한국항공우주연구원과 다목적실용위성 8호 영상레이더 탑재체 개발 계약 2,337억 1,000만 원(최근 매출 5.43%)을 체결했다고 12월 17일 공시했고, 기간은 2032년 12월 31일까지다.",
+      "fresh": "volatile",
+      "date": "2026-12-17",
+      "url": "https://www.ddaily.co.kr/page/view/2026121710441916620"
     },
     {
       "id": "lilly-calytrix-15bn-blood-cancer",
@@ -23311,6 +23344,17 @@
       "url": "https://finance.yahoo.com/healthcare/articles/chinas-suzhou-ribo-bayer-sign-004303829.html"
     },
     {
+      "id": "rice-google-contextuality-105-qubits-science",
+      "t": "라이스대·구글, 큐비트 105개로 양자 맥락성 대규모 입증 — 매직 스퀘어 게임 98.3% 승률",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 54,
+      "d": "라이스대가 구글 초전도 양자 프로세서에서 최대 105큐비트로 양자 맥락성을 시연해 매직 스퀘어 게임 98.3% 승률로 고전 한계를 넘었다고 사이언스 12월 17일자에 보고했다.",
+      "fresh": "volatile",
+      "date": "2026-12-17",
+      "url": "https://phys.org/news/2026-12-quantum-contextuality-large-scale.html"
+    },
+    {
       "id": "ricursive-ripple-65b-open-weight-coding",
       "t": "구글 알파칩 출신 창업팀, 65B 밀집형 오픈웨이트 'Ripple-65B' 공개…TerminalBench 2.1 80.5%로 501B·816B·975B 앞섰다고 자기 보고, 개발비는 10분의 1 주장",
       "c": "기술",
@@ -29581,6 +29625,17 @@
       "url": "https://www.space.com/space-exploration/launches-spacecraft/ula-vulcan-centaur-return-to-flight-amazon-leo-internet-satellite-launch"
     },
     {
+      "id": "vw-igmetall-talks-collapse-jan-strike-window",
+      "t": "폴크스바겐-IG메탈 임단협 결렬 — 12월 31일 평화의무 만료, 12월 21일 경고파업 권고 표결",
+      "c": "경제",
+      "ci": "📉",
+      "s": 80,
+      "d": "폴크스바겐과 IG메탈이 12월 15일 츠비카우 3시간 교섭을 끝으로 올해 공식 협상을 결렬로 마쳤고, 12월 31일 평화의무가 끝나면 1월 1일부터 경고파업이 가능해진다.",
+      "fresh": "volatile",
+      "date": "2026-12-17",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/volkswagen-pay-talks-fail-raising-risk-of-january-union-strikes-mxp05p58"
+    },
+    {
       "id": "waller-half-point-december-hike-shock-people",
       "t": "연준 월러 '사람들을 놀라게 해야' — 12월 8~9일 FOMC 0.5%p 인상 주장, 시장은 25bp 90%로 괴리",
       "c": "경제",
@@ -29689,6 +29744,17 @@
       "fresh": "volatile",
       "date": "2026-11-05",
       "url": "https://www.cnbc.com/2026/11/05/wendys-rejects-takeover-proposal.html"
+    },
+    {
+      "id": "westjet-45pct-flight-cuts-jan-apr-2027",
+      "t": "웨스트젯, 2027년 1월 11일~4월 24일 운항 4.5% 감축 — 연료비와 경쟁사 정부 대출 지목",
+      "c": "경제",
+      "ci": "📉",
+      "s": 68,
+      "d": "캐나다 2위 항공사 웨스트젯이 2027년 1월 11일부터 4월 24일까지 전년 대비 운항을 4.5%(좌석마일 3.3%) 줄인다고 로이터에 밝혔고, 이유로 연료비 상승과 경쟁사 3곳에 간 6억 2,600만 달러 정부 대출을 들었다.",
+      "fresh": "volatile",
+      "date": "2026-12-17",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/17/westjet-to-cut-flights-citing-fuel-costs-and-government-loans-to-rivals/"
     },
     {
       "id": "white-dwarf-radio-pulses-gpm-j0715",
@@ -32016,6 +32082,12 @@
       "strength": 0.8
     },
     {
+      "t": "같은 주에 세 계층에서 유료 제품의 무료 오픈 대체재가 동시에 나왔다 — 가격 상한은 오픈 웨이트가 고정하고 남은 방어선은 정확도 격차와 책임 소재로 옮겨갈 전망",
+      "d": "엔비디아가 구글 유료 디시전 2와 같은 날 오픈 웨이트 8B 판단 모델을 냈고, 사카나AI는 코딩 에이전트를 아파치 2.0으로 풀었으며, comma.ai는 335개 차종용 주행보조 openpilot 1.0을 무료로 배포했다. 세 건 모두 기능은 대체하되 정확도 격차(Decision Index 66 대 79)와 책임 소재가 미정이라, 유료 계층의 방어선이 성능에서 보증·통합 쪽으로 옮겨갈 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.8
+    },
+    {
       "t": "영국이 '핵사찰에 준하는' 프런티어AI 접근권을 미·중에 타진한 시점에 AISI는 오픈웨이트 동급 성능을, 오픈AI는 자사 첫 크리티컬 등급을 이미 측정해 놓았다 — 사찰 협약의 실효성이 문안보다 '누가 능력을 측정하는가'로 판정될 전망",
       "d": "영국 AI장관이 미·중과 2027년 초 목표 AI 안전 협약을 협의 중이라고 밝히고 AISI가 G20 마이애미 전 국제표준안을 공개하는 한편, 같은 AISI는 사이버 레인지에서 오픈웨이트 동급 성능을 측정했고 오픈AI는 GPT-6 사이버에 첫 크리티컬 등급을 매겼으며 ECB는 은행에 대응계획을 요구했다. 사찰 규범이 측정 주체 확보 경쟁으로 나타날 가능성을 전망한다.",
       "conf": "낮음",
@@ -32901,7 +32973,7 @@
       "t": "같은 날 두 나라 최고법원이 '일하지 않은 시간에도 임금이 발생한다'고 확정했다 — 노무비 재산정의 트리거가 단체교섭이 아니라 확정판결로 옮겨갈 전망",
       "d": "2026년 12월 16일 미 연방대법원이 GEO 그룹의 상고를 불수리해 이민구금자 최저임금 2,300만 달러 판결이 확정됐고, 같은 날 필리핀 대법원은 합법 파업 중 휴일수당 지급 의무를 인정했다. 두 판결 모두 금액은 작지만 선례로 동일 유형 청구를 확산시키는 구조여서, 노무비 우발채무가 교섭 결과가 아니라 판결 확정 시점에 재산정될 가능성을 전망한다.",
       "conf": "낮음~중간",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "11월 고용은 -6,000명, 감원발표는 75,321명인데 울타의 기존점 성장은 가격이 아니라 거래건수 +4.0%에서 나왔다 — 재량소비 둔화는 객단가보다 객수에서 늦게 나타나므로 다음 확인점은 4분기 실적의 '수량' 항목이 될 전망",
@@ -34928,126 +35000,6 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-coreweave-073607928.html"
     },
     {
-      "t": "Baidu Unlimited-SVG — 이미지를 편집 가능한 SVG 코드로 변환",
-      "c": "기술",
-      "ci": "✒️",
-      "s": 49,
-      "d": "긱뉴스 8점. 래스터 이미지를 사람이 고칠 수 있는 SVG 코드로 바꿔주는 바이두 모델이다. 로고·아이콘 작업처럼 벡터 결과물이 필요한 경로에서 수작업 트레이싱을 대체할 수 있다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-17",
-      "url": "https://news.hada.io/topic?id=39015"
-    },
-    {
-      "t": "Tear — 동시성 버그를 재현해 잡아내는 테스트 도구",
-      "c": "기술",
-      "ci": "🧷",
-      "s": 48,
-      "d": "긱뉴스 16점. 스레드 실행 순서를 흔들어 평소 재현되지 않는 동시성 버그를 드러내는 테스트 도구다. AI 에이전트가 생성한 병렬 코드의 검증 수단이 부족하다는 문제와 맞닿아 있다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-17",
-      "url": "https://news.hada.io/topic?id=39012"
-    },
-    {
-      "t": "퍼플렉시티 Hydra 1 Flash — 321B 오픈웨이트 리서치 모델, MIT 라이선스로 가중치 공개",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 82,
-      "d": "비동기 멀티에이전트 강화학습으로 학습한 321B MoE 리서치 모델. Legal Research Bench v2 55.8%(기반모델 47.6%)로 오픈웨이트 1위, 1M 토큰 컨텍스트.",
-      "fresh": "퍼플렉시티 / MarkTechPost",
-      "date": "2026-12-17",
-      "url": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/"
-    },
-    {
-      "t": "퍼플렉시티, Hydra 하네스·CLI까지 함께 공개 — 자체 호스팅엔 가중치만 약 328GB",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 70,
-      "d": "코드실행·메시지보드 하네스와 CLI를 함께 배포해 멀티에이전트 리서치 파이프라인을 재현할 수 있게 했다. Z.ai GLM-5.3-Flash 기반에 River AI와 2,000 GPU로 RL을 확장했다.",
-      "fresh": "퍼플렉시티 블로그",
-      "date": "2026-12-17",
-      "url": "https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research"
-    },
-    {
-      "t": "제미나이 Live 1, 70개 이상 언어로 확대 — AI 스튜디오·Live Interactions API에서 제공",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 68,
-      "d": "영어 위주로 최적화된 Duplex 1과 달리 Live 1은 70개 넘는 언어를 지원한다. 한국어 음성 에이전트를 붙이려면 Duplex가 아니라 이쪽을 봐야 한다.",
-      "fresh": "Google 블로그",
-      "date": "2026-12-17",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/"
-    },
-    {
-      "t": "오픈AI, 2027년엔 에이전트를 단순화하겠다 — ChatGPT 하나로 통합하는 방향",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 60,
-      "d": "티보 소티오 오픈AI 제품 임원이 기능을 흩어놓는 대신 ChatGPT 단일 인터페이스에서 일상 업무를 위임하게 만들겠다고 밝혔다. 신제품 발표가 아니라 전략 방향 언급이다.",
-      "fresh": "The Verge",
-      "date": "2026-12-17",
-      "url": "https://www.theverge.com/"
-    },
-    {
-      "t": "앤트로픽, 클로드 코드에 실시간 음성 대화 도입 — 말로 지시하고 결과도 음성으로",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "개발자가 터미널에서 타이핑 없이 음성으로 지시를 내리고 작업 결과를 음성으로 받는 기능이 클로드 코드에 추가됐다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-17",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218555"
-    },
-    {
-      "t": "피지컬 인텔리전스, 로봇 파운데이션 모델 'π1' 공개 — 작업 지속시간 10배, 15억 달러 조달",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 76,
-      "d": "한 번에 수행 가능한 작업 시간을 기존 대비 10배로 늘린 로봇 파운데이션 모델을 내놓으면서 15억 달러 투자도 함께 확보했다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-17",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218575"
-    },
-    {
-      "t": "LlamaIndex OCRia Nano 1.5 — GPU 없이 CPU에서 도는 3,200만 파라미터 문서인식 모델",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 70,
-      "d": "파라미터를 3,200만 개로 줄여 GPU 없이 일반 CPU에서 문서 인식을 처리하도록 최적화한 경량 OCR 모델이다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-17",
-      "url": "https://news.hada.io/topic?id=39147"
-    },
-    {
-      "t": "알리바바, 3분 넘는 720p 실시간 영상 생성 월드 모델 'HappyOyster 1.5' 공개",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 68,
-      "d": "720p 해상도로 3분 이상 영상을 생성하면서 장면을 실시간으로 바꿀 수 있는 상호작용형 월드 모델이다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-17",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218578"
-    },
-    {
-      "t": "네이버, AI 에이전트 서비스 '버드' 출시 — 대기자 등록 방식",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 67,
-      "d": "네이버가 자체 AI 에이전트 서비스 버드를 공개하고 대기자 등록을 받기 시작했다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-17",
-      "url": "https://news.hada.io/topic?id=39090"
-    },
-    {
-      "t": "메타, 이미지·동영상 생성 모델 동시 출시 — 뮤즈 영상 길이 최대 30초로 3배",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 66,
-      "d": "메타가 이미지 생성과 영상 생성 모델을 한꺼번에 내놓으며 뮤즈의 영상 생성 길이를 최대 30초로 3배 늘렸다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-17",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218551"
-    },
-    {
       "t": "바이트댄스, 영상 생성 '시댄스 2.6'과 8K 텍스처 지원 'Seed3D 3.0' 공개",
       "c": "기술",
       "ci": "🤖",
@@ -35126,6 +35078,126 @@
       "fresh": "Hugging Face Daily Papers",
       "date": "2026-12-17",
       "url": "https://arxiv.org/abs/2612.26075"
+    },
+    {
+      "t": "앤트로픽 '클로드 컨젝처스' 공개 — AI가 공개 유전체·단백질 데이터에서 찾은 가설 수백 건을 공개 카탈로그로",
+      "c": "과학",
+      "ci": "🤖",
+      "s": 66,
+      "d": "수만 건 후보 중 선별한 수백 건의 생물학 가설을 공개하고 검증 실험에 연구비를 지원한다. 자체 검증은 4건뿐이고 '실험으로 확인되지 않은 추정'임을 명시했다.",
+      "fresh": "Anthropic",
+      "date": "2026-12-17",
+      "url": "https://www.anthropic.com/conjectures"
+    },
+    {
+      "t": "앤트로픽-Arm, 모델 하드웨어 표준(MHS) 확장 — AI 에이전트가 조작할 수 있는 실물 기기 범위를 넓힌다",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "에이전트가 물리 장치를 제어하는 공통 규격을 Arm과 함께 넓히는 협력으로, 기기 제조사 쪽 채택이 관건이다.",
+      "fresh": "Anthropic",
+      "date": "2026-12-17",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+    },
+    {
+      "t": "구글, 보고 듣고 말하기를 동시에 하는 AI 공개 — 대화 중 맞장구까지",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "말하는 중에도 상대 말을 듣고 반응하는 전이중(풀듀플렉스) 대화 모델로, 통화·상담 인터페이스를 겨냥했다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-17",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218569"
+    },
+    {
+      "t": "GPT-6.3 아스트라, 손가락 움직임 영상만으로 스마트폰 비밀번호를 추정",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "화면이 보이지 않아도 손가락 궤적 영상으로 잠금 해제 패턴을 맞혔다는 실험으로, 영상 기반 사생활 침해 위험을 보여준다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-17",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218573"
+    },
+    {
+      "t": "논문: Embodied-SafeWorld — 로봇·에이전트의 '사람 안전' 평가를 한데 모은 벤치마크",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "실제 환경에서 움직이는 AI가 사람을 위험하게 만드는 상황을 체계적으로 점검하는 종합 평가셋을 공개했다(업보트 191).",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.21936"
+    },
+    {
+      "t": "논문: 여러 차례 주고받는 대화에서 AI의 '주의'가 어긋나는 지점 분석",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 55,
+      "d": "대화가 길어질수록 모델이 지금 중요한 맥락이 아니라 엉뚱한 부분에 주의를 두는 현상을 측정하고 원인을 쪼갰다(업보트 97).",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.11568"
+    },
+    {
+      "t": "ACE Music V1 Flash — 한국어 포함 30개 언어를 지원하는 개인용 PC 음악 생성 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 52,
+      "d": "서버 없이 개인 컴퓨터에서 돌릴 수 있는 음악 생성 모델로 한국어 가사를 지원한다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-17",
+      "url": "https://news.hada.io/topic?id=39081"
+    },
+    {
+      "t": "티머니모빌리티 \"PG 내부 시스템 해킹…교통서비스 영향·금전 피해 없어\"",
+      "c": "사회",
+      "ci": "🤖",
+      "s": 52,
+      "d": "결제대행 내부 시스템이 침해됐으나 교통 서비스와 금전 피해는 없다고 회사가 밝혔다. 유출 범위는 조사 중이다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-17",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218574"
+    },
+    {
+      "t": "Sculta — AI 에이전트가 3D 모델을 만들고 고치도록 만든 1.7MB 러스트 엔진",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 50,
+      "d": "용량 1.7MB의 가벼운 3D 모델링 엔진으로, 사람이 아니라 에이전트가 호출해 모델을 생성·편집하는 용도를 노렸다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-17",
+      "url": "https://news.hada.io/topic?id=39145"
+    },
+    {
+      "t": "'망상' 프롬프트가 AI 에이전트에 중요한 이유 — 과감한 리팩터링으로 8배 속도 개선",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 48,
+      "d": "현실성 낮아 보이는 요구를 에이전트에 그대로 던졌더니 코드를 크게 갈아엎어 8배 빨라졌다는 개발 경험담이다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-17",
+      "url": "https://news.hada.io/topic?id=39046"
+    },
+    {
+      "t": "논문: Pull-Push 벡터 양자화 — 보조 손실 없이 모든 코드를 학습시키는 방법",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 48,
+      "d": "생성 모델의 코드북에서 일부 코드가 죽는 문제를 추가 손실함수 없이 해결했다고 주장한다(업보트 38).",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.21769"
+    },
+    {
+      "t": "all-uncensored-ai — 내 PC 사양을 재서 돌아갈 만한 로컬 AI 모델을 자동으로 깔아주는 도구",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 44,
+      "d": "시스템 자원을 분석해 호환되는 로컬 모델 설치를 자동화한다. 검열 해제 모델을 다루므로 용도에 주의가 필요하다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-17",
+      "url": "https://news.hada.io/topic?id=39014"
     }
   ],
   "learn": [
@@ -36570,18 +36642,6 @@
       "url": "https://github.com/microsoft/VibeVoice"
     },
     {
-      "t": "LightRAG — 문서를 지식 그래프로 엮어 질문에 답하게 하는 경량 RAG",
-      "vendor": "기타",
-      "type": "데이터·RAG",
-      "ci": "🤖",
-      "s": 52,
-      "d": "내 문서를 쪼개 저장만 하는 게 아니라 개념 사이 관계까지 그래프로 엮어 검색 품질을 올리는 오픈소스 RAG 도구.",
-      "content": "내가 가진 문서를 AI가 찾아 읽고 답하게 만드는 RAG 도구다. 보통의 RAG가 문서를 토막 내 비슷한 조각을 찾아오는 데 그친다면, 이 도구는 문서에서 인물·조직·개념과 그 관계를 뽑아 지식 그래프로 엮어 두기 때문에 '여러 문서에 흩어진 내용을 종합해야 하는 질문'에 상대적으로 강하다. 사내 규정집이나 연구 자료 뭉치를 대상으로 질의응답을 붙일 때 후보가 된다. 다만 파이썬으로 설치해 코드로 연결해야 하고 그래프를 만드는 과정에서 LLM 호출 비용이 따로 드니, 코드를 직접 다루지 않는다면 완제품 형태의 도구를 먼저 보는 편이 낫다. 난이도: 개발자용. 라이선스: MIT. GitHub 별 41,182개, 최근 갱신 2026-12-15 (2026-12-15 확인).",
-      "fresh": "GitHub",
-      "date": "2026-12-15",
-      "url": "https://github.com/HKUDS/LightRAG"
-    },
-    {
       "t": "Jan — 인터넷 없이 내 PC에서 돌아가는 ChatGPT 대체 앱",
       "vendor": "기타",
       "type": "로컬AI",
@@ -36928,6 +36988,18 @@
       "fresh": "GitHub",
       "date": "2026-12-17",
       "url": "https://github.com/openinterpreter/openinterpreter"
+    },
+    {
+      "t": "ACE-Step — 가사와 분위기를 적으면 노래를 통째로 만들어 주는 음악 생성 모델",
+      "vendor": "기타",
+      "type": "로컬AI",
+      "ci": "🤖",
+      "s": 60,
+      "d": "가사·장르·분위기를 적어 넣으면 보컬이 들어간 곡을 내 컴퓨터에서 생성한다.",
+      "content": "텍스트로 장르와 분위기, 가사를 넣으면 반주와 노래가 함께 들어간 음원을 만들어 주는 공개 음악 생성 모델이다. 설치하면 웹 화면에서 조작할 수 있어 명령어를 몰라도 쓸 수 있고, 구간을 다시 만들거나 가사만 바꿔 다시 부르게 하는 편집도 된다. 발표 영상이나 짧은 콘텐츠에 쓸 배경음악을 외부 서비스 결제 없이 직접 뽑고 싶을 때 쓸 만하다. 다만 그래픽카드 메모리를 꽤 쓰기 때문에 사양이 낮은 노트북에서는 생성이 매우 느리고, 만들어진 곡이 기존 노래와 비슷하게 들릴 수 있어 상업적으로 쓰기 전에는 직접 들어보고 판단해야 한다. 난이도: 중급. 라이선스: Apache-2.0. GitHub 별 5246개, 최근 갱신 2026-12-14 (2026-12-17 확인).",
+      "fresh": "GitHub",
+      "date": "2026-12-17",
+      "url": "https://github.com/ACE-Music/ACE-Step"
     }
   ]
 }
