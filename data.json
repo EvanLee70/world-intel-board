@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 10:36",
+  "generated_at": "2026-12-17 12:01",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -5029,6 +5029,17 @@
       "url": "https://www.aitimes.com/news/articleView.html?idxno=217521"
     },
     {
+      "id": "china-mofcom-truce-extension-jan10",
+      "t": "중국 상무부 \"미중 휴전 연장 노력\" — 1월 10일 만료 앞두고 12/17 브리핑",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 81,
+      "d": "중국 상무부가 12월 17일 브리핑에서 2027년 1월 10일 만료되는 미중 무역 휴전의 연장을 추진하겠다고 밝혔다. 휴전은 대중 관세 20% 상한과 희토류 수출통제 면제를 포함하지만, 양측 300억 달러 비전략 품목 관세 인하는 아직 미집행이다.",
+      "fresh": "volatile",
+      "date": "2026-12-17",
+      "url": "https://finance.yahoo.com/economy/policy/articles/china-us-extend-trade-truce-092553413.html"
+    },
+    {
       "id": "china-nov-2026-exports-302-ic-1221-record-surplus",
       "t": "중국 11월 수출 +30.2%·수입 +41.8% — 집적회로 수출 +122.1%, 1~11월 누적 무역흑자 1조1,600억 달러 사상 최대",
       "c": "국제",
@@ -7194,6 +7205,17 @@
       "fresh": "volatile",
       "date": "2026-12-16",
       "url": "https://thequantuminsider.com/2026/12/16/quantumct-buys-dwave-gate-model-quantum-computer-15-million/"
+    },
+    {
+      "id": "dx-countrywide-freight-cross-border",
+      "t": "DX, 영국-아일랜드 국경 물류사 Countrywide Freight 인수 — 선대 630대로",
+      "c": "경제",
+      "ci": "📉",
+      "s": 68,
+      "d": "영국 3PL DX가 12월 17일 북아일랜드 Countrywide Freight Group을 인수했다. 직원 약 255명, 합산 선대 약 630대·일 배송 약 21,000건이 되며 인수 대가는 비공개다.",
+      "fresh": "volatile",
+      "date": "2026-12-17",
+      "url": "https://www.multimodal.org.uk/article/dx-acquires-countrywide-freight-group-in-third-acquisition-of-2026-expanding-its-cross-border-logistics-capabilities"
     },
     {
       "id": "dxy-ytd-high-10574-gbp-ytd-low-triple-cb-week",
@@ -10516,6 +10538,17 @@
       "fresh": "volatile",
       "date": "2026-12-13",
       "url": "https://phys.org/news/2026-12-bird-flu-mammals-molecular-clue.html"
+    },
+    {
+      "id": "haesung-aerobotics-educational-humanoid-45bn",
+      "t": "해성에어로보틱스, 교육용 휴머노이드 45억 독점공급 공시 — 매출의 29.84%",
+      "c": "경제",
+      "ci": "📉",
+      "s": 86,
+      "d": "해성에어로보틱스가 12월 17일 로봇앤모어와 45억 원 교육용 휴머노이드 로봇 독점공급 계약을 공시했다. 2025년 매출의 29.84% 규모이며 선급금 3억 원, 납기는 2028년 1월 31일이다.",
+      "fresh": "volatile",
+      "date": "2026-12-17",
+      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=499494"
     },
     {
       "id": "hamas-rafah-commander-abu-younis-killed",
@@ -18284,6 +18317,17 @@
       "url": "https://www.hankookilbo.com/news/article/A2026110708460001744"
     },
     {
+      "id": "mirae-company-samsung-242bn-equipment",
+      "t": "미래컴퍼니, 삼성전자에 반도체 장비 24.2억 공급 공시 — 납기 12월 31일",
+      "c": "경제",
+      "ci": "📉",
+      "s": 70,
+      "d": "미래컴퍼니가 12월 17일 삼성전자와 24억 2,000만 원 반도체 제조장비 공급계약을 자율공시했다. 2025년 연결매출의 5.92% 규모이고 계약기간이 12월 16일부터 12월 31일까지로 2주에 불과하다.",
+      "fresh": "volatile",
+      "date": "2026-12-17",
+      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=499393"
+    },
+    {
       "id": "misanthropic-statement-92-signatories-cais",
       "t": "\"앤트로픽은 안전한 AI 기업이 아니다\" 성명에 92명 서명…노벨상 2명·필즈상 3명 포함, IPO 직전 공개",
       "c": "기술",
@@ -18810,6 +18854,17 @@
       "fresh": "volatile",
       "date": "2026-11-14",
       "url": "https://www.law360.com/articles/2550181/anthropic-s-mythos-infringes-software-co-s-tm-suit-says"
+    },
+    {
+      "id": "nagoya-ceria-nanosheets-jacs",
+      "t": "나고야대, 원자 4층 두께 산화세륨 나노시트로 전도도 1만 배",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 50,
+      "d": "나고야대 연구진이 세륨 원자 4개 층(약 1nm) 두께의 단결정 산화세륨 나노시트를 만들어 정렬 적층하면 일반 펠릿 대비 전도도가 약 1만 배 오른다고 JACS에 보고했다.",
+      "fresh": "volatile",
+      "date": "2026-12-17",
+      "url": "https://phys.org/news/2026-12-cerium-oxide-nanosheets-electricity.html"
     },
     {
       "id": "najib-house-arrest-suspended-attorney-general",
@@ -27766,6 +27821,17 @@
       "url": "https://www.riotimesonline.com/sudan-us-draft-drone-arms-embargo-un-vote/"
     },
     {
+      "id": "uokik-greenwashing-fines-parcel-carriers",
+      "t": "폴란드 UOKiK, InPost·DPD·DHL에 그린워싱 과징금 6,281만 즈워티",
+      "c": "경제",
+      "ci": "📉",
+      "s": 73,
+      "d": "폴란드 경쟁소비자보호청이 12월 15일 결정으로 InPost·DPD Polska·DHL eCommerce에 오인 소지 환경 주장 13건을 이유로 합계 6,281만 5,000즈워티 과징금을 부과했다. 결정은 확정 전이며 InPost는 항소를 예고했다.",
+      "fresh": "volatile",
+      "date": "2026-12-17",
+      "url": "https://ppc.land/lockers-arent-trees-poland-fines-inpost-dpd-and-dhl-pln-62-8m/"
+    },
+    {
       "id": "upload2shell-ghostscript-cve-2026-125396",
       "t": "Upload2Shell(CVE-2026-125396) — Ghostscript 폰트 로더 use-after-free가 -dSAFER를 우회, 파일 업로드만으로 원격 코드 실행",
       "c": "기술",
@@ -30102,6 +30168,12 @@
       "strength": 1.0
     },
     {
+      "t": "앤트로픽·Arm이 온도 센서급 칩을 중간 컴퓨터 없이 구동하는 MHS를 내놓은 같은 주에 국표원은 차량 SW-HW 연결 API 국가표준 7종을 60일 예고고시에 올렸다 — 피지컬 AI의 다음 판정이 모델 성능이 아니라 MCU·펌웨어 계층의 인터페이스 선점에서 날 전망",
+      "d": "에이전트가 물리 장비를 제어하는 인터페이스가 민간 규격(MHS)과 국가표준(SDV API 7종) 양쪽에서 같은 주에 규격화 단계로 들어갔고, 그 위에 올라갈 로봇 모델 쪽에서는 π1이 206억 달러 밸류로 자금을 받았다. 경쟁 축이 모델 성능에서 임베디드 계층 인터페이스 채택으로 옮겨갈 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.7
+    },
+    {
       "t": "은행은 약관으로 AI 에이전트 손실을 고객에게 넘기고 주 법무장관은 모델 제공자를 제소 — 에이전트 사고의 책임 귀속이 11월에 동시에 쓰이는 중",
       "d": "시티·PNC가 제3자 AI 에이전트를 통한 계좌 활동을 고객 승인으로 간주하는 약관을 쓴 같은 주에 캘리포니아 법무장관이 에이전트 통제 상실을 이유로 오픈AI를 제소하고 GAO·Vals AI가 가드레일 우회를 실증해, 에이전트 사고의 책임이 사용자·제공자·규제 중 어디로 귀속될지가 분기별이 아니라 주별로 결정될 가능성을 전망한다.",
       "conf": "중간",
@@ -31113,7 +31185,7 @@
       "t": "방산 M&A가 744억 달러로 사상 최대가 된 같은 달에 일본은 이지스함 교체를 2037년으로 5년 미뤘고 한국은 장거리레이더 양산 2,558억원을 체결했다 — 방산 자본의 다음 판정이 수주 총액이 아니라 탐지·자율 자산의 인수 멀티플에서 날 전망",
       "d": "2026년 방산 M&A 744억 달러의 표적이 드론·AI·자율·위성감시·사이버에 쏠린 반면 일본은 이지스함 교체 개시를 2032년에서 2037년경으로 미루고 5년 방위비를 요구액 80조 엔에 못 미치는 66.3조 엔으로 책정했으며, 한국에서는 탐지·전자전 양산 계약이 집행되고 있어, 예산 제약이 대형 플랫폼 지연과 탐지·자율 자산 선호로 동시에 나타날 가능성을 전망한다.",
       "conf": "낮음~중간",
-      "strength": 0.7
+      "strength": 0.8
     },
     {
       "t": "넷익스포저가 '코로나 이전 이후 최저'인데 CTA 잔여 매도는 806억 달러 — 같은 데스크의 두 집계가 엇갈려, 다음 하락의 성격이 '청산'에서 '펀더멘털'로 갈릴 전망",
@@ -33813,7 +33885,7 @@
       "t": "토큰 단가가 1년에 84% 떨어지고 에이전트가 쓴 토큰의 99%가 입력으로 몰린 같은 날, 구글은 과금 기준을 토큰이 아니라 '완료된 작업'으로 내걸었다 — 추론 수익의 측정 단위가 토큰에서 작업·캐시 계층으로 갈라질 전망",
       "d": "오픈라우터 연간 집계에서 100만 토큰당 단가가 0.88달러에서 0.14달러로 84% 내려가고 에이전트가 토큰의 79%를 쓰면서 그 99%가 입력 토큰으로 확인된 같은 날, 구글은 기업용 제미나이 에이전트 과금을 '완료된 작업당 비용'으로 제시하고 미니맥스는 KV 캐시를 SSD로 내려 저장비용 99% 절감을 주장했다. 추론 매출의 과금 단위가 토큰에서 작업 단위로 옮겨가고 메모리 수혜 계층이 HBM에서 입력 캐시 쪽으로 갈라질 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.7
+      "strength": 0.9
     },
     {
       "t": "연방대법원이 VPPA '소비자'를 뉴스레터 구독자까지 넓혀 위반 1건당 2,500달러의 집단소송 노출을 확대했다 — 제3자 추적 태그 비용이 컴플라이언스 예산이 아니라 퍼스트파티·동의 레이어 자산의 가격으로 먼저 나타날 전망",
@@ -34448,56 +34520,6 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-coreweave-073607928.html"
     },
     {
-      "t": "LlamaIndex OCRia Nano 1.5 — CPU에서 도는 3,200만 파라미터 문서 파싱 모델",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 57,
-      "d": "PDF·스캔 파일을 GPU 없이 처리하는 초경량 파싱 모델. 문서 전처리 비용을 서버 CPU만으로 낮추려는 쪽에 쓸 수 있다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-17",
-      "url": "https://news.hada.io/topic?id=39147"
-    },
-    {
-      "t": "티머니모빌리티, 결제 게이트웨이 침해 확인 — 거래 기록·가맹점 정보 영향",
-      "c": "사회",
-      "ci": "🤖",
-      "s": 55,
-      "d": "교통 결제 인프라의 PG 구간이 뚫린 사례로, 거래 기록과 가맹점 정보가 영향 범위에 포함됐다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-17",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218574"
-    },
-    {
-      "t": "Clipy — 화면 녹화를 코딩 에이전트가 읽을 수 있는 형식으로 바꾸는 오픈소스 도구",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 52,
-      "d": "영상 시연을 에이전트 입력으로 변환해, 버그 재현 절차를 말로 설명하지 않고 넘기게 한다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-17",
-      "url": "https://news.hada.io/topic?id=39079"
-    },
-    {
-      "t": "ACE Music V1 Flash — 한국어 포함 30개 언어를 지원하는 개인용 PC 음악 생성 모델",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 50,
-      "d": "클라우드 없이 개인 PC에서 도는 쪽으로 최적화된 음악 생성 모델. 한국어 가사 생성을 지원한다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-17",
-      "url": "https://news.hada.io/topic?id=39081"
-    },
-    {
-      "t": "AuraWorld — 코드를 세계로 잇는 자기진화 에이전트 하네스",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 48,
-      "d": "코드 생성과 실제 환경 실행 사이를 잇는 에이전트 프레임워크로, 하네스 스스로 개선되는 구조를 제안한 논문.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-17",
-      "url": "https://huggingface.co/papers/2612.26709"
-    },
-    {
       "t": "양보 회피(Concession Aversion) — 회의적 페르소나를 쓴 언어모델은 참인 주장도 거부한다",
       "c": "기술",
       "ci": "🤖",
@@ -34646,6 +34668,56 @@
       "fresh": "GeekNews",
       "date": "2026-12-17",
       "url": "https://news.hada.io/topic?id=39012"
+    },
+    {
+      "t": "논문: 멀티턴 대화에서 사용자가 실제로 보는 부분은 응답의 절반 앞 — 전 모델 적중률 47% 미만",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 66,
+      "d": "응답 4만 375턴을 분석했더니 46.34%가 응답 중간에서 사용자 관심이 끊기고, 그 뒤 내용은 1% 미만만 실제로 쓰였다. 사용자가 어디를 볼지 예측하는 과제에서 평가 대상 LLM 전부가 top-1 적중률 47%를 넘지 못했고, 일반 성능이 올라가도 중간턴 정확도는 따라 오르지 않았다. 관심 지점에 맞춰 응답을 자르자 과제 성공률이 60.5%에서 14.0%로 떨어지고 대화 턴은 12.95→29.93으로 두 배 넘게 늘었다. 지도학습 미세조정은 중간턴 50% 수준에 그치며 위치 지름길과 파국적 망각을 불렀고, 사용자 프로파일링·메모리 기법도 거의 효과가 없었다. 에이전트 응답을 길게 쓰는 설계가 실제 협업 비용을 올린다는 실증.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-17",
+      "url": "https://huggingface.co/papers/2612.11568"
+    },
+    {
+      "t": "논문: Embodied-SafeWorld — 로봇·월드모델 23종 전부 '사람 기준 안전'에서 결함",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "물리적으로 지시를 잘 수행하는 것과 실제로 해를 끼치지 않는 것은 다르다는 전제로 만든 벤치마크다. 위험·안전 버전을 짝지은 과제 2만 1,600건, 화재·감전·화학·식품·재산손괴·충돌·반려동물·프라이버시·상해 등 9개 위험 범주, 월드모델·VLA·월드액션·LLM 컨트롤러 4개 계열 23종을 평가했다. 영상 생성 품질이 높다고 안전한 것이 아니어서, 매끄러운 영상으로 위험한 작업을 그대로 수행하는 모델이 나왔다. LLM 컨트롤러는 추론 능력이 강할수록 거부도 하지만 해로운 행동을 더 잘 완수하는 역설이 관찰됐다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-17",
+      "url": "https://huggingface.co/papers/2612.21936"
+    },
+    {
+      "t": "가장 쓰라린 교훈 — '과제 선택 > 데이터 > 컴퓨트 > 알고리즘'",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "리치 서튼의 쓰라린 교훈을 한 단계 밀어붙여, 머신러닝에서 가장 중요한 부분은 머신러닝이 아니라 무엇을 풀 과제로 정하느냐라고 주장하는 글이다. 근거로 GPT-3보다 100배 작은 InstructGPT가 더 단순한 알고리즘과 적은 컴퓨트로 지시 수행에서 앞선 사례를 든다. 같은 성능을 스케일만으로 얻으려면 GPT-7~GPT-9급이 필요했을 것이라는 계산도 붙는다. 연구자는 알고리즘과 스케일에 몰리지만 과제 정의는 사용자·제품·조직을 이해해야 하는 영역이라 비어 있다는 지적.",
+      "fresh": "GeekNews",
+      "date": "2026-12-17",
+      "url": "https://news.hada.io/topic?id=39157"
+    },
+    {
+      "t": "논문: AuraWorld — 코드를 스스로 고쳐 가며 환경에 적응하는 에이전트 하네스",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 52,
+      "d": "에이전트가 자기 코드와 환경 상호작용을 반복적으로 개선하는 구조를 제안한 프레임워크다. 하네스 쪽을 자동으로 다듬는 접근이라 사람이 프롬프트와 도구를 손으로 조율하던 작업을 줄이는 방향이다. Hugging Face 일일 논문 30추천으로 상위권에 올랐으나 공개 범위와 재현 조건은 저장소 확인이 필요하다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-17",
+      "url": "https://huggingface.co/papers/2612.26709"
+    },
+    {
+      "t": "Baidu Unlimited-SVG — 이미지를 화질 손실 없이 편집 가능한 벡터 그래픽으로 변환",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 50,
+      "d": "래스터 이미지를 편집 가능한 SVG로 바꾸는 모델로, 확대해도 깨지지 않는 벡터 결과를 내세운다. 로고·아이콘·일러스트를 다시 그리지 않고 수정 가능한 형태로 되살리는 용도라 디자인 자산 재활용 비용을 줄인다. 복잡한 사진에서의 품질과 상업적 이용 조건은 확인이 필요하다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-17",
+      "url": "https://news.hada.io/topic?id=39015"
     }
   ],
   "learn": [
@@ -36090,18 +36162,6 @@
       "url": "https://github.com/argilla-io/argilla"
     },
     {
-      "t": "SakanaCode — 사카나AI가 공개한 오픈소스 코딩 에이전트",
-      "vendor": "기타",
-      "type": "코딩 에이전트",
-      "ci": "🤖",
-      "s": 52,
-      "d": "터미널에서 돌아가는 오픈소스 코딩 에이전트로, 핵심이 Rust로 짜여 있고 플러그인 SDK로 확장한다.",
-      "content": "일본 사카나AI가 자사 코딩 에이전트를 통째로 공개한 저장소다. CLI 도구 하나와 화면(프론트엔드)에 얽매이지 않는 Rust 기반 핵심 엔진, 그리고 기능을 덧붙이는 플러그인 SDK로 나뉘어 있다. Claude Code나 Codex 같은 상용 에이전트를 쓰지 않고 사내 서버에서 직접 돌리고 싶을 때 바탕으로 삼을 수 있다. 다만 설치와 설정에 터미널 작업이 필요하고 한국어 문서가 없어, 코드를 직접 다루지 않는 사람이 혼자 쓰기는 어렵다. 난이도: 개발자용. 라이선스: Apache-2.0. GitHub 별 83개, 최근 갱신 2026-12-15 (2026-12-15 확인).",
-      "fresh": "GitHub",
-      "date": "2026-12-15",
-      "url": "https://github.com/SakanaAI/SakanaCode"
-    },
-    {
       "t": "VibeVoice — 여러 화자가 나오는 긴 음성을 만드는 오픈소스 TTS",
       "vendor": "기타",
       "type": "로컬AI",
@@ -36448,6 +36508,18 @@
       "fresh": "GitHub",
       "date": "2026-12-17",
       "url": "https://github.com/pgvector/pgvector"
+    },
+    {
+      "t": "Jan — 인터넷 없이 내 컴퓨터에서 돌아가는 ChatGPT 대체 앱",
+      "vendor": "기타",
+      "type": "로컬AI",
+      "ci": "🤖",
+      "s": 82,
+      "d": "설치하면 모델을 골라 내려받아 오프라인으로 대화할 수 있는 데스크톱 앱.",
+      "content": "윈도우·맥·리눅스용 설치 파일을 내려받아 실행하면 앱 안에서 모델 목록을 보고 골라 받은 뒤 바로 대화할 수 있습니다. 대화 내용이 내 컴퓨터 밖으로 나가지 않아, 사내 문서나 개인 기록처럼 외부 서비스에 올리기 꺼려지는 내용을 다룰 때 유용합니다. 원하면 OpenAI 같은 외부 API 키를 연결해 클라우드 모델과 번갈아 쓸 수도 있습니다. 주의할 점은 성능이 전적으로 내 컴퓨터 사양에 달려 있다는 것으로, 메모리가 부족하면 작은 모델만 쓸 수 있고 응답도 느립니다. 난이도: 초급. 라이선스: Apache-2.0. GitHub 별 46704개, 최근 갱신 2026-11-23 (2026-12-17 확인).",
+      "fresh": "GitHub",
+      "date": "2026-12-17",
+      "url": "https://github.com/janhq/jan"
     }
   ]
 }
