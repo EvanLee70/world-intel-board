@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 07:44",
+  "generated_at": "2026-12-17 09:10",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -4587,6 +4587,17 @@
       "fresh": "volatile",
       "date": "2026-12-09",
       "url": "https://www.nanowerk.com/nanotechnology-news3/newsid=70756.php"
+    },
+    {
+      "id": "chalmers-optomechanical-light-resilient-ground-state",
+      "t": "찰머스공대, 열광학 효과 내성 약 100배 올린 광기계 결정…양자컴퓨터 광섬유 연결의 변환 소자",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 53,
+      "d": "찰머스공대 연구진이 극저온에서 동작하는 릴리스 프리 실리콘 광기계 결정 공진기를 네이처 커뮤니케이션즈에 발표했다. 열광학 효과 내성이 약 100배 높아 더 강한 빛을 받고도 열·잡음이 적다고 보고됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-17",
+      "url": "https://www.nature.com/articles/s41467-026-79092-6"
     },
     {
       "id": "chandra-mgb2016-570ly-closest-smbh-pair-early-universe",
@@ -9460,6 +9471,28 @@
       "fresh": "volatile",
       "date": "2026-12-12",
       "url": "https://arxiv.org/abs/2612.xxxxx"
+    },
+    {
+      "id": "genera-vonore-warn-lawsuit-177",
+      "t": "제너라에너지 보노어 공장 폐쇄 177명, WARN 60일 고지 위반 연방소송…예고 인원 59명→177명 2주 만에 상향",
+      "c": "사회",
+      "ci": "✊",
+      "s": 56,
+      "d": "테네시 보노어의 퇴비화 포장재 공장이 12월 8일 영구 폐쇄되며 177명이 해고되자 전 직원이 WARN법 60일 고지 위반으로 연방법원에 제소했다. 주 통보 인원은 11월 30일 59명에서 12월 3일 177명으로 늘었다.",
+      "fresh": "volatile",
+      "date": "2026-12-17",
+      "url": "https://www.archyde.com/former-genera-employee-sues-over-vonore-plant-closure-alleging-warn-act-violations/"
+    },
+    {
+      "id": "genesem-skhynix-7972m-backend-order",
+      "t": "제너셈, SK하이닉스와 79억 7,250만 원 후공정 장비 계약…2025년 매출 대비 14.05%, 6월 12.98% 계약에 이은 두 번째",
+      "c": "경제",
+      "ci": "📉",
+      "s": 71,
+      "d": "제너셈이 12월 16일자로 SK하이닉스와 79억 7,250만 원 규모 반도체 후공정 장비 공급계약을 체결했다고 17일 공시했다. 2025년 연결 매출의 14.05% 규모이며 납기는 2027년 4월 30일이다.",
+      "fresh": "volatile",
+      "date": "2026-12-17",
+      "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=408638"
     },
     {
       "id": "genmab-abbvie-epcore-dlbcl4-pfs-165-vs-34",
@@ -17668,6 +17701,17 @@
       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-friday-november-20-2026/"
     },
     {
+      "id": "meta-muse-video2-image2-api-pricing",
+      "t": "메타, Muse Video 2·Image 2 공개…영상 초당 0.08달러·이미지 장당 0.01달러, 30초 클립에 오디오 동기화",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 73,
+      "d": "메타가 12월 16일 Muse Video 2와 Muse Image 2를 공개하고 모델 API에 올렸다. 영상은 오디오가 붙은 30초 클립 생성과 이어붙이기를 지원하며 가격은 초당 0.08달러, 이미지는 장당 0.01달러다.",
+      "fresh": "volatile",
+      "date": "2026-12-17",
+      "url": "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/"
+    },
+    {
       "id": "meta-project-vellum-20m-books-scan-destroy",
       "t": "메타 '프로젝트 벨룸' 봉인해제 — 인쇄책 최대 2,000만 권 매입·제본 절단·스캔해 AI 학습",
       "c": "기술",
@@ -23399,6 +23443,17 @@
       "url": "https://www.newgreektv.com/news-in-english-for-greeks/economy/item/39447-france-s-safran-acquires-greece-s-theon-the-largest-private-investment-made-in-greece-the-company-is-valued-at-3-7-billion"
     },
     {
+      "id": "sakana-code-fugu-max-v2-apache2",
+      "t": "사카나AI, 코딩 에이전트 Sakana Code 아파치 2.0으로 공개…오케스트레이션 모델 Fugu Max v2는 100만 토큰당 1달러/4.5달러",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 74,
+      "d": "사카나AI가 12월 15일 오픈소스 코딩 에이전트 Sakana Code와 기본 오케스트레이션 모델 Fugu Max v2를 공개했다. Fugu Max v2는 직접 작업하지 않고 조각마다 다른 모델에 넘기는 구조이며, 과제당 0.33~0.57달러에 72.1~75.4% 해결률을 주장한다.",
+      "fresh": "volatile",
+      "date": "2026-12-17",
+      "url": "https://sakana.ai/sakana-code-release/"
+    },
+    {
       "id": "salesforce-cresta-27bn-voice-ai-acquisition",
       "t": "세일즈포스, 음성AI 컨택센터 크레스타를 약 27억 달러에 인수…2주 만의 세 번째 CX AI 인수(핀 36억·룬 3.75억), 나스닥 2.5조 달러 급락 주간에 체결",
       "c": "경제",
@@ -26686,6 +26741,17 @@
       "fresh": "volatile",
       "date": "2026-11-13",
       "url": "https://www.cnbc.com/2026/11/12/oil-prices-jump-after-trump-says-no-iran-deal-needed-weve-got-their-strait.html"
+    },
+    {
+      "id": "trump-non-elite-chips-china-jan10-truce",
+      "t": "트럼프 \"비엘리트 칩은 팔고 싶다\"…시진핑 3시간 만찬 후 로이터 인터뷰, 1월 10일 휴전 만료는 진전 미공개",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 79,
+      "d": "트럼프 대통령이 로이터 인터뷰에서 저사양(비엘리트) 칩의 대중 수출 의향을 밝히고 시진핑이 AI 안전장치에 열려 있다고 전했다. 다만 1월 10일 만료되는 무역 휴전 연장 진전은 공개하지 않았다.",
+      "fresh": "volatile",
+      "date": "2026-12-17",
+      "url": "https://www.usnews.com/news/top-news/articles/2026-12-16/trump-tells-reuters-that-he-and-xi-discussed-ai-guardrails"
     },
     {
       "id": "trump-permanent-iran-deal-fox-nov21",
@@ -30909,7 +30975,7 @@
       "t": "SK하이닉스는 고객 옆에 조직을 세우고 마이크론은 싱가포르에 장비를 넣었다 — 2027년 커스텀 HBM 경쟁의 다음 판정이 가격이 아니라 '고객 설계 접근권'에서 날 전망",
       "d": "SK하이닉스가 12월 3일 2027년 조직개편에서 미국·일본·대만 국가별 AI R&D센터와 미국 빅테크 전담 조직을 신설하고 용인팹 첫 클린룸을 2027년 2월로 잡은 반면, 마이크론은 싱가포르 HBM 패키징 팹에 첫 장비를 반입해 2027년 초 양산을 목표했다. 커스텀 HBM 선행 투자가 조직(설계 접근권)과 거점(후공정 용량)으로 갈리면서 다음 비교 지표가 비트 용량이 아니라 고객별 공동개발 건수로 옮겨갈 가능성을 전망한다.",
       "conf": "낮음~중간",
-      "strength": 0.6
+      "strength": 0.7
     },
     {
       "t": "구글이 사이버 전용 프런티어 모델을 API 대신 심사 파트너 계층에만 풀면서, 다음 판정이 모델 성능이 아니라 '접근권 보유 여부'라는 벤더 선정 항목에서 날 전망",
@@ -31006,6 +31072,12 @@
       "d": "설계 단계 지표(시놉시스 수주잔고 140억 달러·유기 EDA +14%, 테슬라 AI6 12월 테이프아웃, 오픈AI 할라페뇨 2027년 1순위 투자)와 배치 단계 전망(트렌드포스 2027년 AI 서버 성장률 하향)이 같은 주에 반대 방향으로 나왔다. 두 숫자가 같은 시점의 모순이 아니라 2~3년 떨어진 서로 다른 구간을 가리킬 가능성을 전망한다.",
       "conf": "중간",
       "strength": 1.0
+    },
+    {
+      "t": "48시간 안에 나온 세 건의 공시가 모두 '발표된 숫자'로는 거래 규모를 특정할 수 없는 형태였다 — 다음 판정이 발표 시점이 아니라 숫자가 뒤늦게 채워지는 시점에서 날 전망",
+      "d": "퀴네앤드나겔은 FREJA 인수가를 비공개로 두고 매출 7억 1,500만 스위스프랑만 밝혔고, 텔레포니카는 4억 5,000만 달러 매각 중 종결일 현금이 1억 달러뿐이며, 삼기는 절대 수량이 공개된 적 없는 기존 납품의 6배만 공시한 채 주가가 장중 29.87% 올랐다. 12월 16~17일 세 건 모두 검증 가능한 숫자가 거래 규모를 특정하지 못하는 구조여서, 평가 수정이 발표일이 아니라 결측 숫자가 채워지는 후속 공시 시점에 몰릴 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.7
     },
     {
       "t": "연준 내부 매파 표수가 처음 숫자로 공개됐다 — 12월 쟁점이 '인상 여부'도 '폭'도 아니라 '2027년 횟수'로 굳을 전망",
@@ -31527,7 +31599,7 @@
       "t": "비만약 효능 천장과 가격 바닥이 같은 주에 반대 방향으로 벌어졌다 — 2027년 경쟁축이 '누가 더 빼는가'에서 '같은 감량을 얼마에 주는가'로 옮겨갈 전망",
       "d": "12월 7일 릴리 레타트루타이드가 자사 젭바운드를 머리 맞대기 3상에서 80주 25.7% 대 20.3%로 이겨 효능 천장을 올린 같은 주에, FDA가 승인한 경구 세마글루타이드 25mg이 2027년 1월 월 25달러로 가격 바닥을 내렸다. 효능과 가격이 동시에 벌어지면서 2027년 비만약 시장의 판정 기준이 체중감량 폭 단독에서 감량당 비용과 자기잠식 관리로 옮겨갈 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.8
+      "strength": 1.0
     },
     {
       "t": "제2우주센터 명세에 재사용 발사체 착륙장이 들어갔는데 본격 착수는 2028년이다 — 2년의 공백이 수주 타임라인보다 설계 변경·단가 기준 싸움으로 먼저 측정될 전망",
@@ -32103,7 +32175,7 @@
       "t": "네오오토가 2028년 초 양산을 걸고 휴머노이드 감속기 라인을 세웠다 — CES 2027 공개가 국내 구동부 부품사의 수주·사양 공시로 번지는지에서 판정될 전망",
       "d": "네오오토가 수백억원을 들여 충남 예산에 휴머노이드용 유성감속기 라인을 세우고 2028년 초 양산을 제시했고, 동운아나텍은 48V 모터 드라이버 진출을, 디아이씨는 중희토류 없는 구동 모터 시제품을 각각 내놨다. 반면 국내 완성품 3사의 공개 시점은 2027년 1월 CES다. 부품 쪽 양산 일정이 완성품 공개보다 1년 늦게 설정된 구간에서, 판정이 CES 2027 전후의 수주·사양 공시에서 날 가능성을 전망한다.",
       "conf": "낮음",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "한·일 공개매수 3건이 모두 100%가 아니라 93%대에서 멈췄다 — 다음 수익원은 공개매수 프리미엄이 아니라 잔여지분 흡수 절차의 가격·형식에서 나올 전망",
@@ -33621,7 +33693,7 @@
       "t": "같은 분기에 버라이즌은 광·주파수를 묶고 SK브로드밴드는 인프라를 떼어냈다 — 통신 자산의 '묶을 것인가 쪼갤 것인가'는 시장이 아니라 관할별 규제 조건이 결정할 전망",
       "d": "버라이즌이 2026-12-16 Fidium과 Lower C-Band 면허를 동시 인수해 모바일+광+주파수를 한 법인에 묶는 동안, SK브로드밴드는 12월 16일 조건부 승인으로 데이터센터·해저케이블을 신설법인으로 떼어냈고 스페이스X는 부스트모바일 인수·도매접근을 협상했다. 같은 융합 논리가 관할에 따라 반대 방향으로 집행되고 있어, 다음 통신 거래의 구조가 전략이 아니라 규제 승인 조건에서 결정될 가능성을 전망한다.",
       "conf": "중간(0.58)",
-      "strength": 0.7
+      "strength": 0.8
     },
     {
       "t": "무차입 임대인이 자사 최대 임차인과의 합병을 거절했다 — AI 데이터센터의 다음 가격 변수가 임차인 재무가 아니라 '임대인·대주가 임차인 신용을 얼마에 받아주는가'로 옮겨갈 전망",
@@ -34304,156 +34376,6 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-coreweave-073607928.html"
     },
     {
-      "t": "Embodied-SafeWorld — 인간 중심 안전성을 평가하는 체화 AI 벤치마크",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 54,
-      "d": "로봇이 사람 곁에서 작동할 때의 안전성을 수치로 비교하는 기준으로, 휴머노이드 상용화 심사 논의에 쓰일 수 있다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-17",
-      "url": "https://huggingface.co/papers/2612.21936"
-    },
-    {
-      "t": "Cosmos-Latent-Policy — 영상 파운데이션 모델을 잠재공간의 행동 정책 학습기로 사용",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 51,
-      "d": "영상 모델을 로봇 제어 정책으로 전용하는 경로로, 로봇 학습 데이터 비용을 낮출 가능성이 있다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-17",
-      "url": "https://huggingface.co/papers/2612.23913"
-    },
-    {
-      "t": "VideoFoundry — 스스로 진화하는 에이전트형 영상 수집·주석 엔진",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 48,
-      "d": "영상 학습 데이터의 병목인 라벨링을 에이전트로 자동화하는 시도다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-17",
-      "url": "https://huggingface.co/papers/2612.26190"
-    },
-    {
-      "t": "다중 턴 대화에서의 주의 불일치 — 모델이 '지금 중요한 것'을 놓치는 지점 분석",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 44,
-      "d": "긴 대화에서 에이전트 품질이 떨어지는 원인을 주의 배분으로 설명해, 프롬프트·컨텍스트 설계에 참고가 된다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-17",
-      "url": "https://huggingface.co/papers/2612.11568"
-    },
-    {
-      "t": "앤트로픽·Arm, AI 에이전트가 물리 장비를 다루는 '모델 하드웨어 표준' 확장 — HHMI 재닐리아 참여",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 78,
-      "d": "에이전트가 조작할 수 있는 물리 장치 범위를 넓히는 공통 연결 표준을 Arm·HHMI 재닐리아와 함께 추진, 로봇·공장 설비로 확대 예고.",
-      "fresh": "Anthropic",
-      "date": "2026-12-17",
-      "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
-    },
-    {
-      "t": "메타, 직원별 월간 '토큰 예산제' 내년 1월 도입 — AI 활용도 인사고과 반영에서 한 걸음 더",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 70,
-      "d": "직원마다 월 단위 AI 사용 한도를 배정하는 방식으로, 사내 AI 비용을 개인 단위로 통제하는 첫 대형 플랫폼 사례.",
-      "fresh": "AI타임스",
-      "date": "2026-12-17",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218568"
-    },
-    {
-      "t": "GPT-6.3 아스트라, 손가락 움직임 영상만으로 스마트폰 비밀번호 추정",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 66,
-      "d": "화면이 보이지 않아도 손가락 궤적 영상에서 암호를 높은 정확도로 역산, 영상 기반 측면채널 공격의 문턱이 낮아짐.",
-      "fresh": "AI타임스",
-      "date": "2026-12-17",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218573"
-    },
-    {
-      "t": "앤트로픽, 러시아 전쟁 인력 모집에 쓰인 클로드 악용 차단 사례 공개",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 64,
-      "d": "외국인을 속여 모집하는 작전에 클로드가 쓰인 정황과 차단 조치를 공개, 악용 유형별 대응 기록을 계속 쌓는 중.",
-      "fresh": "Anthropic",
-      "date": "2026-12-17",
-      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
-    },
-    {
-      "t": "네이버, AI 에이전트 서비스 '버드(Bird)' 대기자 등록 개시",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "네이버가 자체 에이전트 서비스를 웨이트리스트 형태로 열어 국내 에이전트 경쟁에 진입.",
-      "fresh": "GeekNews",
-      "date": "2026-12-17",
-      "url": "https://news.hada.io/topic?id=39090"
-    },
-    {
-      "t": "프런티어 AI 기업 내부에 독립 평가자를 두는 입법 원칙 7가지",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 60,
-      "d": "외부 감사 대신 사내에 상주하는 독립 평가자를 법으로 못박자는 제안, 평가 접근권·보호 장치 등 7개 원칙 제시.",
-      "fresh": "Anthropic",
-      "date": "2026-12-17",
-      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
-    },
-    {
-      "t": "'망상적(Delusional)' 프롬프트가 에이전트 코드 생성 품질을 끌어올렸다 — 삭제 26배·속도 8배",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "현실과 다른 전제를 일부러 심은 프롬프트로 코드 삭제량 26배, 처리 속도 8배 개선을 보고한 실험 기록.",
-      "fresh": "GeekNews",
-      "date": "2026-12-17",
-      "url": "https://news.hada.io/topic?id=39046"
-    },
-    {
-      "t": "all-uncensored-ai — PC 사양을 분석해 최적 로컬 AI 모델을 자동 설치",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 56,
-      "d": "하드웨어 스펙을 읽어 맞는 로컬 모델을 골라 설치까지 해주는 도구, 로컬 추론 진입 장벽을 낮춤.",
-      "fresh": "GeekNews",
-      "date": "2026-12-17",
-      "url": "https://news.hada.io/topic?id=39014"
-    },
-    {
-      "t": "Sculta — AI 에이전트가 3D 모델을 생성·검증·수정하는 Rust 오픈소스 엔진",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 55,
-      "d": "에이전트가 3D 자산을 만들고 스스로 검증·수정하도록 설계된 엔진으로, 생성 결과의 검증 단계를 엔진 안에 넣은 점이 특징.",
-      "fresh": "GeekNews",
-      "date": "2026-12-17",
-      "url": "https://news.hada.io/topic?id=39145"
-    },
-    {
-      "t": "Tear — 결정론적 시뮬레이션과 모델 기반 테스트로 재현 어려운 동시성 버그를 잡아 재실행",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 54,
-      "d": "간헐적으로만 터지는 동시성 버그를 결정론적으로 재현해 다시 실행시키는 도구.",
-      "fresh": "GeekNews",
-      "date": "2026-12-17",
-      "url": "https://news.hada.io/topic?id=39012"
-    },
-    {
-      "t": "구글 마젠타 리얼타임 3 — 23억 파라미터로 라이브 연주에 실시간 반주 생성",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 53,
-      "d": "연주를 들으며 실시간으로 반주를 만들어내는 음악 모델, 지연시간이 핵심 지표인 생성 영역 사례.",
-      "fresh": "GeekNews",
-      "date": "2026-12-17",
-      "url": "https://news.hada.io/topic?id=38946"
-    },
-    {
       "t": "'가장 쓰라린 교훈(The Bitterest Lesson)' — 연산을 더 쓰는 일반적 접근이 정교한 인간 설계 알고리즘을 또 앞질렀다",
       "c": "기술",
       "ci": "🤖",
@@ -34502,6 +34424,156 @@
       "fresh": "Hugging Face Daily Papers",
       "date": "2026-12-17",
       "url": "https://huggingface.co/papers/2612.21769"
+    },
+    {
+      "t": "사카나AI, 코딩 에이전트 Sakana Code를 아파치 2.0으로 공개하고 Fugu Max v2 동시 출시",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 73,
+      "d": "macOS 앱·CLI로 제공되는 오픈소스 코딩 에이전트와 작업을 다른 모델에 위임하는 오케스트레이션 모델. 100만 토큰당 입력 1달러·출력 4.5달러, 과제당 0.33~0.57달러에 해결률 72.1~75.4% 주장.",
+      "fresh": "Sakana AI",
+      "date": "2026-12-17",
+      "url": "https://sakana.ai/sakana-code-release/"
+    },
+    {
+      "t": "메타 Muse Video 2·Image 2 — 영상 초당 0.08달러, 이미지 장당 0.01달러",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 71,
+      "d": "오디오가 동기화된 30초 클립 생성과 이어붙이기를 지원하고 모델 API와 인스타그램·왓츠앱에 동시 투입. 생성물에는 Content Seal 워터마크가 붙는다.",
+      "fresh": "Engadget",
+      "date": "2026-12-17",
+      "url": "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/"
+    },
+    {
+      "t": "알리바바, 720p 영상을 3분 넘게 생성하고 장면을 1초 만에 바꾸는 월드 모델 공개",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 64,
+      "d": "실시간 장면 수정이 가능한 월드 모델로, 길이와 즉시 편집을 동시에 내세운 점이 기존 영상 생성 모델과 다르다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-17",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218578"
+    },
+    {
+      "t": "캘리포니아 경찰, 화물트럭 2대에서 2억 달러 규모 도난 엔비디아 반도체 회수",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "가속기 현물이 트럭 단위로 탈취될 만큼 유통 단계 가치가 높아졌다는 신호. 물류 보안 비용과 보험 조건에 영향.",
+      "fresh": "AI타임스",
+      "date": "2026-12-17",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218581"
+    },
+    {
+      "t": "국산 NPU, 공공 CCTV 1만 7,600여 대에 투입…재난·사고 관리용",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "추론 칩의 공공 조달 레퍼런스가 실제 설치 대수로 확인된 사례. 엣지 추론 쪽 국산 칩 수요 근거가 된다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-17",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218576"
+    },
+    {
+      "t": "AI가 푼 수학 문제를 수학자들이 검증 — MIT 교수가 증명 확인, 필즈상 수상자는 35쪽 해설 공개",
+      "c": "과학",
+      "ci": "🤖",
+      "s": 58,
+      "d": "모델이 내놓은 증명을 사람이 사후 검증하는 절차가 실제로 돌아간 사례. AI 수학 주장에 '누가 검증했는가'가 평가 항목으로 붙기 시작했다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-17",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218577"
+    },
+    {
+      "t": "LlamaIndex OCRia Nano 1.5 — CPU에서 도는 3,200만 파라미터 문서 파싱 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "PDF·스캔 파일을 GPU 없이 처리하는 초경량 파싱 모델. 문서 전처리 비용을 서버 CPU만으로 낮추려는 쪽에 쓸 수 있다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-17",
+      "url": "https://news.hada.io/topic?id=39147"
+    },
+    {
+      "t": "티머니모빌리티, 결제 게이트웨이 침해 확인 — 거래 기록·가맹점 정보 영향",
+      "c": "사회",
+      "ci": "🤖",
+      "s": 55,
+      "d": "교통 결제 인프라의 PG 구간이 뚫린 사례로, 거래 기록과 가맹점 정보가 영향 범위에 포함됐다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-17",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218574"
+    },
+    {
+      "t": "Clipy — 화면 녹화를 코딩 에이전트가 읽을 수 있는 형식으로 바꾸는 오픈소스 도구",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 52,
+      "d": "영상 시연을 에이전트 입력으로 변환해, 버그 재현 절차를 말로 설명하지 않고 넘기게 한다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-17",
+      "url": "https://news.hada.io/topic?id=39079"
+    },
+    {
+      "t": "ACE Music V1 Flash — 한국어 포함 30개 언어를 지원하는 개인용 PC 음악 생성 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 50,
+      "d": "클라우드 없이 개인 PC에서 도는 쪽으로 최적화된 음악 생성 모델. 한국어 가사 생성을 지원한다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-17",
+      "url": "https://news.hada.io/topic?id=39081"
+    },
+    {
+      "t": "AuraWorld — 코드를 세계로 잇는 자기진화 에이전트 하네스",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 48,
+      "d": "코드 생성과 실제 환경 실행 사이를 잇는 에이전트 프레임워크로, 하네스 스스로 개선되는 구조를 제안한 논문.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-17",
+      "url": "https://huggingface.co/papers/2612.26709"
+    },
+    {
+      "t": "양보 회피(Concession Aversion) — 회의적 페르소나를 쓴 언어모델은 참인 주장도 거부한다",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 47,
+      "d": "'비판적으로 보라'는 식의 페르소나 지시가 모델을 사실 거부 쪽으로 밀어붙인다는 분석. 검증용 프롬프트 설계에 직접 걸리는 결과.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-17",
+      "url": "https://huggingface.co/papers/2612.25095"
+    },
+    {
+      "t": "루프도 추론 단계로 치는가 — 사전학습된 루프 언어모델에서 재귀의 성격 분석",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 45,
+      "d": "같은 층을 반복해 도는 구조가 실제로 추론 단계 수를 늘리는 효과인지 따져본 논문.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-17",
+      "url": "https://huggingface.co/papers/2612.25599"
+    },
+    {
+      "t": "BOXBOX — 장기 성능 최적화를 위한 하네스 재귀 자기개선",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 44,
+      "d": "오래 도는 최적화 작업에서 하네스가 스스로를 반복 개선하는 틀을 제안한 논문.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-17",
+      "url": "https://huggingface.co/papers/2611.09218"
+    },
+    {
+      "t": "Lorikeet — 파노라마 촬영·인식·편집을 하나로 묶은 멀티모달 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 43,
+      "d": "광각 이미지 분석과 편집을 한 모델에서 처리하는 통합 시스템을 제안한 논문.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-17",
+      "url": "https://huggingface.co/papers/2612.26249"
     }
   ],
   "learn": [
