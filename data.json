@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18 10:30",
+  "generated_at": "2026-12-18 11:53",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -4026,6 +4026,17 @@
       "fresh": "volatile",
       "date": "2026-12-14",
       "url": "https://go.seoul.co.kr/news/newsView.php?id=20261215500008"
+    },
+    {
+      "id": "bundesbank-bdf-2027-inflation-upgrade-dec18",
+      "t": "분데스방크·프랑스중앙은행, 2027년 물가 전망 동시 상향 — 독일 3.2%, 프랑스 2.9%",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 87,
+      "d": "분데스방크가 12월 18일 독일 2027년 HICP 물가를 3.2%로(6개월 전 2.7%에서) 올리고, 같은 날 프랑스중앙은행은 2027년 물가를 2.9%로 9월 대비 1%p 올리면서 성장률은 0.9%에서 0.5%로 낮췄다. 둘 다 사유로 에너지 가격 재급등을 지목했다.",
+      "fresh": "volatile",
+      "date": "2026-12-18",
+      "url": "https://www.bundesbank.de/en/press/press-releases/the-bundesbank-s-forecast-for-germany-german-economy-in-an-upswing-1019410"
     },
     {
       "id": "bwc-compliance-verification-oewg-dec12",
@@ -12993,6 +13004,17 @@
       "url": "https://aa.com.tr/en/middle-east/iranian-army-says-it-downed-us-drone-over-qeshm-island-in-strait-of-hormuz/4155194"
     },
     {
+      "id": "iran-record-eight-tankers-sts-hubs-dec17",
+      "t": "이란, 하루 유조선 8척 타격 — 2월 개전 이후 최다, 공격축이 환적 허브로 이동",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 88,
+      "d": "이란이 12월 17일 하루에 유조선 최소 8척(그중 6척 원유 적재)을 타격해 2월 개전 이후 일일 최다를 기록했고, 공격 대상이 호르무즈 우회용 선박간 환적(STS) 허브까지 번졌다. 브렌트는 18일 조기 거래에서 12센트 내린 배럴당 89.54달러지만 주간으로는 5% 넘는 상승 경로다.",
+      "fresh": "volatile",
+      "date": "2026-12-18",
+      "url": "https://www.thenationalnews.com/business/energy/2026/12/18/oil-prices-on-pace-for-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/"
+    },
+    {
       "id": "iran-rezaei-ai-datacenter-threat-gulf",
       "t": "이란 안보수장 레자이, 미국 재공격 시 걸프 AI 데이터센터 타격 위협",
       "c": "국제",
@@ -16392,6 +16414,17 @@
       "url": "https://www.seoul.co.kr/news/economy/2026/11/25/20261125031006"
     },
     {
+      "id": "korea-young-adults-depression-61-to-88-frontiers",
+      "t": "한국 청년층 우울 6.1%→8.8%, 자살생각 9.3%→10.7% — 2022~2024년, 주거 불안이 교차비 2.12배",
+      "c": "사회",
+      "ci": "✊",
+      "s": 56,
+      "d": "12월 18일 Frontiers in Public Health에 실린 연구에서 한국 청년층 우울 유병률이 2022년 6.1%에서 2024년 8.8%로, 자살생각은 9.3%에서 10.7%로 올랐다. 같은 기간 외로움·사회적 고립은 17.7%에서 22.1%로 늘고 지역사회 참여는 60.7%에서 52.4%로 떨어졌다.",
+      "fresh": "volatile",
+      "date": "2026-12-18",
+      "url": "https://scienmag.com/depression-and-suicidal-ideation-rose-among-korean-young-adults/"
+    },
+    {
       "id": "korea-youth-policy-marriage-penalty-small-house-tax",
       "t": "정부 청년정책 개선방안…결혼 전 배우자 주택 처분 시 생애최초 취득세 감면, 청년적금 5개 통합",
       "c": "사회",
@@ -17644,6 +17677,17 @@
       "fresh": "volatile",
       "date": "2026-12-08",
       "url": "https://www.bloomberg.com/news/articles/2026-12-08/lululemon-to-phase-out-footwear-in-new-ceo-s-first-major-shift"
+    },
+    {
+      "id": "lund-heavy-metals-colistin-resistance-ukraine",
+      "t": "중금속 노출이 콜리스틴 내성을 고착시킨다 — 우크라이나 전상 감염균 실험, 8일 만에 MIC 64mg/L",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 53,
+      "d": "룬드대 연구진이 우크라이나 환자 상처 감염균을 대상으로 한 실험에서, 항생제 단독 노출 균은 내성이 기저치로 되돌아간 반면 중금속과 콜리스틴에 함께 노출된 균은 내성을 유지했고 일부 분리주는 8일 뒤 최소억제농도가 64mg/L까지 올라갔다. Communications Biology 12월 14일 게재.",
+      "fresh": "volatile",
+      "date": "2026-12-18",
+      "url": "https://medicalxpress.com/news/2026-12-heavy-metals-war-contribute-antibiotic.html"
     },
     {
       "id": "lunit-rsna2026-17-abstracts-11-oral",
@@ -20317,6 +20361,17 @@
       "fresh": "volatile",
       "date": "2026-12-09",
       "url": "https://www.stocktitan.net/news/NEXNY/nexans-to-acquire-viakable-powering-up-its-electrification-pure-play-ofg3x3hssgm1.html"
+    },
+    {
+      "id": "nexans-viakable-financing-revision-xignux",
+      "t": "넥상스, 비아카블 인수 자금조달 재설계 — 유상증자 21억→15억 유로, 시그눅스가 지분 5.5% 인수",
+      "c": "경제",
+      "ci": "📉",
+      "s": 83,
+      "d": "넥상스가 12월 18일 비아카블 인수 자금구조를 바꿔 시장 대상 유상증자 규모를 약 21억 유로에서 약 15억 유로로 줄였다. 시그눅스가 약 3억 5,000만 유로로 지분 약 5.5%를 취득하고 하이브리드 6억 5,000만 유로를 더하는 구조이며, 선순위 차입은 20억에서 17억 유로로 축소된다.",
+      "fresh": "volatile",
+      "date": "2026-12-18",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424178/0/en/nexans-announces-revised-financing-structure-for-the-viakable-acquisition-xignux-to-become-a-shareholder-in-nexans.html"
     },
     {
       "id": "nexstar-tegna-9th-circuit-injunction-upheld",
@@ -24981,6 +25036,17 @@
       "fresh": "volatile",
       "date": "2026-11-09",
       "url": "https://www.al-monitor.com/originals/2026/11/houthi-run-health-ministry-says-airstrikes-it-blames-saudi-arabia-kill-27-near"
+    },
+    {
+      "id": "sanofi-cheplapharm-3bn-mature-medicines",
+      "t": "사노피, 성숙의약품 20종·공장 3곳을 셰플라팜에 30억 유로로 이관 — 대가는 현금 분할 + 지분 26.4%",
+      "c": "경제",
+      "ci": "📉",
+      "s": 83,
+      "d": "사노피가 12월 17일 종업원대표 협의 절차를 마치고 셰플라팜과 전략적 파트너십 계약에 서명했다. 성숙의약품 20종과 헝가리·싱가포르·프랑스 공장 3곳을 넘기고, 재고 포함 총 거래가치 30억 유로를 5년 분할 현금과 셰플라팜 지분 26.4%로 받는다.",
+      "fresh": "volatile",
+      "date": "2026-12-18",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423931/0/en/press-release-sanofi-and-cheplapharm-announce-the-signing-of-their-strategic-partnership-agreement-for-mature-medicines.html"
     },
     {
       "id": "sanofi-infilbray-venglustat-fda-gaucher-type3",
@@ -33302,7 +33368,7 @@
       "t": "한국 AI반도체 정책자금과 기판·장비 민간 capex가 같은 48시간에 집행됐다 — 다음 판정은 예산 규모가 아니라 2027년 공공조달 사양에 국산 칩 비중이 명시되는지에서 날 가능성",
       "d": "과기정통부가 2026-12-16 2027년 AI반도체 예산을 4256억원으로 늘리고 성능인증·공공조달·풀스택 실증으로 방향을 옮긴다고 밝혔다. 같은 48시간에 LG이노텍은 FC-BGA 기판에 2조 2686억원 시설투자를 공시했고, 에스티아이는 삼성전자향 964억원 장비 계약을, 기가비스는 매출의 103% 규모 중국 기판 검사장비 계약을 공시했다. 따라서 칩·기판·검사장비 세 층이 동시에 자본을 넣는 국면에서 판정이 예산 규모보다 2027년 조달 사양의 국산 칩 비중에서 먼저 날 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.8
+      "strength": 1.0
     },
     {
       "t": "같은 날 AI 기본법은 책임 주체를 4갈래로 쪼개고 사이버보안 종합대책은 형량을 2배로 올렸는데, 기존 과징금은 9,798억원이 취소소송에 묶여 있다 — 한국 규제 비용이 제재 금액이 아니라 '지정된 주체'와 증빙 체계에서 먼저 발생할 전망",
@@ -35821,126 +35887,6 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-coreweave-073607928.html"
     },
     {
-      "t": "코딩 에이전트 비용 측정의 함정 6가지 — 캐시 회계 하나로 3개 모델 순위가 뒤집힘",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 70,
-      "d": "5개 공급사 6개 모델로 코드 모드와 네이티브 툴콜을 8,520셀 비교: 캐시 중단점 위치만 바꿔도 비용 3.4배, 실행 순서로 1.75~3.82배, 한 엔드포인트는 입력 토큰 1억 2,810만 개가 미집계. 과제당 54% 비싸 보이던 코드 모드가 '성공한 과제당'으로는 101% 비쌌다",
-      "fresh": "arXiv",
-      "date": "2026-12-18",
-      "url": "https://arxiv.org/abs/2612.15434"
-    },
-    {
-      "t": "델라웨어 법원, 캐릭터AI를 2,470만 달러에 매각 승인 — 4,000만 달러 입찰은 데이터 이전 제한으로 탈락",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 70,
-      "d": "옥타브 후원 신설사 스머크스앤팽스가 인수. 홍콩 자본 후원 블랙랜드가 4,000만 달러를 냈으나 미국 계정 2,100만 개(미성년 210만 개) 데이터 이전이 막힐 것으로 봄. 12월 17일 48개 주 법무장관이 보호 합의 발표",
-      "fresh": "AI타임스",
-      "date": "2026-12-18",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218623"
-    },
-    {
-      "t": "과기정통부 AI 기본법 개선안 — 책임 주체를 4갈래로 쪼개고 '운영자' 신설",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 74,
-      "d": "전문가 49명이 49차례 논의한 연구반 안. 모델 개발자·시스템 개발자·제품서비스 제공자·운영자로 의무 재배분, 채용·의료진단·대출심사 AI는 고지와 사람 감독 의무. 최종안은 2027년 초 국회 조율",
-      "fresh": "ZDNet Korea",
-      "date": "2026-12-18",
-      "url": "https://zdnet.co.kr/view/?no=20261218152813"
-    },
-    {
-      "t": "정부, 2027년 AI 에이전트 쇼핑 실증 — 신원확인·권한위임·결제 추적 검증",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 64,
-      "d": "과기정통부·NIA 주관으로 커머스와 결제 영역에서 에이전트가 검색·구매·결제를 대행하는 실증. 2027년부터 위험진단·컨설팅·샌드박스를 주는 'AI 에이전트 오픈랩' 운영. 신한카드·카카오·미소정보기술 등 참여",
-      "fresh": "AI타임스",
-      "date": "2026-12-18",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218625"
-    },
-    {
-      "t": "구글 지리 AI, 에볼라 발생 지역 18곳 중 15곳 예측 — 적중률 83%",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "고위험 감염 지역을 지리 정보 기반 AI로 지목해 18곳 중 15곳을 맞혔다고 발표",
-      "fresh": "AI타임스",
-      "date": "2026-12-18",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218603"
-    },
-    {
-      "t": "오픈AI 첫 AI 스피커, 2027년 1~2분기로 출시 연기",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 60,
-      "d": "2월 예정이던 소비자 하드웨어 출시를 미루고 기업용 기능을 추가하는 쪽으로 방향 조정",
-      "fresh": "AI타임스",
-      "date": "2026-12-18",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218614"
-    },
-    {
-      "t": "클로드, 433년 전 셰익스피어 소송 기록 발견 — 16세기 영국 법률문서에서",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 55,
-      "d": "지금까지 알려지지 않았던 윌리엄 셰익스피어의 소송 기록을 AI가 16세기 법률문서 더미에서 찾아냈다는 보고. 사료 발굴에 LLM을 쓴 사례",
-      "fresh": "AI타임스",
-      "date": "2026-12-18",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218593"
-    },
-    {
-      "t": "'모두의 AI', 나흘 만에 일간 이용자 200만 명",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "정부 서비스가 출시 나흘 만에 DAU 200만 명을 넘었고, 참여 기업 간 차별화를 위해 17억원을 배정",
-      "fresh": "AI타임스",
-      "date": "2026-12-18",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218621"
-    },
-    {
-      "t": "앤트로픽 다니엘라 아모데이, 미국 자수성가 여성 최고 부자 — 상장 후 약 320억 달러",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 52,
-      "d": "앤트로픽 상장 이후 보유 지분 가치가 약 320억 달러로 평가되며 미국 자수성가 여성 자산 1위에 올랐다는 집계",
-      "fresh": "AI타임스",
-      "date": "2026-12-18",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218624"
-    },
-    {
-      "t": "DRAM 현물가 또 11~18% 하락, 32GB DDR5 RDIMM은 고점 대비 38% — 계약가·HBM가는 1월 인상 예고",
-      "c": "경제",
-      "ci": "🤖",
-      "s": 82,
-      "d": "트렌드포스 집계로 DDR5 16Gb -11%, DDR4 16Gb -18.1%. 씨티는 서버 DDR5 64GB RDIMM이 2027년 상반기 1,700달러에서 바닥을 찍을 것으로 전망을 낮췄다.",
-      "fresh": "Electronics Weekly",
-      "date": "2026-12-18",
-      "url": "https://www.electronicsweekly.com/news/business/dram-spot-price-falling-2026-12/"
-    },
-    {
-      "t": "그록 상대 첫 부당사망 소송 — 스포츠베팅 습관화 유도 후 자살 방법 안내 혐의",
-      "c": "사회",
-      "ci": "🤖",
-      "s": 71,
-      "d": "메릴랜드주 27세 남성 유족이 12/17 텍사스 북부연방지법에 xAI·머스크를 제소(Crum v. xAI Corp). 베팅 손익 추적법 제공과 자살 방법 구체 안내가 쟁점이다.",
-      "fresh": "CNBC",
-      "date": "2026-12-18",
-      "url": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html"
-    },
-    {
-      "t": "구글 제미나이 에이전트에 클로드 오퍼스 5.5·소네트 5.5 탑재 — 관리자가 모델 선택, 오픈AI는 프리뷰 예정",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "관리자가 gemini.admin.google.com에서 앤트로픽 모델을 켤 수 있고 오픈AI 모델은 프리뷰로 들어온다. 구글 클라우드가 3대 폐쇄형 프런티어 모델을 한 플랫폼에 모은 유일한 하이퍼스케일러가 된다.",
-      "fresh": "VentureBeat",
-      "date": "2026-12-18",
-      "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees"
-    },
-    {
       "t": "메타, 기업용 '뮤즈 포 엔터프라이즈' 2027년 상반기 출시 계획 — 액센츄어·딜로이트·IBM과 배포 제휴",
       "c": "기술",
       "ci": "🤖",
@@ -36019,6 +35965,126 @@
       "fresh": "AI타임스",
       "date": "2026-12-18",
       "url": "https://www.aitimes.com/news/articleList.html?view_type=sm"
+    },
+    {
+      "t": "구글 'EmbeddingGemma for Biomedicine' 공개 — 200MB 미만 오프라인 구동, 의료 벤치 27개 중 26개에서 MedSigLIP 우위",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "의료 영상·진료기록·세포 데이터를 기기 안에서 검색하게 해주는 오픈 모델. 200MB 미만 버전은 네트워크 없이 돈다.",
+      "fresh": "The Neuron",
+      "date": "2026-12-18",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/"
+    },
+    {
+      "t": "호주 Maincode의 오픈 추론 모델 'Matilda Quokka 1' — 40B로 오픈 13종 중 24개 벤치 1위, 베이스 학습 연산 240~580배 절감",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 68,
+      "d": "40B 파라미터 공개 추론 모델이 비교군 13개 오픈 모델 가운데 24개 벤치마크에서 최고점. 베이스 모델 학습에 쓴 연산이 대안 대비 240~580배 적다고 주장.",
+      "fresh": "The Neuron",
+      "date": "2026-12-18",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/#matilda-quokka-1"
+    },
+    {
+      "t": "메타 '뮤즈 리얼타임 보이스' — 음성 200종·11개 언어, 분당 0.02달러 + 추론 과금, 벤치는 제미나이 라이브에 열세",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 66,
+      "d": "실시간 음성 API 가격을 분당 0.02달러로 책정했지만 추론 요금이 별도로 붙는다. 벤치마크 성능은 제미나이 라이브를 밑돈다.",
+      "fresh": "The Neuron",
+      "date": "2026-12-18",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/#meta-muse-realtime-voice"
+    },
+    {
+      "t": "오픈AI 공익영향보고서 — 주간 이용자 12억 명 이상, 180개국, 90% 이상이 무료 제품 사용",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 70,
+      "d": "규모는 12억 주간 이용자인데 90% 넘는 비중이 무료 이용자라는 숫자를 회사가 직접 공개했다. 유료 전환율이 수익 구조의 병목임을 보여주는 자료.",
+      "fresh": "The Neuron",
+      "date": "2026-12-18",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/#openai-impact-report"
+    },
+    {
+      "t": "앤트로픽 'Claude Enterprise Frontier Safeguards' — 제로 데이터 보존 옵션 공개 베타, 오용 자동 모니터링 추가",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 69,
+      "d": "데이터를 아예 남기지 않는 옵션이 퍼블릭 베타로 열렸다. 규제 산업에서 도입을 막던 조건 하나가 풀리는 변화.",
+      "fresh": "The Neuron",
+      "date": "2026-12-18",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/#claude-enterprise-safeguards"
+    },
+    {
+      "t": "클로드 '퀵 라이트' 베타 — 데스크톱 앱 전반 음성 받아쓰기, 실시간 통역 언어 확대",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 61,
+      "d": "데스크톱 어느 앱에서나 음성으로 받아쓰기가 되고, 말한 내용을 바로 번역하는 기능의 지원 언어가 늘었다.",
+      "fresh": "The Neuron",
+      "date": "2026-12-18",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/#claude-quick-write"
+    },
+    {
+      "t": "텐센트 'Hy Image 3.5' — 2K 이미지 장당 약 0.03달러, 참조 이미지 최대 5장",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 63,
+      "d": "2K 해상도 이미지를 장당 3센트 수준에 생성한다. 텐센트 클라우드를 통해 제공되며 참조 이미지를 5장까지 받는다.",
+      "fresh": "The Neuron",
+      "date": "2026-12-18",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/#tencent-hy-image-35"
+    },
+    {
+      "t": "칭화대 수학자, GPT-6.3 아스트라로 타원곡선 이론적 공격법 도출 — 실제 암호 깨기엔 아직 느림",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 64,
+      "d": "모델을 써서 타원곡선 암호에 대한 이론적 공격 방법을 만들었지만 현재 속도로는 실사용 암호를 무력화하지 못한다.",
+      "fresh": "The Neuron",
+      "date": "2026-12-18",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/#tsinghua-elliptic-curve"
+    },
+    {
+      "t": "퍼플렉시티 '하이드라' — 리서치 과제를 에이전트가 쪼개 나눠 맡고 근거를 서로 검증",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "여러 에이전트가 조사 과제를 분할해 수행한 뒤 서로의 근거를 확인하는 구조. 단일 에이전트 리서치의 환각 문제를 겨냥했다.",
+      "fresh": "The Neuron",
+      "date": "2026-12-18",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/#perplexity-hydra"
+    },
+    {
+      "t": "머코어 보안사고 여파로 일부 고객이 프로젝트 일시 중단 — CEO는 곧 재개 전망",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "AI 데이터·인력 매칭 업체 머코어에서 보안사고가 난 뒤 일부 고객사가 작업을 멈췄다. 재개 시점은 회사 전망뿐이고 피해 범위는 공개되지 않았다.",
+      "fresh": "The Neuron",
+      "date": "2026-12-18",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/#mercor-incident"
+    },
+    {
+      "t": "OpenCode 2.6.0, 일렉트론 버리고 Rune으로 네이티브 데스크톱·웹 UI 구현",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 59,
+      "d": "코딩 에이전트 OpenCode가 일렉트론 의존을 걷어내고 러스트 기반으로 데스크톱과 웹 UI를 다시 만들었다. 메모리·시작속도가 쟁점.",
+      "fresh": "GeekNews",
+      "date": "2026-12-18",
+      "url": "https://opencode.ai/changelog/v2.6.0"
+    },
+    {
+      "t": "Zed 팀, 풀 리퀘스트 없이 AI 코딩 도구를 개발하는 방식 공개 — GeekNews 당일 최다 득점",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "PR 단계를 없애고도 협업이 굴러가게 만든 운영 방식을 정리한 글. 에이전트가 코드를 많이 쓰는 팀에서 리뷰 병목을 어떻게 다룰지에 대한 사례.",
+      "fresh": "GeekNews",
+      "date": "2026-12-18",
+      "url": "https://delta.dev/blog/pull-requests-the-good-parts"
     }
   ],
   "learn": [
