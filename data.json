@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18 17:30",
+  "generated_at": "2026-12-18 18:51",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -9858,6 +9858,17 @@
       "url": "https://www.unite.ai/google-adds-google-wallet-spending-insights-to-gemini-app/"
     },
     {
+      "id": "gemini-helium-release-55-index",
+      "t": "구글 제미나이 헬륨 공개 — Intelligence Index 55로 Opus 5.5와 동점, 과제당 비용은 32%",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 83,
+      "d": "구글이 2026-12-18 한 달 된 Gemini 4 Hydrogen을 대체하는 Gemini Helium을 공개했다. Artificial Analysis 기준 55점으로 Claude Opus 5.5와 동점이면서 과제당 비용은 3.80달러 대 11.99달러로 약 32% 수준이고, 출력 토큰은 전작보다 40% 이상 적다.",
+      "fresh": "volatile",
+      "date": "2026-12-18",
+      "url": "https://9to5google.com/2026/12/18/gemini-helium/"
+    },
+    {
       "id": "gemini-live-duplex-1-full-duplex-release",
       "t": "구글, 첫 풀듀플렉스 모델 '제미나이 라이브 듀플렉스 1' 공개 — 말하면서 계속 보고 듣는다",
       "c": "기술",
@@ -12210,6 +12221,17 @@
       "fresh": "volatile",
       "date": "2026-12-18",
       "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=723890"
+    },
+    {
+      "id": "hyundai-saemangeum-ai-datacenter-10tn",
+      "t": "현대차그룹 새만금 AI 데이터센터 세부 투자협약 — 총사업비 5.8조 → 10조원으로 72% 증액",
+      "c": "경제",
+      "ci": "📉",
+      "s": 85,
+      "d": "현대차그룹이 2026-12-18 새만금 AI 데이터센터·태양광 세부 투자협약을 체결하며 총사업비를 당초 5조 8,000억원에서 10조원으로 약 72% 늘렸다. 1단계 태양광 200MW에 3,442억원, 데이터센터 착공은 2027년 3월 예정이다.",
+      "fresh": "volatile",
+      "date": "2026-12-18",
+      "url": "https://www.newspim.com/news/view/20261218000655"
     },
     {
       "id": "hyundai-zaheerabad-rd-678acre-6400cr",
@@ -21848,6 +21870,17 @@
       "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot"
     },
     {
+      "id": "ny-measles-emergency-extended-jan2",
+      "t": "뉴욕주 홍역 재난비상사태 2027년 1월 2일까지 재연장 — 두 번째 미접종 아동 사망, 확진 365명",
+      "c": "사회",
+      "ci": "✊",
+      "s": 56,
+      "d": "호컬 뉴욕주지사가 2026-12-18 홍역 재난비상사태를 2027년 1월 2일까지 연장했다. 세니커 카운티 미접종 아동 사망이 계기로, 올해 주 확진은 365명·입원 53명이며 조산사에게 MMR 접종 권한을 부여했다.",
+      "fresh": "volatile",
+      "date": "2026-12-18",
+      "url": "https://www.liherald.com/eastmeadow/stories/hochul-extends-measles-emergency-expands-vaccine-access,346421"
+    },
+    {
       "id": "nyc-flu-6467-tenth-week-early-season",
       "t": "뉴욕시 독감 10주 연속 증가, 주당 6,467건(전년 2,489건)·응급실 방문 2% 초과 — 추수감사절 직전 조기 유행",
       "c": "사회",
@@ -22319,6 +22352,17 @@
       "fresh": "volatile",
       "date": "2026-11-17",
       "url": "https://mlq.ai/news/openai-explored-buying-ai-interpretability-startup-goodfire-for-more-than-5-billion-the-information-reports/"
+    },
+    {
+      "id": "openai-gpt-live-1-2-full-duplex-video",
+      "t": "오픈AI GPT-Live-1.2 — 풀듀플렉스 영상으로 듣기·말하기·보기 동시 처리, 유료 플랜 기본 음성 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 76,
+      "d": "오픈AI가 2026-12-18 GPT-Live-1.2를 출시했다. 카메라·화면 공유 영상을 실시간으로 받아 듣기·말하기·보기를 동시에 하는 구조로, Plus 이상 플랜의 기본 음성 모델이 됐고 11개 언어 41개 음성을 지원한다.",
+      "fresh": "volatile",
+      "date": "2026-12-18",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/"
     },
     {
       "id": "openai-gpt62-astra-sol-launch-nov17",
@@ -26468,6 +26512,17 @@
       "url": "https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/"
     },
     {
+      "id": "solidion-expion-lfp-battery-asset-purchase",
+      "t": "솔리디온, 엑스피온에너지 LFP 배터리 사업 인수 — 기본대금 200만 달러 + 어닝아웃 최대 400만 달러, 12/21 종결 예정",
+      "c": "경제",
+      "ci": "📉",
+      "s": 68,
+      "d": "솔리디온 테크놀로지가 자회사 RangeVolt를 통해 엑스피온에너지의 인산철리튬 배터리 사업을 전액 현금으로 인수한다. 12월 11일 계약, 12월 21일 종결 예정이며 기본대금 200만 달러에 2027~2028년 실적 연동 어닝아웃 최대 400만 달러가 붙는다.",
+      "fresh": "volatile",
+      "date": "2026-12-18",
+      "url": "https://www.prnewswire.com/news-releases/solidion-technology-nasdaq-sti-to-acquire-expion-energys-nasdaq-xpon-lithium-iron-phosphate-battery-business-in-all-cash-deal-302966291.html"
+    },
+    {
       "id": "solomon-islands-china-pact-nonrenewal-australia-treaty",
       "t": "솔로몬제도, 2027년 4월 만료 中 안보협정 갱신 거부 통보 — 25일 캔버라서 호주와 포괄 안보조약 서명 예정",
       "c": "국제",
@@ -26554,6 +26609,17 @@
       "fresh": "volatile",
       "date": "2026-11-09",
       "url": "https://www.citizen.co.za/news/anc-2026-local-government-election-ramaphosa-coalition/"
+    },
+    {
+      "id": "sox-dec17-bull-market-8-7pct",
+      "t": "필라델피아 반도체지수 12/17 +8.7% — 2거래일 +15.2%로 2002년 11월 이후 최대, 기술적 강세장 진입",
+      "c": "경제",
+      "ci": "📉",
+      "s": 86,
+      "d": "SOX가 2026-12-17 8.7% 급등해 2거래일 누적 15.2% 올랐다. 2002년 11월 이후 최대 2일 상승률로, 10,180.03 마감은 11월 20일 저점 대비 +21%다. UBS는 숏커버링·연말 포지셔닝이 증폭했다고 경고했다.",
+      "fresh": "volatile",
+      "date": "2026-12-18",
+      "url": "https://pro.thestreet.com/market-commentary/thursdays-charts-semis-surge-to-their-50-dma-as-the-vix-posts-its-biggest-drop-in-nearly-three-weeks"
     },
     {
       "id": "sox-worst-week-since-2001-chip-selloff",
@@ -32729,7 +32795,7 @@
       "t": "카니발은 2027년 예약 3분의 2를 미리 채워 사상 최대 실적을, 위네바고는 같은 분기에 적자 전환을 냈다 — 재량소비의 분기선이 카테고리가 아니라 '수요를 선결제로 미리 잠갔는가'로 좁혀지고, 다음 판정은 매출 성장률이 아니라 고객예치금·백로그 항목에서 먼저 날 전망",
       "d": "2026년 12월 둘째~셋째 주 재량소비 실적 4건이 정반대로 갈렸다. 선예약·선결제로 수요를 확정한 크루즈는 사상 최대, 선수금 구조가 없는 고가 내구재는 매출보다 큰 폭의 마진 악화와 적자 전환이었다.",
       "conf": "중간",
-      "strength": 0.8
+      "strength": 0.9
     },
     {
       "t": "글렌코어는 교란을 근거로 트레이딩 이익 가이던스를 29억 → 55억 달러 초과로 올렸고 카타르에너지는 같은 교란으로 '수십억 달러씩' 손실을 적었다 — 중동·운임 교란의 이익이 생산자가 아니라 중개 계층에 남는지가 4분기 숫자에서 갈릴 전망",
@@ -33240,6 +33306,12 @@
       "d": "중국이 2023년 수출통제 이후 처음으로 미국행 갈륨 1톤 미만을 승인했으나 라이선스 요건은 유지됐고, 같은 기간 드론·TBM·준설선 통제는 새로 발효됐다. 자석 대미·대EU 수출이 10월에 다시 줄고 게르마늄 현물이 통제 우려만으로 선반영된 상태여서, 2027년 1월 10일·27일 유예 만료가 다음 판정 지점이 될 가능성을 전망한다.",
       "conf": "중간",
       "strength": 1.0
+    },
+    {
+      "t": "이틀 사이 가스관 합의·FERC 5-0 승인·LNG EPC 발주가 모두 '최종 수요계약 없이' 먼저 통과했다 — 다음 판정이 설비 진도가 아니라 뒤따라 나올 오프테이크·PPA 공시 시점에서 날 전망",
+      "d": "2026년 12월 17~18일 레이크찰스 LNG 재개발(피닉스에너지-에너지트랜스퍼, 퍼미안발 960km 파이프라인·연 1,650만 톤), FERC의 그린칠리 가스관 5-0 승인(에너지트랜스퍼, 일 4억 입방피트, 오라클-오픈AI 프로젝트 주피터용), 엑슨모빌의 파푸아 LNG EPC 분할 발주(대우건설 1조 9,702억·현대건설 1조 787억)가 연달아 나왔다. 세 건 모두 가스 운송·액화 설비의 합의·인허가·발주는 확정됐으나 장기 오프테이크나 전력 PPA는 공개되지 않았다.",
+      "conf": "중간",
+      "strength": 0.7
     },
     {
       "t": "가자 공습 표적이 전투지휘관에서 내부 치안·방첩 책임자로 옮겨가, 다음 변화는 사망자 수가 아니라 가자 내부 치안 공백과 안정화 병력 일정에서 먼저 나타날 전망",
@@ -34790,6 +34862,12 @@
       "strength": 1.0
     },
     {
+      "t": "같은 날 세 건의 M&A가 가격이 아니라 '누가·무슨 돈으로 사는가'를 종결 전에 고쳐 공시했다 — 다음 판정이 거래 성사 여부가 아니라 '조건 변경 후 적어 둔 종결일을 지키는가'에서 날 전망",
+      "d": "2026년 12월 18일 HD현대마린솔루션은 3,306억원 골텐스 인수의 매수인 지위를 신설 싱가포르 법인으로 넘겼고, 넥상스는 비아카블 인수의 유상증자를 21억에서 15억 유로로 줄이며 매도인 시그눅스를 지분 5.5% 주주로 끌어들였으며, TDAC는 프로로지움 합병가치를 38억에서 25억 달러로·최소현금 요건을 2.5억에서 1억 달러로 낮췄다. 세 건 모두 해지가 아니라 조건 변경이고, 바뀐 뒤 종결 예정일이 2027년 2월 28일·2027년 3월 말 등으로 다시 적혀 있다.",
+      "conf": "중간",
+      "strength": 0.7
+    },
+    {
       "t": "연방 당국이 행태적 시정조치로 선회한 구간에서 제9순회항소법원이 종결된 거래의 '운영통합 금지'를 유지했다 — 반독점 리스크의 판정 장소가 승인 심사에서 종결 이후 주·사적 원고의 통합금지 가처분으로 옮겨갈 전망",
       "d": "법무부·FTC가 자산매각 없는 행태적 약정으로 선회한 가운데, 제9순회항소법원이 12월 11일 이미 종결된 넥스타-테그나 62억 달러 거래의 운영통합 금지 가처분을 유지했다. 원고는 연방 당국이 아니라 13개 주와 거래 상대방 DirecTV다. 구제수단이 거래 차단이 아니라 통합 보류로 수렴할 가능성을 전망한다.",
       "conf": "중간",
@@ -36214,146 +36292,6 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-coreweave-073607928.html"
     },
     {
-      "t": "앤트로픽 퀵라이트(Quick Write) 베타 — 데스크톱 거의 모든 앱에 음성 받아쓰기",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 74,
-      "d": "설정에서 '어디서나 받아쓰기'를 켜고 맥은 오른쪽 Command, 윈도우·리눅스(X11)는 오른쪽 Ctrl을 누른 채 말하면 된다. 키를 누르는 동안만 듣고 스크린샷을 찍지 않으며 선택하지 않은 텍스트는 허가를 묻는다. Free·Pro·Max·Ultra 지원, Team·Enterprise와 터미널·비밀번호 입력란은 제외.",
-      "fresh": "Anthropic",
-      "date": "2026-12-18",
-      "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/"
-    },
-    {
-      "t": "논문: AASIST4 — 음성 딥페이크 탐지를 파운데이션 모델·데이터·벤치마크 전반에서 대규모 비교 (301표)",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 71,
-      "d": "12/18 Hugging Face Daily Papers 1위. 탐지 기법을 서로 다른 파운데이션 모델과 데이터셋에 걸쳐 종합 평가해, 어떤 조합이 실제로 일반화되는지를 정리했다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-18",
-      "url": "https://huggingface.co/papers/2612.23279"
-    },
-    {
-      "t": "논문: ESPA — 소비자용 기기에서 1조 파라미터 모델을 돌리는 개인비서 프레임워크 (56표)",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 70,
-      "d": "조 단위 파라미터 모델을 일반 소비자 하드웨어에서 안전하게 구동하기 위한 구조를 제안한다. 온디바이스 비서의 비용·프라이버시 문제를 동시에 겨냥한 접근.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-18",
-      "url": "https://huggingface.co/papers/2612.29160"
-    },
-    {
-      "t": "논문: COOK-E — 긴 호흡의 주방 작업에서 사람과 로봇이 협업 (45표)",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 64,
-      "d": "로봇 단독 수행이 아니라 사람과 함께 여러 단계의 요리 작업을 끝까지 해내는 데 초점을 둔다. 가정용 로봇 상용화에서 단일 작업 성공률보다 중요한 지표를 다룬다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-18",
-      "url": "https://huggingface.co/papers/2612.27404"
-    },
-    {
-      "t": "캐릭터닷AI, 2,470만 달러 매각 승인 — 4,000만 달러 중국계 입찰은 법원이 기각",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 77,
-      "d": "델라웨어 파산법원이 12/16 스머크스앤팽스로의 2,470만 달러 매각을 승인하고 쑨위천이 후원한 블랙랜드의 4,000만 달러 입찰을 미국인 개인정보의 중국 기업 매각 금지 저촉 위험을 이유로 기각했다. 대상은 미국 계정 약 2,100만 개의 대화 기록·계정 정보.",
-      "fresh": "AI타임스",
-      "date": "2026-12-18",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218623"
-    },
-    {
-      "t": "AI기본법 제도 개선안 — 대출·채용에 AI 쓰면 고지 의무",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 73,
-      "d": "고영향 영역인 대출 심사와 채용에 AI를 활용할 경우 그 사실을 알리도록 하는 제도 개선안이 공개됐다. 국내에서 AI 서비스를 운영하는 쪽에는 바로 적용 부담이 생긴다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-18",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218615"
-    },
-    {
-      "t": "바이두 Unlimited-SVG — 이미지를 편집 가능한 벡터 코드로, 확대해도 품질 손실 없음",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 65,
-      "d": "래스터 이미지를 편집 가능한 SVG 코드로 변환하는 모델. 기존 변환기들이 복잡한 도형에서 무너지던 지점을 겨냥했고 확대 시 품질 손실이 없다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-18",
-      "url": "https://huggingface.co/baidu/Unlimited-SVG"
-    },
-    {
-      "t": "Clipy — 화면 녹화를 AI 에이전트가 분석할 수 있는 형식으로 변환",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 60,
-      "d": "사람이 직접 시연한 화면을 에이전트가 읽을 수 있는 형태로 바꿔준다. 업무 자동화에서 '어떻게 하는지 말로 설명하기' 단계를 건너뛰게 하는 도구.",
-      "fresh": "GeekNews",
-      "date": "2026-12-18",
-      "url": "https://github.com/clipy-recorder/clipy"
-    },
-    {
-      "t": "'가장 쓴 교훈(The Bitterest Lesson)' — 연산량을 쏟는 범용 기법이 수제 알고리즘을 또 이긴다",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "서튼의 '쓰라린 교훈'을 현 시점 AI 개발에 다시 적용한 글. 사람이 설계한 특화 알고리즘보다 연산을 더 쓰는 일반적 접근이 결국 앞선다는 패턴을 정리한다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-18",
-      "url": "https://www.completeskeptic.com/p/the-bitterest-lesson"
-    },
-    {
-      "t": "구글 어스 AI, 콩고 에볼라 신규 발생지 18곳 중 15곳 예측",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 63,
-      "d": "제미나이 에이전트가 위성·기상·인구이동 등 70개 도구로 분석해 재현율 83.3%, 기존 통계모델 73%를 10.3%p 상회. WHO의 수 주 분량 위험지역 분석이 수 분으로 단축.",
-      "fresh": "AI타임스",
-      "date": "2026-12-18",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218603"
-    },
-    {
-      "t": "한국, 2027년까지 AI 에이전트 커머스·결제 실증 추진",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 66,
-      "d": "정부가 AI 에이전트가 이용자 대신 상품을 고르고 결제까지 하는 거래를 2027년 시범 적용하기로 했다. 에이전트 결제의 본인확인·책임소재 규칙이 관건.",
-      "fresh": "AI타임스",
-      "date": "2026-12-18",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218625"
-    },
-    {
-      "t": "메타, 2027년 상반기 기업용 AI 에이전트 출시 계획",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "소비자 앱 중심이던 메타가 기업 고객용 AI 에이전트 제품을 2027년 상반기 내놓는다는 계획. 오픈AI·앤트로픽의 기업 시장에 뒤늦게 진입하는 구도.",
-      "fresh": "AI타임스",
-      "date": "2026-12-18",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218602"
-    },
-    {
-      "t": "다니엘라 아모데이, 미국 자수성가 여성 최고 부자 등극",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "앤트로픽 사장 다니엘라 아모데이가 11월 IPO 이후 지분 가치 상승으로 미국 자수성가 여성 자산 1위에 올랐다는 집계.",
-      "fresh": "AI타임스",
-      "date": "2026-12-18",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218624"
-    },
-    {
-      "t": "한국 사이버보안, AI 기반 사전예방 모델로 전환",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 57,
-      "d": "사고 후 대응 중심이던 국내 사이버보안 체계를 AI로 침해를 미리 탐지·차단하는 예방 모델로 바꾸겠다는 정책 방향 발표.",
-      "fresh": "AI타임스",
-      "date": "2026-12-18",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218601"
-    },
-    {
       "t": "논문 ARC-AGI-3D — 3D 시뮬레이터에서 추상 목표 수행 평가",
       "c": "기술",
       "ci": "🤖",
@@ -36412,6 +36350,146 @@
       "fresh": "GeekNews",
       "date": "2026-12-18",
       "url": "https://github.com/51bodila/all-uncensored-ai"
+    },
+    {
+      "t": "오픈AI GPT-Live-1.2 — 듣기·말하기·보기를 동시에 하는 풀듀플렉스 음성 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 74,
+      "d": "카메라·화면 공유 영상을 실시간으로 받아 대화 중 모델이 먼저 끼어들 수 있다. 11개 언어 41개 음성, Plus 이상 기본 음성 모델이고 무료는 Quip 경량판.",
+      "fresh": "OpenAI",
+      "date": "2026-12-18",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+    },
+    {
+      "t": "구글 제미나이 헬륨 — Opus 5.5와 같은 55점을 과제당 비용 32%에",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 81,
+      "d": "한 달 된 Gemini 4 Hydrogen을 대체. Artificial Analysis 55점으로 Claude Opus 5.5와 동점인데 과제당 3.80달러 대 11.99달러, 출력 토큰은 40% 이상 적다.",
+      "fresh": "Google DeepMind",
+      "date": "2026-12-18",
+      "url": "https://9to5google.com/2026/12/18/gemini-helium/"
+    },
+    {
+      "t": "논문 WorldAtlas — '세계 생성' 모델을 한 자로 재는 대규모 벤치마크",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 56,
+      "d": "영상·3D 환경을 만들어내는 모델들을 하나의 기준으로 비교하려는 통합 벤치마크. 월드모델 경쟁이 늘면서 비교 기준 자체가 쟁점이 됐다는 뜻으로 보인다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-18",
+      "url": "https://huggingface.co/papers/2612.29238"
+    },
+    {
+      "t": "논문 Recurva — 중첩 루프로 스스로를 고쳐 쓰는 재귀적 자기개선",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "모델이 자기 성능 개선 절차를 반복 호출해 단계적으로 능력을 끌어올리는 구조. 자기개선 주장은 재현 검증이 특히 어려운 영역이라 수치는 아직 조심해서 볼 대목.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-18",
+      "url": "https://huggingface.co/papers/2612.29132"
+    },
+    {
+      "t": "논문 PEAR-Go — 로봇을 '아껴 쓰는' 법을 배우는 학습",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 53,
+      "d": "로봇 자원을 어디에 얼마나 쓸지 배분하는 것을 학습 대상으로 삼았다. 실물 로봇 가동시간이 비용인 현장에서 바로 의미가 생기는 접근.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-18",
+      "url": "https://huggingface.co/papers/2612.29072"
+    },
+    {
+      "t": "논문 SubtleLens — 둘 사이 대화의 비언어적 변화를 읽는 에이전트",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 50,
+      "d": "표정·몸짓처럼 말로 드러나지 않는 신호의 미세한 변화를 평가 하네스를 진화시켜 가며 포착한다. 상담·면접 분석 쪽 응용이 먼저 거론될 영역.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-18",
+      "url": "https://huggingface.co/papers/2612.29005"
+    },
+    {
+      "t": "MIT FWEM — GPU 메모리 12.4GB 고정으로 100만 토큰 기억",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 64,
+      "d": "외부 신경망 메모리 가중치를 글을 읽어가며 갱신해, 창이 고정된 모델이 100만 토큰 너머를 기억하게 한다. 512K 토큰 정확도 14.0%로 YaRN과 동률인데 메모리는 2.3배 적다. 코드·가중치 공개.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-18",
+      "url": "https://huggingface.co/papers/2612.27029"
+    },
+    {
+      "t": "아마존 크로노스-3 — 추가 학습 없이 시계열을 예측하는 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "수요·매출 같은 시계열을 내 데이터로 따로 학습시키지 않고 바로 예측한다. 예측 모델을 매번 새로 훈련하던 업무를 통째로 줄일 수 있는 쪽.",
+      "fresh": "GeekNews",
+      "date": "2026-12-18",
+      "url": "https://huggingface.co/amazon/chronos-3-base"
+    },
+    {
+      "t": "Sculta — AI 에이전트가 3D 모델을 만들고 고치게 하는 오픈소스 엔진",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 55,
+      "d": "3D 모델링을 사람 대신 에이전트가 자동 생성·수정하도록 설계된 엔진. 게임·제품 디자인 파이프라인에 에이전트를 끼워 넣으려는 시도.",
+      "fresh": "GeekNews",
+      "date": "2026-12-18",
+      "url": "https://github.com/wrong-nebula/sculta"
+    },
+    {
+      "t": "ACE Music V1 Flash — 30개 언어로 최대 10분짜리 곡을 만드는 음악 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 52,
+      "d": "짧은 클립이 아니라 10분 길이 곡을 30개 언어로 생성한다. 음악 생성의 경쟁 축이 음질에서 길이와 언어 범위로 옮겨가는 모습.",
+      "fresh": "GeekNews",
+      "date": "2026-12-18",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+    },
+    {
+      "t": "네이버 '버드' — 네이버가 내놓은 AI 에이전트 서비스, 대기자 등록 시작",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 59,
+      "d": "네이버가 자체 AI 에이전트 서비스를 공개하고 대기자 명단을 받기 시작했다. 국내 포털이 검색 위에 에이전트를 올리는 첫 수순.",
+      "fresh": "GeekNews",
+      "date": "2026-12-18",
+      "url": "https://ebird.ai/about/"
+    },
+    {
+      "t": "AI가 433년 전 법률문서에서 셰익스피어 소송 기록을 찾아냈다",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 51,
+      "d": "지금까지 알려지지 않았던 셰익스피어의 소송 기록을 영국 옛 법률문서에서 발견했다. 손으로 읽어야 했던 고문서 더미를 훑는 작업에 쓰인 사례.",
+      "fresh": "AI타임스",
+      "date": "2026-12-18",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218593"
+    },
+    {
+      "t": "오픈AI 첫 AI 하드웨어 출시 지연 — 내년 2월에서 3~4월로",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 61,
+      "d": "오픈AI의 첫 AI 기기 출시가 당초 2월에서 빨라야 3~4월로 밀렸다. 하드웨어 공급망 쪽 일정에 영향이 가는 지연.",
+      "fresh": "AI타임스",
+      "date": "2026-12-18",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218614"
+    },
+    {
+      "t": "정부 '모두의 AI' 출시 나흘 만에 하루 203만명",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "공공 AI 서비스가 나흘 만에 일간 이용자 203만명을 넘었다. 국내 AI 서비스 수요의 바닥 규모를 보여주는 숫자.",
+      "fresh": "AI타임스",
+      "date": "2026-12-18",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218621"
     }
   ],
   "learn": [
