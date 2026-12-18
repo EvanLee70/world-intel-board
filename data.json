@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18 03:27",
+  "generated_at": "2026-12-18 04:50",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -3575,6 +3575,17 @@
       "fresh": "volatile",
       "date": "2026-11-18",
       "url": "https://qz.com/bofa-survey-fund-managers-cut-tech-exposure-111726"
+    },
+    {
+      "id": "bofa-jio-credit-499pct-18268cr-approval",
+      "t": "뱅크오브아메리카, 지오크레딧 지분 49.9% 인도 당국 승인 — 1조 8,268억 루피",
+      "c": "경제",
+      "ci": "📉",
+      "s": 73,
+      "d": "인도중앙은행과 인도경쟁위원회가 2026년 12월 15일 뱅크오브아메리카의 지오크레딧 지분 최대 49.9% 취득(1조 8,268억 2,200만 루피, 약 19억 달러)을 승인했고, 먼저 26.5%를 사고 신주인수권으로 49.9%까지 올리는 구조다.",
+      "fresh": "volatile",
+      "date": "2026-12-18",
+      "url": "https://univest.in/blogs/jio-credit-bank-of-america-rbi-approval-49-9-percent-18268-crore"
     },
     {
       "id": "boj-hike-150-7to2-dec18",
@@ -13565,6 +13576,17 @@
       "url": "https://www.jax.org/news-and-insights/2026/november/heart-inflammaging-single-cell-atlas"
     },
     {
+      "id": "jbs-danantara-firb-25bn-anz-jv",
+      "t": "JBS, 호주 FIRB 승인 — 다난타라가 호주·뉴질랜드 사업 합작법인 25%를 25억 달러에",
+      "c": "경제",
+      "ci": "📉",
+      "s": 77,
+      "d": "JBS N.V.가 2026년 12월 17일 호주 외국인투자심의위원회의 승인을 공시했고, 인도네시아 국부펀드 투자부문 다난타라가 초기 8억 달러를 포함해 총 25억 달러로 호주·뉴질랜드 사업 합작법인 지분 25%를 갖는다.",
+      "fresh": "volatile",
+      "date": "2026-12-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1791942/000179194226000017/jbsay-20261217.htm"
+    },
+    {
       "id": "jd-ceconomy-takeover-complete",
       "t": "JD닷컴, 미디어마크트 모회사 세코노미 지분 59.8% 인수 완료 (13억3500만유로)",
       "c": "경제",
@@ -13937,6 +13959,17 @@
       "fresh": "volatile",
       "date": "2026-12-07",
       "url": "https://www.kcenews.kr/10942"
+    },
+    {
+      "id": "kaist-sns-nanopillar-4bit-memory",
+      "t": "KAIST, 산화막 결함을 거푸집 삼아 10나노 미만 SnS 나노기둥 — 셀 하나에 4비트",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 55,
+      "d": "KAIST 양희준 교수팀이 산화막의 미세한 틈을 통로이자 거푸집으로 써서 폭 10나노미터 미만 SnS 나노기둥을 저온 성장시켰고, 메모리 셀 하나가 16개 상태로 4비트를 저장한다고 네이처 나노테크놀로지에 보고했다.",
+      "fresh": "volatile",
+      "date": "2026-12-18",
+      "url": "https://www.eurekalert.org/news-releases/1156031"
     },
     {
       "id": "kaist-visual-speech-recognition-vsr",
@@ -14938,6 +14971,17 @@
       "fresh": "volatile",
       "date": "2026-11-05",
       "url": "https://supple.kr/news/cmw37haed3n1cal9p0l4lurzh"
+    },
+    {
+      "id": "korea-cpi-2025-rebase-10-add-13-drop",
+      "t": "소비자물가지수 2025년 기준 개편 — 10개 품목 추가·13개 제외, 해외여행비 가중치 두 배",
+      "c": "경제",
+      "ci": "📉",
+      "s": 79,
+      "d": "국가데이터처가 2026년 12월 18일 5년 만의 소비자물가지수 기준년 개편을 발표해 마라탕·소프트웨어 구독료 등 10개 품목을 넣고 유치원납입금 등 13개를 뺐으며, 해외여행비 가중치를 5.5에서 11.4로 올렸다.",
+      "fresh": "volatile",
+      "date": "2026-12-18",
+      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261218010007698"
     },
     {
       "id": "korea-cpi-october-2026-28-percent",
@@ -25753,6 +25797,17 @@
       "url": "https://www.newswire.co.kr/newsRead.php?no=1048695"
     },
     {
+      "id": "snu-tspan13-egfr-phase-separation-nature-aging",
+      "t": "서울대, 노화 세포와 EGFR 변이 암세포의 공통 기전 — TSPAN13 상분리로 EGFR 분해 차단",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 45,
+      "d": "서울대 강찬희·윤태영 교수팀이 TSPAN13이 엔도솜 막에 만든 미세영역에서 EGFR과 GRB2가 액체-액체 상분리를 일으켜 EGFR 분해를 막고, 이 기전이 노화 세포와 EGFR 변이 암세포에 공통이라고 네이처 에이징에 보고했다.",
+      "fresh": "volatile",
+      "date": "2026-12-18",
+      "url": "https://news.unn.net/news/articleView.html?idxno=602827"
+    },
+    {
       "id": "softbank-10pct-advantest-tokyo-electron-nov25",
       "t": "소프트뱅크 11월 25일 도쿄서 -10%(2,838엔)·어드반테스트·도쿄일렉트론 -10%대 — 1개월 -32%·연초 이후 -37%로 '황 복귀 효과' 하루 소멸",
       "c": "경제",
@@ -31137,6 +31192,12 @@
       "strength": 0.9
     },
     {
+      "t": "앤트로픽이 에이전트 4만 3,000개와 칩 170억 달러로 만든 생물학 가설 수백 건을 공개하면서 검증은 최대 1억 달러 보조금으로 학계에 넘겼다 — AI 연구의 다음 병목이 가설 생산이 아니라 '습식 실험 검증 용량'에서 측정될 전망",
+      "d": "같은 주에 앤트로픽은 내부 에이전트 4만 3,000개 가동, 엔비디아 칩 170억 달러 차입, Claude Conjectures 수백 건 공개를 연달아 내놨다. 가설 생산은 자사 컴퓨팅으로 내재화하고 검증 비용은 학계·비영리 보조금으로 외부화한 구조라, 다음 판정이 가설의 수나 질이 아니라 그것을 실험으로 받아낼 수 있는 검증 용량과 검증 결과 공개 여부에서 날 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.8
+    },
+    {
       "t": "AI 인프라 병목의 M&A 내재화, 광통신·네트워크 자산으로 확산 전망",
       "d": "마벨의 루멘텀 1,150억 달러 인수와 스페이스X의 부스트모바일 인수 협상이 메모리 공급부족·걸프 자본 약정과 겹치며, AI 인프라 병목이 제휴가 아닌 자산 인수로 해소되는 국면이 광통신·무선망 밸류체인으로 번질 가능성을 전망한다.",
       "conf": "중간",
@@ -34161,6 +34222,12 @@
       "strength": 0.8
     },
     {
+      "t": "강원대 GPU팜 운영플랫폼 19억원 용역이 칩·서버와 분리돼 따로 발주됐다 — 국내 공공 AI 조달의 다음 수주 품목이 하드웨어가 아니라 '운영 계층'에서 열릴 전망",
+      "d": "E8이 강원대 GPU팜 운영플랫폼 구축 용역을 18억 9,801만원에 수주했고, 같은 사흘 안에 과기정통부 2027년 AI반도체 예산 4,256억원의 풀스택 실증 방향과 국산 NPU 기반 AI CCTV 1만 7,616대 실증 결과가 나왔다. 공공·교육 부문이 AI 컴퓨트를 칩이 아니라 운영·관제 계층 단위로 쪼개 발주하기 시작했고, 다음 판정이 칩 성능이 아니라 운영 용역의 반복 발주 여부에서 날 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.7
+    },
+    {
       "t": "연방 채용 포털과 주 실업급여 포털이 같은 주에 뚫렸고 노린 것은 데이터가 아니라 신원 파일과 지급 경로였다 — 다음 판정은 피해 건수 발표가 아니라 지급 가로채기 금액과 지표 주석에서 날 전망",
       "d": "FBI 채용 포털 침해 피해가 최소 10만 명(보안심사 파일 포함)으로 처음 수치화된 같은 주, 미국 최소 17개 주 실업보험 포털이 공격받아 7~9개 주가 시스템을 내렸다. 두 건 모두 입구가 공공 주변부 웹 포털이고 표적이 신원·지급 경로여서, 후속 공개가 유출 건수가 아니라 금액·지표 신뢰도 형태로 나올 가능성이 있다.",
       "conf": "낮음~중간",
@@ -35477,76 +35544,6 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-coreweave-073607928.html"
     },
     {
-      "t": "구글, 제미나이 노트북에 맞춤 음악·효과음 생성 추가",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 52,
-      "d": "노트북LM 계열 오디오 기능이 음성 요약을 넘어 사용자 지정 음악과 효과음 생성까지 확장됐다. 문서 기반 오디오 콘텐츠 제작 도구로 쓰임새가 넓어지지만 상업적 음원 이용 조건은 별도 확인 필요",
-      "fresh": "AI타임스",
-      "date": "2026-12-18",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218566"
-    },
-    {
-      "t": "싱킹머신랩 'Inkling Interaction' 미국 무료 프리뷰 — 듣는 동시에 말하는 실시간 모델, API는 대기자 명단",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 68,
-      "d": "Inkling 2 계열 총 4,100억·활성 116억 파라미터. 플레이그라운드는 결제수단 등록 18세 이상 미국 사용자 한정, 하루 15세션·세션당 6분·카메라 기본 꺼짐. 가격 미공개.",
-      "fresh": "Thinking Machines Lab",
-      "date": "2026-12-18",
-      "url": "https://thinkingmachines.ai/news/inkling-interaction/"
-    },
-    {
-      "t": "딥시크 V4.1-Flash-1214, 화웨이 어센드 950DT로도 학습했다고 공식 확인 — 중국 프런티어 랩 중 처음",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 74,
-      "d": "12월 14일 MIT 라이선스로 공개. 자체 모델로 어센드용 커널을 짜 내부 벤치마크 Pass@1 65.3%, 이전 Flash 대비 연산자 속도 기하평균 3.57배. 어센드 950DT용 추론 엔진도 오픈소스화.",
-      "fresh": "igor'sLAB / Dataconomy",
-      "date": "2026-12-18",
-      "url": "https://www.igorslab.de/en/deepseek-v4-1-flash-chinese-ai-developer-nvidia-gpus-huawei-ascend-950dt-compute-kernels/"
-    },
-    {
-      "t": "논문: Embodied-SafeWorld — 사람 중심 안전성을 묻는 체화 AI 벤치마크 (업보트 192)",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "로봇·에이전트가 물리 환경에서 사람에게 위험한 행동을 하는지 평가하는 벤치마크. 오늘 허깅페이스 데일리 페이퍼 1위.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-18",
-      "url": "https://arxiv.org/abs/2612.21936"
-    },
-    {
-      "t": "논문: What Matters Right Now? — 다중 턴 대화에서 모델 주의가 어긋나는 문제 분석 (업보트 98)",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 56,
-      "d": "대화가 길어질수록 모델이 지금 중요한 맥락이 아니라 엉뚱한 턴에 주의를 두는 현상을 측정하고 원인을 분해했다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-18",
-      "url": "https://arxiv.org/abs/2612.11568"
-    },
-    {
-      "t": "논문: Pull-Push Vector Quantization — 보조 손실 없이 모든 코드를 학습시키는 양자화 (업보트 40)",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 54,
-      "d": "벡터 양자화에서 쓰지 않는 코드가 죽는 문제를 보조 손실 추가 없이 당기고 미는 업데이트만으로 해결한다는 제안.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-18",
-      "url": "https://arxiv.org/abs/2612.21769"
-    },
-    {
-      "t": "논문: Cosmos-Latent-Policy — 영상 파운데이션 모델을 잠재공간 행동 정책으로 쓰기 (업보트 34)",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 55,
-      "d": "엔비디아 코스모스 계열 영상 모델을 로봇 행동 정책 학습기로 전용해, 잠재공간에서 행동을 예측하게 하는 접근.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-18",
-      "url": "https://arxiv.org/abs/2612.23913"
-    },
-    {
       "t": "논문: AuraWorld — 월드 시뮬레이션과 결합해 코드를 스스로 진화시키는 에이전트 프레임워크 (업보트 34)",
       "c": "기술",
       "ci": "🤖",
@@ -35675,6 +35672,76 @@
       "fresh": "Hugging Face Daily Papers",
       "date": "2026-12-18",
       "url": "https://huggingface.co/papers/2612.25282"
+    },
+    {
+      "t": "네이버, 개인형 AI 에이전트 '버드' 앱 출시 — 쇼핑·예약·지도·메일 자체 API 연동",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 74,
+      "d": "12월 16일 플레이스토어·앱스토어 출시, 만 19세 이상 네이버 회원 대상 친구 초대 방식으로 순차 확대. 상품 가격 비교·객실 조회에서 타 에이전트 대비 최대 8배 빠른 실행을 주장하고, 결제·예약 확정·로그인·본인인증은 반드시 이용자 최종 승인을 거치게 했다.",
+      "fresh": "네이버 보도자료",
+      "date": "2026-12-18",
+      "url": "https://navercorp.com/media/pressReleasesDetail?seq=10035002"
+    },
+    {
+      "t": "아마존 Chronos-3 — 자연어 메모로 예측을 조종하는 시계열 기반모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "12월 4일 아파치 2.0 오픈웨이트 공개(2,500만~15억 파라미터 5종, 컨텍스트 32,768스텝). 텍스트 인코더가 만든 토큰을 시계열 토큰 앞에 붙이는 구조이며 텍스트 맥락을 주면 예측 오차가 약 30% 줄었다는 수치를 제시. 수요예측에 프로모션·날씨 메모를 그대로 넣는 용도.",
+      "fresh": "GeekNews",
+      "date": "2026-12-18",
+      "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language"
+    },
+    {
+      "t": "논문: REINFORCE-K — KL 정칙화 중요도 샘플링으로 비동기 강화학습 안정화 (HF Daily)",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 56,
+      "d": "학습과 생성을 떼어 돌리는 비동기 RL에서 정책이 어긋나며 터지는 문제를 중요도 샘플링에 KL 제약을 걸어 잡는 방법. 대규모 사후학습 파이프라인의 처리량을 올리려는 쪽 연구다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-18",
+      "url": "https://huggingface.co/papers/2612.27713"
+    },
+    {
+      "t": "논문: 텍스트 LLM이 오디오를 직접 읽고 쓸 수 있나 — 프런티어 모델 교차영역 청각 검진 (HF Daily)",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 54,
+      "d": "음성 전용 모듈 없이 텍스트 모델이 오디오 표현을 직접 다룰 수 있는지 점검한 평가 논문. 멀티모달 음성 기능을 붙일 때 별도 인코더가 꼭 필요한지 판단하는 근거가 된다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-18",
+      "url": "https://huggingface.co/papers/2612.22854"
+    },
+    {
+      "t": "논문: COOK-E — 장기 주방 작업에서 인간-로봇 협업 벤치마크 (HF Daily 1위)",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 53,
+      "d": "로봇 단독 수행이 아니라 사람과 번갈아 하는 긴 호흡의 작업을 평가 대상으로 삼은 벤치마크. 가정용·주방 로봇의 평가 기준이 단일 동작에서 협업 절차로 옮겨가는 흐름.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-18",
+      "url": "https://huggingface.co/papers/2612.27404"
+    },
+    {
+      "t": "논문: DashWorld — 대시보드 화면으로 시각 월드모델 벤치마크 (HF Daily)",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 52,
+      "d": "컴퓨터 화면(대시보드) 상태 변화를 모델이 예측할 수 있는지 재는 평가셋. 화면을 보고 조작하는 에이전트가 다음 상태를 상상할 수 있는가를 직접 겨냥한다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-18",
+      "url": "https://huggingface.co/papers/2612.17885"
+    },
+    {
+      "t": "논문: UE-Edit — 게임 엔진 렌더링으로 지시 기반 영상편집 학습쌍 생성 (HF Daily)",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 50,
+      "d": "언리얼 엔진으로 같은 장면의 편집 전후를 완전히 일치시킨 데이터쌍을 뽑아 '이렇게 바꿔줘' 식 영상편집 모델을 학습시키는 접근. 실사 데이터의 라벨 불일치 문제를 우회한다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-18",
+      "url": "https://huggingface.co/papers/2612.21694"
     }
   ],
   "learn": [
