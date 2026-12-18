@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18 16:06",
+  "generated_at": "2026-12-18 17:30",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -6734,6 +6734,17 @@
       "url": "https://mlq.ai/news/revolution-medicines-daraxonrasib-plus-chemotherapy-shrank-tumours-in-61-of-first-line-pancreatic-cancer-patients-with-8-complete-responses/"
     },
     {
+      "id": "darden-q2fy27-329bn-eps221",
+      "t": "다든 FY2027 2분기 매출 32억 9,000만 달러 +6.0% — EPS 2.21달러, 연간 가이던스 하단 상향",
+      "c": "경제",
+      "ci": "📉",
+      "s": 81,
+      "d": "다든 레스토랑이 12월 18일 8-K로 FY2027 2분기 매출 32억 9,000만 달러(+6.0%)·희석 EPS 2.21달러(+6.3%)를 공시했다. 동일매장 매출은 비교가능 기준 +3.6%이고 올리브가든이 +5.2%로 견인했으며, 연간 EPS 가이던스 하단을 11.10달러에서 11.20달러로 올렸다.",
+      "fresh": "volatile",
+      "date": "2026-12-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000940944/000094094426000079/exhibit991-q2fy27.htm"
+    },
+    {
       "id": "databricks-4bn-round-236bn-tpg-genie",
       "t": "데이터브릭스, TPG 주도로 40억 달러 조달…기업가치 2,360억 달러, 8월 대비 24% 상승",
       "c": "기술",
@@ -10529,6 +10540,17 @@
       "url": "https://www.digitimes.com/news/a20261119VL217/google-hbm-broadcom-mediatek-2027.html"
     },
     {
+      "id": "google-earth-ai-outbreak-resilience-ebola",
+      "t": "구글 어스 AI, 콩고 에볼라 신규 발생지 18곳 중 15곳 사전 예측 — 재현율 83.3%",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 63,
+      "d": "구글이 12월 16일 지리공간 AI를 감염병 대응에 쓰는 '아웃브레이크 레질리언스' 프로그램을 공개했다. 구글 어스 AI가 콩고민주공화국 에볼라 신규 발생지 18곳 중 15곳을 사전에 고위험으로 분류해 재현율 83.3%를 기록, 기존 통계모델 약 73%를 10.3%포인트 앞섰고 WHO의 수 주 분량 위험지역 분석이 수 분으로 줄었다.",
+      "fresh": "volatile",
+      "date": "2026-12-18",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218603"
+    },
+    {
       "id": "google-ftc-1bn-coppa-schools-ai-optout",
       "t": "구글, FTC와 10억 달러 합의 — 학교용 'AI 없는 검색' 제공, COPPA 역대 최대 제재",
       "c": "사회",
@@ -11310,6 +11332,17 @@
       "url": "https://www.ngonews.kr/news/articleView.html?idxno=245992"
     },
     {
+      "id": "hd-hyundai-marine-goltens-singapore-spv",
+      "t": "HD현대마린솔루션, 골텐스 3,306억원 인수 계약 매수인 지위를 신설 싱가포르 법인으로 승계",
+      "c": "경제",
+      "ci": "📉",
+      "s": 75,
+      "d": "HD현대마린솔루션이 12월 18일 공시로 글로벌 선박엔진 정비사 골텐스 인수계약(3,306억원)의 매수인 지위를 신설 싱가포르 법인에 넘겼다. 10월 8일 체결한 원계약의 대상·금액은 그대로이고 종결 예정일은 2027년 2월 28일로, 골텐스는 28개 수리거점·19개 정비시설·인력 1,300명을 보유한 MRO 업체다.",
+      "fresh": "volatile",
+      "date": "2026-12-18",
+      "url": "https://www.g-enews.com/article/Economy/2026/12/202612180822011655923c501012_1"
+    },
+    {
       "id": "hd-ksoe-samho-3-lngc-989bn-won",
       "t": "HD한국조선해양, 자회사 HD현대삼호 LNG운반선 3척 9892억 원 수주 공시",
       "c": "경제",
@@ -11484,6 +11517,17 @@
       "fresh": "volatile",
       "date": "2026-12-06",
       "url": "https://www.24newshd.tv/05-Dec-2026/archaeologists-discover-40-000-year-old-bird-figurines-german-cave"
+    },
+    {
+      "id": "hokkaido-m72-offshore-dec18",
+      "t": "일본 홋카이도 동쪽 해역 규모 7.2 지진 — 쓰나미 경보 발령 후 해제, 피해 보고 없음",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 57,
+      "d": "일본 기상청에 따르면 12월 18일 밤 홋카이도 동쪽 해역에서 예비 규모 7.2, 깊이 40km 지진이 발생했다. 미국 쓰나미경보시스템이 홋카이도에 쓰나미 위험을 발령했다가 해제했고 즉각적인 피해·부상 보고는 없다.",
+      "fresh": "volatile",
+      "date": "2026-12-18",
+      "url": "https://www.ctvnews.ca/climate-and-environment/article/a-quake-recording-magnitude-72-shakes-eastern-hokkaido-japans-weather-agency-says/"
     },
     {
       "id": "home-depot-q3-fy2026-comp-22-guidance-low-end",
@@ -17314,6 +17358,17 @@
       "fresh": "volatile",
       "date": "2026-12-05",
       "url": "https://thursdaytimes.com/2026/12/05/news/economy/lagarde-picked-chair-world-economic-forum/"
+    },
+    {
+      "id": "lake-charles-lng-phoenix-souki-165mtpa",
+      "t": "레이크찰스 LNG 부활 — 수키의 피닉스에너지, 에너지트랜스퍼와 퍼미안 960km 파이프라인 합의",
+      "c": "경제",
+      "ci": "📉",
+      "s": 75,
+      "d": "셰니어 창업자 샤리프 수키의 피닉스에너지가 12월 17일 에너지트랜스퍼와 레이크찰스 LNG 재개발에 합의했다. 서텍사스 퍼미안에서 루이지애나 터미널까지 600마일 파이프라인을 깔고 연 1,650만 톤 액화설비로 2032년 말 첫 생산을 목표로 하며, 에너지트랜스퍼가 정확히 1년 전 개발을 중단했던 프로젝트다.",
+      "fresh": "volatile",
+      "date": "2026-12-18",
+      "url": "https://naturalgasintel.com/news/lake-charles-lng-revived-as-soukis-phoenix-partners-with-energy-transfer/"
     },
     {
       "id": "langchain-300m-series-c-capitalg",
@@ -31777,6 +31832,12 @@
       "strength": 0.7
     },
     {
+      "t": "DNB가 네덜란드 성장률 상향분의 4분의 3을 수출로 귀속시키면서 자국 AI 투자의 생산성 효과는 제한적이라고 적었다 — AI의 거시 효과가 생산성이 아니라 교역 채널로 먼저 들어오고 있으며, 다음 전망 개정 라운드의 분기선은 'AI 수출 익스포저'가 될 전망",
+      "d": "2026년 12월 둘째~셋째 주 공식 거시전망 개정들이 AI를 두 갈래 채널로 반영했다. 수출국(네덜란드·한국)은 성장률 상향, 에너지 수입 의존 경제(독일·프랑스)는 물가 상향과 성장률 하향이었고, 일본은 20GW 데이터센터 목표로 수요측을 고정했다.",
+      "conf": "중간",
+      "strength": 0.8
+    },
+    {
       "t": "미성년 AI 규제가 같은 날 과징금·제소권·제품 금지 세 형태로 나왔다 — 다음 비용은 합의금이 아니라 '팔 수 없는 제품군'의 확정에서 나올 전망",
       "d": "11월 24일 뉴욕주가 3~12세용 AI 동반자 장난감을 5년간 금지하고 호주가 전 세계 매출 5% 과징금과 개인 제소권에 합의하고 폴란드가 15세 미만 가입 금지 초안을 공개해, 미성년 피해 규제의 주된 수단이 사후 합의금에서 사전 제품 제약으로 옮겨갈 가능성을 전망한다.",
       "conf": "중간(0.64)",
@@ -32665,6 +32726,12 @@
       "strength": 0.9
     },
     {
+      "t": "카니발은 2027년 예약 3분의 2를 미리 채워 사상 최대 실적을, 위네바고는 같은 분기에 적자 전환을 냈다 — 재량소비의 분기선이 카테고리가 아니라 '수요를 선결제로 미리 잠갔는가'로 좁혀지고, 다음 판정은 매출 성장률이 아니라 고객예치금·백로그 항목에서 먼저 날 전망",
+      "d": "2026년 12월 둘째~셋째 주 재량소비 실적 4건이 정반대로 갈렸다. 선예약·선결제로 수요를 확정한 크루즈는 사상 최대, 선수금 구조가 없는 고가 내구재는 매출보다 큰 폭의 마진 악화와 적자 전환이었다.",
+      "conf": "중간",
+      "strength": 0.8
+    },
+    {
       "t": "글렌코어는 교란을 근거로 트레이딩 이익 가이던스를 29억 → 55억 달러 초과로 올렸고 카타르에너지는 같은 교란으로 '수십억 달러씩' 손실을 적었다 — 중동·운임 교란의 이익이 생산자가 아니라 중개 계층에 남는지가 4분기 숫자에서 갈릴 전망",
       "d": "12월 7일 글렌코어가 2026년 마케팅 조정 EBIT 가이던스를 55억 달러 초과로 올리며 사유를 '교란된 에너지·운임 시장의 가격 왜곡'으로 명시한 반면, 카타르에너지는 같은 호르무즈 물류 차질로 노스필드 증산을 지연하고 손실을 '수십억 달러씩'으로 제시했으며 IRGC는 기뢰·AIS 차단 선박을 근거로 통항 통제를 이어갔다. 교란의 가격이 유가가 아니라 중개 계층(트레이딩·운임·보험)의 마진으로 귀속되는 구조가 4분기 실적과 war risk 요율에서 측정될 가능성을 전망한다.",
       "conf": "중간",
@@ -33454,7 +33521,7 @@
       "t": "인도 내수 판매 사상 최대와 선진권 FTA 동시 타결이 같은 2주에 겹쳤다 — 인도 생산기지의 가치가 '14억 내수'에서 '관세 우회 수출 허브'로 재평가될 전망, 다음 확인 지점은 12월 16일 EU FTA 서명과 품목별 양허표 공개",
       "d": "현대차·기아 인도 1~11월 판매가 90만245대로 사상 최대를 기록한 같은 2주에 인도가 캐나다 CEPA를 타결하고 EU FTA 서명을 앞뒀다. 인도 현지 생산의 투자 근거가 내수 수요에서 제3국 시장 접근권으로 확장될 가능성이 있다.",
       "conf": "중간",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "인도가 12월 11~16일 2주 안에 교역개방(EU FTA 서명)·관세협상(301(b) 17%)·금리긴축(레포 6.00%)·자본시장 개방(타타선즈 상장계획)을 동시에 통과시키는 국면 — 인도 자산의 가격결정 변수가 '성장'에서 '정책 집행 일정'으로 옮겨갈 전망",
@@ -36147,116 +36214,6 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-coreweave-073607928.html"
     },
     {
-      "t": "'모두의 AI' 사흘 만에 하루 이용자 200만 — 내년 1,700억원 차등 지원",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 73,
-      "d": "정부 주도 '모두의 AI' 서비스가 출시 사흘 만에 일 이용자 200만 명을 넘었고, 내년에 1,700억원을 성과에 따라 차등 지원한다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-18",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218621"
-    },
-    {
-      "t": "구글 AI, 에볼라 발생 지역 18곳 중 15곳 예측 — 수주 걸리던 분석을 수분 만에",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 69,
-      "d": "구글 AI가 에볼라 발생 지역 18곳 중 15곳을 맞혔고, 기존에 수 주 걸리던 역학 분석을 수 분으로 줄였다고 밝혔다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-18",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218603"
-    },
-    {
-      "t": "오픈AI, 첫 AI 스피커 출시 내년 3~4월로 연기 — 기업용 기능도 추진",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 68,
-      "d": "오픈AI가 첫 하드웨어인 AI 스피커 출시를 2027년 3~4월로 미루고, 기업용 기능을 함께 준비한다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-18",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218614"
-    },
-    {
-      "t": "과기정통부, 2027년 안심 쇼핑·결제용 AI 에이전트 실증 추진",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 68,
-      "d": "과기정통부가 2027년에 쇼핑·결제를 대신 처리하는 AI 에이전트의 안전성 실증 사업을 추진한다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-18",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218625"
-    },
-    {
-      "t": "네이버, AI 에이전트 '버드(ebird)' 공개",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 67,
-      "d": "네이버가 새 AI 에이전트 서비스 '버드'를 공개했다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-18",
-      "url": "https://ebird.ai/about/"
-    },
-    {
-      "t": "ACE Music V1 Flash — 개인용 PC에서 돌리는 AI 음악 생성 모델",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 61,
-      "d": "개인 컴퓨터에서 실행하도록 최적화한 AI 음악 생성 모델이 허깅페이스에 공개됐다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-18",
-      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
-    },
-    {
-      "t": "Sculta — AI 에이전트용 러스트 3D 모델링 엔진, 용량 1.7MB",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "AI 에이전트가 쓰도록 만든 러스트 기반 3D 모델링 엔진으로 전체 용량이 1.7MB에 불과하다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-18",
-      "url": "https://github.com/wrong-nebula/sculta"
-    },
-    {
-      "t": "AI 에이전트 프롬프트 전략 — '망상적' 프롬프트가 코딩 성능을 높이는 이유",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 54,
-      "d": "사실과 다른 전제를 과감히 넣는 '망상적' 프롬프트가 오히려 AI 에이전트의 코딩 성능을 끌어올리는 이유를 다룬 영상. GeekNews 당일 최다 18점.",
-      "fresh": "GeekNews",
-      "date": "2026-12-18",
-      "url": "https://www.youtube.com/watch?v=DkNUoPbqdQ4"
-    },
-    {
-      "t": "클로드, 433년 전 셰익스피어 소송 기록 발굴 — 기존 역사 기록도 수정",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 53,
-      "d": "클로드가 433년 전 셰익스피어 관련 소송 기록을 찾아내 기존 역사 기록의 오류까지 바로잡았다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-18",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218593"
-    },
-    {
-      "t": "앤트로픽 다니엘라 아모데이, 미국 자수성가 여성 부호 1위 — 재산 43조원",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 48,
-      "d": "앤트로픽 사장 다니엘라 아모데이가 재산 약 43조원으로 미국 자수성가 여성 부호 1위에 올랐다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-18",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218624"
-    },
-    {
-      "t": "구글 EmbeddingGemma for Biomedicine — 의료영상·진료기록·단세포 데이터를 한 공간에, 오프라인 구동",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 82,
-      "d": "2억 7,000만 파라미터(텍스트 전용, 가중치 약 550MB)·4억 4,000만(텍스트+영상, 약 880MB)으로 병원 서버나 완전 오프라인에서 돌아간다. 주요 바이오의학 벤치마크 33개 중 32개, MedSigLIP 대비 영상·임상텍스트 27개 중 26개에서 우위.",
-      "fresh": "Google DeepMind",
-      "date": "2026-12-18",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
-    },
-    {
       "t": "앤트로픽 퀵라이트(Quick Write) 베타 — 데스크톱 거의 모든 앱에 음성 받아쓰기",
       "c": "기술",
       "ci": "🤖",
@@ -36345,6 +36302,116 @@
       "fresh": "GeekNews",
       "date": "2026-12-18",
       "url": "https://www.completeskeptic.com/p/the-bitterest-lesson"
+    },
+    {
+      "t": "구글 어스 AI, 콩고 에볼라 신규 발생지 18곳 중 15곳 예측",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 63,
+      "d": "제미나이 에이전트가 위성·기상·인구이동 등 70개 도구로 분석해 재현율 83.3%, 기존 통계모델 73%를 10.3%p 상회. WHO의 수 주 분량 위험지역 분석이 수 분으로 단축.",
+      "fresh": "AI타임스",
+      "date": "2026-12-18",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218603"
+    },
+    {
+      "t": "한국, 2027년까지 AI 에이전트 커머스·결제 실증 추진",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 66,
+      "d": "정부가 AI 에이전트가 이용자 대신 상품을 고르고 결제까지 하는 거래를 2027년 시범 적용하기로 했다. 에이전트 결제의 본인확인·책임소재 규칙이 관건.",
+      "fresh": "AI타임스",
+      "date": "2026-12-18",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218625"
+    },
+    {
+      "t": "메타, 2027년 상반기 기업용 AI 에이전트 출시 계획",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "소비자 앱 중심이던 메타가 기업 고객용 AI 에이전트 제품을 2027년 상반기 내놓는다는 계획. 오픈AI·앤트로픽의 기업 시장에 뒤늦게 진입하는 구도.",
+      "fresh": "AI타임스",
+      "date": "2026-12-18",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218602"
+    },
+    {
+      "t": "다니엘라 아모데이, 미국 자수성가 여성 최고 부자 등극",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "앤트로픽 사장 다니엘라 아모데이가 11월 IPO 이후 지분 가치 상승으로 미국 자수성가 여성 자산 1위에 올랐다는 집계.",
+      "fresh": "AI타임스",
+      "date": "2026-12-18",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218624"
+    },
+    {
+      "t": "한국 사이버보안, AI 기반 사전예방 모델로 전환",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "사고 후 대응 중심이던 국내 사이버보안 체계를 AI로 침해를 미리 탐지·차단하는 예방 모델로 바꾸겠다는 정책 방향 발표.",
+      "fresh": "AI타임스",
+      "date": "2026-12-18",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218601"
+    },
+    {
+      "t": "논문 ARC-AGI-3D — 3D 시뮬레이터에서 추상 목표 수행 평가",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 56,
+      "d": "말로 준 추상적 목표를 3D 가상환경에서 실제 행동으로 옮기는 능력을 재는 벤치마크. 허깅페이스 데일리 42표.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-18",
+      "url": "https://huggingface.co/papers/2612.28817"
+    },
+    {
+      "t": "논문 RoboForcing — 로봇 종류를 넘나드는 스트리밍 행동조건 월드모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 52,
+      "d": "서로 다른 로봇 몸체에 같은 월드모델을 쓰도록 행동을 조건으로 영상을 실시간 생성. 허깅페이스 데일리 21표.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-18",
+      "url": "https://huggingface.co/papers/2612.28590"
+    },
+    {
+      "t": "LlamaIndex OCRia-nano 1.5 — 3,200만 파라미터 CPU 문서인식",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "GPU 없이 CPU에서 도는 초소형 문서 인식 모델. 서류 스캔·표 추출을 서버 비용 없이 돌리려는 쪽에 쓸 만하다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-18",
+      "url": "https://huggingface.co/llamaindex/OCRia-nano"
+    },
+    {
+      "t": "구글 마젠타 리얼타임 3 — 실시간 반주 생성 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 55,
+      "d": "연주에 맞춰 실시간으로 반주를 만들어 주는 음악 생성 모델 3세대 공개. 긱뉴스 9점.",
+      "fresh": "GeekNews",
+      "date": "2026-12-18",
+      "url": "https://huggingface.co/google/magenta-realtime-3"
+    },
+    {
+      "t": "Tear — 재현 어려운 동시성 버그를 잡아내는 테스트 도구",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 54,
+      "d": "경쟁 조건처럼 간헐적으로만 터지는 버그를 반복 실행으로 찾아내는 오픈소스 테스트 도구. 긱뉴스 17점.",
+      "fresh": "GeekNews",
+      "date": "2026-12-18",
+      "url": "https://github.com/anomalyco/tear"
+    },
+    {
+      "t": "all-uncensored-ai — 로컬용 무검열 모델 탐색·최적화 도구",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 50,
+      "d": "내 PC에서 돌릴 무검열 오픈모델을 찾아 설정까지 맞춰 주는 도구. 긱뉴스 16점이나 용도상 법적·윤리적 논란 소지가 있다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-18",
+      "url": "https://github.com/51bodila/all-uncensored-ai"
     }
   ],
   "learn": [
