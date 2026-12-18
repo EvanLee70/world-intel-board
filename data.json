@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18 20:13",
+  "generated_at": "2026-12-18 21:36",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -572,6 +572,17 @@
       "fresh": "volatile",
       "date": "2026-12-16",
       "url": "https://investor.alkermes.com/news-releases/news-release-details/alkermes-announces-positive-topline-results-vibrance-3-phase-2"
+    },
+    {
+      "id": "all-charm-tetraquark-family-science-advances",
+      "t": "올차름 테트라쿼크 '족(族)' 관측 — X(6600)·X(6900)·X(7100), 사이언스 어드밴시스 게재",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 48,
+      "d": "연구진이 J/psi 쌍 질량 스펙트럼에서 X(6600)·X(6900)·X(7100) 세 구조를 관측해 참쿼크 4개로만 이뤄진 테트라쿼크 '족'의 존재를 사이언스 어드밴시스에 보고했고, X(6900)과 X(7100)의 유의도는 각각 8시그마와 4시그마를 넘었다.",
+      "fresh": "volatile",
+      "date": "2026-12-19",
+      "url": "https://www.science.org/doi/10.1126/sciadv.aeg0297"
     },
     {
       "id": "allstate-sec-filing-ai-cyberattack-nov18-outage",
@@ -2299,6 +2310,17 @@
       "fresh": "volatile",
       "date": "2026-11-17",
       "url": "https://www.biopharminternational.com/view/fda-approves-astrazeneca-gefurulimab-klygefa-generalized-myasthenia-gravis"
+    },
+    {
+      "id": "astrazeneca-rhythm-101bn-mc4r-rare-obesity",
+      "t": "아스트라제네카, 리듬파마 101억 달러 전액현금 인수 — 주당 128달러 + CVR 14달러",
+      "c": "경제",
+      "ci": "📉",
+      "s": 90,
+      "d": "아스트라제네카가 희귀비만 치료제 기업 리듬파마슈티컬스를 선지급 101억 달러(주당 128달러 전액현금)에 인수하기로 확정 계약했고, 규제 마일스톤 달성 시 주당 14달러 CVR을 더해 총 지분가치는 약 112억 달러에 이른다.",
+      "fresh": "volatile",
+      "date": "2026-12-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000901832/000165495426010534/a3226h.htm"
     },
     {
       "id": "astrazeneca-rhythm-10bn-obesity-bid",
@@ -14544,6 +14566,17 @@
       "url": "https://www.khan.co.kr/article/202612141200001/"
     },
     {
+      "id": "kdca-2026-community-health-obesity-357-ecig-96",
+      "t": "2026년 지역사회건강조사 — 성인 비만율 35.7%, 전자담배 사용률 9.6%로 상승",
+      "c": "사회",
+      "ci": "✊",
+      "s": 59,
+      "d": "질병관리청 2026년 지역사회건강조사에서 성인 비만율이 35.7%로 0.3%p 올라 3명 중 1명 이상이 비만으로 나타났고, 일반담배 흡연율은 17.3%로 낮아진 반면 전자담배 사용률은 9.6%로 상승해 궐련형은 2019년 3.3%에서 6.8%로 두 배 넘게 늘었다.",
+      "fresh": "volatile",
+      "date": "2026-12-19",
+      "url": "https://www.etoday.co.kr/news/view/2662051"
+    },
+    {
       "id": "kdge-school-security-810bn-state-funding-demand",
       "t": "교육감협의회 \"학교보안 2명 배치 8,100억…교육부 추계 3,600억의 2배\"",
       "c": "사회",
@@ -15697,6 +15730,17 @@
       "fresh": "volatile",
       "date": "2026-12-15",
       "url": "https://www.dt.co.kr/article/12100764"
+    },
+    {
+      "id": "korea-general-government-debt-1427tn-533pct",
+      "t": "한국 일반정부 부채 1,427조원 — GDP 대비 53.3%로 역대 최고",
+      "c": "경제",
+      "ci": "📉",
+      "s": 77,
+      "d": "기획재정부가 12월 18일 발표한 2025회계연도 부채 통계에서 일반정부 부채(D2)가 1,427조원으로 1년 새 156조 2,000억원 늘어 GDP 대비 53.3%로 역대 최고를 기록했고, 공공부문 부채(D3)는 1,900조원을 넘어 비율 70%를 돌파했다.",
+      "fresh": "volatile",
+      "date": "2026-12-19",
+      "url": "https://www.fnnews.com/news/202612181000223223"
     },
     {
       "id": "korea-greenbook-growth-upgrade",
@@ -21254,6 +21298,17 @@
       "url": "https://thequantuminsider.com/2026/12/08/nsf-seven-teams-scientific-instrumentation-x-labs"
     },
     {
+      "id": "nucor-q4-2026-guidance-670-680-eps",
+      "t": "뉴코어 2026년 4분기 가이던스 주당 6.70~6.80달러 — 3분기 5.80달러에서 상향",
+      "c": "경제",
+      "ci": "📉",
+      "s": 72,
+      "d": "뉴코어가 2026년 4분기 희석주당순이익 가이던스를 6.70~6.80달러로 제시해 3분기 5.80달러 대비 증가를 예고했고, 증가분은 평균판매가격 상승이 물량 감소를 상쇄한 철강 밀 부문에서 나온다고 밝혔다.",
+      "fresh": "volatile",
+      "date": "2026-12-19",
+      "url": "https://www.prnewswire.com/news-releases/nucor-announces-guidance-for-the-fourth-quarter-of-2026-earnings-302970114.html"
+    },
+    {
       "id": "nutribullet-recall-315m-600-900-series",
       "t": "CPSC, 뉴트리불렛 블렌더 약 3,150만 대 리콜 — 14년간 사고 신고 1,350건, 화상·베임",
       "c": "사회",
@@ -26743,6 +26798,17 @@
       "url": "https://techcrunch.com/2026/11/02/spacex-reportedly-wants-to-buy-boost-mobile/"
     },
     {
+      "id": "spacex-broadcom-custom-ai-chip-tsmc-2028",
+      "t": "스페이스X, 브로드컴과 자체 AI 칩 개발설 — 머스크는 \"사실 아니다\" 부인",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "로이터가 12월 16일 스페이스X가 브로드컴과 지상 데이터센터용 자체 AI 칩을 개발 중이며 2028년 중반 TSMC 생산을 목표로 한다고 보도했으나, 일론 머스크는 직후 X에서 보도가 사실이 아니라고 부인했다.",
+      "fresh": "volatile",
+      "date": "2026-12-19",
+      "url": "https://www.techspot.com/news/115008-spacex-reportedly-designing-own-ai-chip-broadcom-but.html"
+    },
+    {
       "id": "spacex-broadcom-inhouse-ai-chip-tsmc",
       "t": "스페이스X, 브로드컴과 자체 AI 칩 개발 — TSMC 생산·2028년 중반 양산 목표 (로이터)",
       "c": "기술",
@@ -26917,6 +26983,17 @@
       "fresh": "volatile",
       "date": "2026-12-09",
       "url": "https://www.investing.com/news/stock-market-news/spotify-cuts-5-of-its-jobs-5075513"
+    },
+    {
+      "id": "st-aws-second-multibillion-laser-deal-136m-warrants",
+      "t": "ST마이크로, AWS와 두 번째 수십억 달러 레이저 공급 계약 — 주식 1,360만주 워런트 부여",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 83,
+      "d": "ST마이크로일렉트로닉스가 12월 16일 AWS와 AI 데이터센터 광인터커넥트용 레이저를 대량 공급하는 두 번째 다년·수십억 달러 계약을 체결하고, AWS에 보통주 최대 1,360만주를 살 수 있는 워런트를 부여했다.",
+      "fresh": "volatile",
+      "date": "2026-12-19",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422337/0/en/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers.html"
     },
     {
       "id": "st-picadvanced-silicon-photonics-acquisition",
@@ -30129,6 +30206,17 @@
       "fresh": "volatile",
       "date": "2026-12-18",
       "url": "https://www.zacks.com/stock/news/3047739/stock-market-news-for-dec-18-2026"
+    },
+    {
+      "id": "us-stocks-dec18-close-sp7301-nasdaq24888-micron-drop",
+      "t": "미국 증시 12월 18일(금) 마감 — S&P 7,301.33 +1.46%, 나스닥 24,888.18 +1.92%, 마이크론 하락",
+      "c": "경제",
+      "ci": "📉",
+      "s": 81,
+      "d": "12월 18일 금요일 미국 증시가 3거래일 연속 상승해 S&P 500이 7,301.33(+1.46%), 나스닥이 24,888.18(+1.92%)로 마감했고, 사상 최대 실적을 낸 마이크론은 마진 가이던스 하향으로 장중 8% 하락해 반도체 랠리에 제동이 걸렸다.",
+      "fresh": "volatile",
+      "date": "2026-12-19",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
     },
     {
       "id": "us-stocks-dec3-close-pqc-security-rally-dollar-105",
@@ -36369,106 +36457,6 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-coreweave-073607928.html"
     },
     {
-      "t": "MIT FWEM — GPU 메모리 12.4GB 고정으로 100만 토큰 기억",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 64,
-      "d": "외부 신경망 메모리 가중치를 글을 읽어가며 갱신해, 창이 고정된 모델이 100만 토큰 너머를 기억하게 한다. 512K 토큰 정확도 14.0%로 YaRN과 동률인데 메모리는 2.3배 적다. 코드·가중치 공개.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-18",
-      "url": "https://huggingface.co/papers/2612.27029"
-    },
-    {
-      "t": "아마존 크로노스-3 — 추가 학습 없이 시계열을 예측하는 모델",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "수요·매출 같은 시계열을 내 데이터로 따로 학습시키지 않고 바로 예측한다. 예측 모델을 매번 새로 훈련하던 업무를 통째로 줄일 수 있는 쪽.",
-      "fresh": "GeekNews",
-      "date": "2026-12-18",
-      "url": "https://huggingface.co/amazon/chronos-3-base"
-    },
-    {
-      "t": "Sculta — AI 에이전트가 3D 모델을 만들고 고치게 하는 오픈소스 엔진",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 55,
-      "d": "3D 모델링을 사람 대신 에이전트가 자동 생성·수정하도록 설계된 엔진. 게임·제품 디자인 파이프라인에 에이전트를 끼워 넣으려는 시도.",
-      "fresh": "GeekNews",
-      "date": "2026-12-18",
-      "url": "https://github.com/wrong-nebula/sculta"
-    },
-    {
-      "t": "ACE Music V1 Flash — 30개 언어로 최대 10분짜리 곡을 만드는 음악 모델",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 52,
-      "d": "짧은 클립이 아니라 10분 길이 곡을 30개 언어로 생성한다. 음악 생성의 경쟁 축이 음질에서 길이와 언어 범위로 옮겨가는 모습.",
-      "fresh": "GeekNews",
-      "date": "2026-12-18",
-      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
-    },
-    {
-      "t": "네이버 '버드' — 네이버가 내놓은 AI 에이전트 서비스, 대기자 등록 시작",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 59,
-      "d": "네이버가 자체 AI 에이전트 서비스를 공개하고 대기자 명단을 받기 시작했다. 국내 포털이 검색 위에 에이전트를 올리는 첫 수순.",
-      "fresh": "GeekNews",
-      "date": "2026-12-18",
-      "url": "https://ebird.ai/about/"
-    },
-    {
-      "t": "AI가 433년 전 법률문서에서 셰익스피어 소송 기록을 찾아냈다",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 51,
-      "d": "지금까지 알려지지 않았던 셰익스피어의 소송 기록을 영국 옛 법률문서에서 발견했다. 손으로 읽어야 했던 고문서 더미를 훑는 작업에 쓰인 사례.",
-      "fresh": "AI타임스",
-      "date": "2026-12-18",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218593"
-    },
-    {
-      "t": "오픈AI 첫 AI 하드웨어 출시 지연 — 내년 2월에서 3~4월로",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 61,
-      "d": "오픈AI의 첫 AI 기기 출시가 당초 2월에서 빨라야 3~4월로 밀렸다. 하드웨어 공급망 쪽 일정에 영향이 가는 지연.",
-      "fresh": "AI타임스",
-      "date": "2026-12-18",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218614"
-    },
-    {
-      "t": "정부 '모두의 AI' 출시 나흘 만에 하루 203만명",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 57,
-      "d": "공공 AI 서비스가 나흘 만에 일간 이용자 203만명을 넘었다. 국내 AI 서비스 수요의 바닥 규모를 보여주는 숫자.",
-      "fresh": "AI타임스",
-      "date": "2026-12-18",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218621"
-    },
-    {
-      "t": "구글 제미나이 티타늄 — 침투시험 전용 프런티어 보안 모델, 크로미움서 미발견 취약점 140개 적발",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 80,
-      "d": "딥마인드가 위즈와 함께 훈련한 사이버보안 전용 모델. 취약점 탐색·익스플로잇·패치 작성·악성코드 역공학 등 7개 과제용으로 쓰며, 크롬 보안팀이 크로미움에서 미발견 취약점 140개를 찾아 비교 모델의 5배 성과를 냈다. 일반 공개 없이 승인 파트너에게만 제공하고 가격은 입력 100만 토큰당 6달러·출력 30달러.",
-      "fresh": "Google Blog",
-      "date": "2026-12-18",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
-    },
-    {
-      "t": "논문 AASIST4 — 음성 딥페이크 탐지를 파운데이션 모델·데이터·벤치마크 전반에서 대규모 비교",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 66,
-      "d": "비트매니저AI 음성랩이 음성 딥페이크 탐지기를 파운데이션 모델 종류·학습 데이터·평가 벤치마크 축으로 나눠 대규모로 비교한 연구. 12월 18일 허깅페이스 데일리 페이퍼 1위(추천 326개)로, 금융권 음성 인증과 보이스피싱 방어 쪽에서 바로 참조할 수 있는 기준선이다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-18",
-      "url": "https://huggingface.co/papers/date/2026-12-18"
-    },
-    {
       "t": "논문 ESPA — 1조 파라미터급 모델을 개인 기기에서 돌리는 효율적 개인비서 구조",
       "c": "기술",
       "ci": "🤖",
@@ -36567,6 +36555,106 @@
       "fresh": "GeekNews",
       "date": "2026-12-18",
       "url": "https://github.com/clipy-recorder/clipy"
+    },
+    {
+      "t": "논문 ARC-AGI-3D — 3D 환경에서 두루뭉술한 지시만 주면 AI가 얼마나 해내는지 측정",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 66,
+      "d": "의미 정보의 평균 66.49%를 지운 추상 지시로 48개 과제군을 시키자 최고 성적 에이전트(VISTA+GPT-6 아스트라)가 45.8%(44/96), 사람은 88.1%. 작업 도중 돌발상황 대응(L4)은 1.7%(4/240)에 그쳤다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-19",
+      "url": "https://huggingface.co/papers/2612.28817"
+    },
+    {
+      "t": "논문 Recurva — AI가 스스로를 개선하는 과정을 '중첩 루프'로 드러내 측정",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 64,
+      "d": "바깥 루프가 안쪽 루프의 개선 방법을 직접 고치는 구조. 보정용 피드백과 봉인된 평가셋을 분리해 과적합을 차단했고, CyberGym 취약점 재현율이 28.47%→42.87%(+14.40%p). 반면 법률 분석(Harvey LAB)은 87.99%→89.03%로 개선 여지가 없으면 효과도 없었다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-19",
+      "url": "https://huggingface.co/papers/2612.29132"
+    },
+    {
+      "t": "논문 WorldAtlas — '월드 모델'이 만든 세계가 시점·시간이 바뀌어도 버티는지 통합 평가",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "자산 1만여 건(핵심 사양 5,000건, 평가용 참조영상 4,961건)으로 44개 모델 113회를 돌린 결과, 화질이 좋아도 카메라 제어가 안 되거나 물리가 어긋나는 상충이 드러났다. 2~10위 모델의 종합 점수 차는 2.57점인데 제어성 점수 차는 약 17점, 30초·60초 장시간에서 19개 중 18개 모델의 행동 정확도가 떨어졌다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-19",
+      "url": "https://huggingface.co/papers/2612.29238"
+    },
+    {
+      "t": "논문 PEAR-Go — 로봇 쓰는 AI를 학습비 80%, 추론 토큰 78% 줄이고도 더 잘하게",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 63,
+      "d": "성공/실패 이분법 보상 대신 시연을 짧은 검증 가능한 하위과제로 쪼개고, 턴당 생각 예산을 넘길 때만 벌점을 준다. LIBERO에서 학습비 80%↓·추론 토큰 78%↓에 성공률 73.4%→76.5%, 처음 보는 RoboLab에서도 토큰 80%↓에 20.4%→26.8%. 코드·모델·데이터 모두 공개.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-19",
+      "url": "https://huggingface.co/papers/2612.29072"
+    },
+    {
+      "t": "LlamaIndex OCRia-nano 1.5 — GPU 없이 CPU로 초당 26쪽 읽는 3,200만 파라미터 문서 파서",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 68,
+      "d": "총 3,200만(OCR 스택 2,530만) 파라미터로 PDF·이미지·오피스 문서에서 표(병합 헤더·여러 줄 셀)와 레이아웃, 읽기 순서까지 뽑는다. 16 vCPU에서 초당 26쪽 이상, ParseBench-2 종합 63.14(표 67.74). 라이선스는 Open RAIL-M 계열로 매출·투자 200만 달러 미만 조직은 상업 사용 무료.",
+      "fresh": "GeekNews",
+      "date": "2026-12-19",
+      "url": "https://huggingface.co/llamaindex/OCRia-nano"
+    },
+    {
+      "t": "미스트랄 5 플래시, 오픈웨이트 모델 세계 3위 — AAII 40점",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "Artificial Analysis 지능지수에서 미스트랄 5 플래시가 40점으로 오픈웨이트 3위, 아마존 에르고(38점)를 앞섰다. 1위는 큐원 키미 K3.1 프로(47점), 2위 딥시크 V4.1 플래시(41점). 직전 미스트랄 라지 4의 26점에서 크게 올랐고, 5 나노는 36점으로 5위. 두 모델 모두 엔비디아와 공동 개발한 MoE 구조.",
+      "fresh": "AI타임스",
+      "date": "2026-12-19",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218599"
+    },
+    {
+      "t": "에세이 '가장 쓰라린 교훈' — 전문 알고리즘보다 '연산 더 붓는 범용 방식'이 이긴다는 흐름을 다시 짚다",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 48,
+      "d": "서튼의 '쓰라린 교훈'을 확장해, 특화 기법을 공들여 만들어도 결국 계산량을 늘린 일반적 접근에 밀려온 패턴을 정리한 글. GeekNews 상위권에 올랐다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-19",
+      "url": "https://www.completeskeptic.com/p/the-bitterest-lesson"
+    },
+    {
+      "t": "오픈AI 자체 조사 — 연구원이 AI 에이전트의 '가장 중요한 결정'을 51%만 알아맞혔다",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "코덱스가 11월에 내린 연구 설계 결정이 4월의 16배로 늘었고, 연구원들은 자신이 가장 중요하다고 꼽은 결정 중 51%만 무엇이었는지 맞혔다(무작위 기준선 33%). 연구직 대화의 20%에 에이전트 주도 설계 결정이 최소 1건 들어 있었다. 오픈AI는 '이의 제기가 적다는 것이 결정이 좋았다는 뜻은 아니다'라고 못박았다.",
+      "fresh": "OpenAI",
+      "date": "2026-12-19",
+      "url": "https://openai.com/index/human-oversight-of-ai-research/"
+    },
+    {
+      "t": "구글 제미나이 라이브 듀플렉스 1 — 듣는 동시에 말하는 첫 풀듀플렉스 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 70,
+      "d": "12월 16일 공개. 들어오는 음성과 실시간 영상을 처리하면서 동시에 말을 생성해, 차례를 기다리지 않고 중간에 끊거나 주제를 바꿔도 된다. 구글 딥마인드는 Artificial Analysis 음성-음성 지수 1위라고 밝혔다. 같은 날 공개된 제미나이 라이브 1과 저지연 시청각 대화 기반을 공유한다.",
+      "fresh": "Google DeepMind",
+      "date": "2026-12-19",
+      "url": "https://deepmind.google/discover/blog/pushing-the-frontier-of-natural-conversations-with-gemini-live-1-and-gemini-live-duplex-1/"
+    },
+    {
+      "t": "오픈AI, ChatGPT '지능형 UI' 구현기 공개",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 52,
+      "d": "12월 18일 엔지니어링 블로그. 대화 내용에 맞춰 화면 구성 요소를 그때그때 만들어 보여주는 ChatGPT의 Intelligent UI를 어떻게 만들었는지 설명한다.",
+      "fresh": "OpenAI",
+      "date": "2026-12-19",
+      "url": "https://openai.com/news/"
     }
   ],
   "learn": [
