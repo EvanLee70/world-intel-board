@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18 00:43",
+  "generated_at": "2026-12-18 02:05",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -8439,6 +8439,17 @@
       "url": "https://cybernews.com/security/expedia-customer-data-leak/"
     },
     {
+      "id": "expressway30-sejong-cheongju-sections",
+      "t": "고속국도 30호 세종~청주 3·4공구 — 태영건설 1,560억·HJ중공업 1,590억 동시 수주",
+      "c": "경제",
+      "ci": "📉",
+      "s": 72,
+      "d": "한국도로공사가 발주한 고속국도 제30호 서산~영덕선(세종~청주) 3공구를 태영건설이 1,560억 원, 4공구를 HJ중공업이 1,590억 원에 수주했다고 12월 18일 공시했다.",
+      "fresh": "volatile",
+      "date": "2026-12-18",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=646157"
+    },
+    {
       "id": "expro-baker-hughes-ssps-35bn-47pct-stake",
       "t": "Expro, 베이커휴스 해저생산·플렉시블 파이프 사업 35억 달러 인수 — 매도자가 합병법인 47% 보유",
       "c": "경제",
@@ -13334,6 +13345,17 @@
       "url": "https://english.news.cn/20261210/9a1d306008044e7a91bc7c6a7d4039e7/c.html"
     },
     {
+      "id": "japan-nov-cpi-core-26-boj-rate-day",
+      "t": "일본 11월 근원 CPI 2.6%로 1년 만의 최고 — 같은 날 일본은행 1.5% 인상 결정회의 종료",
+      "c": "경제",
+      "ci": "📉",
+      "s": 85,
+      "d": "일본 11월 근원 CPI가 전년 대비 2.6%로 1년 만의 최고치를 기록하며 3개월 연속 2% 목표를 상회했고, 같은 날 일본은행은 정책금리를 1.25%에서 1.5%로 올리는 결정회의를 마무리했다.",
+      "fresh": "volatile",
+      "date": "2026-12-18",
+      "url": "https://finscans.com/news/2026/12/18/japan-national-cpi-rises-25-in-november-matching-market"
+    },
+    {
       "id": "japan-nov-exports-115pct-trade-deficit-122tn",
       "t": "일본 11월 수출 +11.5%로 예상(+15.1%) 큰 폭 하회…수입 +27.5%에 무역적자 1조 2,200억 엔으로 전망의 두 배",
       "c": "국제",
@@ -15499,6 +15521,17 @@
       "fresh": "volatile",
       "date": "2026-12-06",
       "url": "https://www.etoday.co.kr/news/view/2657277"
+    },
+    {
+      "id": "korea-nov-employment-94k-youth-49m",
+      "t": "한국 11월 취업자 9만 4,000명 증가로 5개월 만 최소 — 청년층 49개월 연속 감소",
+      "c": "사회",
+      "ci": "✊",
+      "s": 76,
+      "d": "국가데이터처 11월 고용동향에서 취업자 증가폭이 9만 4,000명으로 5개월 만에 10만 명 아래로 내려갔고, 15~29세 청년 취업자는 14만 6,000명 줄어 49개월 연속 감소했다.",
+      "fresh": "volatile",
+      "date": "2026-12-18",
+      "url": "https://biz.heraldcorp.com/article/10970677"
     },
     {
       "id": "korea-nov-ict-exports-7789bn-chip-518pct",
@@ -18691,6 +18724,17 @@
       "url": "https://www.businesswire.com/news/home/20261118974464/en/Anthropic-is-Not-a-Safe-AI-Company---Broad-Coalition-of-Scientists-Legal-Scholars-and-Tech-Leaders-Challenge-Anthropics-Safety-Branding-Ahead-of-IPO"
     },
     {
+      "id": "mistral5-nano-flash-nvidia-copretrain",
+      "t": "미스트랄, 엔비디아와 공동 사전학습한 오픈 웨이트 Mistral 5 Nano·Flash 공개",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 79,
+      "d": "미스트랄이 12월 17일 엔비디아와 처음부터 함께 사전학습한 오픈 웨이트 모델 Mistral 5 Nano(95B/활성 6.7B)와 Flash(422B/활성 24B)를 허깅페이스에 프리뷰로 공개했다.",
+      "fresh": "volatile",
+      "date": "2026-12-18",
+      "url": "https://startupfortune.com/mistral-releases-nano-and-flash-5-open-models-to-take-on-deepseek-and-kimi/"
+    },
+    {
       "id": "mit-conditional-squeezing-70um-cantilever",
       "t": "MIT, 70마이크로미터 외팔보를 양자 압착 상태로 — 역대 최대 물체",
       "c": "과학",
@@ -19241,6 +19285,17 @@
       "url": "https://www.wsls.com/news/world/2026/11/06/malaysias-attorney-general-suspends-house-arrest-for-jailed-ex-premier-najib/"
     },
     {
+      "id": "naked-mole-rat-cutaneous-gas-exchange",
+      "t": "벌거숭이두더지쥐, 피부로도 호흡한다 — 신생 개체 산소 흡수의 6.5%가 피부 경유",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 49,
+      "d": "캐나다 연구진이 Proceedings of the Royal Society B에 벌거숭이두더지쥐가 양서류처럼 피부로 기체 교환을 일부 수행하며, 신생 개체는 전체 산소의 약 6.5%를 피부로 흡수한다고 보고했다.",
+      "fresh": "volatile",
+      "date": "2026-12-18",
+      "url": "https://www.sciencealert.com/just-when-you-thought-they-couldnt-get-weirder-naked-mole-rats-can-breathe-through-their-skin-scientists-find"
+    },
+    {
       "id": "nand-contract-price-first-drop-23-months-dram-record",
       "t": "낸드 계약가 23개월 만에 첫 하락 28.20달러, D램은 사상 최고 28달러지만 상승폭 둔화",
       "c": "기술",
@@ -19712,6 +19767,17 @@
       "fresh": "volatile",
       "date": "2026-11-18",
       "url": "https://wral.com/news/state/nc-approves-duke-energy-rate-hikes-new-rules-for-data-centers-november-2026"
+    },
+    {
+      "id": "nc-scrambly-126m-70pct",
+      "t": "엔씨소프트, 이탈리아 리워드 플랫폼 스크램블리 지분 70%를 1억 2,600만 달러에 인수",
+      "c": "경제",
+      "ci": "📉",
+      "s": 78,
+      "d": "엔씨소프트가 12월 17일 이사회에서 자회사 베로플레이를 통해 이탈리아 밀라노의 모바일 리워드 플랫폼 스크램블리 지분 70%를 1억 2,600만 달러(약 1,683억 원)에 인수하기로 의결했다.",
+      "fresh": "volatile",
+      "date": "2026-12-18",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=646135"
     },
     {
       "id": "ndaa-three-china-chip-bills-attached",
@@ -26996,6 +27062,17 @@
       "url": "https://thehill.com/homenews/administration/6224521-trump-thailand-trade-deal/"
     },
     {
+      "id": "thinking-machines-inkling-interaction-preview",
+      "t": "싱킹머신랩, 실시간 음성·영상 모델 Inkling Interaction 미국 무료 프리뷰 개시",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 68,
+      "d": "싱킹머신랩이 12월 17일 실시간으로 듣고 보고 말하는 모델 Inkling Interaction을 미국 한정 무료 플레이그라운드로 공개했고, API는 설계 파트너 대상 대기자 명단 단계에 머물렀다.",
+      "fresh": "volatile",
+      "date": "2026-12-18",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+    },
+    {
       "id": "thinking-machines-inkling2-small-594b",
       "t": "싱킹머신랩 'Inkling 2 Small' 공개…594B 중 17B 활성 MoE, 12T 토큰을 68시간에 학습했다고 주장, 가중치는 아직 비공개이고 Apache 2.0은 '다음 주' 약속",
       "c": "기술",
@@ -31499,6 +31576,12 @@
       "strength": 0.7
     },
     {
+      "t": "대중 제약 수단이 수출면허 한 갈래에서 선적기록·상장폐지까지 세 갈래로 늘었다 — 다음 판정이 규제 강도가 아니라 '어느 채널이 먼저 발동하는가'에서 날 전망",
+      "d": "같은 주에 상원 4인이 엔비디아 대중 수출면허의 즉시 정지·취소를 요구하고, 선적기록으로 인스퍼 계열의 바이트댄스 40억 달러 우회 공급이 드러났으며, 1260H 명단 기반 미 증시 상장폐지 법안이 발의됐다. 엔비디아는 합법 판매가 허용된 칩 4종까지 자발적으로 출하를 멈췄다. 제약 채널이 수출면허·선적기록 적발·자본시장 접근 셋으로 갈라지면서, 기업이 받는 충격의 시점이 법 개정이 아니라 가장 빠른 채널의 속도로 정해질 가능성을 본다.",
+      "conf": "중간",
+      "strength": 0.8
+    },
+    {
       "t": "금이 3,852→3,600달러로 밀린 국면에서 중국 4개 은행이 같은 날 귀금속 위험경고를 냈다 — 소매 저가매수 채널이 좁아져 반등 탄력이 중앙은행 수요에만 의존할 전망",
       "d": "11월 12일 3,852달러·18일 3,791달러·19일 3,697달러를 거쳐 20일 3,600달러를 하회한 금 하락 국면에서 공상·건설·초상·닝보 4개 은행이 같은 날 개인 귀금속 위험경고를 내고 대리 계좌 정리에 나섰으며, 이로써 금 반등 시나리오에서 중국 가계 수요를 전제로 깔기 어려워질 가능성을 전망한다.",
       "conf": "낮음~중간",
@@ -32427,6 +32510,12 @@
       "d": "젠슨 황이 의회 서면 증언에서 완성 시스템을 공급하고 사용 수명 동안 소유권을 보유하는 종단간 컴플라이언스 모델을 제시했다. 통제 목적의 소유권 이전 차단이 GPU 담보 금융에 의존하는 네오클라우드 조달 구조와 같은 자산에 동시에 걸릴 가능성이 있다.",
       "conf": "중간",
       "strength": 1.0
+    },
+    {
+      "t": "같은 주에 엔비디아 자본이 판매 → 구매자 대출 → 서버 직접 보유까지 세 단계를 다 밟았다 — 다음 판정이 GPU 출하 대수가 아니라 시간당 대여 요금의 하한에서 날 전망",
+      "d": "엔비디아가 오라클의 157억 달러 공급자금융 자금원으로 지목되고, 앤트로픽은 엔비디아 칩 구매용 170억 달러 차입을 협상 중이며, 베라 루빈 200은 아예 엔비디아가 서버 소유권을 쥐고 시간당 요금을 구간별로 나누는 모델로 추진된다. 같은 주 오라클은 중국 규제로 고객 선수금 133억 달러를 환불했다. 평가 변수가 '칩을 몇 장 팔았나'에서 '시간당 얼마에 돌아가나'로 옮겨가고, 시간당 5달러가 사실상 가격 하한으로 작동할 가능성을 본다.",
+      "conf": "중간",
+      "strength": 0.8
     },
     {
       "t": "ERCOT가 계통연계 통과율 95%와 고객 미확보율 67%를 같은 날 분리해 공표했다 — 데이터센터 파이프라인의 판정 기준이 '승인된 용량'에서 '계약된 고객'으로 내려오고, 그 재집계가 자산 가격에서 먼저 나타날 전망",
@@ -33797,6 +33886,18 @@
       "strength": 0.7
     },
     {
+      "t": "오픈소스 코딩 에이전트 인수 대가가 매출도 사용자 수도 아닌 엔지니어 머릿수로 환산됐다 — 다음 판정이 인수 금액이 아니라 '유료 티어 종료일'에서 날 전망",
+      "d": "리플릿이 클라인을 약 1억 1,000만 달러 주식 거래로 사면서 엔지니어 17명을 흡수해 1인당 약 650만 달러가 됐고, Apache 2.0은 유지하되 클라인 유료 구독은 2027년 1월 15일 종료된다. 코그니션은 49일 만에 두 번째 보안 업체 젤릭을 샀고, 사카나는 과제당 0.33~0.57달러 오케스트레이터를 Apache 2.0으로 풀었다. 오픈소스 에이전트의 값이 코드나 가입자가 아니라 팀에 매겨지고, 수익화 계층이 인수 직후 접히는 패턴으로 보인다.",
+      "conf": "중간",
+      "strength": 0.8
+    },
+    {
+      "t": "첨단 패키징의 병목이 '몇 단 쌓나'에서 발열과 광 I/O로 내려갔고, 같은 주에 화합물 반도체가 지분·워런트 계약의 대상이 됐다 — 다음 판정이 적층 단수가 아니라 소재 공급 확약에서 날 전망",
+      "d": "마이크론이 울프스피드 주식 2억 달러를 20% 할증가에 인수하며 300mm 탄화규소로 첨단 패키징 발열을 다루기로 했고, ST마이크로는 AWS에 1,360만 주 워런트를 주고 InP 레이저를 공급하며, 파운드리 45nm SOI 플랫폼에서 520Gbps 광검출기 논문이 나왔고, 교토대는 600도에서 동작하는 SiC JFET을 보고했다. 패키징 경쟁의 판정 항목이 적층 단수에서 열전달·광 I/O 소재의 다년 확약으로 옮겨갈 가능성을 본다.",
+      "conf": "중간",
+      "strength": 0.8
+    },
+    {
       "t": "췌장암 RAS 표적치료가 한 학회에서 1차 치료(ORR 60.7%)와 2차 이상(ORR 44%)으로 라인이 갈려, 다음 경쟁이 '같은 환자 쟁탈'이 아니라 '라인 분할과 병용 선점'에서 벌어질 전망",
       "d": "11월 20일 바르셀로나 EORTC-NCI-AACR에서 레볼루션의 다락소나십이 1차 치료 확인 ORR 60.7%를, 에라스카의 범-RAS 분자접착제 ERAS-0015가 2차 이상 확인 ORR 44%를 같은 주에 발표하고 선행 자산의 5주 매출이 1억 9,760만 달러로 확인돼, 전이성 췌장암 RAS 표적 시장이 라인별로 분할되고 후발 자산의 가치가 단독 효능보다 병용·적응증 확장 데이터에서 결정될 가능성을 전망한다.",
       "conf": "중간",
@@ -34550,7 +34651,7 @@
       "t": "같은 날 유조선 피격 3건이 모두 환적·적재 구역에서 났고 사흘 과매도에 눌려 있던 브렌트가 3.7% 급등했다 — 다음 판정이 해협 통항량이 아니라 환적 허브의 보험·용선 조건에서 날 전망",
       "d": "12월 15~16일 유조선 피격이 호르무즈 통과 구간이 아니라 선박 간 환적 구역(호르무즈 동쪽 2척)과 바스라항 서쪽 7~8km 적재 구역(2척)에 몰렸고, 185km 밖 원유 수송선 1척도 표적이 됐다. 수요 논리에 눌려 4개월 최저에 머물던 브렌트가 같은 날 86.23달러로 3.7% 반등해, 공급 차질이 가격에 다시 반영되는 지점이 통항이 아니라 적재 작업으로 옮겨갔을 가능성을 본다.",
       "conf": "중간",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "관세율 숫자 자체가 협정 체결의 가격표로 쓰여, 12월 14~15일 G20 마이애미가 양자화의 첫 판정 시점이 될 전망",
@@ -35287,106 +35388,6 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-coreweave-073607928.html"
     },
     {
-      "t": "클로드, PC 전반에서 음성으로 글 쓰고 고친다 — 범용 음성 입력 도구로 확장",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "특정 앱 안이 아니라 PC 전체에서 말로 문서를 작성·편집하는 기능이 붙어, 클로드가 범용 음성 입력 도구 영역으로 넘어왔다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-18",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218582"
-    },
-    {
-      "t": "미국서 도난 트럭 2대에 실린 2,700억원 상당 엔비디아 칩 회수",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "AI 가속기 물류 자체가 표적이 되고 있다는 신호로, 수출통제 우회 경로 논의와 맞물린다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-17",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218581"
-    },
-    {
-      "t": "AI가 풀어낸 수학 난제 — MIT는 증명 검증 결과를, 테런스 타오는 해설 논문을 내놨다",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 57,
-      "d": "AI가 내놓은 증명을 사람이 검증하고 해설하는 절차가 따로 생겼다는 점이 핵심. 증명 생성과 검증이 분리된 작업으로 자리잡는 중.",
-      "fresh": "AI타임스",
-      "date": "2026-12-17",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218577"
-    },
-    {
-      "t": "[12월17일] 실업률에는 드러나지 않는 AI 시대 노동시장의 변화",
-      "c": "경제",
-      "ci": "🤖",
-      "s": 56,
-      "d": "실업률 지표가 AI로 인한 고용 구조 변화를 잡아내지 못한다는 분석. 채용 중단과 직무 재편은 실업률에 안 잡힌다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-18",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218540"
-    },
-    {
-      "t": "논문: Beyond Trial and Error — 전방위 멀티모달 영상 생성을 시행착오 없이 신뢰성 있게",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 54,
-      "d": "여러 양식을 한꺼번에 다루는 영상 생성에서 반복 시도에 의존하지 않는 방법론을 제시한다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-17",
-      "url": "https://arxiv.org/abs/2612.25958"
-    },
-    {
-      "t": "논문: Harmonizing Past and Present — 상호보완 온폴리시 자기증류로 실시간 영상 이해",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 53,
-      "d": "스트리밍 영상을 끊김 없이 이해하기 위해 과거 맥락과 현재 프레임을 함께 쓰는 자기증류 기법.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-17",
-      "url": "https://arxiv.org/abs/2612.26075"
-    },
-    {
-      "t": "논문: Apriel Agent Preview — 기업용 에이전트를 싸게 후처리 학습시키는 방법",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 53,
-      "d": "기업 업무용 에이전트를 효율적으로 사후 학습(post-training)시키는 레시피를 공개했다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-17",
-      "url": "https://arxiv.org/abs/2612.25636"
-    },
-    {
-      "t": "논문: What Should a Planner Tell an Action Model? — 비전·언어·행동 모델의 맥락 조건화",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 52,
-      "d": "계획 모듈이 행동 모델에 무엇을 넘겨야 성능이 오르는지 따져본 연구. 로봇 에이전트 설계에 직결된다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-17",
-      "url": "https://arxiv.org/abs/2612.23105"
-    },
-    {
-      "t": "논문: VideoFoundry — 영상 수집·주석을 스스로 진화시키는 에이전트형 데이터 엔진",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 51,
-      "d": "영상 데이터셋 구축을 사람 대신 에이전트가 반복 개선하며 돌리는 파이프라인.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-17",
-      "url": "https://arxiv.org/abs/2612.26190"
-    },
-    {
-      "t": "미스트랄 5 나노·플래시 오픈 웨이트 공개 — 나노는 H100 1장, 100만 토큰 입력 0.105달러",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 82,
-      "d": "나노 총 950억·활성 67억 파라미터로 H100/H200 1장에서 구동, 플래시는 총 4,220억·활성 240억에 H100 8장급. MIT 라이선스지만 모델서비스 사업자나 12개월 매출 10억 달러 초과 기업은 별도 상용계약 필요. 에이전트 벤치 301개 과제 성공률 나노 66.7%·플래시 72.1%, AA 지능지수 35.6·40.4. 한국어 포함 49개 언어, 컨텍스트 100만 토큰",
-      "fresh": "GeekNews",
-      "date": "2026-12-18",
-      "url": "https://news.hada.io/topic?id=39191"
-    },
-    {
       "t": "앤트로픽 '클로드 컨젝처' 공개 — 후보 230만 건에서 추린 생물학 가설 270건, 지원금 최대 1억 달러",
       "c": "기술",
       "ci": "🤖",
@@ -35485,6 +35486,106 @@
       "fresh": "AI타임스",
       "date": "2026-12-18",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218566"
+    },
+    {
+      "t": "싱킹머신랩 'Inkling Interaction' 미국 무료 프리뷰 — 듣는 동시에 말하는 실시간 모델, API는 대기자 명단",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 68,
+      "d": "Inkling 2 계열 총 4,100억·활성 116억 파라미터. 플레이그라운드는 결제수단 등록 18세 이상 미국 사용자 한정, 하루 15세션·세션당 6분·카메라 기본 꺼짐. 가격 미공개.",
+      "fresh": "Thinking Machines Lab",
+      "date": "2026-12-18",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+    },
+    {
+      "t": "딥시크 V4.1-Flash-1214, 화웨이 어센드 950DT로도 학습했다고 공식 확인 — 중국 프런티어 랩 중 처음",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 74,
+      "d": "12월 14일 MIT 라이선스로 공개. 자체 모델로 어센드용 커널을 짜 내부 벤치마크 Pass@1 65.3%, 이전 Flash 대비 연산자 속도 기하평균 3.57배. 어센드 950DT용 추론 엔진도 오픈소스화.",
+      "fresh": "igor'sLAB / Dataconomy",
+      "date": "2026-12-18",
+      "url": "https://www.igorslab.de/en/deepseek-v4-1-flash-chinese-ai-developer-nvidia-gpus-huawei-ascend-950dt-compute-kernels/"
+    },
+    {
+      "t": "논문: Embodied-SafeWorld — 사람 중심 안전성을 묻는 체화 AI 벤치마크 (업보트 192)",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "로봇·에이전트가 물리 환경에서 사람에게 위험한 행동을 하는지 평가하는 벤치마크. 오늘 허깅페이스 데일리 페이퍼 1위.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.21936"
+    },
+    {
+      "t": "논문: What Matters Right Now? — 다중 턴 대화에서 모델 주의가 어긋나는 문제 분석 (업보트 98)",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 56,
+      "d": "대화가 길어질수록 모델이 지금 중요한 맥락이 아니라 엉뚱한 턴에 주의를 두는 현상을 측정하고 원인을 분해했다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.11568"
+    },
+    {
+      "t": "논문: Pull-Push Vector Quantization — 보조 손실 없이 모든 코드를 학습시키는 양자화 (업보트 40)",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 54,
+      "d": "벡터 양자화에서 쓰지 않는 코드가 죽는 문제를 보조 손실 추가 없이 당기고 미는 업데이트만으로 해결한다는 제안.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.21769"
+    },
+    {
+      "t": "논문: Cosmos-Latent-Policy — 영상 파운데이션 모델을 잠재공간 행동 정책으로 쓰기 (업보트 34)",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 55,
+      "d": "엔비디아 코스모스 계열 영상 모델을 로봇 행동 정책 학습기로 전용해, 잠재공간에서 행동을 예측하게 하는 접근.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.23913"
+    },
+    {
+      "t": "논문: AuraWorld — 월드 시뮬레이션과 결합해 코드를 스스로 진화시키는 에이전트 프레임워크 (업보트 34)",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 55,
+      "d": "시뮬레이션 환경 안에서 에이전트가 코드를 고쳐 가며 성능을 올리는 자기진화 루프를 구성했다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.26709"
+    },
+    {
+      "t": "논문: BOXBOX — 장시간 성능 최적화를 노린 재귀적 자기개선 하네스 (업보트 28)",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 53,
+      "d": "모델이 자기 출력을 다시 입력으로 받아 오래 돌면서 성능을 끌어올리는 재귀 하네스 구조를 제안했다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-18",
+      "url": "https://arxiv.org/abs/2611.09218"
+    },
+    {
+      "t": "Opensky — 오픈AI 스카이다이브의 오픈소스 대안, 음성·텍스트로 여러 앱을 제어하는 에이전트",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "크로스플랫폼 AI 에이전트로 음성과 텍스트 명령으로 데스크톱의 여러 애플리케이션을 조작한다. 상용 제품의 오픈소스 대체재 흐름.",
+      "fresh": "GeekNews",
+      "date": "2026-12-18",
+      "url": "https://github.com/saadkamal/opensky"
+    },
+    {
+      "t": "fast.ai: 문제를 푸는 AI가 놓치는 것 — 어떤 문제를 풀지 고르는 능력",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 52,
+      "d": "주어진 문제 풀이는 모델이 잘하지만 풀 문제를 스스로 찾아내는 훈련은 빠져 있다는 지적. AI 도입 조직의 과제 설정 책임 문제로 이어진다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-18",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/"
     }
   ],
   "learn": [
