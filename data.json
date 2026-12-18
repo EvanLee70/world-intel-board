@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18 06:15",
+  "generated_at": "2026-12-18 07:38",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -11827,6 +11827,17 @@
       "url": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits"
     },
     {
+      "id": "huawei-ascend-2m-2027-hbm-bottleneck",
+      "t": "화웨이, 2027년 AI 칩 출하 200만 개 목표 — 중국 HBM3E 공급은 80만 개분뿐",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "로이터 단독으로 화웨이가 2027년 어센드 출하 200만 개 목표를 협력사에 공유했다고 전해졌다. 중국산 HBM3E 공급 능력이 가속기 약 80만 개분에 그쳐 화웨이는 일부 고객에게 HBM 자체 조달을 요청했다.",
+      "fresh": "volatile",
+      "date": "2026-12-18",
+      "url": "https://www.investing.com/news/stock-market-news/exclusivehuawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sourcessay-5094266"
+    },
+    {
       "id": "huawei-ascend-950dt-tokens-only-export",
       "t": "화웨이 어센드 950DT 클러스터로 '토큰만 국외로' — 칩 수출 대신 중국 내 연산 판매로 미 규제 우회",
       "c": "국제",
@@ -15831,6 +15842,17 @@
       "url": "https://news.jkn.co.kr/editions/english/post/1163538"
     },
     {
+      "id": "korea-peru-15-documents-submarine-zinc",
+      "t": "한-페루 협력문서 15건 — 1,500톤급 잠수함 현지 공동생산 의향 연장, 고려아연 아연정광 10년 공급",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 69,
+      "d": "12/17 리마 정상회담 계기로 조선·방산·핵심광물 등 15건이 체결됐다. HD현대중공업의 1,500톤급 잠수함 2척(척당 8,000억~1조 원)은 아직 의향 단계이고, 고려아연은 2027년부터 10년 아연정광 공급을 확정했다.",
+      "fresh": "volatile",
+      "date": "2026-12-18",
+      "url": "https://m.sedaily.com/article/20128229"
+    },
+    {
       "id": "korea-peru-submarine-joint-build-hd-hyundai",
       "t": "한-페루 정상회담, 잠수함 공동건조 합의서 — 설계 공동개발에서 현지 공동생산 의향까지, 2조원 사업",
       "c": "국제",
@@ -18612,6 +18634,17 @@
       "fresh": "volatile",
       "date": "2026-12-17",
       "url": "https://www.financialcontent.com/article/bizwire-2026-12-17-micron-and-wolfspeed-announce-600-million-strategic-collaboration"
+    },
+    {
+      "id": "micron-wolfspeed-600m-sic-packaging",
+      "t": "마이크론-울프스피드 6억 달러 협력 — 300mm SiC 선단패키징 공동개발, 모호크밸리 클린룸 임차",
+      "c": "경제",
+      "ci": "📉",
+      "s": 84,
+      "d": "마이크론이 울프스피드에 2억 달러 지분투자(20% 프리미엄)를 포함한 총 6억 달러 협력을 맺고 300mm 탄화규소 선단패키징을 공동개발한다. 울프스피드는 조달금 전액을 1순위 담보채무 상환에 쓴다.",
+      "fresh": "volatile",
+      "date": "2026-12-18",
+      "url": "https://www.businesswire.com/news/home/20261217179487/en/Micron-and-Wolfspeed-Announce-$600-Million-Strategic-Collaboration"
     },
     {
       "id": "microplastics-water-interface-ros-nature",
@@ -22453,6 +22486,17 @@
       "url": "https://www.bloomberg.com/news/articles/2026-11-18/palo-alto-networks-to-buy-applied-compute-in-4-5-billion-deal"
     },
     {
+      "id": "papua-lng-korea-epc-awards",
+      "t": "엑슨모빌, 파푸아 LNG EPC를 한국 건설사에 분할 발주 — 대우건설 1조 9,702억·현대건설 1조 787억",
+      "c": "경제",
+      "ci": "📉",
+      "s": 89,
+      "d": "12/18 Papua LNG 운영사 MOBIL PNG가 상류 CPF 공사를 대우건설에, 하류 액화설비 공사를 현대건설·JGC 컨소시엄에 발주했다. 두 계약 모두 2031년까지 이어지는 장기 공사다.",
+      "fresh": "volatile",
+      "date": "2026-12-18",
+      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261218010007746"
+    },
+    {
       "id": "paraguay-pena-resignation-impeachment-ueno-bank",
       "t": "파라과이 페냐, 상원 탄핵심판에서 출석 44명 전원 찬성으로 파면…몇 시간 뒤 배임 혐의 가택연금, 알리아나 부통령 취임",
       "c": "국제",
@@ -24499,6 +24543,17 @@
       "url": "https://thecybersecguru.com/news/samsung-cloud-breach-contractor-token-supply-chain-attack/"
     },
     {
+      "id": "samsung-cnt-senoko-ccp8-ccp9-1877tn",
+      "t": "삼성물산, 싱가포르 세노코 1GW 가스복합화력 1조 8,771억 원 EPC 수주",
+      "c": "경제",
+      "ci": "📉",
+      "s": 87,
+      "d": "삼성물산이 세노코 에너지가 발주한 CCP8·CCP9 복합화력(총 1GW) EPC를 1조 8,771억 원에 수주했다. 2027년 1월 착공, 2030년 상업운전 목표다.",
+      "fresh": "volatile",
+      "date": "2026-12-18",
+      "url": "https://biz.heraldcorp.com/article/10973719"
+    },
+    {
       "id": "samsung-ds-datacenter-demand-analysis-head-sanjose",
       "t": "삼성전자 DS, 새너제이에 데이터센터 수요분석 총괄 신설 채용 — 고객 주문의 '가수요' 교차검증",
       "c": "기술",
@@ -25157,6 +25212,17 @@
       "fresh": "volatile",
       "date": "2026-12-13",
       "url": "https://www.science.org/doi/10.1126/sciadv.adw8641"
+    },
+    {
+      "id": "semco-lg-innotek-fcbga-978tn",
+      "t": "삼성전기·LG이노텍, AI 반도체용 FC-BGA 기판에 합계 9조 7,800억 원 투자",
+      "c": "경제",
+      "ci": "📉",
+      "s": 86,
+      "d": "삼성전기 6조 7,800억 원, LG이노텍 3조 원으로 AI 서버용 대면적 FC-BGA 증설에 나선다. 국내 6조 700억·베트남 3조 7,100억 원 배분이며 LG이노텍은 2028년 하이엔드 진입을 목표로 한다.",
+      "fresh": "volatile",
+      "date": "2026-12-18",
+      "url": "https://digitimes.com/news/a20261218VL217/semco-lg-innotek-substrate-production-capacity.html"
     },
     {
       "id": "semeru-eruption-highest-alert-ash-54000ft",
@@ -31925,7 +31991,7 @@
     },
     {
       "t": "범용 메모리 가격 하락 전환일(낸드 2027년 1분기·D램 2027년 2분기)이 역대 최대 수출 실적과 같은 날 제시됐다 — 메모리 종목 평가가 출하 금액에서 HBM 이익 비중으로 넘어갈 전망",
-      "d": "키움증권이 범용 낸드 2027년 1분기·D램 2027년 2분기 가격 하락 전환을 근거로 삼성전자 목표가를 내린 같은 날, 한국 12월 1~10일 반도체 수출은 +243.8%로 역대 최대였고 두 종목의 코스피 시총 비중은 7개월 최저였다. 12월 17일 마이크론 실적이 범용과 HBM을 분리하는 첫 판정 지점이 될 가능성이 있다. 2026-12-15T02:00Z 갱신: 한국은행 11월 수출물량지수가 전년비 +45.0%로 통계 작성 이래 최대를 기록해, 그동안 금액 기준이던 역대 최대 수출 실적에 물량 기준 확인이 붙으면서 강도를 0.76→0.79로 올렸다.",
+      "d": "키움증권이 범용 낸드 2027년 1분기·D램 2027년 2분기 가격 하락 전환을 근거로 삼성전자 목표가를 내린 같은 날, 한국 12월 1~10일 반도체 수출은 +243.8%로 역대 최대였고 두 종목의 코스피 시총 비중은 7개월 최저였다. 12월 17일 마이크론 실적이 범용과 HBM을 분리하는 첫 판정 지점이 될 가능성이 있다. 2026-12-15T02:00Z 갱신: 한국은행 11월 수출물량지수가 전년비 +45.0%로 통계 작성 이래 최대를 기록해, 그동안 금액 기준이던 역대 최대 수출 실적에 물량 기준 확인이 붙으면서 강도를 0.76→0.79로 올렸다. 2026-12-18T06:19Z 갱신: 하락 전환의 근거였던 '중국 클라우드 재고'가 알리바바·바이트댄스·텐센트의 삼성·SK하이닉스 다년 구매약정 물량 축소 요구로 처음 관측돼 강도를 0.85→0.88로 올렸다(당사자 확인 없는 익명 소스 보도여서 상향폭은 0.03으로 제한).",
       "conf": "중간",
       "strength": 1.0
     },
@@ -32153,7 +32219,7 @@
     },
     {
       "t": "48시간 안에 나온 세 건의 공시가 모두 '발표된 숫자'로는 거래 규모를 특정할 수 없는 형태였다 — 다음 판정이 발표 시점이 아니라 숫자가 뒤늦게 채워지는 시점에서 날 전망",
-      "d": "퀴네앤드나겔은 FREJA 인수가를 비공개로 두고 매출 7억 1,500만 스위스프랑만 밝혔고, 텔레포니카는 4억 5,000만 달러 매각 중 종결일 현금이 1억 달러뿐이며, 삼기는 절대 수량이 공개된 적 없는 기존 납품의 6배만 공시한 채 주가가 장중 29.87% 올랐다. 12월 16~17일 세 건 모두 검증 가능한 숫자가 거래 규모를 특정하지 못하는 구조여서, 평가 수정이 발표일이 아니라 결측 숫자가 채워지는 후속 공시 시점에 몰릴 가능성을 전망한다.",
+      "d": "퀴네앤드나겔은 FREJA 인수가를 비공개로 두고 매출 7억 1,500만 스위스프랑만 밝혔고, 텔레포니카는 4억 5,000만 달러 매각 중 종결일 현금이 1억 달러뿐이며, 삼기는 절대 수량이 공개된 적 없는 기존 납품의 6배만 공시한 채 주가가 장중 29.87% 올랐다. 12월 16~17일 세 건 모두 검증 가능한 숫자가 거래 규모를 특정하지 못하는 구조여서, 평가 수정이 발표일이 아니라 결측 숫자가 채워지는 후속 공시 시점에 몰릴 가능성을 전망한다. 2026-12-18T06:19Z 갱신: 한국주강 1,000억원 계약(상대방 2028-12-31까지 유보·톤당 단가 미공개)과 프로로지움 SPAC 최소현금 2.5억→1억 달러 인하 두 건을 더해 강도를 0.68→0.73으로 올렸다.",
       "conf": "중간",
       "strength": 1.0
     },
@@ -33995,7 +34061,7 @@
     },
     {
       "t": "데이터센터 전력 조달이 '계통 접속'에서 '오프그리드 자가발전'으로 갈아타며, 병목이 인허가에서 발전설비 납기·환경한도로 옮겨갈 전망",
-      "d": "TCEQ가 스페이스X의 750MW 오프그리드 가스발전을 애보트 심사중단 만료 24일 전에 허가하고 구글이 와이오밍에 702MW 연료전지를 택한 반면 소프트뱅크는 가스터빈 과잉발주로 37억 달러를 상각해, 데이터센터 전력 병목이 계통 인허가에서 발전설비 납기와 환경 배출한도로 이동할 가능성을 전망한다.",
+      "d": "TCEQ가 스페이스X의 750MW 오프그리드 가스발전을 애보트 심사중단 만료 24일 전에 허가하고 구글이 와이오밍에 702MW 연료전지를 택한 반면 소프트뱅크는 가스터빈 과잉발주로 37억 달러를 상각해, 데이터센터 전력 병목이 계통 인허가에서 발전설비 납기와 환경 배출한도로 이동할 가능성을 전망한다. 2026-12-18T06:19Z 갱신: FERC가 오라클-오픈AI '프로젝트 주피터'용 그린칠리 가스관을 5-0으로 승인하며 하류 데이터센터 배출량 심사 요구를 받아들이지 않았고 가스가 부지 내 블룸에너지 연료전지로 들어가, 쟁점이 연방 인증에서 뉴멕시코 환경청 대기허가로 내려간 점을 반영해 강도를 0.68→0.72로 올렸다.",
       "conf": "중간",
       "strength": 1.0
     },
@@ -35622,86 +35688,6 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-coreweave-073607928.html"
     },
     {
-      "t": "인공지능신문: 2026년 AI의 승자는 모델 아닌 '운영하는 자'",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "확장·통합·운영이 판을 바꿨다는 연간 기획. 모델 성능 경쟁보다 배포와 운영 역량이 성과를 가른다는 관점 정리.",
-      "fresh": "인공지능신문",
-      "date": "2026-12-18",
-      "url": "https://www.aitimes.kr/news/articleView.html?idxno=37875"
-    },
-    {
-      "t": "논문: RoVeRSI — 잡음 섞인 피드백에서 굴림 검증으로 자기개선 (HF Daily 17위)",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 54,
-      "d": "배치 데이터 스트림에서 모델이 자기 출력을 다시 학습에 쓸 때, 검증을 롤링으로 끼워 넣어 잘못된 피드백이 누적되는 것을 막는 방법. 자기개선 하네스 계열의 검증 장치 쪽 연구.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-18",
-      "url": "https://huggingface.co/papers/2612.25282"
-    },
-    {
-      "t": "네이버, 개인형 AI 에이전트 '버드' 앱 출시 — 쇼핑·예약·지도·메일 자체 API 연동",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 74,
-      "d": "12월 16일 플레이스토어·앱스토어 출시, 만 19세 이상 네이버 회원 대상 친구 초대 방식으로 순차 확대. 상품 가격 비교·객실 조회에서 타 에이전트 대비 최대 8배 빠른 실행을 주장하고, 결제·예약 확정·로그인·본인인증은 반드시 이용자 최종 승인을 거치게 했다.",
-      "fresh": "네이버 보도자료",
-      "date": "2026-12-18",
-      "url": "https://navercorp.com/media/pressReleasesDetail?seq=10035002"
-    },
-    {
-      "t": "아마존 Chronos-3 — 자연어 메모로 예측을 조종하는 시계열 기반모델",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "12월 4일 아파치 2.0 오픈웨이트 공개(2,500만~15억 파라미터 5종, 컨텍스트 32,768스텝). 텍스트 인코더가 만든 토큰을 시계열 토큰 앞에 붙이는 구조이며 텍스트 맥락을 주면 예측 오차가 약 30% 줄었다는 수치를 제시. 수요예측에 프로모션·날씨 메모를 그대로 넣는 용도.",
-      "fresh": "GeekNews",
-      "date": "2026-12-18",
-      "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language"
-    },
-    {
-      "t": "논문: REINFORCE-K — KL 정칙화 중요도 샘플링으로 비동기 강화학습 안정화 (HF Daily)",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 56,
-      "d": "학습과 생성을 떼어 돌리는 비동기 RL에서 정책이 어긋나며 터지는 문제를 중요도 샘플링에 KL 제약을 걸어 잡는 방법. 대규모 사후학습 파이프라인의 처리량을 올리려는 쪽 연구다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-18",
-      "url": "https://huggingface.co/papers/2612.27713"
-    },
-    {
-      "t": "논문: 텍스트 LLM이 오디오를 직접 읽고 쓸 수 있나 — 프런티어 모델 교차영역 청각 검진 (HF Daily)",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 54,
-      "d": "음성 전용 모듈 없이 텍스트 모델이 오디오 표현을 직접 다룰 수 있는지 점검한 평가 논문. 멀티모달 음성 기능을 붙일 때 별도 인코더가 꼭 필요한지 판단하는 근거가 된다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-18",
-      "url": "https://huggingface.co/papers/2612.22854"
-    },
-    {
-      "t": "논문: COOK-E — 장기 주방 작업에서 인간-로봇 협업 벤치마크 (HF Daily 1위)",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 53,
-      "d": "로봇 단독 수행이 아니라 사람과 번갈아 하는 긴 호흡의 작업을 평가 대상으로 삼은 벤치마크. 가정용·주방 로봇의 평가 기준이 단일 동작에서 협업 절차로 옮겨가는 흐름.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-18",
-      "url": "https://huggingface.co/papers/2612.27404"
-    },
-    {
-      "t": "논문: DashWorld — 대시보드 화면으로 시각 월드모델 벤치마크 (HF Daily)",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 52,
-      "d": "컴퓨터 화면(대시보드) 상태 변화를 모델이 예측할 수 있는지 재는 평가셋. 화면을 보고 조작하는 에이전트가 다음 상태를 상상할 수 있는가를 직접 겨냥한다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-18",
-      "url": "https://huggingface.co/papers/2612.17885"
-    },
-    {
       "t": "논문: UE-Edit — 게임 엔진 렌더링으로 지시 기반 영상편집 학습쌍 생성 (HF Daily)",
       "c": "기술",
       "ci": "🤖",
@@ -35820,6 +35806,86 @@
       "fresh": "The Neuron",
       "date": "2026-12-18",
       "url": "https://tech.yahoo.com/science/articles/shanghai-startup-brain-intelli-cultivates-170454100.html"
+    },
+    {
+      "t": "논문: WorldAtlas — 월드 생성 모델을 한 자로 재는 대규모 통합 벤치마크 (HF Daily 1위)",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "영상·3D·물리 등 제각각 평가되던 월드 생성 모델을 하나의 대규모 벤치마크로 묶어 '월드 인텔리전스' 관점에서 비교한다. 업보트 37로 오늘 HF Daily Papers 공동 1위.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-18",
+      "url": "https://huggingface.co/papers/2612.29238"
+    },
+    {
+      "t": "논문: PEAR-Go — 로봇을 '효율적으로' 쓰는 법을 학습 (HF Daily 3위)",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 52,
+      "d": "로봇이 작업을 해내는 것뿐 아니라 동작·시간·비용을 아끼며 쓰는 것을 학습 목표로 삼는 방법. 업보트 32.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-18",
+      "url": "https://huggingface.co/papers/2612.29072"
+    },
+    {
+      "t": "논문: Recurva — 중첩 루프로 재귀적 자기개선을 명시적으로 구현",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 50,
+      "d": "모델이 자기 출력을 다시 입력으로 돌리는 과정을 중첩 루프 구조로 명시해 재귀적 자기개선을 설계 가능한 형태로 만든다는 접근. 업보트 14.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-18",
+      "url": "https://huggingface.co/papers/2612.29132"
+    },
+    {
+      "t": "논문: DirectAct — 디노이징 없이 행동 청크를 바로 예측하는 액션 전문가",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 48,
+      "d": "로봇 정책에서 확산모델식 디노이징 단계를 빼고 행동 묶음을 직접 예측해도 된다는 주장. 추론 비용 절감 쪽 함의가 크다. 업보트 12.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-18",
+      "url": "https://huggingface.co/papers/2612.29037"
+    },
+    {
+      "t": "논문: ARISE — 스스로 자라는 단계별 스킬 트리로 로봇 동작 리허설",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 46,
+      "d": "로봇이 수행한 동작을 단계 구조의 스킬 트리로 쌓아 가며 새 작업을 미리 연습하게 하는 틀. 업보트 12.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-18",
+      "url": "https://huggingface.co/papers/2612.24235"
+    },
+    {
+      "t": "1Password 브라우저 확장 자동완성에서 이름·이메일·카드번호 일부 유출 가능",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 71,
+      "d": "Terra Security가 보고한 '1Leak' 취약점. 악성 페이지가 자동완성을 유도해 저장된 개인정보 일부를 읽어낼 수 있다. 비밀번호 관리자 자동완성 설정을 점검할 이유가 된다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-18",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak"
+    },
+    {
+      "t": "OpenCode 2.6.0 — 일렉트론 대신 Rust·Rune으로 네이티브 데스크톱·웹 UI 재구현",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "코딩 에이전트 OpenCode가 Electron과 SolidJS를 걷어내고 Rust 기반 Rune으로 UI를 다시 짰다. 에이전트 도구의 메모리·설치용량 부담을 줄이려는 흐름의 사례.",
+      "fresh": "GeekNews",
+      "date": "2026-12-18",
+      "url": "https://opencode.ai/changelog/v2.6.0"
+    },
+    {
+      "t": "구글 데스크톱 검색, 12/16부터 결과 4페이지(30건)부터 로그인 요구",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "Search Engine Roundtable 확인. 비로그인 상태에서 검색 결과를 깊게 넘기면 로그인 벽이 뜬다. 스크래핑 기반 검색·리서치 파이프라인에 직접 영향.",
+      "fresh": "GeekNews",
+      "date": "2026-12-18",
+      "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html"
     }
   ],
   "learn": [
@@ -37264,18 +37330,6 @@
       "url": "https://github.com/OpenBMB/MiniCPM-V"
     },
     {
-      "t": "Firecrawl — 웹사이트를 AI가 읽기 좋은 형태로 긁어오는 도구",
-      "vendor": "기타",
-      "type": "데이터·RAG",
-      "ci": "🤖",
-      "s": 55,
-      "d": "주소만 주면 웹페이지를 정리된 텍스트로 바꿔 AI에게 먹일 수 있게 해준다.",
-      "content": "웹페이지나 사이트 전체를 돌면서 광고·메뉴 같은 군더더기를 걷어내고 본문만 깔끔한 텍스트로 뽑아주는 도구입니다. AI에게 '이 사이트 내용을 보고 답해줘'라고 시키려면 먼저 사이트를 읽을 수 있는 형태로 바꿔야 하는데, 그 앞단을 대신해 줍니다. 사내 문서 검색이나 자료 조사용 AI를 만들 때 자료 수집 단계에서 주로 쓰입니다. 다만 직접 설치해 쓰려면 서버와 설정이 필요하고, 간단히 쓰려면 회사가 운영하는 유료 서비스를 쓰게 되므로 비용이 듭니다. 남의 사이트를 긁는 작업이라 대상 사이트의 이용약관과 robots.txt를 먼저 확인해야 합니다. 난이도: 개발자용. 라이선스: AGPL-3.0. GitHub 별 220720개, 최근 갱신 2026-12-15 (2026-12-15 확인).",
-      "fresh": "GitHub",
-      "date": "2026-12-15",
-      "url": "https://github.com/firecrawl/firecrawl"
-    },
-    {
       "t": "camel — 멀티 에이전트 프레임워크, 여러 AI가 역할을 나눠 협업하게 만드는 도구",
       "vendor": "기타",
       "type": "에이전트 프레임워크",
@@ -37622,6 +37676,18 @@
       "fresh": "GitHub",
       "date": "2026-12-18",
       "url": "https://github.com/amazon-science/chronos-forecasting"
+    },
+    {
+      "t": "langfuse — AI 호출과 에이전트 동작을 기록하고 품질을 채점하는 오픈소스 관제판",
+      "vendor": "기타",
+      "type": "평가",
+      "ci": "🤖",
+      "s": 55,
+      "d": "AI가 무엇을 입력받아 무엇을 답했는지, 비용과 지연이 얼마였는지를 전부 남겨 놓고 품질 점수까지 매기는 도구.",
+      "content": "AI 앱이 모델에 보낸 요청과 받은 응답, 토큰 비용, 걸린 시간, 에이전트가 거친 단계를 하나하나 기록해 웹 화면에서 들여다보게 해 준다. 기록만 하는 데서 그치지 않고 평가(eval) 기준을 걸어 응답 품질을 점수로 매기거나, 프롬프트를 버전별로 관리하는 기능도 함께 있다. 'AI가 가끔 이상한 답을 하는데 언제 왜 그런지 모르겠다'는 상황에서, 추측 대신 실제 기록을 보고 원인을 찾으려 할 때 쓴다. 다만 기록을 남기려면 앱 코드에 연결 작업이 필요하고 직접 서버를 띄우거나 클라우드 계정을 만들어야 해서, 코드를 건드리지 않는 사람이 혼자 설치해 쓰기는 어렵다. 핵심 부분은 MIT지만 ee/ 디렉터리는 상용 라이선스가 따로 걸려 있어 그 기능까지 쓰려면 조건을 확인해야 한다. 난이도: 개발자용. 라이선스: MIT(ee/ 디렉터리 제외). GitHub 별 38785개, 최근 갱신 2026-12-18 (2026-12-18 확인).",
+      "fresh": "GitHub",
+      "date": "2026-12-18",
+      "url": "https://github.com/langfuse/langfuse"
     }
   ]
 }
