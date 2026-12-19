@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 11:38",
+  "generated_at": "2026-12-19 13:04",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -539,6 +539,17 @@
       "fresh": "volatile",
       "date": "2026-12-16",
       "url": "https://www.sec.gov/Archives/edgar/data/1341235/000119312526491550/aldx-20261207.htm"
+    },
+    {
+      "id": "alibaba-ai-arr-30bn-yuan-happywan",
+      "t": "알리바바 AI 연환산매출 300억 위안 돌파 — FY27 목표 3개월 조기 달성, 해피완 영상모델이 견인",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 83,
+      "d": "알리바바의 AI 모델·응용 서비스 연환산반복매출(ARR)이 300억 위안(약 44억 7,000만 달러)을 넘어 2027년 3월 회계연도 목표를 3개월 앞당겨 달성했다. 12월 8일 출시한 영상생성 모델 해피완이 견인했다.",
+      "fresh": "volatile",
+      "date": "2026-12-19",
+      "url": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target"
     },
     {
       "id": "alibaba-bermudascope-open-majda-counterexample",
@@ -11156,6 +11167,28 @@
       "url": "https://www.sciencedaily.com/releases/2026/11/261112025523.htm"
     },
     {
+      "id": "grb-251115a-251214b-lens-candidate",
+      "t": "감마선폭발 중력렌즈 첫 후보 — 시민과학자가 AI로 찾은 GRB 251115A·251214B 쌍, 29.2일 간격",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 40,
+      "d": "NASA 오늘의 천문사진이 12월 18일 감마선폭발 두 건(GRB 251115A·251214B)이 같은 폭발의 중력렌즈 두 이미지일 가능성을 다뤘다. 확인되면 감마선폭발 중력렌즈 첫 사례이며 검증은 진행 중이다.",
+      "fresh": "volatile",
+      "date": "2026-12-19",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/"
+    },
+    {
+      "id": "green-chile-pipeline-delay-may17-2027",
+      "t": "그린칠리 가스관 가동 2027년 5월 17일로 3개월 또 연기 — FERC 승인 하루 뒤 공개",
+      "c": "경제",
+      "ci": "📉",
+      "s": 84,
+      "d": "오라클이 오픈AI용으로 짓는 뉴멕시코 '프로젝트 주피터'에 전력을 댈 에너지트랜스퍼 그린칠리 가스관의 가동 목표일이 2027년 5월 17일로 3개월 더 밀렸다. FERC가 가스관을 승인한 바로 다음 날 공개됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-19",
+      "url": "https://seekingalpha.com/news/4684805-energy-transfer-pipeline-for-oracle-openai-new-mexico-data-center-delayed-by-three-months"
+    },
+    {
       "id": "greer-us-china-truce-right-trajectory-jan10",
       "t": "USTR 그리어 '미중 휴전 연장 올바른 궤도'…중국은 희토류 수출통제 유예를 1월 10일까지 연장",
       "c": "국제",
@@ -18592,6 +18625,17 @@
       "url": "https://www.heute.at/s/enthuellt-moskau-soll-sebastian-kurz-gestuerzt-haben-120278261"
     },
     {
+      "id": "marsh-141-cyber-claims-week-108x",
+      "t": "마시, 12월 한 주에 미국 사이버보험 청구 141건 — 5월 주평균 13건의 10.8배",
+      "c": "경제",
+      "ci": "📉",
+      "s": 88,
+      "d": "세계 최대 보험중개사 마시가 12월 한 주 동안 미국 사이버보험 청구 141건을 접수했다. 5월 주평균 13건의 약 10.8배로, 보험사들은 이미 요율 인상에 들어갔다.",
+      "fresh": "volatile",
+      "date": "2026-12-19",
+      "url": "https://www.insurancebusinessmag.com/us/news/cyber/141-claims-in-one-week-ai-cyberattacks-push-us-insurance-market-to-breaking-point-601667.aspx"
+    },
+    {
       "id": "marvell-lumentum-ai-photonics-merger",
       "t": "마벨, 루멘텀 1,150억 달러 전액 주식교환 인수…AI 광통신 수직통합",
       "c": "경제",
@@ -19612,6 +19656,17 @@
       "d": "마이크로소프트가 핵심 제품·서비스의 하이브리드 암호 전환 목표를 2029년에서 2027년 말로 2년 앞당겼다. NSA가 AI 발전이 암호체계에 중대한 위협이라고 경고한 직후다.",
       "fresh": "volatile",
       "date": "2026-12-18",
+      "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
+    },
+    {
+      "id": "microsoft-pqc-deadline-end-2027",
+      "t": "마이크로소프트, 양자내성암호 전환 시한 2029년 → 2027년 말로 2년 당김",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 81,
+      "d": "마이크로소프트가 12월 18일 핵심 제품·서비스의 하이브리드 암호 전환 목표를 2029년에서 2027년 말로 앞당겼다. 12월 2일 NSA 권고가 직접 계기이며 로드맵 상세는 2027년 1월 말 공개 예정이다.",
+      "fresh": "volatile",
+      "date": "2026-12-19",
       "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
     },
     {
@@ -26633,6 +26688,17 @@
       "url": "https://www.sec.gov/Archives/edgar/data/0001957132/000195713226000055/exhibit991pressreleaseofsh.htm"
     },
     {
+      "id": "sharonai-brookfield-400m-gpu-loan-1267",
+      "t": "샤론AI, 브룩필드에서 GPU 담보 4억 달러 조달 — 금리 12.67%로 10월 9.95%보다 상승",
+      "c": "경제",
+      "ci": "📉",
+      "s": 79,
+      "d": "샤론AI 홀딩스가 12월 17일 브룩필드 인프라스트럭처 펀드와 엔비디아 GPU를 담보로 한 4억 달러 선순위 담보대출을 체결했다. 고정금리 12.67%로 10월 3억 5,600만 달러 대출의 9.95%보다 높다.",
+      "fresh": "volatile",
+      "date": "2026-12-19",
+      "url": "https://convergedigest.com/sharon-ai-brookfield-400m-gpu-financing-12-67-percent/"
+    },
+    {
       "id": "shenzhou24-first-foreign-astronaut-tiangong",
       "t": "중국 선저우-24, 11월 25일 발사 — 파키스탄 지샨 알리가 톈궁 우주정거장 첫 외국인 우주비행사로",
       "c": "과학",
@@ -30373,6 +30439,17 @@
       "url": "https://thehill.com/policy/defense/6190947-us-strikes-iranian-radar-missiles/"
     },
     {
+      "id": "us-lei-nov-minus05-building-permits",
+      "t": "미 11월 경기선행지수 -0.5% — 예상(-0.1%)보다 큰 폭 하락, 건축허가는 2020년 4월 이후 최저",
+      "c": "경제",
+      "ci": "📉",
+      "s": 72,
+      "d": "컨퍼런스보드 미국 경기선행지수(LEI)가 11월 0.5% 떨어져 98.8이 됐다. 시장 예상 -0.1%보다 훨씬 큰 하락이며 건축허가·주가·소비자기대 세 항목이 하락을 주도했다.",
+      "fresh": "volatile",
+      "date": "2026-12-19",
+      "url": "https://www.prnewswire.com/news-releases/the-conference-board-leading-economic-index-lei-for-the-us-declined-again-in-november-302971800.html"
+    },
+    {
       "id": "us-markets-dec12-nasdaq-23588-sox-rebound",
       "t": "미 증시 12월 12일 반도체 주도 반등 — 나스닥 +1.09% 23,587.96, SOX +4.24%, 주간은 S&P -3.17%",
       "c": "경제",
@@ -30624,6 +30701,17 @@
       "fresh": "volatile",
       "date": "2026-11-10",
       "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-9-dow-sp-500-nasdaq-nvidia-090535419.html"
+    },
+    {
+      "id": "us-q3-2026-current-account-3614bn",
+      "t": "미 3분기 경상수지 적자 3,614억 달러 — 전분기 대비 39% 확대, GDP의 4.4%",
+      "c": "경제",
+      "ci": "📉",
+      "s": 72,
+      "d": "미 경제분석국 발표 2026년 3분기 경상수지 적자가 3,614억 달러로 2분기 2,600억 달러보다 1,014억 달러(39.0%) 늘었다. GDP 대비 4.4%로 2분기 3.2%에서 뛰었고 시장 예상 약 3,200억 달러보다 컸다.",
+      "fresh": "volatile",
+      "date": "2026-12-19",
+      "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026"
     },
     {
       "id": "us-retail-earnings-week-retail-sales-fomc-minutes",
@@ -34991,6 +35079,12 @@
       "strength": 0.9
     },
     {
+      "t": "프런티어 AI 기업의 안전 이견이 블로그가 아니라 법원 기록으로 들어왔다 — 다음 비용이 판결이 아니라 '안전 인력 규모·출시 전 기준 변경 이력'의 공시 의무화에서 먼저 날 전망",
+      "d": "4개 주 법무장관 소송에 전·현직 안전연구자 12명 이상의 선서진술이 제출되고 같은 주에 xAI 초기 엔지니어의 보복 소송 증언이 그 소송에 재인용되면서, 앤트로픽·오픈AI·xAI 세 곳의 안전 거버넌스 주장이 동시에 법원 기록이 됐다. 다음 단계가 손해배상이 아니라 실사·조달 질의서의 표준 항목화로 먼저 나타날 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.6
+    },
+    {
       "t": "프런티어 랩의 공동성명 한 건이 비트코인을 하루 -14.74%, 다음 날 +8.16%로 왕복시켰다 — 양자 리스크의 가격이 프로토콜 사실 아니라 랩 발언으로 매겨질 전망",
       "d": "12월 5일 오픈AI·앤트로픽 공동성명 직후 비트코인이 14.74% 급락해 43,041달러가 됐고, 같은 두 회사가 '즉각적 위협은 아니다'라고 밝힌 다음 날 8.16% 올라 46,529달러로 마감했다. 암호체계 자체는 48시간 동안 바뀌지 않았다.",
       "conf": "중간",
@@ -36560,7 +36654,7 @@
       "t": "영국 10월 성장 정지와 물가 재가속이 같은 분기에 겹쳐 — 영란은행 12월 판단이 한쪽으로 정리되지 않을 전망",
       "d": "영란은행이 11월 5일 8-1로 4.00%까지 올리며 2027년 2분기 CPI 전망을 약 5%로 상향한 뒤, 10월 CPI는 3.6%로 1년 최고치에 올라갔고 10월 월간 GDP는 0.0%로 멈춰, 물가와 성장이 반대로 벌어진 상태에서 12월 결정이 만장일치로 정리되기 어려울 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "국부펀드가 영국 쇼핑센터 3곳을 무차입·무금융조달로 9억 파운드에 사들였다 — 비미국 방어자산 회전이 상장 주식에서 사모 실물자산으로 넓어지며 리테일 리츠의 NAV 할인 논쟁이 비교거래로 판정될 전망",
@@ -37165,116 +37259,6 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-coreweave-073607928.html"
     },
     {
-      "t": "오픈AI, 공익법인 전환 후 첫 공익 영향 보고서 공개",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 48,
-      "d": "PBC 전환 이후 처음으로 사회적 영향·안전 활동을 정리한 보고서를 냈다. 규모와 안전 노력을 강조하는 자체 보고라 외부 검증은 별개이며, 향후 규제 대응 논거로 인용될 가능성이 크다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-19",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218633"
-    },
-    {
-      "t": "Dive Makeup — Go로 만든 오픈AI 스카이다이브 오픈소스 대안",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 46,
-      "d": "오픈AI의 스카이다이브와 같은 용도를 Go 단일 바이너리로 구현한 대안 프로젝트다. 설치가 가벼운 점이 장점이지만 기능 범위와 유지보수 지속성은 아직 확인되지 않았다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-19",
-      "url": "https://github.com/web-casa/divemakeup"
-    },
-    {
-      "t": "AI로 3000년 전 바빌로니아 서사시 복원 — 사라졌던 120행에서 수호신이 조국 파괴를 명한 구절 발견",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 42,
-      "d": "점토판 조각 데이터를 모델로 이어 붙여 소실됐던 서사시 구절을 복원했다. 고문헌 복원이라는 분야에서 모델이 실제 산출물을 낸 사례로, 상업적 쓸모보다는 적용 가능성의 증거에 가깝다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-19",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218636"
-    },
-    {
-      "t": "메타 '뮤즈 글리머 1.5' 오픈 공개 — 300억 파라미터로 노트북에서 구동",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "아파치 2.0 라이선스, RTX 4090·M4 맥에서 돌아가고 4비트 양자화 시 32GB 메모리로 100만 토큰 처리. 터미널 벤치마크 0.5%→34.9%",
-      "fresh": "AI타임스",
-      "date": "2026-12-19",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218638"
-    },
-    {
-      "t": "구글, 대화 5번으로 AI 미세조정하는 에이전트 공개 — 평균 90분 미만",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 64,
-      "d": "비개발자가 짧은 대화만으로 모델을 파인튜닝하도록 자동화한 에이전트. 데이터 준비·학습·평가를 에이전트가 대신 수행",
-      "fresh": "AI타임스",
-      "date": "2026-12-19",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218632"
-    },
-    {
-      "t": "오픈AI, 보고 듣고 말하는 실시간 AI 출시 — 구글과 '실시간 비서' 경쟁",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "영상·음성을 동시에 처리하며 듣는 중에도 말할 수 있는 모델. 구글 제미나이 라이브와 정면 경쟁 구도",
-      "fresh": "AI타임스",
-      "date": "2026-12-19",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218637"
-    },
-    {
-      "t": "오픈AI '스카이다이브' 윈도우로 확대 — 애플워치선 '닷츠'와 통화",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 60,
-      "d": "화면을 보며 대화하는 컴퓨터 제어 인터페이스를 윈도우까지 확장하고, 애플워치에서 AI 에이전트와 통화하는 기능 추가",
-      "fresh": "AI타임스",
-      "date": "2026-12-19",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218643"
-    },
-    {
-      "t": "아마존 Chronos-3 — 과거 데이터만으로 미래를 예측하는 시계열 파운데이션 모델",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "수요·트래픽·가격 같은 시계열을 추가 학습 없이 예측하는 범용 모델. 허깅페이스에 가중치 공개",
-      "fresh": "GeekNews",
-      "date": "2026-12-19",
-      "url": "https://huggingface.co/amazon/chronos-3-base"
-    },
-    {
-      "t": "네이버, AI 에이전트 '버드' 공개 — 대기자 등록 방식으로 개시",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 57,
-      "d": "네이버가 자체 AI 에이전트 서비스를 웨이트리스트로 열었다. 국내 검색·커머스 데이터와의 결합 범위가 관전 포인트",
-      "fresh": "GeekNews",
-      "date": "2026-12-19",
-      "url": "https://ebird.ai/about/"
-    },
-    {
-      "t": "LlamaIndex OCRia Nano 1.5 — 3,200만 파라미터로 CPU만으로 문서 인식",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 56,
-      "d": "GPU 없이 CPU에서 돌아가는 초소형 문서 인식 모델. 대량 스캔 문서 전처리 비용을 크게 낮출 수 있음",
-      "fresh": "GeekNews",
-      "date": "2026-12-19",
-      "url": "https://huggingface.co/llamaindex/OCRia-nano"
-    },
-    {
-      "t": "AutoCV-Bench — 최신 모델이 컴퓨터비전 문제를 혼자 풀 수 있는지 측정",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 52,
-      "d": "모델이 사람 개입 없이 비전 과제를 설계·구현·개선하는지 평가하는 벤치마크. 연구 자동화 수준의 현 위치를 가늠",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-19",
-      "url": "https://arxiv.org/abs/2612.29408"
-    },
-    {
       "t": "Kandinsky ImageSR 2.0 — 이미지 화질 개선·4배 업스케일 오픈 모델",
       "c": "기술",
       "ci": "🤖",
@@ -37363,6 +37347,116 @@
       "fresh": "GeekNews",
       "date": "2026-12-19",
       "url": "https://news.hada.io/topic?id=39276"
+    },
+    {
+      "t": "Tear — 재현 어려운 동시성 버그를 결정론적 시뮬레이션으로 잡는 테스트 도구",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "Anomaly가 공개한 테스트 도구로, 실행 순서를 고정한 결정론적 시뮬레이션을 돌려 평소 재현이 안 되는 동시성 버그를 찾아낸다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-19",
+      "url": "https://news.hada.io/topic?id=39012"
+    },
+    {
+      "t": "바이두 Unlimited-SVG — 이미지를 편집 가능한 SVG 코드로 바꾸는 멀티모달 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 56,
+      "d": "로고·아이콘·일러스트 이미지를 벡터 SVG 코드로 변환해 그대로 수정할 수 있게 하는 모델.",
+      "fresh": "GeekNews",
+      "date": "2026-12-19",
+      "url": "https://news.hada.io/topic?id=39015"
+    },
+    {
+      "t": "구글 Magenta RealTime 3 — 23억 파라미터 실시간 반주 생성 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 54,
+      "d": "연주를 듣고 실시간으로 반주를 만들어내는 23억 파라미터 음악 모델.",
+      "fresh": "GeekNews",
+      "date": "2026-12-19",
+      "url": "https://news.hada.io/topic?id=38946"
+    },
+    {
+      "t": "FEAL — 에이전트 기반 실험실 시스템을 처음으로 시험하는 평가 프레임워크",
+      "c": "과학",
+      "ci": "🤖",
+      "s": 52,
+      "d": "AI 에이전트가 운영하는 자동 실험실을 어디까지 믿을 수 있는지 점검하는 첫 시험 체계를 제안한 논문. 허깅페이스 추천 41.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-19",
+      "url": "https://huggingface.co/papers/2612.25628"
+    },
+    {
+      "t": "Clipy — 버그 화면녹화를 코딩 에이전트가 읽을 수 있는 형식으로 변환",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 50,
+      "d": "버그 재현 장면을 녹화하면 AI 코딩 에이전트가 분석할 수 있는 형태로 바꿔주는 오픈소스 도구.",
+      "fresh": "GeekNews",
+      "date": "2026-12-19",
+      "url": "https://news.hada.io/topic?id=39079"
+    },
+    {
+      "t": "'망상적 프롬프트'가 에이전트 성능을 올리는 이유 — 26만 줄 삭제·8배 속도 사례",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 48,
+      "d": "현실과 동떨어져 보이는 과장된 지시가 오히려 AI 에이전트 성능을 끌어올린 사례 발표. 코드 26만 줄 삭제와 8배 속도 개선을 근거로 든다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-19",
+      "url": "https://news.hada.io/topic?id=39046"
+    },
+    {
+      "t": "all-uncensored-ai — 내 PC 사양을 분석해 맞는 로컬 AI 모델을 자동 설치",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 46,
+      "d": "시스템 사양을 읽어 돌릴 수 있는 로컬 모델을 추천하고 설치까지 해주는 도구.",
+      "fresh": "GeekNews",
+      "date": "2026-12-19",
+      "url": "https://news.hada.io/topic?id=39014"
+    },
+    {
+      "t": "RoboForcing — 여러 로봇 몸체에 걸쳐 쓰는 스트리밍 행동조건 월드모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 45,
+      "d": "로봇 형태가 달라도 같은 월드모델로 행동을 조건화해 예측하는 방법을 제시한 논문. 허깅페이스 추천 22.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-19",
+      "url": "https://huggingface.co/papers/2612.28590"
+    },
+    {
+      "t": "Mason — 대시보드 집계 쿼리를 빠르게 하는 Postgres 컬럼형 읽기 복제본",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 44,
+      "d": "Postgres 옆에 붙여 집계·리포트 쿼리만 컬럼 방식으로 처리하는 읽기 전용 복제본.",
+      "fresh": "GeekNews",
+      "date": "2026-12-19",
+      "url": "https://news.hada.io/topic?id=38881"
+    },
+    {
+      "t": "Quiet — Rust·GPUI로 만든 마크다운 노트 + 화이트보드 앱",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 42,
+      "d": "텍스트 편집과 화이트보드를 한 화면에서 쓰는 가벼운 마크다운 노트 앱.",
+      "fresh": "GeekNews",
+      "date": "2026-12-19",
+      "url": "https://news.hada.io/topic?id=39266"
+    },
+    {
+      "t": "PhoneBox — 안드로이드 폰을 PC 모니터링 대시보드로 재활용",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 40,
+      "d": "쓰지 않는 안드로이드 폰을 PC 상태 대시보드나 터치 컨트롤러로 바꾸는 오픈소스 앱.",
+      "fresh": "GeekNews",
+      "date": "2026-12-19",
+      "url": "https://news.hada.io/topic?id=38944"
     }
   ],
   "learn": [
