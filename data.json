@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18 22:56",
+  "generated_at": "2026-12-19 00:20",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -4468,6 +4468,17 @@
       "url": "https://www.bloomberg.com/news/articles/2026-12-10/caterpillar-shares-drop-as-nscale-pause-raises-ai-trade-fears"
     },
     {
+      "id": "cbo-2027-outlook-gdp-22-fed-45-jobs-44k",
+      "t": "CBO 2027 전망 — 성장률 1.8%→2.2% 상향, 연준 기준금리 내년 중반 4.5%, 월 신규고용 4만 4,000명",
+      "c": "경제",
+      "ci": "📉",
+      "s": 85,
+      "d": "미 의회예산처가 12월 18일 공개한 경제전망에서 2027년 실질 GDP 성장률을 2월 전망 1.8%에서 2.2%로 올리면서도, 연준이 2027년 중반까지 기준금리를 3.9%에서 4.5%로 올리고 월 신규고용은 4만 4,000명에 그칠 것으로 봤다.",
+      "fresh": "volatile",
+      "date": "2026-12-19",
+      "url": "https://fortune.com/2026/12/18/cbo-economic-forecast-2027-inflation-fed-rate-hikes-labor-force/"
+    },
+    {
       "id": "cbp-foreign-ior-rule-jan5-ctpat-51pct-ownership",
       "t": "미 CBP '외국 수입자 요건 강화' 규칙 2027년 1월 5일 발효 — 미국인 51% 지분 또는 부동산 요건 미달 시 CTPAT 경유만 통관",
       "c": "국제",
@@ -4576,6 +4587,17 @@
       "fresh": "volatile",
       "date": "2026-12-05",
       "url": "https://www.bnnbloomberg.ca/press-releases/2026/12/04/cenovus-announces-closing-of-athabasca-oil-acquisition/"
+    },
+    {
+      "id": "census-net-migration-negative-28344-17-states",
+      "t": "미 순국제이주 1954년 이후 첫 마이너스 — 2만 8,344명 순유출, 인구증가율 0.15% 사상 최저·17개 주 인구 감소",
+      "c": "사회",
+      "ci": "✊",
+      "s": 74,
+      "d": "센서스국이 12월 17일 공개한 2026년 인구추계에서 2025년 7월~2026년 7월 순국제이주가 2만 8,344명 순유출로 1954년 이후 72년 만에 처음 마이너스로 돌아섰고, 총인구 증가율은 0.15%로 사상 최저, 17개 주와 워싱턴DC 인구가 줄었다.",
+      "fresh": "volatile",
+      "date": "2026-12-19",
+      "url": "https://stockanalysis.com/news/us-net-international-migration-negative-2026/"
     },
     {
       "id": "centcom-blockade-expands-ship-to-ship",
@@ -4884,6 +4906,17 @@
       "fresh": "volatile",
       "date": "2026-12-12",
       "url": "https://www.aa.com.tr/en/americas/42-us-attorneys-general-seek-to-block-sale-of-characterai-users-private-chats/4140503"
+    },
+    {
+      "id": "character-ai-sale-approved-247m-blackrand-rejected",
+      "t": "캐릭터AI 매각 2,470만 달러로 법원 승인 — 쑨위천 배후 4,000만 달러 입찰은 중국 데이터법 리스크로 탈락, 디즈니 2,000만 달러 라이선스",
+      "c": "사회",
+      "ci": "✊",
+      "s": 68,
+      "d": "델라웨어 파산법원 브렌던 섀넌 판사가 12월 16일 캐릭터AI 앱·챗봇 사업을 2,470만 달러에 스머크스앤드팽스에 매각하도록 승인하고, 쑨위천이 후원한 블랙랜드의 4,000만 달러 입찰은 미국인 개인정보의 중국계 매각을 금지한 법률 위험 때문에 배제를 정당하다고 판단했다.",
+      "fresh": "volatile",
+      "date": "2026-12-19",
+      "url": "https://www.investing.com/news/stock-market-news/characterai-gets-court-approval-to-sell-its-business-for-25-million-5091285"
     },
     {
       "id": "characterai-363-auction-smirks-pangs-disney",
@@ -14225,6 +14258,17 @@
       "url": "https://indico.in2p3.fr/event/40824/"
     },
     {
+      "id": "jwst-hebe-population-iii-440myr",
+      "t": "제임스웹, 우주 4억 4,000만 년기 원시은하 '헤베'에서 1세대별 직접 증거 — 성단 2개 각각 최소 50%가 Population III",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 49,
+      "d": "NASA가 12월 18일 제임스웹 우주망원경이 GN-z11 옆 원시은하 헤베에서 헬륨보다 무거운 원소가 거의 없는 가스를 관측해, 우주 최초 세대 별로 추정되는 Population III 성단 2개를 확인했다고 발표했다.",
+      "fresh": "volatile",
+      "date": "2026-12-19",
+      "url": "https://www.newswise.com/articles/evidence-stacks-up-nasa-s-webb-details-some-of-the-first-stars-to-form"
+    },
+    {
       "id": "jwst-hot-jupiters-planetesimal-heavy-elements-bowie-align",
       "t": "제임스웹, 핫 주피터 7개가 중원소를 원반 가스가 아닌 '소행성 같은 미행성체' 포식으로 얻었다는 증거…낮은 C/O비가 근거, MNRAS 2편",
       "c": "과학",
@@ -18007,6 +18051,17 @@
       "fresh": "volatile",
       "date": "2026-12-18",
       "url": "https://view.asiae.co.kr/article/2026121808573839847"
+    },
+    {
+      "id": "lutnick-chip-location-verification-rule-weeks",
+      "t": "러트닉 \"수 주 내 위치검증 소프트웨어 의무화 규칙\" — 중국 반입 시 칩 작동정지, 엔비디아는 백도어 반대 성명",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 85,
+      "d": "러트닉 미 상무장관이 12월 17일 상원 은행위 증언에서 모든 반도체 제조사에 위치검증 소프트웨어 탑재를 의무화하는 규칙이 수 주 내 나온다고 밝혔고, 엔비디아는 칩에 백도어나 킬스위치가 없다며 해당 구상에 반대하는 블로그를 냈다.",
+      "fresh": "volatile",
+      "date": "2026-12-19",
+      "url": "https://thenextweb.com/news/lutnick-chip-location-verification-rule-china-huang-investigation"
     },
     {
       "id": "lvk-257-mergers-failed-supernova-10-solar-mass-peak",
@@ -30879,6 +30934,17 @@
       "url": "https://vinish.dev/vite-cve-2026-140097-cisa-kev-exploited"
     },
     {
+      "id": "vlcc-gulf-oman-china-274k-three-month-low",
+      "t": "VLCC 걸프-중국 운임 하루 27만 4,000달러로 3개월 최저 — 호르무즈 공격 속에서도 선복 유입에 고점 대비 70% 하락",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 76,
+      "d": "걸프 오브 오만~중국 항로 초대형원유운반선 일일 수익이 12월 14일 27만 4,000달러로 10월 초 고점 91만 3,000달러 대비 70% 떨어지며 3개월 최저를 기록했다. 호르무즈 공격이 격화되는데도 고운임에 끌려온 선복이 늘어난 결과다.",
+      "fresh": "volatile",
+      "date": "2026-12-19",
+      "url": "https://www.ttnews.com/articles/tanker-rates-key-route-low"
+    },
+    {
       "id": "vmware-vcenter-zeroday-cve-2026-123890-bonesaw",
       "t": "VMware vCenter 인증우회 제로데이 CVE-2026-123890(CVSS 9.8) 패치…중국 연계 APT가 2개월 넘게 'Bonesaw'로 악용",
       "c": "기술",
@@ -36038,7 +36104,7 @@
       "t": "TSMC가 226억 달러 팹 건설 여부를 '학교구 재산세 감면이 결정한다'고 문서로 적었다 — 미국 설비 유치의 결정 변수가 연방 보조금에서 주·카운티 세제로 내려갈 전망",
       "d": "TSMC 자회사가 2026년 11월 24일 텍사스 회계감사관실에 제출한 문서에서 226억 달러 2나노 팹의 브래조스카운티 건설 여부를 JETI 재산세 감면 승인이 '결정한다'고 명시했고, 같은 텍사스가 데이터센터 신규 승인을 중단한 상태여서, 미국 내 설비 입지 경쟁이 연방 보조금이 아니라 주·카운티 과세표준을 축으로 재편될 가능성을 전망한다.",
       "conf": "중간~낮음(0.56)",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "2027년 1월 5일에 세율 관문(USTR 301조 의견마감)과 자격 관문(CBP 외국 수입자 요건 발효)이 같은 날 걸렸다 — 대미 수출 비용의 다음 변수가 관세율이 아니라 '누가 수입자로 서명하는가'로 옮겨갈 전망",
@@ -36635,104 +36701,104 @@
       "url": "https://openai.com/news/"
     },
     {
-      "t": "오픈AI 첫 AI 스피커 출시, 내년 3~4월로 연기…기업용 기능 추가",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 70,
-      "d": "오픈AI가 첫 하드웨어 기기 출시를 2027년 1~2분기로 미루고 소비자 제품에 기업용 기능을 붙이기로 했다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-18",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218614"
-    },
-    {
-      "t": "앤트로픽 다니엘라 아모데이, 미 자수성가 여성 부호 1위…재산 43조원",
-      "c": "경제",
-      "ci": "🤖",
-      "s": 58,
-      "d": "앤트로픽 IPO 이후 다니엘라 아모데이가 미국 자수성가 여성 부호 1위에 올랐다. 재산 약 43조원.",
-      "fresh": "AI타임스",
-      "date": "2026-12-18",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218624"
-    },
-    {
-      "t": "과기정통부, 2027년 안심 쇼핑·결제 AI 에이전트 실증 추진",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 66,
-      "d": "정부가 2027년 쇼핑·결제를 대신 처리하는 AI 에이전트 실증사업을 추진한다. 결제 인증 체계 변경이 수반된다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-18",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218625"
-    },
-    {
-      "t": "미스트랄 5 Nano·Flash 공개 — GPU 1장으로 돌리는 오픈웨이트 모델",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 74,
-      "d": "미스트랄이 100만 토큰 컨텍스트에 한국어를 지원하는 오픈웨이트 모델 2종을 공개했다. GPU 한 장으로 구동 가능.",
-      "fresh": "GeekNews",
-      "date": "2026-12-18",
-      "url": "https://mistral.ai/news/mistral-5/"
-    },
-    {
-      "t": "OpenCode 2.6.0, 일렉트론 버리고 Rust·Rune으로 네이티브 데스크톱 전환",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 63,
-      "d": "코딩 에이전트 OpenCode가 데스크톱 UI를 Rust 기반 Rune으로 다시 만들어 크로미움 기동 부담을 없앴다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-18",
-      "url": "https://opencode.ai/changelog/v2.6.0"
-    },
-    {
-      "t": "구글 데스크톱 검색, 4페이지부터 로그인 요구",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 61,
-      "d": "구글이 12월 16일부터 검색 결과 3페이지 이후를 보려면 로그인을 요구한다. 스크래핑·SEO 데이터 수집에 직접 영향.",
-      "fresh": "GeekNews",
-      "date": "2026-12-18",
-      "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html"
-    },
-    {
-      "t": "1패스워드 자동완성 취약점 — 이름·이메일·카드번호 일부 유출 가능",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 65,
-      "d": "1패스워드 브라우저 확장의 자동완성에서 이름·이메일·카드번호 일부가 새어나갈 수 있는 취약점이 공개됐다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-18",
-      "url": "https://terra.security/blog/1leak-1password-autofill-leak"
-    },
-    {
-      "t": "AASIST4 — 음성 딥페이크 탐지 대규모 비교 연구 (추천 336)",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 67,
-      "d": "파운데이션 모델·데이터셋별 음성 딥페이크 탐지 성능을 대규모로 비교한 논문. 오늘 HF 데일리 1위.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-18",
-      "url": "https://huggingface.co/papers/2612.23279"
-    },
-    {
-      "t": "ESPA — 1조 파라미터 모델 기반 보안 개인비서 (추천 61)",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 60,
-      "d": "소비자용 하드웨어에서 초거대 모델을 쓰면서 프라이버시를 지키는 개인비서 구조를 제안한 논문.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-18",
-      "url": "https://huggingface.co/papers/2612.29160"
-    },
-    {
-      "t": "COOK-E — 단독 작업을 넘어 인간-로봇 협업 주방 벤치마크 (추천 47)",
+      "t": "SubtleLens — 에이전트가 대화 중 비언어 신호를 스스로 조사하게 만드는 하네스, 사람이 인지한 변화 대부분을 놓치던 문제 개선",
       "c": "기술",
       "ci": "🤖",
       "s": 55,
-      "d": "장시간 주방 작업에서 사람과 로봇이 협업하는 성능을 재는 벤치마크. 피지컬 AI 평가 축을 넓힌다.",
+      "d": "2인 대화 영상에서 개인 기준선에서 벗어나는 짧은 시각·음성 변화를 찾는 과제. 안내 없는 에이전트는 사람이 인지한 비언어 변화 대부분을 놓치고, 멀티모달 신호를 더해도 귀인 성능이 개선되지 않았다. SubtleLens는 모델 계열을 넘어 이전되는 간결한 지침과 파이썬 도구를 진화시켜 발견·귀인을 모두 끌어올렸다. 12월 19일 허깅페이스 데일리 추천 38.",
       "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-19",
+      "url": "https://arxiv.org/abs/2612.29005"
+    },
+    {
+      "t": "ACE Music V1 Flash — 텍스트 설명과 가사만으로 완성곡 생성, 한국어 포함 30개 언어 지원",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "허깅페이스에 공개된 음악 생성 모델. 곡 분위기를 적은 텍스트와 가사를 넣으면 노래 한 곡을 만들어 주며 한국어를 포함해 30개 언어로 부를 수 있다. AI 음악 전면 금지를 선언한 타이달 같은 플랫폼 정책과 정면으로 부딪히는 공급 증가 쪽 신호.",
+      "fresh": "GeekNews",
+      "date": "2026-12-19",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+    },
+    {
+      "t": "미스터 다운로드 매니저 — 러스트로 다시 쓴 IDM 대안, 오픈소스로 공개",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 44,
+      "d": "윈도 시절 표준이던 인터넷 다운로드 매니저(IDM)를 러스트로 구현한 대체 도구. 상용 라이선스 없이 구간 분할 다운로드를 쓰려는 쪽을 겨냥했다. AI와 직접 관련은 없지만 깃허브 상위에 오른 당일 화제작.",
+      "fresh": "GeekNews",
+      "date": "2026-12-19",
+      "url": "https://github.com/anefzaoui/misterdownloadmanager"
+    },
+    {
+      "t": "개인정보위, AI 스마트글래스 첫 개인정보 보호 가이드 발간 — 무단 촬영·감시 우려 대응",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 61,
+      "d": "개인정보보호위원회가 카메라를 단 AI 안경을 대상으로 한 첫 가이드를 냈다. 당사자 동의 없는 촬영과 상시 감시 우려가 핵심 쟁점이다. 메타·구글 등 스마트글래스 출시가 이어지는 상황이라 국내 판매·서비스 설계에 바로 걸리는 규제 문서.",
+      "fresh": "인공지능신문",
       "date": "2026-12-18",
-      "url": "https://huggingface.co/papers/2612.27404"
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43312"
+    },
+    {
+      "t": "LG전자 로봇 AI 소프트웨어, UL 솔루션즈 안전인증 세계 첫 획득",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "로봇을 제어하는 AI 소프트웨어가 제3자 안전인증을 받은 첫 사례로 소개됐다. 피지컬 AI 제품이 '성능'이 아니라 '안전규격' 심사를 통과하기 시작했다는 뜻이라, 로봇 수출 시 인증 문턱이 경쟁 변수로 바뀔 수 있다.",
+      "fresh": "인공지능신문",
+      "date": "2026-12-18",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43310"
+    },
+    {
+      "t": "BMW, 아마존 맞춤형 알렉사 AI를 미니 차량에 탑재",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "미니 차량에서 자연어 대화로 차량 기능을 제어할 수 있게 된다. 차량 음성비서가 자체 개발에서 클라우드 사업자 맞춤 모델 탑재로 넘어가는 사례로, 아마존이 자동차 접점에서 구글·애플과 겨루는 구도.",
+      "fresh": "인공지능신문",
+      "date": "2026-12-18",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43309"
+    },
+    {
+      "t": "UNIST, 해군·해병대 맞춤형 국방 AI 연구성과 공개 — 야전 적용 준비",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 54,
+      "d": "특정 군 조직의 임무에 맞춘 국방 AI 연구 결과를 공개하고 현장 적용 단계를 준비한다고 밝혔다. 국방 AI가 범용 모델 도입이 아니라 병과별 맞춤 과제로 쪼개지는 흐름을 보여준다.",
+      "fresh": "인공지능신문",
+      "date": "2026-12-18",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43311"
+    },
+    {
+      "t": "특허청, 대화형 '쉬운 특허정보 AI 에이전트' 도입",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 52,
+      "d": "특허 검색을 키워드 질의 대신 대화로 처리하게 하는 공공 에이전트. 전문 검색식을 못 쓰는 중소기업·개인 출원인이 선행기술을 직접 확인할 수 있게 하는 것이 목적이다.",
+      "fresh": "인공지능신문",
+      "date": "2026-12-18",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43305"
+    },
+    {
+      "t": "서울시설공단, 도시고속도로 역주행·노면 화재 AI 실시간 감지 도입",
+      "c": "사회",
+      "ci": "🤖",
+      "s": 50,
+      "d": "CCTV 영상에서 역주행 차량과 노면 화재를 실시간으로 잡아내는 영상 AI를 도시고속도로 관제에 적용했다. 사람이 모니터를 지켜보는 방식에서 이상상황 자동 탐지로 넘어가는 공공 관제 사례.",
+      "fresh": "인공지능신문",
+      "date": "2026-12-18",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43307"
+    },
+    {
+      "t": "토론토대, 기계의 의식 가능성을 다루는 인공의식 연구 이니셔티브 출범",
+      "c": "과학",
+      "ci": "🤖",
+      "s": 45,
+      "d": "기계가 의식을 가질 수 있는지를 정면으로 연구 주제로 세운 대학 단위 조직. 당장의 제품·성능과는 무관하지만, 모델 복지·권리 논의가 학계 연구비 항목으로 들어오기 시작했다는 신호다.",
+      "fresh": "인공지능신문",
+      "date": "2026-12-18",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43306"
     }
   ],
   "learn": [
@@ -38177,30 +38243,6 @@
       "url": "https://github.com/firecrawl/firecrawl"
     },
     {
-      "t": "haystack — RAG·에이전트 파이프라인을 블록처럼 조립하는 프레임워크",
-      "vendor": "기타",
-      "type": "데이터·RAG",
-      "ci": "🤖",
-      "s": 55,
-      "d": "문서 검색과 LLM 호출을 모듈 단위로 이어 붙여 사내 문서 질의응답을 만드는 오픈소스 도구다.",
-      "content": "문서를 불러오고, 쪼개고, 검색하고, 모델에 물어보는 단계를 각각 부품으로 만들어 두고 파이프라인처럼 연결하는 프레임워크다. 사내 규정집이나 매뉴얼을 모델에 물어보게 만드는 작업(RAG)을 처음부터 짜는 대신 부품 조합으로 끝낼 수 있어, 어떤 단계가 품질을 깎아먹는지 하나씩 바꿔가며 확인하기 좋다. 독일 deepset이 2020년부터 운영해 온 프로젝트라 문서와 예제가 많고, 운영 환경 배포를 전제로 설계돼 있다. 다만 설정이 코드로 이뤄지고 벡터 데이터베이스를 따로 띄워야 해서, 직접 돌려보려면 파이썬 실행 환경이 필요하다. 랭체인·라마인덱스와 겹치는 영역이라 셋 중 하나만 골라 쓰는 것이 보통이다. 난이도: 개발자용. 라이선스: Apache-2.0. GitHub 별 27247개, 최근 갱신 2026-12-15 (2026-12-16 확인).",
-      "fresh": "GitHub",
-      "date": "2026-12-16",
-      "url": "https://github.com/deepset-ai/haystack"
-    },
-    {
-      "t": "deepeval — LLM 답변 품질을 시험 치듯 점수로 재는 평가 도구",
-      "vendor": "기타",
-      "type": "평가",
-      "ci": "🤖",
-      "s": 52,
-      "d": "모델이나 프롬프트를 바꿨을 때 답변이 좋아졌는지 나빠졌는지를 자동으로 채점해 준다.",
-      "content": "LLM 애플리케이션의 답변을 사실성, 관련성, 환각 여부 같은 기준으로 자동 채점하는 오픈소스 평가 프레임워크다. 프롬프트나 모델을 교체했을 때 체감이 아니라 숫자로 비교할 수 있어서, '좋아진 것 같다'는 판단을 되돌릴 수 있는 기록으로 바꿔 준다. 파이썬 테스트 도구(pytest) 방식으로 작성해 코드 변경마다 자동 실행되게 붙일 수 있고, RAG 전용 지표도 들어 있다. 주의할 점은 채점 자체를 다른 LLM에 맡기는 방식이라 채점 호출 비용이 따로 들고, 채점 모델이 틀리면 평가도 틀린다는 것이다. 평가 기준을 직접 정의해야 쓸모가 생기므로, 무엇을 '좋은 답변'으로 볼지 먼저 합의하는 쪽이 도구 도입보다 중요하다. 난이도: 개발자용. 라이선스: Apache-2.0. GitHub 별 20267개, 최근 갱신 2026-12-15 (2026-12-16 확인).",
-      "fresh": "GitHub",
-      "date": "2026-12-16",
-      "url": "https://github.com/confident-ai/deepeval"
-    },
-    {
       "t": "smol-course — 작은 모델을 내 용도에 맞게 길들이는 허깅페이스 공식 강의",
       "vendor": "기타",
       "type": "학습자료",
@@ -38535,6 +38577,30 @@
       "fresh": "GitHub",
       "date": "2026-12-18",
       "url": "https://github.com/vllm-project/vllm"
+    },
+    {
+      "t": "marketingskills — 마케팅 업무를 그대로 시키는 Claude 스킬 모음",
+      "vendor": "Claude",
+      "type": "Skill",
+      "ci": "🤖",
+      "s": 84,
+      "d": "전환율 개선·카피라이팅·SEO·분석 같은 마케팅 작업별 지시서를 스킬 파일로 모아 둔 저장소",
+      "content": "클로드 코드나 커서 같은 도구에 폴더째 넣어 두면 \"이 랜딩페이지 전환율 개선안 써줘\" 같은 요청에서 이 저장소의 체크리스트대로 일하게 된다. 코드를 쓰지 않고 마케팅·콘텐츠 업무에 AI를 붙이려는 쪽에 가장 바로 쓰이는 묶음이고, 스킬 파일이 전부 마크다운 문서라 열어서 내용을 읽고 고칠 수 있다. 주의할 점은 들어 있는 조언이 미국 SaaS 시장 기준이라 국내 채널·용어에는 손을 봐야 한다는 것, 그리고 스킬이 많아 한꺼번에 넣으면 어떤 지시가 적용됐는지 추적이 어려워진다는 것이다. 난이도: 초급. 라이선스: MIT. GitHub 별 67,082개, 최근 갱신 2026-12-17 (2026-12-19 확인).",
+      "fresh": "GitHub",
+      "date": "2026-12-19",
+      "url": "https://github.com/coreyhaines31/marketingskills"
+    },
+    {
+      "t": "graphify — 코드·문서·PDF를 질문 가능한 지식그래프로 바꾸는 스킬",
+      "vendor": "기타",
+      "type": "데이터·RAG",
+      "ci": "🤖",
+      "s": 68,
+      "d": "벡터DB 없이 로컬에서 코드베이스와 문서·SQL 스키마·PDF를 그래프로 만들어 관계를 되짚어 답하게 하는 도구",
+      "content": "자료 뭉치를 넣으면 구문 분석으로 항목 사이 연결을 만들고, 모든 연결마다 근거를 남겨 \"왜 이 답이 나왔는지\"를 추적할 수 있게 한다. 벡터 검색 대신 결정론적 분석을 쓰기 때문에 같은 질문에 같은 답이 나오고, 외부 서비스에 자료를 올리지 않아 사내 문서를 다룰 때 유리하다. 클로드 코드·커서·코덱스·제미나이 CLI에서 /graphify 스킬로 부를 수 있다. 다만 설치와 초기 색인에 명령줄 작업이 필요하고, 강점이 코드베이스 분석 쪽이라 일반 문서만 가진 사람에게는 효용이 작다. 난이도: 개발자용. 라이선스: Apache-2.0. GitHub 별 162,471개, 최근 갱신 2026-12-18 (2026-12-19 확인).",
+      "fresh": "GitHub",
+      "date": "2026-12-19",
+      "url": "https://github.com/Graphify-Labs/graphify"
     }
   ]
 }
