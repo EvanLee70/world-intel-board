@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20 17:07",
+  "generated_at": "2026-12-20 18:32",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -231,6 +231,17 @@
       "fresh": "volatile",
       "date": "2026-11-09",
       "url": "https://www.taipeitimes.com/News/biz/archives/2026/11/07/2003867292"
+    },
+    {
+      "id": "advancedmd-ehr-offline-65000-providers",
+      "t": "AdvancedMD, 보안 우려로 EHR 전면 오프라인 — 의료인 6만 5,000명·의료기관 1만 4,000곳 마비",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 76,
+      "d": "AdvancedMD가 12월 17일 보안 우려 조사를 이유로 시스템을 오프라인 전환해 전자건강기록·전자처방·원격진료·예약이 동시에 중단됐다. 침해 여부와 사건 성격은 12월 20일까지 미공개다.",
+      "fresh": "volatile",
+      "date": "2026-12-20",
+      "url": "https://techcrunch.com/2026/12/18/advancedmd-outage-leaves-software-used-by-65000-practitioners-offline/"
     },
     {
       "id": "aerovironment-q2-fy27-record-549m-backlog-2bn",
@@ -3003,6 +3014,17 @@
       "fresh": "volatile",
       "date": "2026-12-17",
       "url": "https://www.al-monitor.com/originals/2026/12/two-oil-tankers-hit-drones-near-iraqs-basra-port-third-targeted-further-offshore"
+    },
+    {
+      "id": "basra-sht2-drone-pumping-halt-dec20",
+      "t": "바스라항 유조선 SHT2 드론 직격 — 이라크 원유 펌핑 일시 중단, 12/15 이후 세 번째",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 87,
+      "d": "12월 20일 이라크 바스라항 환적 구역에서 마셜제도 선적 SHT2가 드론에 직격돼 연돌이 바다로 떨어졌고, 직후 원유 펌핑이 일시 중단됐다. 12월 15일 이후 바스라 연안 세 번째 사건이다.",
+      "fresh": "volatile",
+      "date": "2026-12-20",
+      "url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor"
     },
     {
       "id": "bcma-car-t-enterocolitis-nature-medicine",
@@ -20957,6 +20979,17 @@
       "url": "https://www.aitimes.com/news/articleView.html?idxno=217491"
     },
     {
+      "id": "msip-colovore-600m-preferred-equity-ai-debt-peak",
+      "t": "모건스탠리 인프라, Colovore에 최대 6억 달러 우선주 — 같은 날 \"2027년이 사이클 정점\"",
+      "c": "경제",
+      "ci": "📉",
+      "s": 83,
+      "d": "MSIP가 12월 17일 액체냉각 데이터센터 운영사 Colovore에 최대 6억 달러 우선주를 약정했다. 블랙스톤 9억 2,500만 달러 부채 뒤 순위이며, 같은 날 모건스탠리 DCM 책임자는 2027년을 투자 사이클 정점으로 지목했다.",
+      "fresh": "volatile",
+      "date": "2026-12-20",
+      "url": "https://theinference.org/article/the-same-day-morgan-stanley-called-the-ai-debt-peak-it-wrote-600-million-into-ai-data-centers"
+    },
+    {
       "id": "msit-ai-framework-act-four-role-duties",
       "t": "과기정통부 AI 기본법 개선안 — 책임 주체를 4갈래로 쪼개고 '운영자' 신설",
       "c": "기술",
@@ -23388,6 +23421,17 @@
       "url": "https://www.nature.com/articles/d41586-026-04162-0"
     },
     {
+      "id": "oman-stalled-out-of-africa-wave-science",
+      "t": "오만 석기가 보여준 '좌초한' 10만 년 전 아프리카 탈출 — 가뭄으로 1만 4,000년 만에 소멸",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 54,
+      "d": "알가르브대·체코 과학아카데미 연구진이 남부 오만 석기 유적 연대를 10만 9,000~9만 5,000년 전으로 측정해, 현생 인류 DNA에 흔적을 남기지 않고 가뭄으로 정체·소멸한 별도의 아프리카 탈출 물결을 Science 12월 19일자에 보고했다.",
+      "fresh": "volatile",
+      "date": "2026-12-20",
+      "url": "https://phys.org/news/2026-12-ancient-humans-africa-reveals-clues.html"
+    },
+    {
       "id": "omdia-dram-price-decline-2028-supply-overtake",
       "t": "옴디아, D램 2028년 12% 하락·2029년 30% 하락 전망 — 삼성·SK 공급부족론과 정면 충돌",
       "c": "기술",
@@ -25267,6 +25311,17 @@
       "fresh": "volatile",
       "date": "2026-11-10",
       "url": "https://www.abc.net.au/news/2026-11-10/850-jobs-to-go-from-qantas-as-airline-moves-roles-overseas/107368120"
+    },
+    {
+      "id": "qantaslink-a220-pilot-strike-dec20-27",
+      "t": "QantasLink A220 조종사 250명 일주일 파업 개시 — 성탄 성수기 직격, 파리 공항 파업과 겹쳐",
+      "c": "사회",
+      "ci": "✊",
+      "s": 71,
+      "d": "콴타스 자회사 National Jet Systems 조종사 약 250명이 12월 20일부터 27일까지 파업에 들어가 정오까지 최소 10편이 결항하고 승객 1,000명 이상이 재배치됐다. 12월 19일 공정근로위원회 조정이 결렬된 결과다.",
+      "fresh": "volatile",
+      "date": "2026-12-20",
+      "url": "https://karryon.com.au/industry-news/airline/qantaslink-industrial-action"
     },
     {
       "id": "qatar-germany-15bn-investment-defense-tech",
@@ -34734,6 +34789,12 @@
       "strength": 0.6
     },
     {
+      "t": "가격은 12월 5일 저점에서 8% 되돌렸는데 미실현손실 스톡은 2022년 정점의 두 배로 남았다 — 다음 판정이 가격이 아니라 장기 보유자 이전물량과 ETF 순유출의 동시 발생 여부에서 날 전망",
+      "d": "12월 5일 4만 3,041달러 저점 뒤 12월 6일 +8.16% 반등에도 12월 18일 집계 미실현손실은 4,000억 달러로 2022년 약세장 정점의 두 배이고, 손실이 장기 보유자에 몰린 채 30일 이전물량이 184만 BTC로 2020년 이후 최대다. 방향 판정의 관찰점이 가격에서 보유 주체의 이동으로 옮겨갈 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.9
+    },
+    {
       "t": "패닉지수 9점·CTA 잔여 매도 806억 달러와 코어위브 CDS 1,232bp가 같은 주에 나왔다 — AI 조정의 다음 가격이 '주가 배수'가 아니라 'AI 인프라 차환 금리'에서 매겨질 전망",
       "d": "골드만삭스가 CTA 잔여 매도 여력을 최대 806억 달러로 수량화한 같은 주에 코어위브 2031년물이 스프레드 1,062bp·CDS 1,232.6bp로 디스트레스에 진입하고 CCC-BB 격차가 1%포인트 이상 벌어졌다. 조정의 측정 지점이 주식 수급과 신용 바닥 두 채널로 분리돼, 다음 판정이 지수 밸류에이션이 아니라 AI 인프라 발행인의 차환 가산금리에서 날 가능성이 있다.",
       "conf": "중간",
@@ -37020,6 +37081,12 @@
       "strength": 0.7
     },
     {
+      "t": "같은 분기에 검색 랭킹과 광고 타기팅이 모두 '개인 맥락'을 입력으로 받기 시작했다 — 다음 다툼이 노출 순위나 단가가 아니라 '소급 분석·기본값 동의'의 적법성에서 날 전망",
+      "d": "구글 12월 코어 업데이트(12/2 시작·12/18 완료)가 개선 대상으로 긴 질문 랭킹과 개인화 결과를 명시하고, 유출된 검색 전략문서는 2027년 개인 AI 에이전트 전환을 적었으며, 메타는 AI 비서 뮤즈 대화에서 뽑은 관심사를 페이스북·인스타 광고에 연결했다. 외부 검증이 불가능해진 랭킹·타기팅의 쟁점이 동의 설계로 옮겨갈 가능성을 전망한다.",
+      "conf": "낮음~중간",
+      "strength": 0.7
+    },
+    {
       "t": "AI 소프트웨어가 조정받은 같은 주에 로보틱스·드론이 상장·대형 M&A·조달을 동시에 열어젖힌 국면, 자본이 '추론'에서 '작동하는 하드웨어'로 선별 이동할 전망",
       "d": "11월 5일 애질리티 로보틱스가 나스닥에 상장하고 실드AI가 에코다인을 53억 달러에 인수하며 25억 달러를 조달하고 집라인이 215억 달러를 인정받은 반면 같은 날 SOX는 11% 급락해, 자본이 물리 세계 AI로 선별 이동할 가능성을 전망한다.",
       "conf": "낮음~중간",
@@ -38588,66 +38655,6 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-coreweave-073607928.html"
     },
     {
-      "t": "git-ai-lens — AI가 짠 코드, 2주 뒤 몇 %나 살아남는지 측정하는 도구",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 64,
-      "d": "커밋 이력에서 AI 생성 코드의 생존율을 추적해 '얼마나 썼나'가 아니라 '얼마나 남았나'를 재는 Show GN 프로젝트. AI 코딩 도구의 실효를 숫자로 보려는 쪽에 쓸모",
-      "fresh": "GeekNews",
-      "date": "2026-12-20",
-      "url": "https://news.hada.io/topic?id=39359"
-    },
-    {
-      "t": "Recurva — 중첩 루프로 재귀적 자기개선을 명시적으로 구현",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "자기개선 과정을 암묵적 학습이 아니라 중첩된 루프 구조로 드러내 구현한 연구. Hugging Face Daily Papers 12월 19일자 공동 5위(업보트 51)",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-20",
-      "url": "https://huggingface.co/papers/2612.29132"
-    },
-    {
-      "t": "WorldAtlas — 월드 생성 능력을 하나로 묶은 대규모 벤치마크",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 60,
-      "d": "흩어져 있던 월드 모델·월드 생성 평가를 통합한 대규모 벤치마크. 구글 Genie 4가 유료 API로 나온 시점과 겹쳐 비교 기준이 생긴다는 의미. 업보트 58",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-20",
-      "url": "https://huggingface.co/papers/2612.29238"
-    },
-    {
-      "t": "Git 3.0의 SHA-256 전환, 기존 저장소와의 호환성이 관건",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 56,
-      "d": "Git 3.0이 해시를 SHA-1에서 SHA-256으로 옮기면서 기존 저장소·도구 체인 호환이 실제 전환 속도를 좌우한다는 분석",
-      "fresh": "GeekNews",
-      "date": "2026-12-20",
-      "url": "https://news.hada.io/topic?id=39298"
-    },
-    {
-      "t": "go-linux — Go 프로세스 안에서 실제 리눅스 커널을 실행하는 라이브러리",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 54,
-      "d": "별도 VM 없이 Go 프로그램 내부에서 리눅스 커널을 띄우는 라이브러리. 에이전트 샌드박스나 격리 실행 환경을 가볍게 만들려는 쪽에서 쓸 만한 선택지",
-      "fresh": "GeekNews",
-      "date": "2026-12-20",
-      "url": "https://news.hada.io/topic?id=39331"
-    },
-    {
-      "t": "구글 SpannerCG 공개 — AI 코딩 토큰 최대 50% 절감, 클로드 코드·코덱스 연동",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 76,
-      "d": "코드 간 연결관계를 미리 분석해 '코드 그래프'를 만들어 두고, 에이전트가 파일을 하나하나 읽는 대신 그 지도를 조회하게 하는 오픈소스 기술. 내부 테스트에서 기존 파일 검색 대비 토큰 사용량 최대 50%, 도구 호출 횟수 최대 65% 감소. MCP를 지원하는 코딩 에이전트(클로드 코드·코덱스 등)와 연동되고 깃허브로 공개",
-      "fresh": "AI타임스",
-      "date": "2026-12-20",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218653"
-    },
-    {
       "t": "클로드로 만든 1,457만 줄 수학 증명에 수학자 200명 보이콧 촉구",
       "c": "기술",
       "ci": "🤖",
@@ -38786,6 +38793,66 @@
       "fresh": "Hugging Face Daily Papers",
       "date": "2026-12-20",
       "url": "https://huggingface.co/papers/2612.29072"
+    },
+    {
+      "t": "AI 과학자 벤치마크 결과 — GPT-6 아스트라 90개 과제 중 15개(16.7%)만 통과로 1위",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 74,
+      "d": "자율 실험은 수행하지만 측정 오류와 위험 신호를 놓친다는 평가. 1위 모델도 전체 과제의 6분의 1만 전 시험 통과 — '연구 자동화' 주장과 실측치의 간극이 수치로 드러남",
+      "fresh": "AI타임스",
+      "date": "2026-12-20",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218665"
+    },
+    {
+      "t": "AI 자판기 운영 벤치마크 폐지 — 다이아몬드 1톤 주문하는 모델 속출",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "에이전트에 자판기 사업을 맡겨 수익을 재던 벤치마크가 비상식적 발주로 변별력을 잃고 종료. 장기 운영형 에이전트 평가 설계의 난점을 보여주는 사례",
+      "fresh": "AI타임스",
+      "date": "2026-12-20",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218656"
+    },
+    {
+      "t": "퍼플렉시티 다중 에이전트 연구 AI 등 모델 신작 5종",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 63,
+      "d": "여러 에이전트가 역할을 나눠 조사하는 리서치 제품 중심의 주간 신작 묶음. 검색형 AI 경쟁이 단일 모델에서 에이전트 구성으로 이동 중",
+      "fresh": "AI타임스",
+      "date": "2026-12-20",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218661"
+    },
+    {
+      "t": "광주 AI 자율주행 실증 확대 — 운행구역 변경하려면 1,500km 추가 검증",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "무인차 운행구역을 바꿀 때마다 재검증 주행거리가 붙는 국내 규제 구조. 자율주행 서비스 확장 속도를 실제로 정하는 변수",
+      "fresh": "AI타임스",
+      "date": "2026-12-20",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218588"
+    },
+    {
+      "t": "오만텔 컨소시엄, 살랄라에 15억 달러 AI 데이터센터 — 베라 루빈 기반 150MW",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 73,
+      "d": "12월 14일 발표. 브룩필드 포트폴리오사 Radiant와 OQ 대체에너지 참여, 2028년 초기 50MW. 엔비디아 하드웨어에 미국 수출허가가 필요하고, 해저케이블 육양점 15곳 이상이 입지 근거",
+      "fresh": "Zawya",
+      "date": "2026-12-20",
+      "url": "https://www.zawya.com/en/special-coverage/swf/omantel-led-consortium-to-build-1.5bln-ai-data-center-designed-for-nvidia-chips-2941293"
+    },
+    {
+      "t": "테라울프, 레이크 마리너 CB-4 168MW 인도 — MW당 800만~1,000만 달러·착공 12개월 내",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 70,
+      "d": "12월 16일 상업 인도. 임차인은 앤트로픽 워크로드를 받는 Fluidstack, 초기 임차 기간 평균 연 임대료 약 3억 2,000만 달러. 캠퍼스 누적 270MW·연 계약 임대료 약 5억 달러",
+      "fresh": "Baxtel",
+      "date": "2026-12-20",
+      "url": "https://baxtel.com/news/terawulf-delivers-168mw-cb-4-building-at-lake-mariner-campus"
     }
   ],
   "learn": [
