@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20 03:07",
+  "generated_at": "2026-12-20 04:29",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -8483,6 +8483,17 @@
       "url": "https://ethz.ch/en/news-and-events/eth-news/news/2026/december/making-quantum-calculations-more-precise-without-additional-steps.html"
     },
     {
+      "id": "eth-technion-attosecond-electron-motion-liquids",
+      "t": "ETH취리히·테크니온 연구진, 액체 속 전자 운동을 아토초 단위로 최초 측정 — 물 124as/eV, 양자 시뮬레이션 예측 125as/eV와 일치",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 53,
+      "d": "Nature 12월 13일자 논문에서 국제 연구진이 고차조화파 분광으로 물·에탄올·소금물 속 전자의 귀환 시간을 아토초 단위로 측정했다. 물의 측정값 124as/eV가 양자 시뮬레이션 예측 125as/eV와 일치했다.",
+      "fresh": "volatile",
+      "date": "2026-12-20",
+      "url": "https://phys.org/news/2026-12-scientists-capture-moments-electron-motion.html"
+    },
+    {
       "id": "ethiopia-at2-26myr-elephant-butchery",
       "t": "네이처, 260만 년 전 에티오피아 코끼리 해체 현장 — 석기 500점 이상, 기존 최고(最古) 기록 82만 년 경신",
       "c": "과학",
@@ -12498,6 +12509,17 @@
       "url": "https://www.usnews.com/news/world/articles/2026-12-12/yemens-houthis-claim-attacks-on-jeddah-port-saudi-oil-pipeline"
     },
     {
+      "id": "houthi-jazan-three-power-stations-dec19",
+      "t": "후티, 사우디 지잔 발전소 3곳 타격 주장 — 사우디는 전날 배전시설 1곳 피격만 확인",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 68,
+      "d": "후티가 12월 19일 사우디 남서부 지잔의 사브야·알마다야·알우사일라 발전소 3곳을 타격해 광범위한 정전을 일으켰다고 주장했다. 사우디는 확인하지 않았고, 전날 배전시설 1곳의 변압기 화재만 인정했다.",
+      "fresh": "volatile",
+      "date": "2026-12-20",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-19/yemens-houthis-say-they-hit-three-power-stations-in-saudi-arabias-jazan-region-no-saudi-confirmation"
+    },
+    {
       "id": "houthi-jeddah-port-legitimate-target-evacuation",
       "t": "후티, 사우디 제다항 \"정당한 표적\" 선언하며 즉시 대피·선사 접근 중단 요구",
       "c": "국제",
@@ -16390,6 +16412,17 @@
       "fresh": "volatile",
       "date": "2026-12-14",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148975482"
+    },
+    {
+      "id": "korea-future-fund-1292tn-asset-allocation-42pct",
+      "t": "미래대응기금 제1차 운용심의회, 여유자금 129조 2,000억원 운용지침 의결 — 채권 61.9%·주식 15.2%, 목표 수익률 연 4.2%",
+      "c": "경제",
+      "ci": "📉",
+      "s": 86,
+      "d": "기획예산처가 12월 17일 제1차 미래대응기금 운용심의회에서 자산운용지침안을 의결해, 201조 5,000억원 기금 중 여유자금 129조 2,000억원을 채권 61.9%·주식 15.2%로 배분하고 연 4.2% 수익률을 목표로 운용하기로 했다.",
+      "fresh": "volatile",
+      "date": "2026-12-20",
+      "url": "https://www.thepowernews.co.kr/view.php?ud=202612171313166070de3f0aa1be_7"
     },
     {
       "id": "korea-future-fund-2015tn-promulgation-dec15",
@@ -24829,6 +24862,17 @@
       "url": "https://www.newsmax.com/world/globaltalk/putin-russia-arctic/2026/12/11/id/1279196/"
     },
     {
+      "id": "pyeongtaek-hazmat-warehouse-shelf-collapse-two-dead",
+      "t": "평택 위험물 창고 철제 선반 붕괴로 작업자 2명 사망 — 국과수, 압착 질식인지 제4류 위험물 중독인지 사인 판단 보류",
+      "c": "사회",
+      "ci": "✊",
+      "s": 62,
+      "d": "12월 17일 평택 청북읍 위험물 보관창고에서 철제 선반이 무너져 작업자 2명이 숨졌다. 국과수는 12월 19일 1차 소견에서 압착성 질식과 유출된 제4류 위험물 중독 가능성을 모두 열어두고 사인 확정을 보류했다.",
+      "fresh": "volatile",
+      "date": "2026-12-20",
+      "url": "https://www.news1.kr/local/gyeonggi/6392419"
+    },
+    {
       "id": "qantas-850-corporate-jobs-accenture-offshoring",
       "t": "콴타스, 본사 사무직 850명 감축하고 액센처로 이관…수행은 '주로 인도 팀', 1차 대상은 재무·조달·인사·마케팅, CEO는 '1,000개 이상의 레거시 앱'과 'AI 활용 가속'을 이유로 들었다",
       "c": "경제",
@@ -28206,6 +28250,17 @@
       "url": "https://med.stanford.edu/news/all-news/2026/12/is-your-gut-aging-your-brain--stanford-medicine-led-study-links-.html"
     },
     {
+      "id": "stanley-black-decker-redwire-972gb-claim",
+      "t": "랜섬웨어 조직 레드와이어, 스탠리 블랙앤데커 데이터 972GB·고객 920만 건 보유 주장 — 회사 확인 없음",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "레드와이어가 12월 17~18일 다크웹 유출 사이트에 스탠리 블랙앤데커 데이터 972GB, 지원티켓 720만 건·고객기록 920만 건을 올렸다고 주장했다. 디월트·크래프츠맨·블랙앤데커 브랜드가 대상이며 회사 확인은 아직 없다.",
+      "fresh": "volatile",
+      "date": "2026-12-20",
+      "url": "https://www.hookphish.com/blog/ransomware-group-redwire-hits-stanley-black-and-decker/"
+    },
+    {
       "id": "starhub-m1-all-share-merger-singapore-three-mno",
       "t": "스타허브, M1 전액주식 인수 — 싱가포르 통신사 4곳에서 3곳으로, 케펠 실질지분 23%",
       "c": "경제",
@@ -28842,6 +28897,17 @@
       "fresh": "volatile",
       "date": "2026-11-24",
       "url": "https://www.cnbc.com/2026/11/23/tata-steel-acquisition-deal-apl-india.html"
+    },
+    {
+      "id": "tauron-sprzedaz-customer-data-breach-dec18",
+      "t": "폴란드 최대 배전사 타우론, 판매 자회사 2곳 침해 공시 — \"상당수 고객 개인정보 유출 가능성\", 몸값 요구",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 71,
+      "d": "타우론이 12월 18일 판매 자회사 TAURON Sprzedaz와 Sprzedaz GZE의 IT 시스템 침해를 공시했다. 상당수 고객 개인정보가 유출됐을 가능성이 있고 해커는 몸값을 요구했으며, 송배전 자체에는 영향이 없다고 밝혔다.",
+      "fresh": "volatile",
+      "date": "2026-12-20",
+      "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions"
     },
     {
       "id": "tax-accountant-exam-ai-cheating-confession",
@@ -34314,6 +34380,12 @@
       "strength": 1.0
     },
     {
+      "t": "같은 이틀에 공개된 침해 두 건이 모두 '검토 게이트를 통과하지 않는 샛길'에서 끝났다 — 다음 점검 질문이 '패치했는가'가 아니라 '배포 트리거와 키 발급 계층이 리뷰와 같은 게이트를 쓰는가'로 옮겨갈 전망",
+      "d": "LiteLLM 9.9(GHSA-6g5v-v6mm-qqfv)는 최저권한 가상 키 하나로 프록시 환경변수의 마스터 키·DB URL·클라우드 자격증명을 읽게 하고, 1Password 사후분석은 탈취된 깃허브 CLI OAuth 토큰으로 릴리스 태그를 달아 PR 사람 승인 게이트를 거치지 않는 배포 워크플로를 작동시킨 경로를 특정했다. 두 건 모두 제품 취약점이 아니라 '자격증명을 모아 두는 계층'과 '배포를 트리거하는 경로'가 앞단 검토보다 약한 게이트를 쓴다는 공통 구조다. 다음 비용이 패치 적용률이 아니라 태그 보호 규칙·토큰 네트워크 바인딩·환경변수 분리 같은 설정 항목의 감사 질문에서 날 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.7
+    },
+    {
       "t": "비세로토닌 기전이 1주차에 효과를 내고, 중증 우울증 4분의 1은 세로토닌계 부적합 아형이며, 20년 된 박스 경고는 철회 제안을 받았다 — 우울증 약물의 판정 기준이 '평균 HAMD 감소'에서 '발현 속도·아형·무쾌감증'으로 옮겨갈 전망",
       "d": "제논 아제투칼너가 2026년 12월 16일 3상에서 6주차 HAMD-17 -3.94점과 함께 1주차 -3.22점·SHAPS -3.28점을 동시에 충족했고, 11월 호주 1만 명 연구는 중증 우울증의 약 4분의 1을 세로토닌계 부적합 서캐디언 아형으로 분류했으며, 12월 미국정신의학회지는 청소년 박스 경고 철회를 제안했다. FDA·지불자의 평가 축이 평균 점수 감소에서 발현 속도와 하위형 구분으로 재편될 가능성을 전망한다.",
       "conf": "낮음~중간",
@@ -36549,7 +36621,7 @@
       "t": "같은 2주에 악용이 확인된 세 건이 모두 클릭 없이 인증 전에 트리거되고, 셋 다 자산 보유자가 직접 패치할 수 없는 계층이다 — 조치 기한의 의미가 '패치 적용'에서 'OEM·통신사 배포 완료'로 옮겨갈 전망",
       "d": "미디어텍 12월 보안공지의 모뎀 크리티컬 3건(CVE-2026-68592~68594)은 경계검사 누락으로 클릭 없이 원격 권한상승을 허용하고, Cisco Secure Email Gateway CVE-2026-131530은 이메일 한 통으로 인증 없이 root 코드 실행을, Expressway CVE-2026-76466(CVSS 9.8)은 인터넷 노출 협업 에지에서 악용이 보고됐다. 세 건 모두 사용자 상호작용이 필요 없고, 베이스밴드는 OEM·통신사 OTA를 거쳐야 하며 경계 설비는 가동 중 중단이 어렵다. KEV 조치 기한의 실질 지표가 패치 가용일이 아니라 배포 완료율로 옮겨갈 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "AMD가 2027년 물량의 메모리·기판·패키징 공급을 '이미 약정으로 확보했다'고 밝힌 날 주가는 7% 빠졌다 — 메모리 부족의 쟁점이 가격에서 '선약정 보유 여부'로 옮겨가고, 가속기 2·3티어와 PC 세그먼트가 먼저 깎일 전망",
@@ -37988,56 +38060,6 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-coreweave-073607928.html"
     },
     {
-      "t": "전직 연구자들 \"오픈AI·앤트로픽이 출시 속도 위해 안전 기준 완화\"",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 70,
-      "d": "내부 안전 평가 절차가 제품 일정에 밀렸다는 전직자 주장. 사실로 굳으면 규제 입법과 기업 도입 심사 기준이 동시에 조여질 축.",
-      "fresh": "AI타임스",
-      "date": "2026-12-20",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218648"
-    },
-    {
-      "t": "마이크로소프트, AI發 보안 위협에 양자내성암호 전환 2년 앞당겨",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 68,
-      "d": "PQC 배치 일정을 예정보다 2년 당김. 금융·공공 조달에서 PQC 요건이 앞당겨질 신호라 암호 모듈 교체 예산을 지금 잡아야 함.",
-      "fresh": "AI타임스",
-      "date": "2026-12-20",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218646"
-    },
-    {
-      "t": "GPT-6.3 아스트라, 파쇄 문서 4건을 사진만으로 약 20분 만에 복원",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 60,
-      "d": "크로스컷 파쇄기로 자른 조각을 촬영해 넣자 사전 정보 없이 복원. 조각 배열·촬영에 별도 90분이 들었지만 파쇄를 전제로 한 문서 폐기 절차 점검이 즉시 필요.",
-      "fresh": "AI타임스",
-      "date": "2026-12-20",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218644"
-    },
-    {
-      "t": "GTA 6 비공식 PC 포팅, 클로드 에이전트로 2주 만에 — 테이크투 DMCA",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 59,
-      "d": "한 개발자는 12시간 작업·API 약 2,026달러로 RTX 4070 슈퍼 30FPS를 냈다고 밝힘. 수십 인월이던 포팅 장벽이 무너지면 퍼블리셔의 시차 출시 전략이 흔들림.",
-      "fresh": "AI타임스",
-      "date": "2026-12-20",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218654"
-    },
-    {
-      "t": "ARC-AGI-3D — 추상적 목표만 주고 3D 환경에서 과제 수행을 평가하는 벤치마크",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "구체적 지시가 아니라 추상 목표에서 행동을 끌어내는 능력을 측정. 로봇·게임 에이전트의 실제 쓸모를 재는 기준점이 하나 생김.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-20",
-      "url": "https://huggingface.co/papers/2612.28817"
-    },
-    {
       "t": "ESPA — 소비자 기기에서 조 단위 파라미터 모델을 돌리는 개인 비서",
       "c": "기술",
       "ci": "🤖",
@@ -38186,6 +38208,56 @@
       "fresh": "GeekNews",
       "date": "2026-12-20",
       "url": "https://news.hada.io/topic?id=39157"
+    },
+    {
+      "t": "오퍼스 5.5, 생물학 관련 코드 작업을 전면 거부 — 건강한 공여자 혈액세포 데이터 분석까지 차단",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "연구자가 Claude For Science 구독(연 100달러) 상태에서 일상적 바이오인포매틱스 도구 개발과 정상 혈액세포 데이터 분석이 모두 막히고 'Details: [bio]'만 표시된다고 보고. 페이블 5.2는 동작한다고 밝혔다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-20",
+      "url": "https://news.hada.io/topic?id=39320"
+    },
+    {
+      "t": "클로드 API 가격 분석 — 페이블 5.2는 GPT-6.3 아스트라보다 0.74점 높지만 과제당 비용 4.3배",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 81,
+      "d": "아티피셜애널리시스 인텔리전스 인덱스 기준. 토큰 단가는 100만당 0.40/0.08달러로 아스트라와 같으나 과제당 토큰을 훨씬 많이 쓴다. 소네트 5.5를 GPT-6.3 솔로 바꾸면 20점 높고 비용 38% 낮다는 비교도 제시.",
+      "fresh": "GeekNews",
+      "date": "2026-12-20",
+      "url": "https://news.hada.io/topic?id=39332"
+    },
+    {
+      "t": "'덤프 클로드' 구독 해지 캠페인 — 앤트로픽 모델 연구 제한에 반대",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 68,
+      "d": "공개 모델에만 기능을 제한하고 내부 연구 모델에는 같은 제약을 적용하지 않는다는 비판에서 출발해, 이용자들에게 클로드 구독 해지를 촉구하는 운동이 조직됐다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-20",
+      "url": "https://news.hada.io/topic?id=39328"
+    },
+    {
+      "t": "피지컬 인텔리전스 π1 공개 — 과제 길이 39초→약 7분, 미학습 로봇 일반화 31%→95%",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 79,
+      "d": "비전·언어·로봇 행동을 처음부터 함께 학습한 로봇 기반모델. 80억 파라미터 VLM이 공개 벤치마크 38종에서 71.2점(과제 계획 2위), 장기 과제 78.7%. 미학습 환경·물체에서 300개 지시·600시간 이상 경험으로 학습. 가중치는 비공개, 파트너 API와 베타만 제공.",
+      "fresh": "GeekNews",
+      "date": "2026-12-20",
+      "url": "https://news.hada.io/topic?id=39317"
+    },
+    {
+      "t": "학술대회 과부하와 동료 심사 붕괴 — AI 논문 투고 급증의 부작용",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 55,
+      "d": "투고량이 심사 역량을 넘어서면서 동료 심사의 선별 기능이 사실상 작동하지 않는다는 문제 제기. 벤치마크·논문 수치를 투자 판단 근거로 쓸 때 검증 단계가 빠져 있을 수 있다는 함의.",
+      "fresh": "GeekNews",
+      "date": "2026-12-20",
+      "url": "https://news.hada.io/topic?id=39323"
     }
   ],
   "learn": [
