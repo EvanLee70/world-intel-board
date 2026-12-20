@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20 10:12",
+  "generated_at": "2026-12-20 11:39",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -3113,6 +3113,17 @@
       "fresh": "volatile",
       "date": "2026-11-09",
       "url": "https://www.cnbc.com/2026/11/07/berkshire-hathaway-q3-2026-earnings-buybacks.html"
+    },
+    {
+      "id": "berlin-e4r4-eight-ministers-hormuz-navigation-statement",
+      "t": "베를린 8개국 외무장관, 호르무즈·바브엘만데브 항행 안전 공동 요구 — 통항은 전쟁 전 대비 80% 감소",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 69,
+      "d": "독일·프랑스·영국·이탈리아와 이집트·파키스탄·사우디·튀르키예 외무장관이 12월 18일 베를린에서 호르무즈와 바브엘만데브의 안전한 항행과 상선 공격 중단을 요구하는 공동성명을 냈다. 이란과의 외교 채널 개설과 2027년 초 이집트 후속 회의에 합의했으나 이란은 회동을 도발적이라고 일축했다.",
+      "fresh": "volatile",
+      "date": "2026-12-20",
+      "url": "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300"
     },
     {
       "id": "bernstein-memory-peak-targets-cut-40pct",
@@ -7966,6 +7977,17 @@
       "url": "https://breakbulk.news/global-container-rates-jump-7-as-european-trades-surge-and-us-east-coast-prices-retreat/"
     },
     {
+      "id": "drewry-wci-4609-asia-europe-plus15-dec18",
+      "t": "드루리 WCI 4,609달러 주간 +6% — 아시아-유럽 +15%, 미 서안은 -3%로 갈림",
+      "c": "경제",
+      "ci": "📉",
+      "s": 86,
+      "d": "12월 18일자 드루리 세계컨테이너지수가 40피트당 4,609달러로 주간 6% 올랐다. 상하이-로테르담 4,869달러·상하이-제노바 6,670달러로 둘 다 15% 급등한 반면 상하이-로스앤젤레스는 3% 하락해 아시아-유럽과 태평양 횡단 노선이 반대로 움직였다.",
+      "fresh": "volatile",
+      "date": "2026-12-20",
+      "url": "https://shippingtelegraph.com/freight-news/drewry-the-world-container-index-increased-6-this-week-51-2026/"
+    },
+    {
       "id": "dreyers-warn-2346-layoffs-dec19",
       "t": "드라이어스 아이스크림, 12월 WARN 감원 2,346명 — 캘리포니아 1,543명 오늘부터 효력",
       "c": "사회",
@@ -7986,6 +8008,17 @@
       "fresh": "volatile",
       "date": "2026-11-19",
       "url": "https://securityonline.info/drupal-remote-code-execution-cve-2026-132165/"
+    },
+    {
+      "id": "drupal-jsonapi-cve-2026-154269-eol-exception",
+      "t": "드루팔 JSON:API CVE-2026-154269 제로데이 악용 — 지원 종료된 드루팔 10에도 예외 패치",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 84,
+      "d": "앤트로픽 OSS 스캐너가 찾은 드루팔 코어 JSON:API 권한 검사 누락 CVE-2026-154269가 패치 당일 야생 악용됐다. 미인증 방문자가 비공개 데이터를 읽을 수 있고, 드루팔은 이미 EOL인 10 계열에도 예외적으로 10.6.24를 배포했다.",
+      "fresh": "volatile",
+      "date": "2026-12-20",
+      "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/"
     },
     {
       "id": "dte-energy-vantage-sale-3bn",
@@ -21962,7 +21995,7 @@
       "t": "인도 텔랑가나주 첫 니파바이러스 발생 — 사망 4명 중 2명 확진, 야자술 오염 의심",
       "c": "국제",
       "ci": "🌐",
-      "s": 61,
+      "s": 64,
       "d": "인도 남부 텔랑가나주에서 니파바이러스 감염이 확인되며 사망 4명 중 2명이 확진됐고 나머지 2명도 조사 중이다. 당국은 과일박쥐에 오염된 발효 야자술 팜 토디를 원인으로 의심하고 1차 접촉자 최소 50명을 감시 중이다.",
       "fresh": "volatile",
       "date": "2026-12-09",
@@ -24466,6 +24499,17 @@
       "url": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/"
     },
     {
+      "id": "pingam-cve-2026-133146-kev-dec20-deadline",
+      "t": "핑아이덴티티 PingAM CVE-2026-133146 KEV 등재 — 예약 계정명 등록으로 권한 상승, 연방 기한 12월 20일",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 87,
+      "d": "CISA가 12월 17일 Ping Identity PingAM의 입력 거부 목록 불완전 결함 CVE-2026-133146(CVSS 9.5)을 KEV에 등재하고 연방기관 조치 기한을 12월 20일로 정했다. 셀프서비스 가입이 열린 자체 호스팅 7.x·8.x 환경에서 공격자가 예약된 신원과 일치하는 사용자명을 등록해 일시적 권한 상승을 얻을 수 있다.",
+      "fresh": "volatile",
+      "date": "2026-12-20",
+      "url": "https://securityaffairs.com/205827/hacking/u-s-cisa-adds-barracuda-drupal-and-ping-identity-pingam-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+    },
+    {
       "id": "pipc-fine-cancellation-suits-980bn-kt-filing",
       "t": "KT가 540억 과징금 취소소송 제기 — 개인정보위 상대 계류 소송 23건·9,798억원으로 1조원 육박",
       "c": "사회",
@@ -24651,6 +24695,17 @@
       "fresh": "volatile",
       "date": "2026-12-19",
       "url": "https://www.usnews.com/news/top-news/articles/2026-12-18/us-soldier-convicted-at-trial-over-polymarket-bets-on-maduros-ouster"
+    },
+    {
+      "id": "polymersome-condensate-secretion-advanced-materials",
+      "t": "인공세포가 막을 터뜨리지 않고 내부 생산물을 반복 분비 — TU 다름슈타트, Advanced Materials 12월 18일자",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 53,
+      "d": "TU 다름슈타트 연구팀이 폴리머좀 인공세포 안에서 만든 고분자를 액적 형태로 막 밖으로 내보내는 방식을 보고했다. 수송 단백질이나 막 융합 장치 없이 구조를 유지한 채 여러 차례 연속 분비가 이뤄졌고 연구진은 약물전달 응용을 제시했다.",
+      "fresh": "volatile",
+      "date": "2026-12-20",
+      "url": "https://phys.org/news/2026-12-artificial-cells-products-droplets-rupturing.html"
     },
     {
       "id": "pompeu-fabra-post-viral-spleen-fibrosis",
@@ -34022,6 +34077,12 @@
       "strength": 0.6
     },
     {
+      "t": "표적이 제재 선단에서 파나마·토고·키프로스 선적 상선으로 내려왔다 — 흑해 전쟁위험 보험이 '선박 성격'이 아니라 '술리나 항로' 단위로 재산정될 전망",
+      "d": "12월 18일 루마니아 술리나 앞바다에서 비제재 제3국 선적 상선 3척이 두 차례에 걸쳐 드론에 피격되고 루마니아 대통령이 잔해 분석을 근거로 러시아를 지목했다. 11월 핀만 제재 화물선·벵가지 러 군함 피격과 달리 이번 표적은 정규 보험 시장 안의 상선이어서, 가격 신호가 선박 제재 여부가 아니라 다뉴브-흑해 수출 항로 구간에서 먼저 나타날 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.9
+    },
+    {
       "t": "ASH 2026 같은 주에 혈액암 세 암종에서 1차 치료의 화학요법·주사를 빼는 3상이 동시에 나왔다 — 경쟁축이 '생존 비열등'에서 '잔존질환 깊이를 얼마나 포기할 수 있는가'로 옮겨갈 전망",
       "d": "외투세포림프종에서 브루킨사+리툭시맙이 벤다무스틴+리툭시맙 대비 진행·사망 위험을 43% 낮췄고, CLL에서는 전경구 요법이 주사 병용과 반응률은 같되 1년 MRD 음성이 23.5% 대 83.1%로 갈렸으며, 다발골수종에서는 이중특이항체 병용이 HR 0.11을 냈다. 1차 치료에서 화학요법·주사를 빼는 선택이 표준이 되면서 심사·급여 논쟁의 변수가 생존 비열등성이 아니라 MRD 깊이 쪽으로 이동할 가능성을 전망한다.",
       "conf": "중간",
@@ -38338,106 +38399,6 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-coreweave-073607928.html"
     },
     {
-      "t": "구글 딥마인드 Lyria 4 — 음악 생성에서 '공동 제작' 단계로",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 54,
-      "d": "완성곡을 뽑아주는 수준을 넘어 사람과 주고받으며 다듬는 작업 방식을 내세운 음악 모델이다. 음원 제작 도구 시장에 직접 겨냥한 업데이트다.",
-      "fresh": "Google DeepMind",
-      "date": "2026-12-20",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
-    },
-    {
-      "t": "초지능은 누구의 것이어야 하는가 — 개발 경쟁 너머 통제권 확보가 과제로",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 52,
-      "d": "기술 선점 경쟁보다 인류가 통제권을 어떻게 쥘지가 다음 과제라는 논의를 정리했다. 거버넌스 공백을 짚는 해설 기사다.",
-      "fresh": "인공지능신문",
-      "date": "2026-12-20",
-      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43213"
-    },
-    {
-      "t": "유네스코·LG AI연구원, 책임 있는 AI 역량 강화 프로그램 가동",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 50,
-      "d": "AI 윤리를 선언 수준에서 실무 교육·역량 강화로 옮기는 국제 협력 프로그램이다. 국내 기업이 글로벌 규범 형성에 참여하는 경로다.",
-      "fresh": "인공지능신문",
-      "date": "2026-12-20",
-      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43320"
-    },
-    {
-      "t": "구글, AI 코딩 토큰 최대 50% 절감 기술 공개 — 클로드 코드·코덱스도 지원",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "코딩 에이전트가 쓰는 토큰을 최대 절반까지 줄이는 기술을 구글이 공개했고, 자사 모델뿐 아니라 클로드 코드·코덱스에서도 쓸 수 있다고 밝혔다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-20",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218653"
-    },
-    {
-      "t": "클로드의 1450만 줄 수학 증명에 학계 반발 — 보이콧 촉구에 알푀게 사과",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 71,
-      "d": "난독화된 1,457만 줄 증명 코드에 수학자 수백 명이 보이콧 서한에 서명했고, 알푀게는 12월 18일 '명백한 실패'라며 사과했다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-20",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218660"
-    },
-    {
-      "t": "오픈AI, 연구·안전 조직 통합 5개월 만에 철회 — 기술 기밀·안전 검증 놓고 갈등",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 70,
-      "d": "5개월 전 합친 연구 조직과 안전 조직을 다시 분리했다. 기술 기밀 보호와 안전 검증 사이의 내부 충돌이 이유로 전해졌다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-20",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218663"
-    },
-    {
-      "t": "앤트로픽, AI 모델 '바꿔치기' 잡는 검증 기술 처리 속도 30배 향상",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 68,
-      "d": "사용자가 요청한 모델 대신 다른 모델이 응답하는 '바꿔치기'를 탐지하는 검증 기술의 처리 속도를 30배 끌어올렸다고 밝혔다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-20",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218658"
-    },
-    {
-      "t": "메타, AI 비서 '뮤즈'와 나눈 과거 대화까지 광고에 활용",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 67,
-      "d": "메타가 AI 비서 뮤즈와의 과거 대화 내용을 광고 타기팅에 쓰기로 했다. 대화 데이터의 광고 전용(轉用) 범위를 넓히는 조치다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-20",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218651"
-    },
-    {
-      "t": "중국 주도 세계AI협력기구 공식 가동 — 왕이 \"실리콘 커튼 반대\"",
-      "c": "국제",
-      "ci": "🤖",
-      "s": 66,
-      "d": "중국이 주도하는 세계AI협력기구가 공식 출범했다. 왕이 외교부장은 'AI판 실리콘 커튼'에 반대한다며 서방 주도 규제 질서를 겨냥했다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-20",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218662"
-    },
-    {
-      "t": "구글 '임베딩젬마' 출시 — 스마트폰에서 의료 영상·진료 기록을 찾는 모델",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 64,
-      "d": "스마트폰에서 직접 돌리며 의료 영상과 진료 기록을 검색할 수 있는 경량 임베딩 모델을 구글이 내놨다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-20",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218655"
-    },
-    {
       "t": "줌 통화 상대방 목소리에 내 맥이 반응 — 오픈AI '스카이다이브' 보안 논란",
       "c": "기술",
       "ci": "🤖",
@@ -38536,6 +38497,106 @@
       "fresh": "GeekNews",
       "date": "2026-12-20",
       "url": "https://news.hada.io/topic?id=39268"
+    },
+    {
+      "t": "앤트로픽, 차기 클로드 오푸스부터 LLM 사전학습 연구 요청 차단",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 78,
+      "d": "프런티어 연구소가 자사 대표 모델에서 '사전학습 연구'라는 한 범주를 통째로 거절하겠다고 밝힌 첫 사례로, 자사 사전학습 일정도 최소 6주 늦추기로 했다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-20",
+      "url": "https://news.hada.io/topic?id=39291"
+    },
+    {
+      "t": "π1 — 낯선 집에서도 요리하고 빨래를 개는 범용 로봇 AI",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 71,
+      "d": "학습에 쓰지 않은 가정에서도 조리 준비와 빨래 개기 같은 긴 작업을 수행하는 범용 로봇 정책 모델. 가사 로봇 상용화 시점 논쟁의 새 기준점이 된다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-20",
+      "url": "https://news.hada.io/topic?id=39317"
+    },
+    {
+      "t": "구글, PC·맥에서 젬마 4 추론을 가속하는 LiteRT 백엔드 3종 공개",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 68,
+      "d": "데스크톱 CPU·GPU·NPU용 백엔드 3종으로 개인 PC에서 돌리는 로컬 모델의 속도 병목을 줄였다. 서버 비용 없이 쓰는 사내 AI 구축 선택지가 넓어진다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-20",
+      "url": "https://news.hada.io/topic?id=39296"
+    },
+    {
+      "t": "DuoM — MCP 서버·스킬을 설치 전에 위험 신호로 검사하는 카탈로그",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 64,
+      "d": "외부 MCP 서버나 에이전트 스킬을 붙이기 전에 권한 과다·수상한 네트워크 호출 같은 위험 신호를 먼저 확인하게 해주는 목록. 에이전트 도입의 공급망 점검 수단.",
+      "fresh": "GeekNews",
+      "date": "2026-12-20",
+      "url": "https://news.hada.io/topic?id=39347"
+    },
+    {
+      "t": "ARC-AGI-3D — 추상적 목표만 주고 3D 환경에서 과제 수행을 측정하는 벤치마크",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 69,
+      "d": "'무엇을 하라'는 추상 지시만 주고 시뮬레이션 3D 공간에서 실제로 해내는지 본다. 화면 안 문제풀이와 물리 세계 행동 사이의 격차를 수치로 드러낸다(업보트 84).",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-20",
+      "url": "https://huggingface.co/papers/2612.28817"
+    },
+    {
+      "t": "AASIST4 — 음성 딥페이크 탐지를 기반모델·데이터·벤치마크 전반에서 대규모 비교",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "어떤 기반모델과 데이터 조합이 음성 위조 탐지에 실제로 효과가 있는지 대규모로 검증했다. 금융권 음성인증·보이스피싱 대응 설계에 바로 참조되는 결과(업보트 82).",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-20",
+      "url": "https://huggingface.co/papers/2612.23279"
+    },
+    {
+      "t": "ESPA — 1조 파라미터급 모델을 소비자 기기에서 돌리는 개인 비서 구조",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 70,
+      "d": "초대형 모델을 쓰면서도 개인 데이터는 기기 안에 두는 비서 설계. 데이터센터 비용과 프라이버시 규제를 동시에 피하려는 온디바이스 노선의 최신 사례(업보트 67).",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-20",
+      "url": "https://huggingface.co/papers/2612.29160"
+    },
+    {
+      "t": "WorldAtlas — '세계 생성' 능력을 하나로 묶어 재는 대규모 벤치마크",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 63,
+      "d": "영상·3D 공간을 만들어내는 모델들을 통일된 기준으로 비교한다. 월드모델 투자 경쟁에서 과장된 데모와 실제 성능을 가르는 척도로 쓰인다(업보트 58).",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-20",
+      "url": "https://huggingface.co/papers/2612.29238"
+    },
+    {
+      "t": "FEAL — AI가 운영하는 실험실을 처음으로 시험하는 평가 과제",
+      "c": "과학",
+      "ci": "🤖",
+      "s": 66,
+      "d": "자율 실험실 에이전트가 가설 수립부터 실험 설계까지 어디서 무너지는지 측정하는 첫 시험지. 제약·소재 R&D 자동화의 실제 수준을 가늠할 기준(업보트 51).",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-20",
+      "url": "https://huggingface.co/papers/2612.25628"
+    },
+    {
+      "t": "PEAR-Go — 로봇을 '효율적으로 쓰는 법'을 학습시키는 접근",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 61,
+      "d": "할 수 있느냐가 아니라 같은 일을 더 적은 시도·시간으로 해내느냐를 학습 목표로 삼는다. 물류·제조 현장 도입에서 단가를 좌우하는 지점(업보트 47).",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-20",
+      "url": "https://huggingface.co/papers/2612.29072"
     }
   ],
   "learn": [
