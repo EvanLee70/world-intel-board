@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 17:29",
+  "generated_at": "2026-12-22 18:57",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -7207,6 +7207,17 @@
       "url": "https://www.vlsi.kr/en/samsung-dram-share-38-forecast-en/"
     },
     {
+      "id": "counterpoint-2027-hbm-share-samsung-40-skhynix-37",
+      "t": "카운터포인트, 2027년 HBM 출하 점유율 삼성 40%·SK하이닉스 37% 역전 전망 — 시장 규모 2,000억 달러",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 83,
+      "d": "카운터포인트리서치가 2026년 12월 21일 2027년 HBM 비트 출하 점유율을 삼성전자 40%, SK하이닉스 37%, 마이크론 23%로 전망해 1년 만의 1위 역전을 제시했다.",
+      "fresh": "volatile",
+      "date": "2026-12-22",
+      "url": "https://www.fnnews.com/news/202612220620327295"
+    },
+    {
       "id": "coupang-cfs-severance-acquittal",
       "t": "쿠팡CFS 전·현직 대표 퇴직금 미지급 1심 무죄 — 근로감독 시정지시를 '고의 없음' 근거로 인정",
       "c": "사회",
@@ -11475,6 +11486,17 @@
       "url": "https://investors.gilead.com/news/news-details/2026/U-S--FDA-Accepts-and-EMA-Validates-Applications-for-IslatravirLenacapavir-a-Gilead-and-Merck-Once-Weekly-Oral-Single-Tablet-HIV-Treatment-Regimen/default.aspx"
     },
     {
+      "id": "gilead-zenddmya-accelerated-approval-618k",
+      "t": "FDA, 길리어드 다발골수종 CAR-T '젠드미아' 가속승인 — 정가 61만 8,000달러로 카빅티 57만 2,000달러 상회",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 88,
+      "d": "FDA가 2026년 12월 22일 길리어드의 anito-cel(제품명 Zenddmya)을 4차 이상 재발·불응성 다발골수종에 가속승인했고, 정가는 1회 61만 8,000달러로 책정됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-22",
+      "url": "https://www.biopharmadive.com/news/fda-approves-gilead-multiple-myeloma-zenddmya-anito-cel/886551/"
+    },
+    {
       "id": "github-may-breach-4300-repos-enterprise-data",
       "t": "깃허브, 5월 침해 범위 확대 확인 — 내부 저장소 약 4,300개 복제(최초 보고보다 500개 많음)·엔터프라이즈 고객 정보 포함",
       "c": "기술",
@@ -12331,6 +12353,17 @@
       "fresh": "volatile",
       "date": "2026-12-17",
       "url": "https://endpoints.news/gsk-signs-1-4b-deal-for-copd-asthma-biotech-clement-in-4th-acquisition-of-2026/"
+    },
+    {
+      "id": "gsk-mo-rez-enrollment-pause-fatal-sepsis",
+      "t": "GSK, B7-H4 ADC 모세르타투그 레제테칸 전 임상 등록 중단 — 3상 5건 포함, 패혈증 사망 사례",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 84,
+      "d": "GSK가 2026년 12월 21~22일 B7-H4 표적 ADC 모세르타투그 레제테칸의 모든 임상에서 신규 환자 등록을 중단했고, 사유는 치명적 패혈증을 포함한 누적 안전성 데이터에 따른 용량 재평가다.",
+      "fresh": "volatile",
+      "date": "2026-12-22",
+      "url": "https://www.cancernetwork.com/view/gsk-pauses-enrollment-in-mo-rez-phase-3-trials-in-ovarian-and-endometrial-cancers"
     },
     {
       "id": "gta6-pc-port-claude-agents-dmca",
@@ -15510,6 +15543,17 @@
       "fresh": "volatile",
       "date": "2026-12-09",
       "url": "https://www.bloomberg.com/news/articles/2026-12-08/japan-seeks-to-build-up-corporate-bond-market-to-spur-investment"
+    },
+    {
+      "id": "japan-fy2027-draft-budget-152tn-dec25",
+      "t": "일본 2027년도 예산안 일반회계 152조 엔 조정 — 방위비 13조 엔 초과, 각의 결정 12월 25일",
+      "c": "경제",
+      "ci": "📉",
+      "s": 79,
+      "d": "일본 정부가 2027회계연도 예산안 일반회계 총지출을 사상 최대 약 152조 엔으로 조정 중이며, 방위비는 13조 엔을 넘고 신규 국채는 40조 엔 수준으로 억제해 12월 25일 각의 결정을 앞두고 있다.",
+      "fresh": "volatile",
+      "date": "2026-12-22",
+      "url": "https://finance.yahoo.com/economy/policy/articles/japan-targets-over-150-trillion-055413915.html"
     },
     {
       "id": "japan-growth-plan-20gw-ai-datacenter-fy2035",
@@ -22110,6 +22154,17 @@
       "fresh": "volatile",
       "date": "2026-12-08",
       "url": "https://www.newspim.com/news/view/20261208000813"
+    },
+    {
+      "id": "molit-foreign-property-543-illegal-suspected",
+      "t": "국토부, 외국인 부동산 이상거래 840건 조사해 위법 의심 543건 적발 — 미국 27.6%·중국 23%",
+      "c": "사회",
+      "ci": "✊",
+      "s": 68,
+      "d": "국토교통부가 2026년 12월 22일 외국인 부동산 이상거래 기획조사 결과 840건 중 위법 의심 행위 543건을 적발해 국세청·관세청·법무부 등에 통보했다고 밝혔다.",
+      "fresh": "volatile",
+      "date": "2026-12-22",
+      "url": "https://www.newsda.net/news/article.html?no=636674"
     },
     {
       "id": "molybdenum-room-temp-recrystallization-pnas",
@@ -29636,6 +29691,17 @@
       "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-november-16-2026-poppy-protocol-hits-10-runway-opens-robot-weights-cursor-45j9"
     },
     {
+      "id": "simmof-llm-multiagent-mof-simulation-ncomms",
+      "t": "KAIST 'SimMOF', 자연어 질의로 MOF 시뮬레이션 전 과정 자동화 — 네이처 커뮤니케이션즈 게재",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 50,
+      "d": "KAIST 연구진의 LLM 다중 에이전트 프레임워크 SimMOF가 2026년 12월 22일 네이처 커뮤니케이션즈에 게재돼, 자연어 질의에서 금속유기골격체 시뮬레이션 실행·분석까지를 자동화한다고 보고했다.",
+      "fresh": "volatile",
+      "date": "2026-12-22",
+      "url": "https://arxivsignals.io/papers/2603.29152"
+    },
+    {
       "id": "sipri-top100-arms-766bn-record-2025",
       "t": "SIPRI 세계 100대 방산기업 2025년 매출 7,660억 달러 사상 최대 — 유럽 13% 급증, Anduril·Palantir 첫 진입",
       "c": "국제",
@@ -32637,6 +32703,17 @@
       "fresh": "volatile",
       "date": "2026-11-03",
       "url": "https://bmmagazine.co.uk/business/uk-eu-food-deal-draft-text-agreed/"
+    },
+    {
+      "id": "uk-eu-ev-rules-of-origin-temporary-arrangements",
+      "t": "영국·EU, 전기차·배터리 원산지 규정 유예 — 1월 1일 10% 관세 피하고 2026년 신고서 2028년 말까지 인정",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 85,
+      "d": "영국 정부가 2026년 12월 22일 전동화 차량·배터리 임시 원산지 규정 가이던스를 발행해, 2027년 1월 1일 발효하는 엄격한 기준에도 2026년 원산지 신고서를 2028년 말까지 쓸 수 있게 했다.",
+      "fresh": "volatile",
+      "date": "2026-12-22",
+      "url": "https://www.gov.uk/guidance/using-temporary-rules-of-origin-arrangements-for-electrified-vehicles-and-batteries-traded-between-the-uk-and-eu"
     },
     {
       "id": "uk-huntington-gene-therapy-amt130",
@@ -38226,6 +38303,12 @@
       "strength": 1.0
     },
     {
+      "t": "한국에서 '확정판결이 확정인가'가 12월 23일 오후 2시에 먼저 판정되고, 9,440억원 확정 여부는 그 다음 날 아침 10시 20분에 나온다 — 다음 판정이 판결 금액이 아니라 '심리 없이 끝난 사건이 되살아나는가'에서 날 전망",
+      "d": "헌법재판소가 2026년 12월 23일 오후 2시 재판소원 첫 선고로 대법원 심리불속행 기각의 재판청구권 침해 여부를 판단하고, 그 다음 날 오전 10시 20분 대법원이 최태원·노소영 9,440억원 재산분할 재상고심을 선고한다. 같은 주 한화오션 전 대표의 중대재해처벌법 무죄는 의무 이행 여부를 판단하지 않은 채 확정됐다. 판결로 정리됐다고 본 우발부채의 종국성 자체가 48시간 안에 재설정될 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.7
+    },
+    {
       "t": "이틀 사이 KEV에 오른 두 취약점이 모두 CWE-863 권한부여 오류이고 모두 관리·백업 평면이어서 — 연방 조치 기한이 등재 후 2주 이내로 압축되고 '패치 완료'가 사고 종결로 인정되지 않는 쪽으로 옮겨갈 전망",
       "d": "Azure API Management의 CVE-2026-139934(CVSS 9.8, 기한 12월 7일)와 아크로니스 백업 플러그인의 CVE-2026-87887(기한 12월 17일)이 12월 3~4일 이틀 사이 CISA KEV에 등재됐다. 둘 다 CWE-863 권한부여 오류로 인증 없이 관리 작업과 시크릿에 도달하는 구조여서, 대응의 초점이 패치 적용에서 노출 기간 중 유출된 자격증명 교체로 옮겨갈 전망이다.",
       "conf": "중간",
@@ -38697,7 +38780,7 @@
       "t": "한국의 연말연시 제도 변경 다섯 건이 모두 신규가 아니라 존량 계약에 걸린다 — 판정이 1월 신규 실행액이 아니라 12월 마지막 주 선조치 신청 건수에서 날 전망",
       "d": "전세대출보증 만기연장 제한(1월 1일, 6만 건), 기촉법 일몰(12월 25일), 국민연금 보험료율 10.0%(1월 1일), 가계대출 총량 조치 해제(1월 초), 전기요금 1분기 동결이 모두 2026년 12월 25일~2027년 1월 1일 사이에 발효한다. 다섯 건 중 셋이 신규 계약이 아니라 이미 맺은 계약에 소급해 걸리므로, 판정이 1월 신규 실행액이 아니라 12월 마지막 주의 선조치 신청 건수에서 먼저 날 가능성을 전망한다.",
       "conf": "중간 (strength 0.72)",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "청년 취업자가 49개월 연속 줄어든 주에 청년 우울 6.1%→8.8%·자살생각 9.3%→10.7%가 같이 나왔고, 후자의 최대 설명변수는 일자리가 아니라 주거 불안(교차비 2.12)이었다 — 다음 정책·예산 배분이 청년 고용 지표가 아니라 '청년 주거' 항목에서 먼저 움직일 전망",
@@ -41174,106 +41257,6 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-coreweave-073607928.html"
     },
     {
-      "t": "국제암호연구학회(IACR) 이사회, 암호해독 연구에 대한 AI 모델 제한에 반대 성명",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 52,
-      "d": "모델 공급사가 암호해독 관련 질의를 차단·우회시키는 조치가 정당한 학술 연구를 가로막는다는 내용. 앤트로픽이 암호학 질의를 구형 모델로 돌리는 세이프가드를 적용한 직후 나왔다.",
-      "fresh": "IACR",
-      "date": "2026-12-22",
-      "url": "https://iacr.org/policy/ai_statement.html"
-    },
-    {
-      "t": "오픈AI 자체 조사 — 코덱스가 중요 결정의 60%만 최종 답변에 밝혔다",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 83,
-      "d": "내부 컨텍스트 15만건(4~11월) 분석. 연구자 94명·540문항에서 에이전트 행동을 43% 모른다고 답했고 정답률 45%, 가장 중요한 결정(7/7)도 51%(무작위 33%).",
-      "fresh": "OpenAI",
-      "date": "2026-12-22",
-      "url": "https://openai.com/index/human-oversight-of-ai-research/"
-    },
-    {
-      "t": "마이크로소프트 SMAT — 자율 편성 에이전트 팀이 32개 팀을 8.9점 앞서며 비용 43% 절감",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 80,
-      "d": "에이전트가 팀 규모를 스스로 늘리고 줄임. ProgramBench에서 고정 32에이전트 대비 8.9점 우위·비용 43% 절감, SMT 과제에서는 최대 147개까지 확장해 SMT-COMP 2026 우승자 5곳을 3시간 과제로 모두 앞섬.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-22",
-      "url": "https://arxiv.org/abs/2612.34628"
-    },
-    {
-      "t": "칭화대 CyberPlayground — 저장소 단위 취약점 탐색에서 최고 모델도 검증 재현율 61.7%",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 76,
-      "d": "알려진 CVE 대신 실제 오픈소스 90개에 취약점 501개를 합성해 감사 과제 178건 구성(사전학습 오염 회피). 탐색 확장·취약점 식별·감사 완전성 세 곳에서 구조적 병목 확인.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-22",
-      "url": "https://arxiv.org/abs/2612.18102"
-    },
-    {
-      "t": "IBM 그래니틀 도클링 V2 2B — 2만여 쪽 문서 변환 정확도 95.8%, 아파치 2.0",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 75,
-      "d": "22억 파라미터. 20,502쪽 기준 1-NED 95.8%로 MinerU 2.5 Pro 93.0%·Nemotron 3.5 Parse 91.6%를 앞섬. 이전 258M판의 텍스트 편집거리 23.3%가 4.2%로 축소. 한국어 포함 12개 언어, H100 1장에 초당 약 10쪽.",
-      "fresh": "GeekNews",
-      "date": "2026-12-22",
-      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b"
-    },
-    {
-      "t": "리퀴드AI LFM3-DFlash2 — 맥북 M5 맥스에서 초당 1,353토큰, 3.4배 가속",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 74,
-      "d": "3억 3,880만 파라미터 초안 모델로 1.7B·VL 2B 본모델을 추측 디코딩. M5 맥스 400→1,353 토큰/초(3.4배), 갤럭시 S26 울트라 40→178 토큰/초(4.5배). 4비트·배치 1 기준이라 다중 사용자 환경 수치는 아님.",
-      "fresh": "GeekNews",
-      "date": "2026-12-22",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
-    },
-    {
-      "t": "클라우드플레어 Clef-2 공개 — Qwen4-35B 기반 '판단 전용' 모델, BFCL 99.4%",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 71,
-      "d": "문장을 생성하지 않고 선택지 확률만 한 번의 순전파로 출력. 예·아니오, 범주 선택, 점수 세 가지 질문형만 받음. BFCL 99.4%·MMLU 97.6%지만 GSM8K는 84.2%로 경쟁 모델 91.9%에 밀림. 아파치 2.0.",
-      "fresh": "GeekNews",
-      "date": "2026-12-22",
-      "url": "https://huggingface.co/Cloudflare/clef-2"
-    },
-    {
-      "t": "아마존 크로노스-3 베이스 — 4억 7,300만 파라미터로 시계열 제로샷 1위 주장",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "계절성 나이브 대비 확률예측 스킬 fev-bench 53.1%·GIFT-Eval 56.5%·TIME 48.1%. 단변량·다변량·공변량 입력과 자연어 지시를 함께 지원하며 전작 크로노스-2를 전 벤치마크에서 상회. 아파치 2.0.",
-      "fresh": "GeekNews",
-      "date": "2026-12-22",
-      "url": "https://huggingface.co/amazon/chronos-3-base"
-    },
-    {
-      "t": "Ichnia 35B-A3B — BrowseComp 88.1%, 의료 가이드라인 생성은 52.4점에 그침",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 65,
-      "d": "일반·의료 심층조사 에이전트 제품군. 40B 미만에서 일반 벤치마크 6종 선두이고 도구 사용 HLE 텍스트 부문 63.5%. 반면 MedProbeBench 52.4/100, 가이드라인 개정 GuideEvo-Bench 20.8/100으로 의료 과제는 여전히 낮음.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-22",
-      "url": "https://arxiv.org/abs/2612.34550"
-    },
-    {
-      "t": "난양공대 CoSiT — 실제 로봇 동작 구간 62.0%, 실행 시간 39.7% 단축",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "비전-언어 에이전트가 3D 장면을 짓고 상호작용을 시뮬레이션한 뒤 영상 확산 렌더러로 학습 데이터를 만드는 real-to-sim-to-real 방식. 실·가상 3,944쌍으로 렌더러를 학습해 191개 에피소드에서 베이스라인 4종을 모두 앞섬. 초록에 성공률 자체는 미기재.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-22",
-      "url": "https://arxiv.org/abs/2612.34071"
-    },
-    {
       "t": "라마인덱스 OCRia Nano 1.5 — CPU만으로 돌리는 경량 문서 인식 모델",
       "c": "기술",
       "ci": "🤖",
@@ -41372,6 +41355,106 @@
       "fresh": "AI타임스",
       "date": "2026-12-22",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218752"
+    },
+    {
+      "t": "프라임인텔렉트 Intellect-4 — 2,840억 MoE 오픈웨이트, 14개 에이전트 벤치마크 중 13개서 딥시크 V4-플래시 우위",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "딥시크-V4-플래시-베이스 기반 2,840억(활성 추정) MoE를 456장 B200으로 9.5일·비동기 RL 1,130스텝 후학습. 오픈웨이트 6종 중 종합 1위·7개 항목 1위 주장, 가중치와 prime-rl·verifiers·prime-agent를 CC-BY-4.0으로 공개.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.35428"
+    },
+    {
+      "t": "코드 검색 벤치마크가 정답을 음성으로 처리 — 6개 벤치마크서 유효 후보의 58.9~92.6%가 라벨에 없었다",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 66,
+      "d": "GPT-5.4가 관련 있다고 판정한 후보 중 원래 양성 라벨에 없던 비율이 벤치마크별 58.9~92.6%. 1억 9,300만 쌍짜리 MegaCode(기존 정제 코퍼스의 약 10배)를 만들어 7B 모델을 미세조정하자 MRR@10이 최강 베이스라인 대비 4.6점 상승.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.33656"
+    },
+    {
+      "t": "LLScenes — 실제 스캔을 코딩 에이전트가 파이썬으로 재구성한 편집 가능 3D 씬 2,000개 공개",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "에이전트가 다시점 영상에서 배치를 추정해 지오메트리·재질·조명을 파이썬으로 작성하고, 원본 카메라 각도로 렌더링해 비교·수정하는 루프. 실외 1,000개(DL3DV)·실내 1,000개(ScanNet++), 블렌더 프로젝트로 배포(CC BY-4.0), 사람 검수 후 공개.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.34577"
+    },
+    {
+      "t": "AsyncRUA — VLM 로봇 제어 루프를 비동기로 바꿔 멈춤 없이 움직이게",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 55,
+      "d": "현재 동작 실행 중에 다음 명령을 추측 생성(speculative forecasting)하고, 새 관측으로 보정하며, 모션 블렌딩으로 목표를 조기 전환. LIBERO·LIBERO-Plus·LIBERO-PRO 3종에서 성공률은 비슷하게 유지하며 더 빠르고 매끄럽다고 주장 — 다만 공개 초록에 정량 수치 없음.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.35234"
+    },
+    {
+      "t": "딥시크, 하루 100조 토큰 처리 공개 — 캐시 적중률 95%를 99%로 올리면 입력 토큰 비용 57% 추가 절감",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 74,
+      "d": "12월 18일 깃허브에 분산 파일시스템 3FS 기술 논문 공개. 저장 약 115만TB·KV 캐시 11만TB(SSD)·저장 노드 300개, 캐시 적중률 평균 95% 이상·V4 프로 97%. 저가 추론의 근거가 모델이 아니라 캐시·스토리지 설계라는 것을 수치로 제시.",
+      "fresh": "AI타임스",
+      "date": "2026-12-22",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218757"
+    },
+    {
+      "t": "리플렉션, 839억 파라미터 사전학습 베이스 모델을 기업에 제공 — 신청 12월 21일 시작, 가중치는 2027년 초",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 70,
+      "d": "총 839억·활성 39억 MoE로 사전학습 연산 효율 약 2배, 생성 속도 30~50% 개선 주장. 자체 AI 연구조직과 학습 인프라를 갖춘 기업만 심사 대상이고 초기에는 별도 라이선스, 최종 버전은 아파치 2.0 같은 허용적 라이선스로 공개 예정.",
+      "fresh": "AI타임스",
+      "date": "2026-12-22",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218763"
+    },
+    {
+      "t": "메타 GSLM2 — 텍스트 없이 음성 600만 시간만으로 학습한 65억 파라미터 언어모델, 가중치 공개",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 64,
+      "d": "영어 대화 음성 600만 시간으로 학습해 단어 변별 80.7%·문법 72.9%·서사 이해 90.5%로 Moshi 상회. 12억 파라미터·6만 시간 축소판이 70억·7억 시간 Moshi 음성 전용판을 앞섬. 10월 논문, 12월 18일 가중치·학습코드·음성 인코더 공개(비상업용).",
+      "fresh": "AI타임스",
+      "date": "2026-12-22",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218756"
+    },
+    {
+      "t": "메타 '뮤즈 네트워크' 출시 — 개인 AI 에이전트끼리 연결해 일정·쇼핑 공동 작업",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "12월 21일 출시. 사용자가 메시지를 주고받지 않아도 에이전트끼리 일정을 맞추고 여행 계획·쇼핑 목록을 공유 편집. 연결 대상은 페이스북 친구·인스타 팔로워로 제한, 대화 실시간 열람 가능. 저커버그는 개인·기업 에이전트 간 직접 거래로 확장을 예고.",
+      "fresh": "AI타임스",
+      "date": "2026-12-22",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218760"
+    },
+    {
+      "t": "구글, 'AI 검색이 원문 클릭을 줄인다'고 인정한 클라우드 블로그 글 삭제 — \"편집상 실수\"",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 63,
+      "d": "12월 15일 게시글은 AI 검색이 검색엔진과 퍼블리셔의 25년 관계를 흔들고 원문 확인 클릭이 크게 줄었다고 기술. 구글은 AI 크롤러 사례를 과잉 일반화했고 검색 부문 공식 지침과 달라 삭제했다고 해명 — 클릭 수는 안정적이라는 리즈 리드 발언과 정면 충돌.",
+      "fresh": "AI타임스",
+      "date": "2026-12-22",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218755"
+    },
+    {
+      "t": "네이버 AI 에이전트 '버드(Bird)' 베타 공개 — 예약·가격 추적·연말정산 미리보기까지 대행",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "식당·미용실 예약, 가격 추적, 소비 분석, 항공권 알림, 자동차세 납부 등을 대화로 위임. 현재 무료 베타이며 일일 사용 한도가 오전 4시에 초기화되고 친구 초대 시 초기화 토큰 지급. 되돌릴 수 없는 행동은 사용자 확인 없이 실행하지 않는다고 명시, 사용 모델·이용자 수는 비공개.",
+      "fresh": "GeekNews",
+      "date": "2026-12-22",
+      "url": "https://ebird.ai/about/"
     }
   ],
   "learn": [
