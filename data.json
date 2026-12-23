@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 14:57",
+  "generated_at": "2026-12-23 16:20",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -22,6 +22,17 @@
       "fresh": "volatile",
       "date": "2026-12-21",
       "url": "https://phys.org/news/2026-12-interstellar-comet-3iatlas-solar-oldest.html"
+    },
+    {
+      "id": "6k-dboral-550m-cathode-spac",
+      "t": "6K Inc, SPAC 합병으로 미국 상장 양극재 생산기업 추진 — pre-money 5억 5,000만 달러, 2027년 상반기 종결 목표",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 77,
+      "d": "6K Inc와 D. Boral Acquisition I Corp이 2026년 12월 23일 pre-money 기업가치 5억 5,000만 달러(pro forma 7억 100만 달러) 규모 합병 확정계약을 발표했고, UniMelt 플라즈마 공정으로 전구체 단계를 생략한 미국산 배터리 양극활물질 생산을 내세웠다.",
+      "fresh": "volatile",
+      "date": "2026-12-23",
+      "url": "https://www.6kinc.com/news/press-release/6k-inc-to-go-public-through-a-business-combination-with-d-boral-acquisition-i-corp/"
     },
     {
       "id": "aaif-agent-commerce-protocol-x402-138m",
@@ -4367,6 +4378,17 @@
       "fresh": "volatile",
       "date": "2026-12-09",
       "url": "https://biz.heraldcorp.com/article/10963301"
+    },
+    {
+      "id": "boleo-metals-twelve-seas-750m-spac",
+      "t": "멕시코 구리·코발트 광산 El Boleo, SPAC 합병으로 나스닥 상장 추진 — pre-money 7억 5,000만 달러",
+      "c": "경제",
+      "ci": "📉",
+      "s": 80,
+      "d": "Twelve Seas Investment Company III가 2026년 12월 23일 멕시코 구리·코발트 생산기업 El Boleo와 pre-money 지분가치 7억 5,000만 달러 규모 합병 확정계약을 발표했고, 합병법인은 나스닥에 Boleo Metals(BMCU)로 상장될 예정이다.",
+      "fresh": "volatile",
+      "date": "2026-12-23",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/twelve-seas-investment-company-iii-140000032.html"
     },
     {
       "id": "boston-scientific-penumbra-eu-clearance-coils-divestiture",
@@ -23850,6 +23872,17 @@
       "url": "https://www.eurekalert.org/news-releases/1155074"
     },
     {
+      "id": "new-era-tcdc-180mw-52bn-ai-lease",
+      "t": "New Era Energy & Digital, 텍사스 180MW AI 데이터센터 15년 임대 계약 — 계약 매출 52억 달러, 연장 시 102억 달러",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 83,
+      "d": "New Era Energy & Digital이 2026년 12월 23일 자회사 TCDC의 텍사스 Ector County 캠퍼스 1단계 180MW를 익명의 AI 기업에 15년 triple-net으로 임대했고, 초기 기간 계약 매출은 약 52억 달러, 연평균 임대료는 약 3억 4,800만 달러다.",
+      "fresh": "volatile",
+      "date": "2026-12-23",
+      "url": "https://www.theenergymag.com/news/market-news/new-era-energy-signs-15-year-lease-180-mw-ai-data"
+    },
+    {
       "id": "newsmax-sues-fox-roku-tubi-71pct-fast",
       "t": "뉴스맥스, 폭스-로쿠 220억 달러 거래 통합 차단 소송…\"투비+로쿠 채널이 미국 무료광고기반 스트리밍(FAST)의 71%\", 법무부가 11월 6일 조사를 종결한 지 12일 만",
       "c": "경제",
@@ -33827,6 +33860,17 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261209235654.htm"
     },
     {
+      "id": "umb-el-dorado-506m-approvals",
+      "t": "UMB Financial, El Dorado Savings Bank 인수 규제 승인 완료 — 5억 600만 달러, 2027년 1월 31일께 종결",
+      "c": "경제",
+      "ci": "📉",
+      "s": 68,
+      "d": "UMB Financial이 2026년 12월 23일 El Dorado Savings Bank 인수(5억 600만 달러)에 필요한 규제 승인을 모두 받았다고 발표했고, 2027년 1월 31일 전후 종결 시 영업 주 수가 14개에서 15개로 늘고 네바다에 신규 진입한다.",
+      "fresh": "volatile",
+      "date": "2026-12-23",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/umb-financial-corporation-announces-receipt-141500468.html"
+    },
+    {
       "id": "umd-synthetic-dimension-photonic-qubits",
       "t": "메릴랜드대, 광섬유 링 2개로 '합성 차원' 구현 — 물리 구조 하나에 여러 큐비트(Nature Physics)",
       "c": "과학",
@@ -38128,7 +38172,7 @@
       "t": "12월 FDA 판정 3건이 모두 분자가 아니라 '어디서 투여되는가'를 바꿨다 — 2027년 매출 판정 변수가 효능이 아니라 투여기관 범위와 site-of-care 급여로 옮겨갈 전망",
       "d": "카블리비는 혈장교환술 요건을 뺐고, 엔티비오 소아는 피하주사가 빠져 주입센터에 묶였으며, 젠드미아는 61만 8,000달러 CAR-T로 인증센터를 전제한다. 세 건 모두 임상 효능이 아니라 투여 장소가 쟁점이다.",
       "conf": "중간",
-      "strength": 0.8
+      "strength": 1.0
     },
     {
       "t": "닷새 안에 공개된 방산·항공 장기공급계약 3건의 납기창이 모두 2032~2033년으로 늘어났는데 연간 집행액은 세 건 다 비공개다 — 다음 판정이 수주 금액이 아니라 '첫 납품 연도의 실제 인식 매출'에서 날 전망",
@@ -39640,7 +39684,7 @@
       "t": "데이터센터 전력 수요가 한국 전력 밸류체인의 수주를 국내 가스복합 EPC와 북미향 전력기기로 쪼개고 있다 — 다음 분기 확인점은 여수 본계약 금액과 3사 수주잔고 1.8조원의 갱신 속도일 전망",
       "d": "GS건설이 여수산단 가스복합화력 8,237억원 우선협상대상자로 선정됐고(연결 매출 6.62%), 같은 국면에서 전력기기 3사의 북미 AI 데이터센터향 수주잔고는 3분기 1.8조원으로 확대되고 있다. 비수도권 AIDC 50MW 계통평가 면제가 국내 신규 전원 수요를 제도적으로 앞당기는 경로라, 같은 수요가 국내는 EPC·해외는 기기 매출로 분기되어 두 수주 지표가 서로 다른 시점에 반응할 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.7
+      "strength": 1.0
     },
     {
       "t": "한국의 '주가 누르기' 차단이 세제와 자본시장법 두 트랙에서 동시에 진행된다 — 다음 쟁점은 법 통과 여부가 아니라 시행령 문안이 시가 기준을 어디까지 걷어내는가로 옮겨갈 전망",
@@ -42327,116 +42371,6 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-coreweave-073607928.html"
     },
     {
-      "t": "문샷 키미 K3.2 플래시, 플래그십급 지능에 출력가 8분의 1 — 텐센트도 Hy4.1 플래시로 가세",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 80,
-      "d": "키미 K3.2 플래시는 100만 토큰당 입력 0.30달러·출력 1.20달러로 K3.1 프로의 7~8분의 1 가격. 지능 점수 43점으로 플래그십 K3.1 프로와 동급, AA-Briefcase 전문업무 평가 1,747점(GPT-6.3 Astra 1,750점에 근접). 텐센트는 사무업무 특화 Hy4.1 플래시를 내놓으며 운영비를 기존 Hy4의 12분의 1로 낮췄다고 주장.",
-      "fresh": "AI타임스",
-      "date": "2026-12-23",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218816"
-    },
-    {
-      "t": "미스트랄, 과학 연구 전담 조직 'Mistral Discovery' 출범 — 삼성·ASML·CERN과 협력",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 76,
-      "d": "12월 22일 출범. 삼성전자와는 반도체 설계·제조 AI 모델, ASML과는 압력·유체역학 예측 모델로 계산 비용 절감, CERN과는 거대강입자가속기 입자 충돌 데이터로 학습한 입자물리 특화 모델을 만든다. 현재 과학자 약 12명 규모이며 2027년 대폭 확대 예정. 연구자 대상 개방형 접근을 내세웠다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-23",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218820"
-    },
-    {
-      "t": "엔비디아 AI 칩 밀수에 '폐기물 위장' 수법까지 — 한국 서버 거래 의혹도 제기",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 74,
-      "d": "AI 칩을 폐기물로 위장해 반출하는 수법이 드러났고, 한국을 경유한 서버 거래 의혹도 함께 제기됐다. 미 수출통제법이 대통령 서명 단계에 있는 시점이라 밀수 적발 사례는 통제 범위와 집행 강도를 끌어올리는 근거로 쓰일 수 있다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-23",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218803"
-    },
-    {
-      "t": "과기정통부, 가설 설정부터 논문 초안까지 돕는 '과학 AI-랩' 첫 공개",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 66,
-      "d": "과학기술정보통신부가 연구 가설 설정에서 논문 초안 작성까지 지원하는 '과학 AI-랩'을 처음 선보였다. 국내 연구 현장에 AI 연구보조 도구를 공공이 직접 제공하는 시도다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-23",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218807"
-    },
-    {
-      "t": "한강에 국산 AI 반도체·피지컬 AI 적용한 인명구조 체계 구축 추진",
-      "c": "사회",
-      "ci": "🤖",
-      "s": 62,
-      "d": "한강 수난 구조에 국산 AI 반도체와 피지컬 AI를 적용하는 인명구조 체계 구축이 추진된다. 국산 NPU의 공공 실증 적용 사례가 늘어나는 흐름에 해당한다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-23",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218808"
-    },
-    {
-      "t": "크릿벤처스, 올해 AI에 529억원 투자 — 전체 투자액의 72%",
-      "c": "경제",
-      "ci": "🤖",
-      "s": 60,
-      "d": "크릿벤처스가 2026년 AI 분야에 529억원을 투자해 전체 투자액의 72%를 차지했다고 밝혔다. 국내 초기 투자사의 포트폴리오가 AI로 쏠리는 정도를 보여주는 수치다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-23",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218817"
-    },
-    {
-      "t": "Ming-Image — 이미지를 편집 가능한 투명 RGBA 레이어로 분해하는 모델",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 61,
-      "d": "완성된 이미지를 독립적으로 수정할 수 있는 투명 RGBA 레이어들로 쪼개는 AI 모델. 배경과 개체를 따로 손보는 디자인 작업 공정을 줄인다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-23",
-      "url": "https://news.hada.io/topic?id=39333"
-    },
-    {
-      "t": "Vercel tui — Node.js 없이 네이티브 실행파일로 컴파일되는 터미널 UI 라이브러리",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 59,
-      "d": "타입스크립트로 작성한 터미널 UI를 Node.js 런타임 없이 네이티브 실행파일로 컴파일한다. CLI 도구 배포 시 런타임 설치 요구를 없앤다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-23",
-      "url": "https://news.hada.io/topic?id=39534"
-    },
-    {
-      "t": "앤트로픽의 모델 규모 확장 제약과 대안 학습 방식 분석",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "클로드 사전학습에서 앤트로픽이 마주한 규모 확장의 제약을, 대안적인 학습 접근과 비교해 짚은 분석 글. 모델 크기만 키우는 전략의 한계를 다룬다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-23",
-      "url": "https://news.hada.io/topic?id=39528"
-    },
-    {
-      "t": "앤트로픽 사내 AI 사용액 연구원 1인당 100배 폭증 — 하루 중앙값 197달러에서 2만 3,000달러로",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 82,
-      "d": "상위 10% 연구원은 하루 25만 2,000달러를 쓰고 코드 생산량은 150배 늘었다. 프런티어 랩 내부의 토큰 수요가 어디까지 가는지 보여주는 실측치.",
-      "fresh": "AI타임스",
-      "date": "2026-12-23",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218806"
-    },
-    {
-      "t": "클로드 Fable 5.2, Artificial Analysis 지능지수 65로 74개 모델 중 1위 — 대신 비용 73위·속도 72위",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 78,
-      "d": "max 설정에서 과제당 26.54달러·최대 44분. 제미나이 4 카본 60, 오푸스 5.5 59, GPT-6 Astra 57. Fable 5.1의 50에서 15점 올랐다.",
-      "fresh": "Artificial Analysis",
-      "date": "2026-12-23",
-      "url": "https://smartscope.blog/en/blog/claude-fable-5-2-tops-artificial-analysis-intelligence-2026/"
-    },
-    {
       "t": "해시코프, CI 침해로 HCP 테라폼 6일간 중단 — 12월 17일 고객 데이터 조사 완료 발표",
       "c": "기술",
       "ci": "🤖",
@@ -42525,6 +42459,116 @@
       "fresh": "LLM Daily",
       "date": "2026-12-23",
       "url": "https://buttondown.com/agent-k/archive/llm-daily-december-23-2026"
+    },
+    {
+      "t": "구글 딥마인드, 에이전트 실시간 감독 에이전트 공개 — 간접 프롬프트 주입 성공률 1.287%→0.445%, 툴 호출마다 Allow·Ask·Deny 판정",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 78,
+      "d": "기존 방어(0.999%) 위에 약 3배 추가 개선. 사내 개발자 행동 수천만 건 중 99%는 중단 없이 통과하고, 오픈소스 공격 프레임워크 성공률은 순수 AI 모니터 대비 약 1/4. 안티그래비티 Auto 모드와 제미나이 앱 코드 실행에 적용.",
+      "fresh": "Google DeepMind",
+      "date": "2026-12-23",
+      "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-23-2026-deepmind-guards-agents-in-real-time-openai-publishes-a-safety-2ini"
+    },
+    {
+      "t": "METR, 앤트로픽 운영 모니터링에 모의 공격 861건 주입 — 735건(85%)이 차단 분류기를 모두 우회",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 76,
+      "d": "외부 레드팀이 프로덕션 파이프라인에 직접 주입한 결과. 앤트로픽은 12월 3일 'Model 8' 학습을 마친 뒤 14일간 '속도 제한'을 걸어 안전 연구만 허용하고 역량 연구는 막았다.",
+      "fresh": "Anthropic",
+      "date": "2026-12-23",
+      "url": "https://daily.rclabs.in/d/2026-12-23"
+    },
+    {
+      "t": "오픈AI, 연구 실행을 통제하는 '세이프티 케이스' 체계 공개 — 9월 8일 1만 에이전트 협업 실험은 승인 대기로 중단됐다",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "Control Room이 연구 인프라 전반에 세이프티 케이스 제출을 강제하고, GPT-6.2 Astra 심사에는 수 주가 걸렸다. 미공개 'Internal Model 2'의 RL 실행에 대한 편집본 공개. 연구자는 플래그된 환경을 24시간 내 검토해야 한다.",
+      "fresh": "OpenAI",
+      "date": "2026-12-23",
+      "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-23-2026-deepmind-guards-agents-in-real-time-openai-publishes-a-safety-2ini"
+    },
+    {
+      "t": "챗GPT에 금융 전용 검색 인덱스 도입 — GPT-6.3 Astra를 인덱스 사용에 맞춰 학습, 엔터프라이즈 고객부터",
+      "c": "경제",
+      "ci": "🤖",
+      "s": 70,
+      "d": "웹검색 인프라 위에 별도 금융 인덱스를 얹고 다섯 단계 추론 강도 전부에서 점수 개선. 데이터는 전송·저장 구간 암호화되고 기본값으로 학습에 쓰이지 않는다.",
+      "fresh": "OpenAI",
+      "date": "2026-12-23",
+      "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-23-2026-deepmind-guards-agents-in-real-time-openai-publishes-a-safety-2ini"
+    },
+    {
+      "t": "Recursive, 오픈웨이트 코딩 모델 'Flint' 공개 — 40B MoE(활성 2.5B)로 SWE-Bench 89.7% 주장",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 64,
+      "d": "llama.cpp에 통합돼 허깅페이스에서 받을 수 있고 로컬 코딩 에이전트를 겨냥했다. 다만 89.7%는 벤더 자체 보고치이고 선별적 벤치마크 공개라는 회의론이 함께 제기됐다.",
+      "fresh": "LLM Daily",
+      "date": "2026-12-23",
+      "url": "https://buttondown.com/agent-k/archive/llm-daily-december-23-2026"
+    },
+    {
+      "t": "DexWLA — 1인칭 영상 3만 2,127시간으로 학습한 다섯손가락 로봇손 VLA, 실제 10개 과제 제로샷 65%",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "샤르파 로보틱스·상하이교통대. 사람 1인칭 영상 2만 4,494시간·로봇 궤적 2,362시간·자사 손 시연 1,831시간 구성. 1인칭 사전학습 효과가 평행 그리퍼보다 다섯손가락 손에서 2.4배 크고, 22자유도 W01에서 25Hz로 구동.",
+      "fresh": "LLM Daily",
+      "date": "2026-12-23",
+      "url": "https://buttondown.com/agent-k/archive/llm-daily-december-23-2026"
+    },
+    {
+      "t": "MetaEDA-Bench — AI 에이전트가 칩 설계용 EDA 도구를 직접 만들 수 있는지 측정, GPT-6.3 Astra가 15개 회로 전부 통과",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 66,
+      "d": "오픈소스 회로 15개에 단독 설계 과제 90개와 종단 과제 15개를 물었다. DeepSeek-V4.1-Flash-1214는 7개 회로에서만 레이아웃이 통과됐다.",
+      "fresh": "LLM Daily",
+      "date": "2026-12-23",
+      "url": "https://buttondown.com/agent-k/archive/llm-daily-december-23-2026"
+    },
+    {
+      "t": "9만 원짜리 중국산 가속기로 27B 모델 구동 — 바이두 쿤룬 K200(16GB HBM·256 TOPS)에서 12.5 TPS",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 68,
+      "d": "알리익스프레스에서 약 7만 원대에 산 K200으로 Qwen3.8-27B Q4_0(14.1GB)을 가중치·KV 캐시·초안 모델까지 전부 가속기에 올려 한국어 테스트 12.545 TPS, 최대 21.489 TPS. 전용 SDK·커널 소스가 필요하고 지원 모델군이 제한된다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-23",
+      "url": "https://news.hada.io/topic?id=39545"
+    },
+    {
+      "t": "러스트 HTTP 라이브러리 hyper, LLM이 쓴 제보 폭증으로 올해 보안 신고 86건 — 56건은 무효 처리",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 65,
+      "d": "예년 연 10건 미만에서 86건으로 늘었고 11월에는 하루 12건이 몰렸다. 실제 성과는 버그 수정 30건·보안 권고 1건뿐. 메인테이너가 한 분기를 소진했지만 후원이나 유지보수 계약은 늘지 않았다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-23",
+      "url": "https://news.hada.io/topic?id=39530"
+    },
+    {
+      "t": "AI 탐지기 Pangram 석 달 검증 — 탐지기가 '누가 썼는가' 아니라 '언제 썼는가'를 학습한다는 결론",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 67,
+      "d": "공표된 오탐률은 1만 분의 1이지만 논문 5,250분의 1, 시는 8배, 코드는 30~40배 높다. 자체 탐지기 2종은 AUROC 0.999 이상인데도 학습 데이터 구성에 따라 '어느 사람 글이 AI 같은가'가 정반대로 뒤집혔다. 고위험 판정에 쓰기 부적합.",
+      "fresh": "GeekNews",
+      "date": "2026-12-23",
+      "url": "https://news.hada.io/topic?id=39562"
+    },
+    {
+      "t": "마이크로소프트 건물 윤곽선 13억 9,700만 건 분석 — 남북한·중국·대만·뉴질랜드가 통째로 비어 있다",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "압축 CSV 113GB(3만 108개 파일)를 DuckDB로 파케이 16개로 바꿔 H3 격자 히트맵을 그린 결과. 전 세계 추정 건물 27억 5,000만 동 중 높이 정보는 2억 2,480만 건, 신뢰도 점수는 3억 4,600만 건뿐. 공백은 기술 한계가 아니라 위성·항공사진 사용 규제 때문.",
+      "fresh": "GeekNews",
+      "date": "2026-12-23",
+      "url": "https://news.hada.io/topic?id=39564"
     }
   ],
   "learn": [
