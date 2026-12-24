@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 16:41",
+  "generated_at": "2026-12-24 18:04",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -6897,6 +6897,17 @@
       "fresh": "volatile",
       "date": "2026-11-06",
       "url": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000060/q326exhibit991.htm"
+    },
+    {
+      "id": "cloudflare-tepd-disaggregation-ttft-519pct",
+      "t": "클라우드플레어 TEPD 분리 추론 — 첫 토큰 지연 51.9% 단축, 중복 인코딩 92.36% 제거",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 71,
+      "d": "클라우드플레어가 2026-12-23 멀티모달 LLM 추론을 토크나이즈·인코딩·프리필·디코드 네 단계로 쪼개 따로 확장하는 TEPD 구조를 공개했다. 운영 환경에서 p95 첫 토큰 지연이 10.31초에서 4.96초로 51.9% 줄고 동시요청 32건 기준 처리량이 4.2배였다.",
+      "fresh": "volatile",
+      "date": "2026-12-24",
+      "url": "https://blog.cloudflare.com/tepd-disaggregation/"
     },
     {
       "id": "cma-meta-whatsapp-interim-measures-rival-ai-agents",
@@ -14225,6 +14236,17 @@
       "url": "https://qz.com/house-passes-ai-chip-export-controls-trump-122126"
     },
     {
+      "id": "houthi-dec24-riyadh-yanbu-shedgum-strikes",
+      "t": "후티, 리야드 정유공장·얀부 증류탑·셰드검 가스플랜트 타격 주장 — 사우디는 탄도미사일 1발·드론 4기 요격 발표",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 64,
+      "d": "후티가 2026-12-24 리야드 10호 발전소와 리야드 정유공장, 얀부 정유공장 증류탑, 동부주 셰드검 가스플랜트 타격을 주장했다. 사우디 연합군은 리야드로 향한 탄도미사일 1발과 드론 4기를 요격했다고만 밝혔고 피해는 독립 확인되지 않았다.",
+      "fresh": "volatile",
+      "date": "2026-12-24",
+      "url": "https://thedefensepost.com/2026/12/24/houthis-strikes-saudi-refineries/"
+    },
+    {
       "id": "houthi-drone-faisaliah-tower-aramco-hq-warning",
       "t": "후티 드론, 리야드 파이살리야 타워 타격…11월 8일 이후 리야드 오피스 피해 최소 5번째, 아람코 본사도 예고 표적",
       "c": "국제",
@@ -14489,6 +14511,17 @@
       "url": "https://www.aljazeera.com/economy/2026/11/24/chinese-tech-giant-huawei-found-guilty-of-conspiracy-to-steal-trade-secrets"
     },
     {
+      "id": "huayou-andrada-322m-uis-tin-namibia",
+      "t": "화유코발트, 나미비아 주석·탄탈륨·리튬 안드라다 3억 2,200만 달러 인수 협상 — 프리미엄 70.3%",
+      "c": "경제",
+      "ci": "📉",
+      "s": 84,
+      "d": "중국 저장화유코발트 자회사가 런던 상장 안드라다 마이닝을 주당 9.28펜스·총 3억 2,200만 달러에 인수하는 협상을 2026-12-24 확인했다. 직전 종가 대비 프리미엄 70.3%이고 주가는 당일 47% 급등했으나, 확정 제안 기한은 1월 21일이고 중국 해외투자 승인 기한은 2027-06-18이다.",
+      "fresh": "volatile",
+      "date": "2026-12-24",
+      "url": "http://www.miningmx.com/2026-12-24-andrada-in-talks-over-322m-chinese-takeover/"
+    },
+    {
       "id": "humana-2028-adj-eps-42usd-target",
       "t": "휴매나, 2028년 조정 EPS 42달러 이상 목표 제시 — 컨센서스 상회",
       "c": "경제",
@@ -14740,6 +14773,17 @@
       "fresh": "volatile",
       "date": "2026-12-09",
       "url": "https://m.sedaily.com/article/20124203"
+    },
+    {
+      "id": "ibc-silver-pegasus-600m-spac-giganx",
+      "t": "인터내셔널 배터리 컴퍼니, 실버 페가수스 SPAC 합병으로 6억 달러 상장 — 0.5GWh에서 2GWh씩 늘리는 모듈형 기가팩토리",
+      "c": "경제",
+      "ci": "📉",
+      "s": 62,
+      "d": "인터내셔널 배터리 컴퍼니가 2026-12-23 실버 페가수스 어퀴지션과 6억 달러 규모 SPAC 합병에 합의해 2027년 중반 상장을 추진한다. 핵심은 0.5GWh에서 시작해 2GWh 단위로 증설하는 모듈형 생산 플랫폼 GigaNX다.",
+      "fresh": "volatile",
+      "date": "2026-12-24",
+      "url": "https://www.tradingview.com/news/seekingalpha:238e526e9094b:0-international-battery-company-to-go-public-in-600m-spac-deal/"
     },
     {
       "id": "ibm-consulting-h1b-sponsorship-end",
@@ -21969,6 +22013,17 @@
       "url": "https://www.nbcnews.com/health/health-care/judge-blocks-medically-frail-definition-medicaid-work-requirement-rule-rcna606397"
     },
     {
+      "id": "medicinova-combat-als-cafs-primary-miss",
+      "t": "메디시노바 이부딜라스트, 루게릭병 2b/3상 1차 평가변수 실패 — CAFS 평균은 위약이 더 좋았다",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 61,
+      "d": "메디시노바가 2026-12-23 ALS 환자 234명 대상 COMBAT-ALS 2b/3상 12개월 톱라인에서 1차 평가변수 CAFS를 충족하지 못했다고 발표했다. 평균은 위약 118.5 대 약물 112.6으로 위약이 앞섰고 중앙값은 반대였으나 둘 다 통계적으로 유의하지 않았다.",
+      "fresh": "volatile",
+      "date": "2026-12-24",
+      "url": "https://www.neurologylive.com/view/ibudilast-misses-primary-end-point-phase-2b-3-combat-als-trial"
+    },
+    {
       "id": "medicos-unidos-spain-doctors-strike-nov16-27",
       "t": "스페인 전국 의사 파업 11월 16~27일…신생 노조 메디코스 우니도스 주도, 11월 29일 총선으로 입법 중단",
       "c": "사회",
@@ -27544,6 +27599,17 @@
       "fresh": "volatile",
       "date": "2026-12-04",
       "url": "https://www.caixinglobal.com/2026-12-03/china-central-bank-chief-warns-ai-debt-risks-could-spill-across-borders-102511345.html"
+    },
+    {
+      "id": "penn-dvc-atlas-370k-glp1r-without-gfral",
+      "t": "펜실베이니아대, 사람 후뇌 37만 세포 지도 공개 — GLP-1 수용체는 있고 구역질 수용체 GFRAL은 없는 신경군 확인",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 71,
+      "d": "펜실베이니아대가 사람 등쪽미주복합체 세포 37만 개 이상의 전사체 지도를 Molecular Metabolism에 2026-12-24 게재했다. GLP-1 수용체 발현 신경군 중 일부는 구역질과 연관된 GDF15 수용체 GFRAL/RET를 발현하지 않아, 구역질 없는 비만치료제의 표적 후보가 특정됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-24",
+      "url": "https://medicalxpress.com/news/2026-12-brain-cell-obesity-drugs-nausea.html"
     },
     {
       "id": "penn-gpnmb-antibody-synuclein-spread",
@@ -38302,7 +38368,7 @@
       "t": "AI가 들어간 물리 제품의 관문이 사후 제재에서 '출시 전 인증·제조 사양'으로 옮겨갔다 — 다음 분기점은 성능 지표가 아니라 인증 취득 리드타임과 한국향 사양 분리 여부에서 날 전망",
       "d": "UL 솔루션즈가 12월 18일 LG전자 산업용 로봇 AI 소프트웨어를 UL 3115로 인증하며 물리적 위해가 아닌 'AI 행동' 자체를 처음 심사 대상으로 올렸고, 같은 날 개인정보위는 AI 스마트글래스 첫 가이드라인에서 표시등·임의조작 방지·주변인 블러를 제조 단계 요건으로 제시했다. 앞서 삼성전자 DS부문은 전 반도체 사업장의 스마트글래스 반입을 원칙 금지로 돌렸다. AI 탑재 하드웨어의 병목이 성능에서 출시 전 적합성 입증으로 옮겨가면, 다음 수치가 매출이 아니라 인증 취득 리드타임과 한국향 사양 분기에서 먼저 나타날 가능성을 전망한다.",
       "conf": "낮음~중간",
-      "strength": 0.7
+      "strength": 0.9
     },
     {
       "t": "머스크가 지목한 2027년 '수천억 달러' 부족은 수요가 아니라 가동 시점의 문제다 — 이미 계량된 10.8~15.1GW 지연이 운전자본 수요로 번역될 전망",
@@ -41206,7 +41272,7 @@
       "t": "베이루트가 '국가 권위 밖 무기의 시대는 끝났다'를 자국 의제로 선언한 주, 이란의 협상 레버가 핵·해협에서 대리세력까지 한 묶음으로 넓어질 전망",
       "d": "레바논 대통령 아운이 11월 21일 이스라엘 철군 요구와 헤즈볼라 무장해제를 같은 연설에서 동일한 무게로 꺼낸 시점에, 이란은 60% 농축우라늄 국외 이전을 거부하면서도 호르무즈 재개방은 '조건이 맞으면 어렵지 않다'며 거래 항목으로 내놓아, 이란의 세 레버가 하나의 패키지로 묶일 가능성을 전망한다.",
       "conf": "낮음~중간",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "LG가 광원을 3색에서 4색으로 늘리고 LED 크기를 33% 줄인 TV를 CES 2027에 내놓는 주에, 18µm 소자를 60초에 99.92% 수율로 배치하는 자기조립 결과가 같은 저장소에 두 번 기록됐다 — 프리미엄 디스플레이 경쟁의 병목이 광원 사양이 아니라 전사·조립 수율로 옮겨갈 전망",
@@ -42106,7 +42172,7 @@
       "t": "같은 저널에 이틀 간격으로 '가이드라인이 근거를 두지 않던 구간'의 1차 예방 수치 두 건이 실렸다 — 다음 판정이 효과 크기가 아니라 급여·가이드라인 하한선의 개정 여부에서 날 전망",
       "d": "Annals of Internal Medicine에 12월 22일 홍콩대의 18~39세 고위험군 1만 9,900명 스타틴 코호트(5년 ASCVD 1.53% 대 2.05%)가, 12월 23일 PREDIMED-Plus 6년 추적(2형 당뇨 9.5% 대 12.0%, 31% 감소)이 실렸다. 둘 다 기존 1차 예방 권고가 근거를 두지 않던 구간 — 스타틴 하한선 40세 아래와 '지중해식 식단 위에 칼로리 제한·운동만 더한 추가 효과' — 을 겨냥했고 저자가 각각 관찰연구·2차 평가변수라는 한계를 명시했다. 근거의 방향은 같고 강도는 약한 국면에서, 다음 논쟁이 효과 크기가 아니라 급여·가이드라인 하한선 개정 쪽에서 벌어질 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.6
+      "strength": 0.7
     },
     {
       "t": "사흘 사이 서로 다른 망원경 두 대가 '중원소가 거의 없는 가스'를 각각 잡았다 — 초기 우주 연구의 다음 경쟁 지점이 더 먼 천체 발견이 아니라 초기질량함수 측정으로 옮겨갈 전망",
@@ -42419,6 +42485,12 @@
       "d": "사우디 최고층 PIF 타워가 2026년 11월 19일과 24일 닷새 간격으로 두 차례 피격돼 두 번째에는 부상자 11명(외국 국적자 9명)이 나왔고, 후티의 영공 작전 선언과 메카권 경보가 같은 축에 쌓여, 비용이 원유 공급이 아니라 리야드 금융지구의 보험·주재원 운영 쪽에서 먼저 계상될 가능성을 전망한다.",
       "conf": "중간~낮음(0.58)",
       "strength": 1.0
+    },
+    {
+      "t": "같은 달에 로봇 숫자가 시연 영상에서 '개입률 9.5%'와 '성수기에만 43% 임시 증차'로 바뀌었다 — 다음 판정은 대수 발표가 아니라 개입률 곡선과 성수기 종료 후 반납 대수에서 날 전망",
+      "d": "DHL 서플라이체인이 연말 성수기를 앞두고 북미 로봇 대수를 43% '임시' 확대했고(누적 9,000대·피킹 15억 회), 페덱스는 덱스테리티 로봇으로 헤이거스타운 허브에서만 100만 상자 가까이 하역했다. 같은 달 보스턴다이내믹스는 아틀라스의 현대차 메타플랜트 부품 시퀀싱에서 성공률 98%와 함께 개입률 9.5%·20분당 1회라는 운영 지표를 공개했다. 로봇의 과금·평가 단위가 판매 대수에서 개입률과 피크 임대로 옮겨갈 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.6
     },
     {
       "t": "FTC가 10년에 걸쳐 완료된 마취과 롤업을 사후 해체하도록 명령안을 냈고 같은 달 사모 헬스케어 거래는 HSR을 깨끗하게 통과했다 — 다음 판정이 신규 거래 심사가 아니라 '완료된 플랫폼 구조'와 전국 단위 사전승인 의무에서 날 전망",
@@ -43767,66 +43839,6 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-coreweave-073607928.html"
     },
     {
-      "t": "Z.ai GLM-5.4 가중치 공개 — 7,540억 파라미터 루프 트랜스포머, 심사 기준 10억 달러로 하향",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 80,
-      "d": "중간 28개 레이어를 두 번 실행해 2조~3조 파라미터급 성능을 주장. 상업 배포 전 보안심사 의무가 연매출 100억 달러에서 10억 달러로 10분의 1이 됐다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-24",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218835"
-    },
-    {
-      "t": "클로드 오퍼스 5.6, 수학 평가 문제 약 50% 거부 — ArXivMath 55.10%로 전작보다 21%p 하락",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 76,
-      "d": "ETH 취리히 측정에서 MathArena 첫 25문제 중 10문제가 안전 필터에 막혔다. 앤트로픽은 세션 0.1% 미만이라면서도 연구를 막을 수 있다는 점을 인정했다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-24",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218838"
-    },
-    {
-      "t": "엔비디아 GEAR '슈퍼소닉' — 휴머노이드 이동·조작 통합, 탁자 집기 94%·바닥 집기 78%",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 69,
-      "d": "상위 과제 분해 레이어를 외부 모델로 교체할 수 있어 GPT-6 아스트라가 유니트리 G1을 7분 30초 제어했다. 오픈소스 공개 일정은 미발표.",
-      "fresh": "AI타임스",
-      "date": "2026-12-24",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218832"
-    },
-    {
-      "t": "앤트로픽, AI로 오픈소스 취약점 8만 5,000건 보고 — 25% 수정, API 비용 870만 달러",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "OSS Scanner가 594개 프로젝트에서 8만 5,077건을 보고해 2만 1,337건이 수정됐다. 클로드가 만든 수정 코드 성공률 85%, 개발자 작성분은 62%.",
-      "fresh": "AI타임스",
-      "date": "2026-12-24",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218850"
-    },
-    {
-      "t": "월드랩스 '마르텔' — 이미지 한 장으로 1분 만에 10m 3D 공간, 도시 규모까지 확장",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 64,
-      "d": "지속적 기하를 가진 명시적 3D를 직접 생성해 편집이 가능하다. 하루 뒤 나온 텐센트 Hy World 3는 전문가 평가 3.07/5점으로 아틀라스 2.67점을 앞섰다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-24",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218851"
-    },
-    {
-      "t": "NIA, 공공데이터 37만건을 AI 에이전트용 FAIR 체계로 개편 — 현 매칭률은 10~20%",
-      "c": "사회",
-      "ci": "🤖",
-      "s": 63,
-      "d": "2027년 1분기 가이드라인 개정안 발표 예정. PID 부여·부분 질의 API·한글 마크다운 변환을 담지만 예산 규모는 제시되지 않았다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-24",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218834"
-    },
-    {
       "t": "클라우드플레어, 프리필-디코드를 넘어 TEPD 분리로 오픈 웨이트 멀티모달 LLM 확장",
       "c": "기술",
       "ci": "🤖",
@@ -43965,6 +43977,66 @@
       "fresh": "GeekNews",
       "date": "2026-12-24",
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B"
+    },
+    {
+      "t": "WebsiteBench — AI 에이전트가 브라우저만 탐색해 웹사이트를 복원할 수 있는가, 추천 136표 1위",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 68,
+      "d": "에이전트가 사람처럼 브라우저를 눌러보며 사이트 구조를 파악하고 재구축하는 능력을 측정하는 벤치마크. 당일 Hugging Face Daily Papers 추천 1위(136표).",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-24",
+      "url": "https://huggingface.co/papers/2612.39766"
+    },
+    {
+      "t": "Learning What to Remember — 장기 에이전트용 '무엇을 저장할지' 전담 메모리 작성기",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 67,
+      "d": "컨텍스트에 전부 쌓는 대신 저장 대상을 고르는 모듈을 따로 두어 오래 도는 에이전트의 기억을 관리. 추천 125표로 당일 2위.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-24",
+      "url": "https://huggingface.co/papers/2612.37536"
+    },
+    {
+      "t": "Concentrated Gradients Amplify Forgetting — 지배방향 투영으로 멀티모달 연속학습 망각 억제",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 61,
+      "d": "기울기가 한 방향에 쏠릴수록 이전 학습을 더 빨리 잊는다는 진단 위에, 지배방향을 깎아내는 투영 기법으로 치명적 망각을 줄인다. 추천 60표.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-24",
+      "url": "https://huggingface.co/papers/2612.32044"
+    },
+    {
+      "t": "Agent-Venus — 성능과 안전을 함께 올리는 효율 에이전트 프론티어",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "에이전트의 능력 향상과 안전 제약을 상충이 아니라 동시 최적화 대상으로 놓고 배포 가능한 지점을 넓혔다는 주장. 추천 51표.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-24",
+      "url": "https://huggingface.co/papers/2612.39625"
+    },
+    {
+      "t": "EmbodiGrade — 실험실 기술이 실제 업무로 넘어가는지 재는 체화 일반화 벤치마크",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 59,
+      "d": "통제된 환경에서 익힌 로봇 기술이 현실 작업으로 전이되는지를 등급으로 측정. 휴머노이드 성능 주장의 과대평가를 걸러내는 쪽 도구. 추천 34표.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-24",
+      "url": "https://huggingface.co/papers/2612.34004"
+    },
+    {
+      "t": "LiveGeneBench — AI 에이전트의 '미래형' 인간 유전 발견·기전 해석 능력 평가",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "이미 알려진 답을 맞히는 대신, 아직 밝혀지지 않은 유전 연관을 예측하고 기전까지 설명하게 하는 전향적 평가 설계. 추천 29표.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-24",
+      "url": "https://huggingface.co/papers/2612.34691"
     }
   ],
   "learn": [
