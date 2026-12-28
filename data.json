@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28 07:40",
+  "generated_at": "2026-12-28 09:03",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -6833,6 +6833,17 @@
       "url": "https://cryptobriefing.com/china-industrial-profits-november-decline-stimulus/"
     },
     {
+      "id": "china-npc-comprehensive-ai-law-81-articles",
+      "t": "중국 전인대, AI 종합법 초안 1차 심의 착수 — 6장 81조, \"관건인공지능\" 특별 조항",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 77,
+      "d": "중국 전인대 상무위원회가 2026년 12월 28일 인공지능법 초안 1차 심의에 착수했다. 6개 장 81개 조문으로 기술 발전·산업 육성·안전 관리·국제협력·법적 책임을 포괄하며, 2022년 알고리즘 규정과 2023년 딥페이크·생성형 AI 규정 등 분산 규제를 단일 법체계로 흡수한다.",
+      "fresh": "volatile",
+      "date": "2026-12-28",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218940"
+    },
+    {
       "id": "china-oct-activity-miss-across-board",
       "t": "중국 10월 실물지표 전 항목 동반 하회…산업생산 4.8%·소매판매 0.4%, 투자 부진은 더 깊어졌다",
       "c": "경제",
@@ -7662,10 +7673,10 @@
       "t": "코인베이스, 입금 처리 버그로 회사 자금 도난 확인 — 온체인 추정 8천만 달러, 회사는 금액 비공개",
       "c": "경제",
       "ci": "📉",
-      "s": 74,
+      "s": 78,
       "d": "코인베이스가 12월 25일 입금 처리 버그를 악용당해 회사 보유 현금 일부를 도난당했다고 확인했다. 회사는 금액을 '소액'이라고만 밝혔고 온체인 분석가들은 약 8천만 달러로 추정한다. 고객 자산과 시스템 접근은 영향이 없었다고 밝혔다.",
       "fresh": "volatile",
-      "date": "2026-12-26",
+      "date": "2026-12-28",
       "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
     },
     {
@@ -25192,6 +25203,17 @@
       "url": "https://www.nature.com/articles/s43588-026-01058-x"
     },
     {
+      "id": "mohw-pa-nurse-training-notice-280h",
+      "t": "복지부, 진료지원전담간호사 교육과정 고시 제정·시행 — 총 280시간 이상, 임상경력 3년 요건",
+      "c": "사회",
+      "ci": "✊",
+      "s": 63,
+      "d": "보건복지부가 2026년 12월 28일 진료지원전담간호사 교육과정 고시를 제정·시행했다. 공통교육 80시간 이상과 임상실습 200시간 이상을 합쳐 총 280시간 이상 이수가 요구되며 대상은 임상경력 3년 이상 간호사다. 2026년 8월 기준 기존 수행자에게는 경과 조치가 적용된다.",
+      "fresh": "volatile",
+      "date": "2026-12-28",
+      "url": "https://www.newspim.com/news/view/20261228000827"
+    },
+    {
       "id": "mois-public-ai-census-397-agencies-1118-services",
       "t": "행안부 공공기관 AI 서비스 전수조사 — 397개 기관 1,118건, 78.2%가 최근 2년 내 도입",
       "c": "사회",
@@ -33992,6 +34014,17 @@
       "url": "https://arxivsignals.io/papers/2603.29152"
     },
     {
+      "id": "singapore-megaspeed-criminal-charge-576-servers",
+      "t": "싱가포르, 메가스피드 첫 형사기소 — 엔비디아 H800 서버 576대·1.6억 달러, 자금세탁법 적용",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 84,
+      "d": "싱가포르 경찰이 2026년 12월 28일 클라우드 기업 메가스피드를 엔비디아 H800 서버 576대(1억 6,184만 달러) 불법 이전 혐의로 형사기소했다. 미국 수출통제 위반이 아니라 싱가포르 자금세탁법을 적용했고 다음 공판은 2027년 2월 22일이다.",
+      "fresh": "volatile",
+      "date": "2026-12-28",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218941"
+    },
+    {
       "id": "sipri-top100-arms-766bn-record-2025",
       "t": "SIPRI 세계 100대 방산기업 2025년 매출 7,660억 달러 사상 최대 — 유럽 13% 급증, Anduril·Palantir 첫 진입",
       "c": "국제",
@@ -37105,6 +37138,17 @@
       "url": "https://www.aljazeera.com/news/2026/12/2/trump-administration-clears-syria-to-receive-military-assistance"
     },
     {
+      "id": "trump-taiwan-part-of-china-post-mofa-rebuke",
+      "t": "트럼프 \"칩은 거의 다 중국(대만!)에서 만든다\" — 대만 외교부 \"대만은 대만\", S.6088 비판 글에서 나온 표현",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 80,
+      "d": "트럼프 대통령이 2026년 12월 27일 S.6088 서명 거부를 밝힌 트루스소셜 글에서 \"거의 모든 칩은 중국(대만!)에서 만들어진다\"고 적었다. 대만 외교부는 \"대만은 대만\", \"대만산은 대만산\"이라며 중화민국과 중화인민공화국은 서로 예속 관계가 아니라고 반박했다.",
+      "fresh": "volatile",
+      "date": "2026-12-28",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-27/trump-calls-taiwan-part-of-china-in-social-media-post"
+    },
+    {
       "id": "trump-tremendous-tax-overseas-datacenters",
       "t": "트럼프, 해외 데이터센터 건설 미국 기업에 '막대한 세금' 위협…세율·시점·대상 기업 없음, 과세권은 의회",
       "c": "경제",
@@ -39072,6 +39116,17 @@
       "fresh": "volatile",
       "date": "2026-12-06",
       "url": "https://www.mt.co.kr/world/2026/08/07/2026080707090092028"
+    },
+    {
+      "id": "us-precision-strike-cuba-havana-shipyard",
+      "t": "미군, 쿠바 아바나항 해군조선소 정밀타격 — 트럼프 \"공격용 드론·미사일 프로그램 제거\", F-35 투입",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 92,
+      "d": "트럼프 대통령이 2026년 12월 28일 오전 미 남부사령부가 쿠바 아바나항의 군시설과 해군조선소를 정밀타격했다고 발표했다. 명분은 쿠바의 공격용 드론·미사일 프로그램 제거이며 헤그세스 국방장관이 F-35 투입을 확인했다. 수주간의 카리브해 전력 증강이 실제 타격으로 전환된 첫 사례다.",
+      "fresh": "volatile",
+      "date": "2026-12-28",
+      "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces"
     },
     {
       "id": "us-premarket-nov6-chip-rebound-dow-divergence",
@@ -46853,13 +46908,13 @@
       "t": "SK스퀘어는 티맵 81.5%를 골드만삭스에, 셸은 실리콘랜치 31%를 아폴로에, 오랑주는 데이터센터 5곳을 모리슨 50:50 JV에 넘겼다 — 다음 판정은 매각가가 아니라 '잔여지분의 연결 제외 시점과 재매각·IPO 경로 공시'에서 날 전망",
       "d": "2026년 12월 22~24일 전략적 소유주가 플랫폼 자산의 지분을 재무적 매수인에게 넘기는 거래가 세 건 겹쳤다. SK스퀘어는 FI 지분 21.7%를 먼저 되사 91.5%로 올린 뒤 81.5%를 골드만삭스에 약 6,000억원(100% 기준 기업가치 7,300억원)에 매각하고 10%만 남기며, 셸은 실리콘랜치 약 31%를 아폴로 운용 펀드에 14억 6,000만 달러 전액 현금으로 넘기고 완전히 이탈하고, 오랑주는 프랑스 데이터센터 5곳을 모리슨과 50:50 공동지배 JV로 묶어 30억 유로 증설 재원을 펀드 지분과 차입으로 옮긴다. 인수 주체가 사업 통합 능력이 없는 금융 주체라, 후속 판정이 매각가가 아니라 잔여지분의 연결 제외 시점과 재매각·IPO 경로 공시에서 날 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.7
+      "strength": 0.8
     },
     {
       "t": "연휴 휴전 두 구간과 포로 3,404명 교환 발표 이틀 뒤 사르마트 전투임무 배치 선언이 나왔다 — 다음 판정은 휴전 준수가 아니라 '12월 24~26일 구간이 추가되는지'에서 날 전망",
       "d": "12월 11일 트럼프-푸틴 통화로 12월 31일~1월 2일·1월 6일~1월 8일 연휴 휴전과 포로 3,404명 교환이 발표되고, 12월 13일 푸틴이 사르마트 ICBM 전투임무 배치를 선언했다. 전술적 중단과 전략무기 과시가 병행되는 구조로, 검증 가능한 다음 분기점은 검토 중인 성탄절 구간의 성사 여부로 보인다.",
       "conf": "중간",
-      "strength": 0.8
+      "strength": 0.9
     },
     {
       "t": "뇌졸중 2차예방은 1만 2,500명 3상에서 실패하고 발생률은 내려가는데 치명률은 올랐다 — 뇌졸중 관련 가치가 '예방 항응고'에서 '급성기 처치와 치명률'로 옮겨갈 전망",
@@ -47866,126 +47921,6 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-coreweave-073607928.html"
     },
     {
-      "t": "카카오모빌리티, 서울 자율주행 플랫폼 운영사 재선정 — 레벨4 대비",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 61,
-      "d": "카카오모빌리티가 서울시 자율주행 플랫폼 운영사로 다시 뽑혀 레벨4 상용화를 준비한다. 플랫폼 운영권은 호출·배차 데이터가 쌓이는 자리라 차량 제조보다 뒤에 오는 수익 단계를 선점하는 성격이다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-28",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218919"
-    },
-    {
-      "t": "구글이 꼽은 2026년 AI 활용 팁과 프롬프트 70가지",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "구글이 문서 작성부터 사진 편집까지 9개 분야에 걸쳐 올해 가장 많이 쓰인 AI 활용법 70가지를 정리해 공개했다. 공급사가 실제 사용 패턴을 근거로 추린 목록이라 초보자가 쓸 만한 프롬프트 출발점으로 쓸 수 있다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-28",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
-    },
-    {
-      "t": "서울대 연구팀이 클로드를 떠나는 이유 — 앤트로픽 연구 제한에 반발",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "앤트로픽이 모델에 건 연구 용도 제한에 반발해 서울대를 비롯한 연구진이 클로드 이탈('De-Claude')을 선언했다는 보도다. 연구용 접근 조건이 학계의 모델 선택을 가르기 시작했다는 신호다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-28",
-      "url": "https://indianexpress.com/article/explained/explained-ai/de-claude-backlash-anthropic-ai-research-restrictions-11018484/"
-    },
-    {
-      "t": "10년간 100만 달러 번 1인 개발자, 연 수입 30만→6.5만 달러로 떨어져 인디 해킹 접는다",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 57,
-      "d": "코리 주가 AI 경쟁으로 연 수입이 30만 달러에서 6만 5천 달러로 줄었다며 10년 만에 1인 개발 사업을 접는다고 밝혔다. 소형 SaaS의 가격 하단이 AI 대체재 때문에 무너지는 과정을 숫자로 보여주는 사례다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-28",
-      "url": "https://www.coryzue.com/writing/the-end-of-an-era/"
-    },
-    {
-      "t": "소프트웨어 공장이 내놓는 코드는 적어야 한다",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 54,
-      "d": "AI가 코드를 쏟아내는 환경일수록 최종 산출 코드량은 꼭 필요한 변경으로 줄여야 한다는 주장이다. 생산량이 아니라 유지보수 부담을 기준으로 에이전트 도입 성과를 재야 한다는 쪽에 근거를 준다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-28",
-      "url": "https://www.seangoedecke.com/software-factories-should-have-a-low-output-volume/"
-    },
-    {
-      "t": "AI 에이전트 시대, 연간 계약을 없앨 때다",
-      "c": "경제",
-      "ci": "🤖",
-      "s": 53,
-      "d": "SaaStr 창업자가 에이전트가 쓰는 만큼 과금되는 시대에는 B2B 표준 계약을 월 단위로 바꿔야 한다고 주장했다. SaaS 매출 인식과 이연수익 구조에 직접 닿는 논점이다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-28",
-      "url": "https://www.saastr.com/its-time-for-the-annual-contract-to-die-its-the-age-of-agents/"
-    },
-    {
-      "t": "캠프하이브 '콜메이트' 출시 — 사람 대신 AI가 전화를 받는 비서",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 49,
-      "d": "캠프하이브가 걸려온 전화를 AI가 받아 용건을 정리해 주는 서비스 '콜메이트'를 내놨다. 소상공인 부재중 응대처럼 좁은 용도에서 먼저 쓰일 가능성이 있다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-28",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218921"
-    },
-    {
-      "t": "오픈AI, 차세대 'Sol' 모델 파트너 조기 접근 개시",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 78,
-      "d": "오픈AI가 내부 코드명이 붙은 Sol 모델 변형들을 파트너에게 먼저 열어주고 API 가격도 갱신했다 — 차기 플래그십 출시가 임박했다는 신호.",
-      "fresh": "AI타임스",
-      "date": "2026-12-28",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218928"
-    },
-    {
-      "t": "미스트랄 코딩툴 'Vibe' 해킹 — 11월 샌드박스 무단 접근",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "제3자가 11월 Vibe 샌드박스 환경에 무단 접근해 소스코드와 대화 기록이 노출됐을 수 있다. 코딩 에이전트에 올린 코드가 곧 공격 대상이라는 사례.",
-      "fresh": "AI타임스",
-      "date": "2026-12-28",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218927"
-    },
-    {
-      "t": "인텔 D270 GPU, 초당 2,000토큰 추론 성능 제시",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 71,
-      "d": "인텔이 D270 GPU로 초당 2,000토큰 추론을 내세우며 엔비디아 지배 구도에 도전했다. 추론 전용 칩 경쟁이 가격 압박으로 넘어가는 국면.",
-      "fresh": "AI타임스",
-      "date": "2026-12-28",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218929"
-    },
-    {
-      "t": "앤스로픽, 데이터센터 주민 설득 담당에 연 29만5천 달러",
-      "c": "경제",
-      "ci": "🤖",
-      "s": 66,
-      "d": "앤스로픽이 데이터센터 건설을 놓고 지역 주민·지자체를 설득할 커뮤니티 담당자를 최대 연 29만5천 달러에 채용한다 — 전력·부지 인허가가 AI 확장의 병목이 됐다는 뜻.",
-      "fresh": "AI타임스",
-      "date": "2026-12-28",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218936"
-    },
-    {
-      "t": "중국 X-휴머노이드, 로봇이 로봇을 조립하는 라인 가동",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 64,
-      "d": "X-휴머노이드가 자사 휴머노이드 생산 라인에 정밀 조립을 수행하는 로봇을 투입했다. 휴머노이드 단가 하락의 선행 지표로 볼 만한 사례.",
-      "fresh": "AI타임스",
-      "date": "2026-12-28",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218934"
-    },
-    {
       "t": "테슬라 '탭 투 고' — 화면을 찍으면 차가 그곳으로 간다",
       "c": "기술",
       "ci": "🤖",
@@ -48064,6 +47999,126 @@
       "fresh": "GeekNews",
       "date": "2026-12-28",
       "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
+    },
+    {
+      "t": "싱가포르, 메가스피드 첫 형사기소 — 엔비디아 H800 서버 576대 불법 이전",
+      "c": "국제",
+      "ci": "🤖",
+      "s": 84,
+      "d": "싱가포르 경찰이 12/28 메가스피드를 H800 서버 576대(1억 6,184만 달러) 불법 이전 혐의로 기소했다. 미국 수출통제가 아니라 현지 자금세탁법을 적용한 점이 핵심.",
+      "fresh": "AI타임스",
+      "date": "2026-12-28",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218941"
+    },
+    {
+      "t": "중국, AI 종합법 제정 착수 — 6장 81조, '관건인공지능' 특별 조항",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 76,
+      "d": "전인대 상무위가 12/28 인공지능법 초안 1차 심의에 들어갔다. 알고리즘·딥페이크·생성형AI 규정을 위험 등급별 단일 법체계로 통합한다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-28",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218940"
+    },
+    {
+      "t": "노트북 구동 AI와 최첨단 모델 격차, 코딩·추론에서 5~7개월",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 70,
+      "d": "로컬에서 돌리는 소형 모델이 프런티어 모델을 5~7개월 시차로 따라잡는다는 분석. 온프레미스 전환 시점을 가늠할 숫자.",
+      "fresh": "AI타임스",
+      "date": "2026-12-28",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218937"
+    },
+    {
+      "t": "인텔, GPU 한 장으로 초당 2000토큰 처리 주장",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 68,
+      "d": "인텔이 단일 GPU 추론 처리량 2000토큰/초를 내세워 엔비디아 독주에 도전했다. 추론 전용 시장의 가격 압박 변수.",
+      "fresh": "AI타임스",
+      "date": "2026-12-28",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218929"
+    },
+    {
+      "t": "오픈 모델로 추가 학습 없이 실시간 PC 조작 — '스카이다이브'보다 빠른 반응",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 65,
+      "d": "파인튜닝 없이 공개 모델만으로 컴퓨터 조작 에이전트를 실시간 반응 속도로 구현했다는 보고. 폐쇄형 컴퓨터유즈 제품의 해자가 좁아지는 신호.",
+      "fresh": "AI타임스",
+      "date": "2026-12-28",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218939"
+    },
+    {
+      "t": "서울대 연구팀이 Claude를 떠나는 이유 — 오픈소스 활용 연구 제한 논란",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 63,
+      "d": "앤트로픽의 연구 목적 사용 제한 약관 때문에 학계 일부가 이탈한다는 보도. 모델 선택 시 라이선스 조항이 성능만큼 중요해졌다는 사례.",
+      "fresh": "GeekNews",
+      "date": "2026-12-28",
+      "url": "https://indianexpress.com/article/explained/explained-ai/de-claude-backlash-anthropic-ai-research-restrictions-11018484/"
+    },
+    {
+      "t": "NVIDIA NOCA — 터미널 하나로 여러 가상머신을 동시 조작하는 AI 에이전트",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "엔비디아가 다중 VM을 한 터미널에서 병렬 제어하는 에이전트를 공개했다. 에이전트 운영 환경을 샌드박스 단위로 쪼개는 방향.",
+      "fresh": "GeekNews",
+      "date": "2026-12-28",
+      "url": "https://github.com/NVIDIA/NOCA"
+    },
+    {
+      "t": "Molmo3-8B — 사진 속 물체까지 거리와 잡을 위치를 짚는 비전언어모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "AI2가 공개한 8B 비전언어모델로 거리 추정과 파지 지점 지시를 지원한다. 로봇 파지 파이프라인에 바로 붙일 수 있는 수준.",
+      "fresh": "Hugging Face",
+      "date": "2026-12-28",
+      "url": "https://huggingface.co/allenai/Molmo3-8B"
+    },
+    {
+      "t": "One Native MLLM — 스트리밍 공간추론과 복원을 한 모델로 통합",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "실시간 공간 추론과 3D 복원을 분리된 모듈 없이 단일 멀티모달 모델로 처리하는 연구. HF 데일리 1위(60표).",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-28",
+      "url": "https://huggingface.co/papers/2612.41456"
+    },
+    {
+      "t": "미스트랄, AI 코딩 도구 '바이브' 해킹 — 약 50일 뒤에야 이용자 통보",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "미스트랄의 코딩 도구가 침해당했는데 이용자 통보가 50일가량 지연됐다. AI 개발도구를 사내에 들일 때 사고 통보 조항을 봐야 한다는 사례.",
+      "fresh": "AI타임스",
+      "date": "2026-12-28",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218927"
+    },
+    {
+      "t": "Angle-Scheduled Muon — 암묵적 step decay를 명시적 스케줄로 대체",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 54,
+      "d": "Muon 옵티마이저의 학습률 감쇠를 각도 기반 명시 스케줄로 바꿔 학습 안정성을 높인 연구. HF 데일리 2위(38표).",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-28",
+      "url": "https://huggingface.co/papers/2612.34357"
+    },
+    {
+      "t": "로봇이 로봇 만든다 — 중국, 휴머노이드 생산라인에 로봇 투입",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 53,
+      "d": "중국 업체가 휴머노이드 조립 공정 자체를 로봇으로 돌리기 시작했다. 양산 단가 하락 속도를 가늠할 지표.",
+      "fresh": "AI타임스",
+      "date": "2026-12-28",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218934"
     }
   ],
   "learn": [
