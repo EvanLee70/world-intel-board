@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28 21:24",
+  "generated_at": "2026-12-28 22:44",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -9209,6 +9209,17 @@
       "url": "https://www.highereddive.com/news/dhs-4-year-cap-on-student-visa-stays-struck-down-by-federal-judge/874977/"
     },
     {
+      "id": "di-samsung-china-xian-210eok-inspection-equipment",
+      "t": "디아이, 삼성 중국 시안 법인에 210억 원 검사장비 공급 — 납기 2027년 6월 30일",
+      "c": "경제",
+      "ci": "📉",
+      "s": 80,
+      "d": "디아이가 12월 28일 Samsung (China) Semiconductor와 210억 원 규모 반도체 검사장비 공급계약을 공시했다. 2025년 연결 매출의 4.8%이며 공급지는 중국 시안, 계약기간은 2027년 6월 30일까지, 선급금 없이 납품 후 90%·검수 후 10% 지급 구조다.",
+      "fresh": "volatile",
+      "date": "2026-12-28",
+      "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=725605"
+    },
+    {
       "id": "diamondback-double-eagle-493bn-midland",
       "t": "다이아몬드백, Double Eagle 잔여 지분 49억 3,000만 달러 인수…미들랜드 17.6만 에이커, 12월 21일 종결 예정",
       "c": "경제",
@@ -13101,6 +13112,17 @@
       "fresh": "volatile",
       "date": "2026-12-15",
       "url": "https://www.cbci.co.kr/news/articleView.html?idxno=636003"
+    },
+    {
+      "id": "gigavis-japan-substrate-equipment-6856eok",
+      "t": "기가비스, 일본 기판 제조사에 68억 5,572만 원 검사·수리장비 공급 — 매출 대비 13.07%, 내용은 공개 유보",
+      "c": "경제",
+      "ci": "📉",
+      "s": 70,
+      "d": "기가비스가 12월 28일 일본 반도체 기판 제조사와 68억 5,572만 원(8억 3,150만 엔) 규모 기판 검사·수리장비 공급계약을 공시했다. 최근 매출 524억 원의 13.07%이며 계약기간은 2027년 11월 30일까지인데, 상대방 비밀유지 요청으로 주요 계약내용은 공개 유보됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-28",
+      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=503253"
     },
     {
       "id": "gilead-merck-isl-len-fda-pdufa-20270725",
@@ -25819,6 +25841,17 @@
       "url": "https://theinference.org/article/the-same-day-morgan-stanley-called-the-ai-debt-peak-it-wrote-600-million-into-ai-data-centers"
     },
     {
+      "id": "msit-2027-ai-compute-387bn-6000-gpu",
+      "t": "과기정통부 2027년 AI 컴퓨팅 자원 3,870억 원 — GPU 약 6,000장 임차, 공급사 몫 3,845억 원",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 85,
+      "d": "과기정통부와 NIPA가 2027년 AI 컴퓨팅 자원 운영기관 모집을 공고해 3,870억 원으로 GPU 약 6,000장을 임차 공급한다. 이 중 약 3,845억 원이 GPU 공급사에 가고 운영기관 관리비는 최대 25억 원이며, 신청은 2027년 1월 14~25일이다.",
+      "fresh": "volatile",
+      "date": "2026-12-28",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218924"
+    },
+    {
       "id": "msit-ai-framework-act-four-role-duties",
       "t": "과기정통부 AI 기본법 개선안 — 책임 주체를 4갈래로 쪼개고 '운영자' 신설",
       "c": "기술",
@@ -28864,6 +28897,17 @@
       "fresh": "volatile",
       "date": "2026-12-15",
       "url": "https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/"
+    },
+    {
+      "id": "openai-bsd-conjecture-strong-form-abelian-varieties",
+      "t": "오픈AI, BSD 추측 '강한 형태'까지 증명 주장 — 논문 8편·Lean 코드 공개, 검사 88건 중 70건 통과",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 72,
+      "d": "오픈AI가 비공개 내부 모델로 밀레니엄 난제 BSD 추측의 강한 형태와 아벨 다양체 확장까지 증명했다고 주장하며 논문 8편과 Lean 코드를 공개했다. MIT 서덜랜드의 독립 검사는 12월 27일 기준 88건 중 70건 통과, Shoal은 핵심 정리 3건을 형식 검증했다.",
+      "fresh": "volatile",
+      "date": "2026-12-28",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218912"
     },
     {
       "id": "openai-bsd-rank-conjecture-lean-209m",
@@ -41549,6 +41593,17 @@
       "url": "https://www.pravda.com.ua/eng/news/2026/12/01/8065436/"
     },
     {
+      "id": "zelensky-70-missile-warning-newyear-truce",
+      "t": "젤렌스키, 러시아 미사일 70발 규모 인프라 타격 48시간 내 준비 경고 — 신년 휴전 12월 30일 개시 직전",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 73,
+      "d": "젤렌스키가 12월 28일 러시아가 미사일 약 70발로 에너지·상수도·교통 인프라를 48시간 내 타격할 준비를 하고 있다고 경고했다. 신년 휴전은 12월 30일 오후 11시 1분(키이우)부터 1월 1일까지 예정돼 있으며, 패트리엇용 PAC-2·PAC-3와 NASAMS 미사일 인도가 지연되고 있다.",
+      "fresh": "volatile",
+      "date": "2026-12-28",
+      "url": "https://www.kyivpost.com/post/94113"
+    },
+    {
       "id": "zelensky-berlin-germany-winter-package",
       "t": "젤렌스키 베를린 방문, 독일 겨울지원 패키지 확약…PAC-2·PAC-3·IRIS-T 추가 인도, 2027년 116억 유로 표결 대기",
       "c": "국제",
@@ -43246,6 +43301,12 @@
       "t": "미국의 대쿠바 압박 수단이 11월 제3국 협력 사유 제재에서 12월 관타나모 상륙훈련·해병 증파·작전계획 재검토로 바뀌었다 — 다음 신호가 추가 제재가 아니라 병력 규모 공시에서 날 전망",
       "d": "미 국무부가 2026-11-05 쿠바 관련 사유로 중국전자수출입총공사(CEIEC)와 베이징 H&C 테크놀로지스를 제재하고 중국 상무부가 11월 7일 반발한 데 이어, 미 남부사령부가 2026-12-22 관타나모 인근 해상·상륙 훈련을 공식 확인하고 해병 약 200명 추가 이동으로 상주 병력이 약 3,000명이 됐으며 국방부 고위 관계자들이 쿠바 대상 군사 작전계획 재검토 회의를 열었다. 압박 수단의 축이 금융 제재에서 군사 태세로 옮겨가 다음 판정이 병력·전개 공시에서 날 가능성을 전망한다.",
       "conf": "낮음",
+      "strength": 1.0
+    },
+    {
+      "t": "쿠바 단교의 청구서가 제재가 아니라 '추방항공편·영공'으로 넘어갈 가능성",
+      "d": "쿠바가 아바나 공습 직후 미국과 단교하며 추방항공편을 끊고 트리니다드토바고는 영사관계만 남긴 채 외교관을 뺐다. 압박 수단이 제재에서 물리적 통로(추방·영공·항로)로 옮겨가면서 비용이 쿠바가 아니라 미국 이민집행과 카리브 노선 쪽에 먼저 쌓일 가능성이 있다.",
+      "conf": "중간",
       "strength": 1.0
     },
     {
@@ -48447,86 +48508,6 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-coreweave-073607928.html"
     },
     {
-      "t": "앤트로픽, 데이터센터 지역사회 담당자에 최대 65만 달러 제시",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 52,
-      "d": "데이터센터 인근 주민 설득·민원 대응을 전담하는 직무에 최대 65만 달러 연봉을 걸었다. 전력·용지 확보의 병목이 기술이 아니라 지역 수용성이라는 점을 인건비로 보여주는 신호.",
-      "fresh": "AI타임스",
-      "date": "2026-12-28",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218936"
-    },
-    {
-      "t": "정부 AI 총괄, '모두의 AI'는 접근성 정책이라고 해명",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 50,
-      "d": "정책의 초점이 모델 개발 지원이 아니라 국민 접근성 확대에 있다고 선을 그었다. 국내 AI 예산이 인프라·모델 쪽으로 흐를지 서비스 보급 쪽으로 흐를지 가늠할 재료.",
-      "fresh": "AI타임스",
-      "date": "2026-12-28",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218938"
-    },
-    {
-      "t": "UniVA-Skill — 영상 제작 공정을 통째로 자동화하는 에이전트 하네스",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 54,
-      "d": "기획부터 편집까지 영상 제작 워크플로를 에이전트가 단계별로 수행하도록 묶은 풀스택 구조. 콘텐츠 제작 외주의 단가 구조를 건드리는 쪽의 연구.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-28",
-      "url": "https://huggingface.co/papers/2612.37753"
-    },
-    {
-      "t": "TRACER — 양자화된 인과 세계모델의 시간 응답 오차를 보정",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 50,
-      "d": "모델을 경량화하면서 생기는 시간축 예측 오차를 보정하는 기법. 로봇·시뮬레이션용 세계모델을 작은 하드웨어에 올릴 때의 정확도 손실을 줄이는 방향.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-28",
-      "url": "https://huggingface.co/papers/2612.35525"
-    },
-    {
-      "t": "TinyASR — 30MB 언어팩으로 웹·모바일에서 실시간 받아쓰기",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 55,
-      "d": "언어팩 하나가 30메가 수준이라 브라우저와 휴대폰에서 서버 없이 음성 인식이 돌아간다. 음성 API 비용과 녹취 데이터 외부 전송을 동시에 없애는 선택지.",
-      "fresh": "GeekNews",
-      "date": "2026-12-28",
-      "url": "https://news.hada.io/topic?id=39826"
-    },
-    {
-      "t": "Anarlog — 회의봇을 초대하지 않고 쓰는 오픈소스 AI 회의록",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 52,
-      "d": "회의에 참석자로 봇을 넣지 않고 로컬에서 녹취·요약을 처리한다. 외부 서비스에 회의 내용을 올리지 못하는 조직에서 바로 검토할 만한 구성.",
-      "fresh": "GeekNews",
-      "date": "2026-12-28",
-      "url": "https://news.hada.io/topic?id=39823"
-    },
-    {
-      "t": "Dust 9B — 이미지를 보고 3D 모델링 코드를 생성하는 모델",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 50,
-      "d": "메시를 직접 뽑는 대신 수정 가능한 모델링 코드를 만들어낸다. 결과물을 사람이 손볼 수 있다는 점에서 제조·설계 쪽 활용 가능성이 갈린다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-28",
-      "url": "https://news.hada.io/topic?id=39709"
-    },
-    {
-      "t": "중국 개발자들, 앤트로픽에 집단 반격…'클로드 금지' 라이선스 잇따라",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 66,
-      "d": "중국 오픈소스 개발자들이 자기 코드 라이선스에 클로드 사용 금지 조항을 넣기 시작했다. 모델 제공사가 학습 데이터 공급원인 오픈소스 커뮤니티와 등지는 비용이 라이선스 형태로 드러난 사례.",
-      "fresh": "AI타임스",
-      "date": "2026-12-28",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218909"
-    },
-    {
       "t": "중국, AI 종합법 제정 착수…산업 육성과 안전 규제를 한 법에 통합",
       "c": "기술",
       "ci": "🤖",
@@ -48645,6 +48626,86 @@
       "fresh": "GeekNews",
       "date": "2026-12-28",
       "url": "https://news.hada.io/topic?id=39808"
+    },
+    {
+      "t": "오픈AI, BSD 추측 '강한 형태'까지 증명 주장 — Lean 검사 88건 중 70건 통과",
+      "c": "과학",
+      "ci": "🤖",
+      "s": 70,
+      "d": "비공개 내부 모델로 논문 8편과 Lean 코드 공개. 12월 19일 계수 부분은 검사 48건 전부 통과했으나, 아벨 다양체로 범위를 넓힌 새 증명은 12월 27일 기준 70/88에 머물렀다. 클레이연구소는 사람 검증에 '상당한 시간'이 더 필요하다고 밝혔다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-28",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218912"
+    },
+    {
+      "t": "과기정통부, 2027년 AI 컴퓨팅에 3,870억 원 — GPU 6,000장 임차, 99.4%가 공급사 몫",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 84,
+      "d": "NIPA 운영기관 모집 공고. 3,870억 원 중 약 3,845억 원이 GPU 공급사로 가고 운영기관 관리비는 최대 25억 원이다. 신청은 2027년 1월 14~25일, 사업기간은 2027년 12월 31일까지. GPU 모델명·제조사는 미명시.",
+      "fresh": "AI타임스",
+      "date": "2026-12-28",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218924"
+    },
+    {
+      "t": "스트리머가 클로드로 미출시 인디게임을 20분 만에 복제 — 개발자 반발",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "한 스트리머가 인디 개발자의 미공개 게임을 20분 만에 재현해 지적재산권 보호 논란이 커졌다. 코드가 아니라 '공개된 플레이 영상만으로 제품이 복제되는 시간'이 쟁점이다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-28",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218932"
+    },
+    {
+      "t": "One Native MLLM — 스트리밍 공간 추론과 3D 복원을 한 모델로 통합",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "영상 스트림을 받으면서 공간 이해와 장면 복원을 동시에 수행하는 단일 멀티모달 모델. 별도 복원 파이프라인을 붙이지 않는 구조라 로봇·AR 쪽 지연 예산이 줄어든다. 허깅페이스 데일리 1위, 추천 84.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-28",
+      "url": "https://huggingface.co/papers/2612.41456"
+    },
+    {
+      "t": "Angle-Scheduled Muon — Muon 옵티마이저의 암묵적 스텝 감쇠를 명시 스케줄로 교체",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "학습률이 각도 변화에 따라 암묵적으로 줄어드는 현상을 명시적 스케줄로 대체해 대형 학습의 재현성을 높인다. 추천 52. 학습 비용 구조에 직접 영향을 주는 계열.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-28",
+      "url": "https://huggingface.co/papers/2612.34357"
+    },
+    {
+      "t": "Speak, Plan, Switch — 사용자 의도가 도중에 바뀌는 상황의 에이전트 벤치마크",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "지시가 중간에 변경될 때 계획을 갈아타는 능력을 재는 벤치마크와 상호작용 하네스. 고정 과제 벤치마크가 가리지 못하던 실패 유형을 드러낸다. 추천 30.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-28",
+      "url": "https://huggingface.co/papers/2612.37610"
+    },
+    {
+      "t": "NumericBridge — GPU와 NPU 스택 사이 수치 불일치를 대규모로 보정",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 59,
+      "d": "같은 모델을 GPU와 NPU에서 돌릴 때 생기는 수치 차이를 맞추는 기법. 국산 NPU 전환이나 이기종 추론 배치에서 '정확도가 바뀐다'는 장벽을 낮추는 쪽. 추천 14.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-28",
+      "url": "https://huggingface.co/papers/2612.41334"
+    },
+    {
+      "t": "Basil 1B — 자원 효율 학습으로 만든 추론형 확산 언어모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 55,
+      "d": "자기회귀 대신 확산 방식으로 추론 능력을 학습시킨 1B급 모델. 적은 학습 자원으로 추론 성능을 내려는 시도라 소형 로컬 모델 경로의 참고 사례. 추천 10.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-28",
+      "url": "https://huggingface.co/papers/2612.37545"
     }
   ],
   "learn": [
