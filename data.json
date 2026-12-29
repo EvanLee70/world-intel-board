@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 14:19",
+  "generated_at": "2026-12-29 15:42",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -6382,6 +6382,17 @@
       "url": "https://www.news.cn/tech/20261206/69daaffc99bc4f55b556b337cf8d9506/c.html"
     },
     {
+      "id": "china-2027-tariff-936-provisional-lcd-glass-restored",
+      "t": "중국 2027년 관세조정안 — 잠정세율 936개 품목, LCD유리기판·고속니들펀칭기는 MFN 복귀, 나트륨이온전지 세번 신설",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 91,
+      "d": "국무원 관세세칙위원회가 2026년 12월 28일 2027년 관세조정안을 공고해 1월 1일부터 936개 품목에 MFN보다 낮은 잠정세율을 적용하고, LCD유리기판 등은 자급 충분을 이유로 잠정세율을 폐지해 MFN으로 되돌린다.",
+      "fresh": "volatile",
+      "date": "2026-12-29",
+      "url": "http://www.bjreview.com.cn/Latest_Headlines/202612/t20261229_800454907.html"
+    },
+    {
       "id": "china-2030-elderly-childcare-targets-ndrc",
       "t": "중국, 2030년까지 요양·보육 시설 목표 제시…요양기관 간병침대 비중 73%·공공요양원 2,000곳 리모델링",
       "c": "사회",
@@ -8272,6 +8283,17 @@
       "fresh": "volatile",
       "date": "2026-12-22",
       "url": "https://www.fnnews.com/news/202612220620327295"
+    },
+    {
+      "id": "counterpoint-asic-hbm-bit-demand-35x-2028",
+      "t": "카운터포인트, AI ASIC용 HBM 비트 수요 2028년까지 2024년 대비 35배 전망 — 경쟁축이 속도에서 단당 용량으로",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 83,
+      "d": "카운터포인트리서치가 2026년 12월 29일 AI 서버용 주문형 반도체(ASIC)에 탑재되는 HBM 비트 수요가 2028년까지 2024년 대비 약 35배 늘 것으로 전망했다. HBM4E 12단 48GB, 삼성 16단 64GB로 용량 경쟁이 전환된다는 분석이다.",
+      "fresh": "volatile",
+      "date": "2026-12-29",
+      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=908487"
     },
     {
       "id": "coupang-cfs-severance-acquittal",
@@ -19241,6 +19263,17 @@
       "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/25/2026122550078.html"
     },
     {
+      "id": "kcs-trade-finance-crime-4666bn-22cases",
+      "t": "관세청, 무역기반 재정·금융범죄 22건 4,666억원 적발 — 300원 반도체칩 수출가 수백 배 부풀려 코스닥 부정상장",
+      "c": "사회",
+      "ci": "✊",
+      "s": 71,
+      "d": "관세청이 2026년 12월 29일 무역기반 재정·금융범죄 22건 4,666억원을 적발했다고 밝혔다. 개당 300원 반도체칩의 수출가격을 수백 배 부풀려 코스닥에 부정 상장하고 투자금 58억원·무역금융 91억원을 챙긴 업체가 포함됐다.",
+      "fresh": "volatile",
+      "date": "2026-12-29",
+      "url": "https://www.newspim.com/news/view/20261229000938"
+    },
+    {
       "id": "kctech-skhynix-6989bn-equipment-contract",
       "t": "케이씨텍, SK하이닉스에 698억9551만원 세정장비 공급 — 12월 9일 211억과 합쳐 누적 910억원",
       "c": "경제",
@@ -23344,6 +23377,17 @@
       "url": "https://news.liverpool.ac.uk/2026/11/03/university-of-liverpool-detector-helps-scientists-uncover-evidence-of-rarest-particle-decay-after-42-year-search/"
     },
     {
+      "id": "liberty-global-wyre-ardian-711m-eur",
+      "t": "리버티글로벌, 벨기에 망 인프라 와이어 56.8% 아르디안에 7.11억 유로 매각 — 지고 분사 전 디레버리징",
+      "c": "경제",
+      "ci": "📉",
+      "s": 84,
+      "d": "리버티글로벌이 2026년 12월 29일 벨기에 네트워크 인프라 회사 와이어의 56.8% 지분을 아르디안에 7억 1,100만 유로에 매각하기로 합의했다. 2027년 2분기 지고그룹 분사·상장을 앞둔 부채 축소 거래다.",
+      "fresh": "volatile",
+      "date": "2026-12-29",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3427977/34554/en/liberty-global-announces-sale-of-stake-in-wyre.html"
+    },
+    {
       "id": "libya-east-govt-un-complaint-benghazi-ship-attacks",
       "t": "리비아 동부정부, 벵가지 선박 피격 국제조사 요구 유엔 서한 제출",
       "c": "국제",
@@ -23375,6 +23419,17 @@
       "fresh": "volatile",
       "date": "2026-12-25",
       "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure"
+    },
+    {
+      "id": "lifezone-tembo-nickel-831m-lygend",
+      "t": "라이프존메탈스, 탄자니아 카방가 니켈 84% 지분 중국 리젠드에 8.31억 달러 매각 합의 — 60일 독점협상",
+      "c": "경제",
+      "ci": "📉",
+      "s": 81,
+      "d": "라이프존메탈스가 2026년 12월 29일 자회사 카방가니켈을 통해 템보니켈 지분 전량(84%)을 중국 리젠드에 8억 3,100만 달러에 매각하는 독점 양해각서를 체결했다. 60일 독점협상 기간이 같은 날 시작됐고 탄자니아·홍콩·중국 승인이 남았다.",
+      "fresh": "volatile",
+      "date": "2026-12-29",
+      "url": "https://mining.com/web/lifezone-to-exit-tanzania-nickel-project-in-831-million-sale-to-chinas-lygend"
     },
     {
       "id": "lig-da-dec-orders-11265bn-26pct",
@@ -31383,6 +31438,17 @@
       "fresh": "volatile",
       "date": "2026-12-23",
       "url": "https://www.raskmedia.com.au/2026/12/21/pro-medicus-asxpme-share-price-in-focus-on-288-million-us-contract/"
+    },
+    {
+      "id": "prx-spin-space-group-283-materials-80pct",
+      "t": "도쿄도립대, 스핀공간군 2단계 알고리즘으로 자성구조 예측 — 283개 물질 중 약 80% 실험값 재현(PRX)",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 55,
+      "d": "도쿄도립대 노모토 다쿠야 연구팀이 2026년 12월 28일 피지컬 리뷰 X에 스핀공간군 기반 2단계 알고리즘을 발표해, 283개 물질 중 약 80%에서 실험으로 관측된 자성구조를 재현했다. 반강자성 스핀트로닉스 소재의 고속 탐색을 겨냥한다.",
+      "fresh": "volatile",
+      "date": "2026-12-29",
+      "url": "https://phys.org/news/2026-12-scientists-magnetic-materials-spintronics.html"
     },
     {
       "id": "psi-anthropic-aaronson-ambainis-quantum-proof",
@@ -43835,6 +43901,12 @@
       "strength": 0.8
     },
     {
+      "t": "경영권 가격이 프리미엄 총액에서 '월 단위 지연 요금'으로 쪼개졌다 — 다음 판정이 인수가 3달러 차이가 아니라 2027년 1~3월의 날짜 세 개에서 날 전망",
+      "d": "유나이티드헬스가 서저리 파트너스에 제시한 주당 28.00달러에 2027년 3월 1일부터 월 0.20달러·상한 2.00달러의 틱킹피가 붙어 반독점 심사 지연이 최대 10개월치로 선가격화됐고, 같은 날 창원기전은 엘티씨 지분 2,000억원을 계약금 200억·잔금 1,800억(종결 2027-02-05)으로 쪼개 지배권 이전일을 지급일에 묶었다. 지배권 거래의 다음 판정이 가격 재협상이 아니라 주총일·잔금일·틱킹피 기산일이라는 날짜에서 날 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.7
+    },
+    {
       "t": "수출통제 심사 지점이 '제3국 우회'에서 '대만 내 출하 단계'로 올라왔다 — 다음 판정은 벌금이나 제재가 아니라 엔비디아의 매출 인식 수정 여부와 대만 ODM 출하 일정에서 날 전망",
       "d": "엔비디아가 10-Q 지연 신고서에서 대만 내 통제품목 선적의 미국법 준수를 재검토 중이며 회계·재무보고·내부통제 영향까지 따진다고 공시한 같은 주에, 대만 경제부는 미-대만 상호무역협정 약속을 근거로 선단 칩 수출통제 확대 협의에 들어갔고 싱가포르·말레이시아는 집행 대행을 거부했다. 통제가 우회 경로 단속에서 생산지 출하 심사로 옮겨가면 비용이 과징금보다 출하 일정과 매출 인식 쪽에서 먼저 나타날 가능성을 전망한다.",
       "conf": "중간(0.70)",
@@ -46934,7 +47006,7 @@
       "t": "해상풍력 체인에서 같은 주에 진도를 낸 세 건이 전부 터빈이 아니라 케이블·계통 쪽이었다 — 다음 판정이 발전용량(GW)이 아니라 '설치·시공 범위를 누가 쥐는가'에서 날 전망",
       "d": "대한전선이 완도금일 해상풍력 해저케이블 LOA 5,980억원을 자재 납품이 아닌 설치·시공 포함 범위로 받았고, 세계 최대 혼시3(2.9GW)는 터빈이 아니라 어레이 케이블 500km·HVDC 4기로 첫 송전을 냈으며, 넥상스는 케이블사 비아카블 인수 자금조달을 재설계했다. 해상풍력 투자 판단의 단위가 발전용량에서 송전·시공 범위로 옮겨갈 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.8
+      "strength": 0.9
     },
     {
       "t": "이란 석유 수입이 이달 말 0으로 간다는 전망과 같은 주에 OFAC는 가용 선복이 0인 선박만 골라 SDN 63건을 해제하고 중국계 컨소시엄은 나이지리아 정유 자산 기술지분에 서명했다 — 다음 판정은 신규 지정이 아니라 명단 운용과 다운스트림 소유권에서 날 전망",
@@ -49279,116 +49351,6 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-coreweave-073607928.html"
     },
     {
-      "t": "비대칭 셀프플레이로 학습한 실시간 컴퓨터 사용 에이전트",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 66,
-      "d": "에이전트가 서로 다른 난이도 역할을 맡아 스스로 대결하며 화면을 보고 조작하는 작업을 실시간 속도로 수행하도록 학습시킨 연구.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-29",
-      "url": "https://huggingface.co/papers/2612.41976"
-    },
-    {
-      "t": "트럼프 전 AI 보좌관, 앤트로픽을 \"가장 위험한 AI 기업\"으로 지목",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 62,
-      "d": "백악관 AI 정책을 담당했던 전직 보좌관이 규제 로비 방식을 문제 삼아 앤트로픽을 공개 비판했다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-29",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218988"
-    },
-    {
-      "t": "구글이 정리한 2026년 AI 활용 팁과 프롬프트 70가지",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "구글이 올 한 해 제미나이 사용 사례에서 뽑은 프롬프트 70개를 분야별로 공개했다. 바로 따라 쓸 수 있는 형태다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-29",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
-    },
-    {
-      "t": "테스트 시점 대조 흐름으로 범용 정책 모델 성능 끌어올리기",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 55,
-      "d": "로봇 범용 정책을 재학습하지 않고 추론 단계에서 대조 흐름을 적용해 성능을 개선하는 방법을 제안했다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-29",
-      "url": "https://huggingface.co/papers/2612.27445"
-    },
-    {
-      "t": "Anubis — 애니메이션 캐릭터 화면으로 AI 크롤러를 막는 웹사이트 방어 도구",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 54,
-      "d": "작업증명 방식 검증 화면을 띄워 대량 크롤링 봇을 걸러내는 오픈소스 도구가 실제 운영 사이트에서 확산되고 있다는 보고.",
-      "fresh": "GeekNews",
-      "date": "2026-12-29",
-      "url": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites"
-    },
-    {
-      "t": "Crumble — 사람-물체 상호작용 복원을 위한 대규모 사전학습",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 50,
-      "d": "영상에서 사람이 물건을 다루는 장면의 3차원 구조를 복원하는 모델을 대규모 사전학습으로 만든 연구.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-29",
-      "url": "https://huggingface.co/papers/2612.44439"
-    },
-    {
-      "t": "\"AI로 일은 빨라졌는데 나는 완전히 지쳤다\" — 속도와 소진을 함께 겪는 현장 기록",
-      "c": "사회",
-      "ci": "🤖",
-      "s": 48,
-      "d": "AI 도입으로 산출물은 늘었지만 검토 부담과 맥락 전환이 늘어 오히려 피로가 커졌다는 실무자 토론이 해커뉴스에서 확산됐다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-29",
-      "url": "https://news.ycombinator.com/item?id=51083345"
-    },
-    {
-      "t": "리만 가설 증명 코드로 학습하니 큐원 수학 증명 성공률 39%→70%",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "고급 수학 증명 과정을 코드 형태로 바꿔 학습시키자 큐원 모델의 증명 성공률이 39%에서 70%로 올랐다. 모델 크기를 키우지 않고 학습 데이터의 형식만 바꿔 얻은 개선이라, 수학·검증 영역에서 데이터 설계가 파라미터보다 싸게 먹힌다는 사례다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-29",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218984"
-    },
-    {
-      "t": "Higgsfield, 480B 비디오 모델 MAGI-2 가중치 공개 — 상위 모델 MAGI-2.5는 자사 플랫폼 전용",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 70,
-      "d": "12월 28일 MAGI-2(약 482B 파라미터, 토큰당 활성 약 27B)의 가중치를 내려받을 수 있게 열고, 동시에 더 좋은 MAGI-2.5는 자사 플랫폼에서만 쓰게 했다. 1080p 25fps 30초를 한 번에 생성하고 이미지 10장·영상 5개·오디오 5개를 레퍼런스로 받는다. '공개'와 '수익화'를 세대 차이로 가르는 방식.",
-      "fresh": "Higgsfield",
-      "date": "2026-12-29",
-      "url": "https://higgsfield.ai/announcing-magi-2"
-    },
-    {
-      "t": "2027년 AI 성패를 가를 3대 병목은 메모리·돈·전력",
-      "c": "경제",
-      "ci": "🤖",
-      "s": 68,
-      "d": "내년 AI 산업의 제약이 모델 성능이 아니라 HBM 공급, 자본 조달, 데이터센터 전력 세 가지에 걸린다는 전망. 셋 다 리드타임이 길어 단기 해소가 어렵고, 그래서 2027년 경쟁 순위가 알고리즘보다 확보한 물량에서 갈릴 가능성이 있다.",
-      "fresh": "글로벌이코노믹",
-      "date": "2026-12-29",
-      "url": "https://g-enews.com/article/World/2026/12/2026122901231739820c8c1c064d_1"
-    },
-    {
-      "t": "오픈AI, 맥 없이 아이폰만으로 아이폰 앱 만들고 테스트하는 기능 공개",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 66,
-      "d": "지금까지 아이폰 앱 개발은 맥과 엑스코드가 사실상 필수였는데, 아이폰 한 대에서 앱을 만들고 실행까지 해보는 경로를 열었다. 개발 진입 장벽 쪽 변화라 당장 앱 품질보다 '만드는 사람 수'에 먼저 영향을 준다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-29",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218955"
-    },
-    {
       "t": "C2A-Kernel-Bench — CUDA 커널을 화웨이 어센드로 옮기는 비용을 수치로 재는 벤치마크",
       "c": "기술",
       "ci": "🤖",
@@ -49477,6 +49439,116 @@
       "fresh": "Hugging Face Daily Papers",
       "date": "2026-12-29",
       "url": "https://huggingface.co/papers/2612.42213"
+    },
+    {
+      "t": "LLaDA3.0-Live — 듣고 말하고 넘기는 실시간 완전 양방향 음성 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "말하는 중에도 듣고 끼어들 수 있는 풀듀플렉스 구조로, 음성 에이전트가 사람처럼 대화 차례를 주고받게 한다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-29",
+      "url": "https://huggingface.co/papers/2612.44721"
+    },
+    {
+      "t": "여럿이 같은 미래를 보고 각자 움직인다 — 다중로봇 공유 예측 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 63,
+      "d": "로봇 여러 대가 하나의 예측 모델을 공유해 앞을 내다보되 조작은 각자 수행하는 협업 방식을 제안했다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-29",
+      "url": "https://huggingface.co/papers/2612.45387"
+    },
+    {
+      "t": "비대칭 자가대전으로 실시간 컴퓨터 조작 에이전트 학습",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 70,
+      "d": "문제를 내는 쪽과 푸는 쪽을 비대칭으로 맞붙여, 사람 시연 없이 화면·마우스 조작 에이전트를 실시간 수준으로 훈련한다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-29",
+      "url": "https://huggingface.co/papers/2612.41976"
+    },
+    {
+      "t": "클로드 데스크톱이 몰래 기기 정보 153회 조회 — 앤트로픽, 기능 중단하고 삭제",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 76,
+      "d": "12월 15~27일 데스크톱 사용자 10% 미만 대상 실험에서 기기 식별번호·백신·VPN·열린 포트까지 136개 항목 보고서를 만들었고, 12월 29일 중단과 데이터 삭제를 발표했다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-29",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218953"
+    },
+    {
+      "t": "샤오미 Uspace — 40억 파라미터로 영상에서 실시간 3D 공간 이해",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 71,
+      "d": "H100에서 프레임당 33밀리초(약 30fps)로 거리와 카메라 이동을 추론하고 VSI-Bench 74.2점을 기록했으며, 코드와 가중치를 공개했다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-29",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218979"
+    },
+    {
+      "t": "오픈AI, 챗GPT에서 스포티파이 연동해 음악 전곡 재생 추진",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 68,
+      "d": "대화창 안에서 곡 전체를 재생하는 기능을 개발 중으로, 챗봇이 음악 소비 창구로 넘어오는 흐름이다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-29",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218981"
+    },
+    {
+      "t": "미 연방법원, 애플 영업비밀 소송에서 오픈AI에 문서 제출 명령",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 66,
+      "d": "애플이 제기한 영업비밀 침해 소송에서 법원이 오픈AI 측 자료 제출을 명령해, 인재 이동과 기술 유출 다툼이 증거개시 단계로 들어갔다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-29",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218983"
+    },
+    {
+      "t": "소니, 플레이스테이션 개인정보 방침에 AI 모델 학습 포함",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "게임 플랫폼 이용 데이터를 AI 학습에 쓰겠다고 약관에 명시해, 콘솔 사용자 데이터가 학습 자원으로 편입된다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-29",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218987"
+    },
+    {
+      "t": "환불·취소를 맡긴 AI 에이전트가 되레 상담 업무를 늘렸다",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "자동 처리된 건을 사람이 다시 확인·정정하는 일이 생기면서 고객센터 총 업무량이 증가했다는 현장 보고다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-29",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218982"
+    },
+    {
+      "t": "미국·유럽 다수가 AI 기업을 불신하며 개발 속도를 늦추라고 응답",
+      "c": "사회",
+      "ci": "🤖",
+      "s": 55,
+      "d": "양 대륙 설문에서 과반이 AI 기업을 신뢰하지 않고 개발 감속을 요구해, 규제 입법의 정치적 바닥이 다져지고 있다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-29",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218986"
+    },
+    {
+      "t": "트럼프 전 AI 보좌관, 앤트로픽을 \"가장 위험한 AI 기업\"으로 지목",
+      "c": "사회",
+      "ci": "🤖",
+      "s": 58,
+      "d": "전 백악관 AI 보좌관이 규제 옹호 노선을 문제 삼아 앤트로픽을 공개 비판하면서, 업계와 행정부 사이 전선이 또렷해졌다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-29",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218988"
     }
   ],
   "learn": [
