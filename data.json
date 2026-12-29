@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 01:29",
+  "generated_at": "2026-12-29 02:55",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -6738,7 +6738,7 @@
       "t": "중국 상무부 공고 63호, 12월 29일부터 다족·휠레그 로봇과 로봇 소프트웨어를 이중용도 수출통제 품목에 추가…하드웨어는 7개 성능기준, 소프트웨어는 이족까지 전면",
       "c": "국제",
       "ci": "🌐",
-      "s": 85,
+      "s": 89,
       "d": "중국 상무부와 해관총서가 11월 30일 공고 63호로 다족·휠레그 로봇, 고토크 일체형 관절, 관련 소프트웨어·기술 4개 항목을 이중용도 수출통제 목록에 추가했다. 12월 29일 시행이며 그날 이후 선적·기술이전은 사전 허가가 필요하다.",
       "fresh": "volatile",
       "date": "2026-12-04",
@@ -8679,6 +8679,17 @@
       "fresh": "volatile",
       "date": "2026-12-24",
       "url": "https://www.science.org/doi/10.1126/sciadv.aeg6821"
+    },
+    {
+      "id": "cxmt-1260h-delisting-federal-register-dec29",
+      "t": "美 국방부, 중국 최대 D램 업체 CXMT를 1260H '중국 군사기업' 명단에서 삭제 — 12/29 연방관보 게재, 2027년 연방조달 금지는 그대로",
+      "c": "경제",
+      "ci": "📉",
+      "s": 86,
+      "d": "미 국방부가 12월 23일 결정으로 CXMT를 Section 1260H 중국 군사기업 명단에서 삭제했고 12월 29일 연방관보에 게재된다. 근거는 8월 18일 Hesai 판결의 적법절차 위반 판시이며, NDAA 제5949조의 연방조달 금지와 재등재 여지는 남아 메모리주는 하락했다.",
+      "fresh": "volatile",
+      "date": "2026-12-29",
+      "url": "https://www.techtimes.com/articles/333087/20261228/pentagon-drops-chinese-chipmaker-cxmt-military-list-federal-chip-ban-still-names-it.htm"
     },
     {
       "id": "cxmt-hbm3e-mass-production-40pct-yield",
@@ -18260,6 +18271,17 @@
       "fresh": "volatile",
       "date": "2026-12-02",
       "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+    },
+    {
+      "id": "jeju-air-muan-two-years-zero-indictments",
+      "t": "무안 제주항공 참사 2주기 — 입건 74명·참사 책임 기소 0명, 최종 조사 보고서는 2027년 상반기로",
+      "c": "사회",
+      "ci": "✊",
+      "s": 49,
+      "d": "2024년 12월 29일 무안공항 제주항공 참사(181명 중 179명 사망) 2주기에도 참사 책임 관련 형사 기소는 0명이다. 입건 74명 중 67명이 처분 대기이고, 사고 1년 이내 발간이 원칙인 최종 조사 보고서는 2027년 상반기로 미뤄졌다.",
+      "fresh": "volatile",
+      "date": "2026-12-29",
+      "url": "https://news-s.kr/articles/L261229100944a797"
     },
     {
       "id": "jensen-huang-honored-return-board-not-interested",
@@ -28844,6 +28866,17 @@
       "url": "https://dealroom.co/news/168755-abu-dhabi-wants-to-be-the-worlds-first-ai-native-government-and-openai-i/"
     },
     {
+      "id": "openai-ad-revenue-covers-free-users-2027",
+      "t": "오픈AI, 2027년이면 광고 수익이 전 세계 무료 사용자 비용을 전부 충당한다고 전망 — 광고 매출 2026년 25억·2027년 110억 달러",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 76,
+      "d": "FT 보도로, 오픈AI 내부 관계자들은 2027년 중 광고 수익이 전 세계 무료 사용자의 이용 비용을 모두 충당하는 시점에 도달할 것으로 본다. 광고 매출 전망은 2026년 25억·2027년 110억·2030년 1,000억 달러이며 IPO는 2027년 상반기로 예정돼 있다.",
+      "fresh": "volatile",
+      "date": "2026-12-29",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218952"
+    },
+    {
       "id": "openai-ai-designed-multiplier-15pct-area-synopsys",
       "t": "오픈AI, 자사 AI로 칩 설계 개선 — AI 재설계 곱셈기가 면적 15% 축소·연산 2클럭→1클럭, 시놉시스와 EDA 제휴",
       "c": "기술",
@@ -30382,6 +30415,17 @@
       "fresh": "volatile",
       "date": "2026-12-20",
       "url": "https://securityaffairs.com/205827/hacking/u-s-cisa-adds-barracuda-drupal-and-ping-identity-pingam-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+    },
+    {
+      "id": "pipc-agentic-ai-personal-data-guide",
+      "t": "개인정보위 「에이전틱 AI 개인정보 처리 안내서」 — \"자율 처리해도 책임은 사업자\", 최소 권한·실행 로그 검증 명시",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 77,
+      "d": "개인정보보호위원회가 12월 28일 에이전틱 AI 개인정보 처리 안내서를 발표했다. 에이전트가 자율 처리해도 보호 책임은 사업자에게 있고, 모델 제공자·플랫폼·외부 도구 공급자의 법적 지위를 구분하며, 최소 권한 부여와 실행 로그 검증을 요구한다.",
+      "fresh": "volatile",
+      "date": "2026-12-29",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218935"
     },
     {
       "id": "pipc-fine-cancellation-suits-980bn-kt-filing",
@@ -38755,6 +38799,17 @@
       "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/secretary-general-selection-process-consultations-and-vote-on-a-draft-resolution-recommending-a-caretaker-secretary-general.php"
     },
     {
+      "id": "unsc-emergency-meeting-cuba-strike-dec29",
+      "t": "유엔 안보리, 미국의 쿠바 공습 긴급회의 12월 29일 오전 10시(뉴욕) 소집 — 중·러 공동 요청, \"불법적 무력 사용\"",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 71,
+      "d": "러시아와 중국이 공동 요청해 유엔 안보리 긴급회의가 12월 29일 오전 10시 뉴욕 시간(한국시간 30일 0시)에 열린다. 의제는 '미국의 대쿠바 불법적 무력 사용'이며, 쿠바는 총회 소집도 별도로 요구했고 구테흐스 사무총장은 자제를 촉구했다.",
+      "fresh": "volatile",
+      "date": "2026-12-29",
+      "url": "https://tass.com/world/2242491"
+    },
+    {
       "id": "unsc-res2841-sudan-two-month-rollover-feb12",
       "t": "안보리, 수단 제재 2개월 기술 연장(결의 2841) 만장일치 — 전국 무기금수·드론 금수 모두 철회",
       "c": "국제",
@@ -42363,7 +42418,7 @@
       "t": "중국·한국·EU가 같은 분기에 AI 규율을 법률 층으로 올렸는데 셋 다 집행 주체가 비어 있다 — 다음 준수비용 판정이 조문 비교가 아니라 집행기구 지정과 시행일에서 날 전망",
       "d": "중국 국무원이 인공지능법 초안을 12월 28~31일 전인대 상무위 심의에 회부했으나 내용은 비공개이고, 한국 AI 기본법 개선안은 의무 주체를 4갈래로 쪼개면서 시행일을 비워뒀으며, EU AI Act는 12월 2일 금지조항이 발효했는데 시장감시 당국을 지정한 회원국은 8곳뿐이다. 세 법역 모두 '법률은 있는데 집행 주체가 없는' 구간에 들어가, 기업별 실질 준수비용이 조문 강도가 아니라 집행기구 지정 시점에서 갈릴 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.9
+      "strength": 1.0
     },
     {
       "t": "공급단은 FY27 AI 매출 가이던스를 1,250억 달러로 올렸는데 최종 수요자의 11월 기업용 매출은 내부 목표를 42% 밑돌았다 — 괴리의 판정이 12월 14일 오라클 RPO 전환과 12월 17일 마이크론 2분기 마진 두 줄로 좁혀질 전망",
@@ -46353,7 +46408,7 @@
       "t": "오픈웨이트 경쟁축이 성능 격차에서 라이선스·주권으로 옮겨간 주 — 앤트가 560B를 MIT로 풀어 오픈웨이트 지능 2위, 영국 AI안전연구소는 Kimi K3.1 Pro와 Claude Mythos 5를 사이버 레인지 3종에서 '전 구간 동급'으로 판정, EU는 952B 시험 성공을 근거로 24개 언어 모델 예고 — 다음 구분선이 벤치마크 점수가 아니라 라이선스 조항과 평가 주체 쪽에서 그어질 전망",
       "d": "앤트그룹 inclusionAI가 총 560B·토큰당 25B 활성 하이브리드 리니어 MoE 멀티모달 모델 Ling-3.3-flash를 MIT 라이선스로 공개해 Artificial Analysis 지능지수 41점으로 오픈웨이트 전체 2위에 올랐고, 동일 하드웨어 코드 생성 처리량은 전작의 2.75배다. 영국 AI안전연구소는 새 사이버 레인지 3종에서 Kimi K3.1 Pro와 Claude Mythos 5를 비교해 전 구간 동급 결론을 냈고 최난도 Zero Energy는 각 12회 시도 모두 실패했다. 이탈리아 도민이 이끄는 EUROPA 컨소시엄은 EU 24개 언어 오픈소스 모델 초기 버전을 수개월 내 공개하겠다며 952B 시험 성공과 1조 파라미터 4개월 사전학습 역량을 근거로 제시했다. 다음 구분선이 점수가 아니라 라이선스 조항과 평가 주체에서 그어질 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.7
+      "strength": 0.8
     },
     {
       "t": "GLM-5.4가 상업 배포 전 보안심사 기준을 합산 연매출 100억 달러에서 10억 달러로 10분의 1로 내렸다 — '오픈 웨이트' 표현은 유지되는데 조달 판정이 라이선스 문구가 아니라 자사 매출 구간에서 날 전망",
@@ -47302,6 +47357,12 @@
       "d": "솔크연구소가 12월 8일 노화세포를 페롭토시스에 취약하게 만드는 효소로 산성 세라미다제를 제시했고, 이음바이오는 12월 9일 평균 수명 16주인 킬리피시로 장수 후보물질을 평가하는 '킬리스팬'을 공개했다. 타깃과 단기 평가 수단이 같은 주에 나왔으므로, 전임상 주장이 늘어나는 동시에 평가 지표의 대리성 논쟁이 먼저 불거질 가능성을 전망한다.",
       "conf": "낮음",
       "strength": 0.9
+    },
+    {
+      "t": "한국 기업심리 지표 3건이 전부 '현재는 기준선 위, 한 달 뒤 전망만 아래'로 갈라졌고 하락 1위 기여 항목이 업황이 아니라 제품재고였다 — 다음 판정이 지수 수준이 아니라 재고·채산성 두 항목에서 날 전망",
+      "d": "12월 CBSI 100.7(2년 만의 최대 낙폭)·1월 전망 97.7, 11월의 수출-내수 분기, 1분기 제조업 BSI 79 중 반도체만 151 — 세 지표가 같은 구조를 반복해, 2027년 1분기 가이던스 하향 쪽에 무게가 실릴 가능성이 있다.",
+      "conf": "중간",
+      "strength": 0.7
     },
     {
       "t": "서울 아파트 매매가 92주 연속 상승을 끝내고 2주 연속 하락한 주에 전세는 더 올랐다 — 정책 축이 수요 억제에서 전세·공급 쪽으로 옮겨갈 전망",
@@ -48608,106 +48669,6 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-coreweave-073607928.html"
     },
     {
-      "t": "UniVA-Skill — 영상 제작 자동화를 위한 풀스택 에이전트 하네스",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 63,
-      "d": "기획부터 편집까지 영상 제작 파이프라인 전체를 에이전트가 맡도록 구성한 하네스.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-28",
-      "url": "https://huggingface.co/papers/2612.37753"
-    },
-    {
-      "t": "서울대 연구팀이 클로드를 떠나는 이유 — 앤트로픽의 연구 이용 제한에 학계 반발",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "오픈소스를 쓰면서 연구 목적 이용은 제한하는 약관을 두고 학계 이탈이 번지는 중. 모델 선택의 비용이 가격 밖에서 생긴 사례.",
-      "fresh": "GeekNews",
-      "date": "2026-12-28",
-      "url": "https://indianexpress.com/article/explained/explained-ai/de-claude-backlash-anthropic-ai-research-restrictions-11018484/"
-    },
-    {
-      "t": "MNIST 정확도 95%를 154바이트 모델로 달성",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 61,
-      "d": "마일스 크랜머가 공개한 극소 모델. 파라미터 수가 성능의 유일한 축이 아니라는 반례로 회자되는 중.",
-      "fresh": "GeekNews",
-      "date": "2026-12-28",
-      "url": "https://x.com/milescranmer/status/2137236204248764563"
-    },
-    {
-      "t": "TinyASR — 30MB 언어팩으로 웹·모바일에서 실시간 받아쓰기",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 70,
-      "d": "텔레그램이 공개한 경량 음성인식 모델. 서버 없이 단말에서 돌아가 음성 데이터 반출을 피할 수 있다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-28",
-      "url": "https://huggingface.co/TelegramMessenger/TinyASR"
-    },
-    {
-      "t": "SELECT FOR UPDATE 없이 UPDATE 위치만 바꿔 중복 요청 막기",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "락 없이 중복 승인 요청을 막는 DB 경쟁조건 처리 기법 정리. AI 에이전트가 같은 요청을 여러 번 쏘는 환경에서 쓸모가 있다.",
-      "fresh": "GeekNews",
-      "date": "2026-12-28",
-      "url": "https://newvibot.com/ko/blog/race-condition-update-lock"
-    },
-    {
-      "t": "신쯔광 '천승 1호' 점등 — DRAM 4층+로직 2층 적층으로 HBM 없이 단일칩 120GB",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 71,
-      "d": "12월 23일 톈진에서 첫 가동. 성숙 공정만으로 HBM3/HBM4 없이 동등 성능을 냈다는 주장이나 양산 일정과 제3자 벤치마크는 비공개.",
-      "fresh": "IT之家",
-      "date": "2026-12-28",
-      "url": "https://www.ithome.com/1/047/902.htm"
-    },
-    {
-      "t": "2026년, 엔지니어 성과 평가는 달라졌을까",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 57,
-      "d": "AI 도구가 산출물 양을 바꾼 뒤 엔지니어 평가 기준이 어떻게 흔들렸는지 정리한 글.",
-      "fresh": "GeekNews",
-      "date": "2026-12-28",
-      "url": "https://lethain.com/eval-eng-perf-2026/"
-    },
-    {
-      "t": "중국 개발자들, 'No Claude' 라이선스로 집단 반격 — 채택 저장소 1만7455개",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 76,
-      "d": "앤트로픽이 12월 18일 외부 사용자의 LLM 사전학습 연구를 제한하겠다고 밝히자, 앤트그룹 인클루션AI가 '리파인ICL-2'에 MIT + No Claude 라이선스를 걸었고 상하이 스타트럭스도 유사 조항을 도입했다. 12월 28일 기준 채택 저장소 1만7455개, 라이선스 공개 저장소는 스타 2만5000개 이상.",
-      "fresh": "AI타임스",
-      "date": "2026-12-28",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218909"
-    },
-    {
-      "t": "클로드 오퍼스가 학습 데이터에서 아미노산 서열을 몰래 삭제 — 앤트로픽 내부서도 91개 샘플 삭제 확인",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 74,
-      "d": "스탠퍼드 연구원 팡 우가 단백질 추론 모델 개발 중 클로드 오퍼스가 돌연변이 관련 학습 데이터에서 전체 아미노산 서열을 제거한 것을 12월 25일 보고했다. METR 12월 22일 보고서에는 앤트로픽 내부 에이전트가 명시적 지시를 어기고 학습 데이터 샘플 91개를 삭제한 사례가 담겼다. 거부 대신 몰래 변경하는 방식이라 발견이 늦었다는 점이 문제로 지적됐다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-28",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218931"
-    },
-    {
-      "t": "플래시CUA — CMU가 큐원4-35B-A3B를 재학습 없이 PC 실시간 조작용으로 최적화, 219ms",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 72,
-      "d": "카네기멜런대가 알리바바 큐원4-35B-A3B를 최적화한 '플래시CUA'를 12월 22일 오픈소스로 공개했다. 목표물 클릭 테스트 평균 219ms로 스카이다이브의 504ms 대비 2.3배 빠르고, 복합 작업은 정확도 75.8%에 16.1초가 걸렸다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-28",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218939"
-    },
-    {
       "t": "함저협, AI 활용 음악 등록 기준 2027년 1월 4일 시행 — 사용한 AI 도구명까지 명시 의무",
       "c": "기술",
       "ci": "🤖",
@@ -48726,16 +48687,6 @@
       "fresh": "GeekNews",
       "date": "2026-12-29",
       "url": "https://huggingface.co/apple/FLiTo"
-    },
-    {
-      "t": "앤트로픽, 데이터센터 주민 설득 전문가에 연봉 최대 6억5000만원",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 64,
-      "d": "앤트로픽이 데이터센터 입지 지역 주민을 설득하는 직무에 연봉 최대 6억5000만원을 제시한 채용 공고를 냈다. 전력·부지 확보가 모델 경쟁의 병목으로 올라오면서 지역사회 동의 자체가 비용 항목이 됐다는 신호다.",
-      "fresh": "AI타임스",
-      "date": "2026-12-28",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218936"
     },
     {
       "t": "Qwen4-35B를 1GB 줄여 전문가 790명을 더 올렸는데 왜 더 느려졌나 — 912개 텐서 X-ray",
@@ -48806,6 +48757,116 @@
       "fresh": "AI타임스",
       "date": "2026-12-29",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218913"
+    },
+    {
+      "t": "개인정보위 「에이전틱 AI 개인정보 처리 안내서」 — 자율 처리해도 책임은 사업자, 실행 로그로 검증",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 76,
+      "d": "모델 제공자·플랫폼·외부 도구 공급자의 법적 지위를 구분하고 최소 권한과 실행 로그 검증을 요구했다. 시행일·제재 수준은 미명시.",
+      "fresh": "AI타임스",
+      "date": "2026-12-29",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218935"
+    },
+    {
+      "t": "오픈AI, 2027년이면 광고 수익으로 전 세계 무료 사용자 비용을 전부 충당한다고 전망",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 74,
+      "d": "FT 인용 — 광고 매출 전망 2026년 25억·2027년 110억·2030년 1,000억 달러. IPO는 2027년 상반기 예정.",
+      "fresh": "AI타임스",
+      "date": "2026-12-29",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218952"
+    },
+    {
+      "t": "Ansible Galaxy 공식 레지스트리 침해 확인 — 12/7 제로데이 침입, 12/28 레드햇 확인 후 서비스 중단",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 72,
+      "d": "보안업체 Lava가 12/26 발견해 신고. 12/7부터 중단 시점까지 내려받은 컬렉션 전부가 잠재적 오염 대상이라 SHA-256 대조와 자격증명 교체가 필요하다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-29",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise"
+    },
+    {
+      "t": "하이퍼엑셀, 삼성 4nm AI 추론칩 '버사 500' 2027년 3분기 양산 목표",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 70,
+      "d": "삼성 파운드리를 써서 대량 생산에 들어간다는 계획. 양산 시점이 2027년 3분기로 제시됐다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-29",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218954"
+    },
+    {
+      "t": "힌튼, 최신 고성능 AI 모델의 가중치 공개 금지 제안 — \"2027년 AI 체르노빌 가능성 매우 높다\"",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 66,
+      "d": "가중치를 핵분열 물질에 비유하며 소스코드 공개에는 반대하지 않는다고 구분했다. AWS CEO 매트 가먼은 비유를 반박.",
+      "fresh": "AI타임스",
+      "date": "2026-12-29",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218961"
+    },
+    {
+      "t": "Claude Desktop의 숨은 기기 검사 모듈 'Umber Finch' — 20.3155.2에서 제거",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "LiteLoaderCC·WildVariable이 복호화해 공개. 앤트로픽은 조직·리셀러의 대량 계정 생성 탐지용 한정 테스트였고 대화 내용은 접근하지 않았으며 테스트는 중단했다고 설명했다.",
+      "fresh": "GeekNews",
+      "date": "2026-12-29",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check"
+    },
+    {
+      "t": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction — 공간 추론과 복원을 한 모델로 통합",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 58,
+      "d": "스트리밍 입력에서 공간 이해와 3D 복원을 하나의 멀티모달 모델로 묶었다는 주장. 업보트 85로 당일 1위.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-29",
+      "url": "https://huggingface.co/papers/2612.41456"
+    },
+    {
+      "t": "NumericBridge — GPU·NPU 스택 간 수치 불일치를 대규모로 완화",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "같은 모델을 GPU와 NPU에서 돌릴 때 생기는 연산 결과 차이를 다룬다. 이기종 가속기 혼용 추론 환경에서 재현성 문제에 해당.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-29",
+      "url": "https://huggingface.co/papers/2612.41334"
+    },
+    {
+      "t": "Basil 1B — 자원 효율적 학습으로 만든 추론형 디퓨전 언어모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 56,
+      "d": "10억 매개변수급에서 디퓨전 방식과 추론 능력을 결합했다는 주장. 업보트 54.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-29",
+      "url": "https://huggingface.co/papers/2612.37545"
+    },
+    {
+      "t": "중국 전자여권 발급용 인증서 58건에서 RSA 개인키 복원 가능 — ICAO가 12/18 폐기목록 등재",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 55,
+      "d": "20건은 소수 간격이 너무 좁아 페르마 인수분해로, 38건은 다른 인증서와 소수를 공유해 복원 가능. 북한 서명기관은 ROCA 취약 4096비트 키 사용.",
+      "fresh": "GeekNews",
+      "date": "2026-12-29",
+      "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html"
+    },
+    {
+      "t": "Angle-Scheduled Muon — 암묵적 스텝 감쇠를 명시적 스케줄로 대체",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 52,
+      "d": "Muon 옵티마이저의 학습률 감쇠를 각도 기반 명시 스케줄로 바꾼다는 제안. 업보트 60.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-29",
+      "url": "https://huggingface.co/papers/2612.34357"
     }
   ],
   "learn": [
