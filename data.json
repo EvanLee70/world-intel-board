@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 06:42",
+  "generated_at": "2026-12-31 08:04",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -4191,6 +4191,17 @@
       "fresh": "volatile",
       "date": "2026-12-12",
       "url": "https://stockanalysis.com/news/us-export-licenses-quantum-technology/"
+    },
+    {
+      "id": "bitcoin-2026-close-51059-gold-worst-since-2013",
+      "t": "비트코인 2026년 5만 1,059달러로 마감 — 연간 -41.65%, 금은 2013년 이후 최악의 해",
+      "c": "경제",
+      "ci": "📉",
+      "s": 64,
+      "d": "비트코인이 마지막 날 5% 반등해 5만 1,059달러로 2026년을 마쳤으나 연간 -41.65%로 2022년 이후 최악이었고, 금도 1월 사상 최고에서 되밀려 2013년 이후 최악의 연간 수익률을 기록했다.",
+      "fresh": "volatile",
+      "date": "2026-12-31",
+      "url": "https://mlq.ai/news/bitcoin-jumps-5-above-51000-on-the-last-day-of-2026-still-down-42/"
     },
     {
       "id": "bitcoin-43041-dec5-quantum-fear",
@@ -16216,6 +16227,17 @@
       "url": "https://www.brecorder.com/news/40452770/saudi-kingdom-tower-damaged-13-injured-in-latest-houthi-attack-on-a-riyadh-landmark"
     },
     {
+      "id": "houthi-majdoul-tower-jazan-tanker-brent-8737",
+      "t": "후티, 리야드 알마즈둘 타워 대피 경고·자잔 유조선 피격 — 브렌트 87.37달러로 연간 44% 상승 마감",
+      "c": "국제",
+      "ci": "🌐",
+      "s": 83,
+      "d": "후티가 12월 30일 밤 사우디 4곳을 공격하고 31일 리야드 알마즈둘 타워 즉시 대피를 경고하자 브렌트가 3.6% 오른 87.37달러까지 반등했고, 직전 UKMTO는 자잔 아람코 정유시설에서 유조선 피격을 보고했다.",
+      "fresh": "volatile",
+      "date": "2026-12-31",
+      "url": "https://www.thenationalnews.com/business/energy/2026/12/31/oil-rises-2-after-houthi-threat-to-riyadh-tower-on-final-trading-day-of-2026/"
+    },
+    {
       "id": "houthi-missiles-riyadh-pif-tower-coalition-launchpad",
       "t": "후티 탄도미사일 리야드 금융지구 공격…PIF 타워 파편 피해, 연합군 예멘 60곳 보복 타격",
       "c": "국제",
@@ -21131,6 +21153,17 @@
       "fresh": "volatile",
       "date": "2026-12-22",
       "url": "https://www.kmjournal.net/news/articleView.html?idxno=14733"
+    },
+    {
+      "id": "korea-dc-power-queue-12gw-aidc-law-march10",
+      "t": "데이터센터 전기사용 신청 234건·12GW — 계통영향평가 통과율 수도권 9/28 대 비수도권 54/65",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 87,
+      "d": "기후에너지환경부 집계로 8월 말 기준 데이터센터 전기사용 신청이 234건·약 12GW에 달하고, 전력계통영향평가는 최종 93건 중 63건만 승인됐으며 수도권 통과율이 비수도권의 4분의 1 수준으로 나타났다.",
+      "fresh": "volatile",
+      "date": "2026-12-31",
+      "url": "https://zdnet.co.kr/view/?no=20261231080744"
     },
     {
       "id": "korea-dec-2026-rare-disease-copay-7pct-136m",
@@ -28512,6 +28545,17 @@
       "fresh": "volatile",
       "date": "2026-11-04",
       "url": "https://www.etnews.com/20261104000227"
+    },
+    {
+      "id": "nikkei-2026-yearend-record-61060",
+      "t": "닛케이 2026년 61,060.46로 사상 최고 연말 종가 — 처음 6만선 위 마감·연간 21.3%",
+      "c": "경제",
+      "ci": "📉",
+      "s": 76,
+      "d": "닛케이225가 12월 30일 대납회에서 0.5% 올라 61,060.46으로 사상 최고 연말 종가를 기록했고, 연간 21.3%·포인트 기준 사상 최대인 10,720.98포인트 상승으로 처음 6만선 위에서 한 해를 마쳤다.",
+      "fresh": "volatile",
+      "date": "2026-12-31",
+      "url": "https://jen.jiji.com/business/markets/2026123000719/"
     },
     {
       "id": "nikkei-nov24-rebound-advantest-tokyo-electron-12pct",
@@ -49979,6 +50023,12 @@
       "strength": 0.9
     },
     {
+      "t": "이란 타격 재개 검토에 재무장관이 든 반대 논거가 '연료 인플레이션'인데, 전날 공개된 12월 FOMC 의사록은 물가 정체의 원인으로 '높은 에너지 가격'을 적었다 — 다음 판정이 공급 차질이 아니라 1월 인상 경로에 얹히는 유가 가정에서 날 전망",
+      "d": "NYT가 트럼프 대통령의 이란 대규모 타격 재개 검토를 보도하면서 베센트 재무장관의 반대 논거로 에너지 가격·연료 인플레이션을 들었다. 하루 전 공개된 12월 FOMC 의사록은 물가 진전 '정체' 판정의 압력 원인에 높은 에너지 가격을 명시하고 거의 모든 참석자의 추가 인상 지지를 확인해, 군사 결정과 금리 경로가 같은 변수를 공유하는 구간으로 보인다.",
+      "conf": "중간(강도 0.62)",
+      "strength": 0.8
+    },
+    {
       "t": "뇌졸중 2차예방은 1만 2,500명 3상에서 실패하고 발생률은 내려가는데 치명률은 올랐다 — 뇌졸중 관련 가치가 '예방 항응고'에서 '급성기 처치와 치명률'로 옮겨갈 전망",
       "d": "BMS·J&J의 경구 FXIa 억제제 밀벡시안이 환자 1만 2,500명 3상에서 뇌졸중 재발 억제 우월성 입증에 실패했고(BMY 약 10% 하락), 같은 주 질병관리청 통계는 뇌졸중 발생 4.5% 감소에도 30일 치명률 7.8%·1년 19.9%로 상승을 보고했으며, 급성기 경구 에다라본 3상은 양성 판독을 냈다. 예방 축과 급성기 축의 증거 방향이 반대로 갈려, 투자·정책 관심이 급성기 쪽으로 이동할 가능성을 전망한다.",
       "conf": "중간",
@@ -50289,6 +50339,12 @@
       "d": "12월 19일 미시간대 12월 최종 기대지수는 52.9에서 58.7로 뛰어 10개월 최고였는데, 12월 23일 컨퍼런스보드 12월 기대지수는 73.8로 침체 기준선 80 아래로 떨어졌다. 양쪽 모두 1년 기대인플레는 하락했으므로 갈린 축은 물가가 아니라 고용 인식이고, 11월 비농업 고용 -6,000명이 그 축의 실물 측 값이다. 컨퍼런스보드 예비집계 기준일이 12월 1~16일이라 후반 반도체주 급락과 유가 급등이 빠져 있으므로, 판정이 1월 집계에서 날 가능성을 전망한다.",
       "conf": "중간",
       "strength": 0.7
+    },
+    {
+      "t": "12월 30일 하루에 서명된 구리 232조 관세와 커넥티드 차량 보안법이 같은 1월 1일에 발효되는데, 둘 다 실제 적용 범위를 상무부 재량에 남겼다 — 다음 분기점이 발효일이 아니라 1월 중 품목 고시와 관보 법문에서 날 전망",
+      "d": "트럼프 대통령이 12월 30일 정련 구리 15% 232조 포고문과 커넥티드 차량 보안법에 함께 서명했고 둘 다 2027년 1월 1일 발효된다. 두 건 모두 단계적 강화 일정(구리 2028년 30%, 차량 지분기준 2029년 전후)을 명시하면서 최종 적용 범위는 상무부의 협상 유예·금지 연장 권한에 남겨, 발효일 자체보다 1월 중 후속 고시가 가격을 정할 가능성이 있다.",
+      "conf": "중간(강도 0.62)",
+      "strength": 0.6
     },
     {
       "t": "FDA가 라인을 내린 그 주에 J&J가 두 표적 동시 타격을 병용(HR 0.11)과 삼중특이 단일분자(ORR 100%) 두 갈래로 같은 날 공개했다 — 다발골수종 경쟁축이 '표적 선택'에서 '한 환자에 두 표적을 어떻게 얹을 것인가'로 옮겨갈 전망",
@@ -51056,146 +51112,6 @@
       "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
     },
     {
-      "t": "When Agents Can Rewrite Model Weights — 에이전트가 경사하강 없이 가중치를 직접 고쳐 성능 복원",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "LLM 에이전트가 신경망 가중치를 직접 편집해 모델을 조종할 수 있는지 실험한 논문. GPT-6.3이 출력 규칙 5종에서 평균 95.6% 준수, 손상된 체크포인트에서 잃은 점수의 78.2%를 되찾았다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-31",
-      "url": "https://huggingface.co/papers/2612.44245"
-    },
-    {
-      "t": "YiMu — 실시간으로 아바타를 연출하는 범용 제어 모델",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 54,
-      "d": "표정·동작·시점 등 여러 종류의 제어 신호를 실시간으로 받아 아바타를 움직이는 모델. 12월 30일 허깅페이스 데일리 페이퍼 1위(추천 102개).",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-31",
-      "url": "https://huggingface.co/papers/2612.45409"
-    },
-    {
-      "t": "HyperCLOVA X OMNI — 네이버, 실서비스용 에이전트 오케스트레이션 공개",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 56,
-      "d": "네이버가 실제 서비스에서 쓸 수 있도록 여러 에이전트의 역할 분담과 신뢰성 확보 방식을 정리한 논문. 국내 모델로 허깅페이스 데일리 페이퍼 상위권(추천 37개)에 올랐다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-31",
-      "url": "https://huggingface.co/papers/2612.43893"
-    },
-    {
-      "t": "Ruler-SI — 잡음을 보정해 에이전트 자기개선의 '진짜 향상'만 통과시키는 검증법",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 52,
-      "d": "에이전트가 스스로 학습할 때 측정 잡음을 성능 향상으로 착각하는 문제를, 잡음 수준에 맞춰 검증 기준을 조정하는 방식으로 걸러낸다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-31",
-      "url": "https://huggingface.co/papers/2612.43788"
-    },
-    {
-      "t": "Focal Credit Assignment — 아주 긴 작업에서 어느 행동이 성과를 냈는지 가려내는 강화학습",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 50,
-      "d": "수백 단계짜리 에이전트 작업에서 보상을 특정 행동에 몰아주는 기여도 배분 기법. 긴 호흡의 업무 자동화에서 학습이 흐려지는 문제를 겨냥했다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-31",
-      "url": "https://huggingface.co/papers/2612.37570"
-    },
-    {
-      "t": "One Trajectory, Many Worlds — 로봇 시연 1개를 생성 모델로 재렌더링해 학습 데이터로 불리기",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 51,
-      "d": "로봇 동작 기록 한 번을 품질을 따져가며 여러 장면으로 다시 생성해 영상-행동 데이터를 확장한다. 피지컬 AI의 데이터 부족을 푸는 쪽 연구.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-31",
-      "url": "https://huggingface.co/papers/2612.43752"
-    },
-    {
-      "t": "'성당과 시장', 29년 만의 두 번째 전쟁",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 46,
-      "d": "오픈소스 개발 모델을 다룬 고전 '성당과 시장'의 구도가 AI 코딩 시대에 다시 쟁점이 됐다고 보는 글.",
-      "fresh": "GeekNews",
-      "date": "2026-12-31",
-      "url": "https://leejaehun.com/cathedral-and-bazaar-second-war/"
-    },
-    {
-      "t": "2026년, 개발자들은 AI의 시대를 어떻게 받아들이고 있을까",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 45,
-      "d": "한 해 동안 개발자들이 AI 도구를 받아들인 방식과 온도차를 정리한 글.",
-      "fresh": "GeekNews",
-      "date": "2026-12-31",
-      "url": "https://news.hada.io/article/developers-and-ai-2026"
-    },
-    {
-      "t": "알리바바 '큐원 이미지 3.5' — 500회 수정해도 원본 유지, 편집 1장 0.01달러",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "생성·편집·다중턴을 한 모델로 처리하고 참조 이미지 10장·RGBA 직출력 지원. 아레나 다중 이미지 편집 중앙값 비용 0.01달러로 GPT 이미지 2.6 미디엄(0.05달러)의 5분의 1.",
-      "fresh": "AI타임스",
-      "date": "2026-12-31",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=219068"
-    },
-    {
-      "t": "Omni Agents' Last Exam — 전방위 에이전트 능력을 한 번에 재는 시험",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 53,
-      "d": "텍스트·이미지·음성·도구 사용을 섞은 과제로 에이전트의 '종합 실력'을 측정하는 벤치마크. 오늘 데일리 페이퍼 4위(17표).",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-31",
-      "url": "https://huggingface.co/papers/2612.48994"
-    },
-    {
-      "t": "입원 중 환자 경과를 예측하는 임상 궤적 동역학 모델",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 54,
-      "d": "입원 기간 환자 상태 변화를 연속적인 동역학으로 학습해 악화 시점을 앞당겨 포착하려는 연구. 오늘 데일리 페이퍼 1위(25표).",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-31",
-      "url": "https://huggingface.co/papers/2612.47620"
-    },
-    {
-      "t": "PreciseGen — 통합 멀티모달 모델에서 '시킨 곳만' 고치는 이미지 편집",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 52,
-      "d": "어도비 리서치. 생성·편집을 한 모델에 담되 지시한 영역만 정확히 바꾸도록 제어력을 높임. 데일리 페이퍼 2위(20표).",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-31",
-      "url": "https://huggingface.co/papers/2612.47191"
-    },
-    {
-      "t": "VisualFD-27k — 2만 7,000시간 음성·영상 동시대화 데이터셋",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 51,
-      "d": "말하면서 듣는 풀듀플렉스 대화를 영상까지 포함해 27k시간 규모로 구축하고, 스트리밍 인과 비전-음성 롤아웃으로 생성. 데일리 페이퍼 3위(19표).",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-31",
-      "url": "https://huggingface.co/papers/2612.46430"
-    },
-    {
-      "t": "Reelvolve — 코드와 영상을 오가며 스스로 진화하는 에이전트",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 50,
-      "d": "텐센트. 생성한 영상을 스스로 평가해 코드를 고치는 재귀 루프로 품질을 끌어올리는 구조. 데일리 페이퍼 5위(14표).",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-31",
-      "url": "https://huggingface.co/papers/2612.45391"
-    },
-    {
       "t": "루프 구조는 정말 추론 사슬을 줄이는가 — 반례 검증",
       "c": "기술",
       "ci": "🤖",
@@ -51254,6 +51170,146 @@
       "fresh": "AI타임스",
       "date": "2026-12-31",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=219067"
+    },
+    {
+      "t": "AWS, 오픈AI 모델용 '베드록 매니지드 에이전트' 프리뷰 공개",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 63,
+      "d": "오픈AI 모델로 상태를 유지하며 장시간 돌아가는 에이전트를 AWS 관리형으로 띄우는 프리뷰 서비스로, 세션 상태 관리 코드를 직접 짜지 않아도 된다.",
+      "fresh": "AWS",
+      "date": "2026-12-31",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/"
+    },
+    {
+      "t": "아모데이 \"2027년 앤트로픽 최우선순위는 보안\" — 모델 출시가 늦어져도 감수",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 61,
+      "d": "구글 제미나이 코드 유출 사건 이후 앤트로픽 경영진이 2027년 1순위를 보안으로 못박았고, 그 대가로 모델 개발 속도가 느려지는 것을 받아들이겠다고 밝혔다.",
+      "fresh": "explainx",
+      "date": "2026-12-31",
+      "url": "https://explainx.ai/blog/anthropic-amodei-security-top-priority-2027-slower-model-development-google-gemini-breach-december-2026"
+    },
+    {
+      "t": "세이지메이커 하이퍼팟, LLM 서빙 설정을 벤치마크해 쿠버네티스 매니페스트로 추천",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "자기 EKS 클러스터에서 LLM 서빙 구성을 직접 측정한 뒤 순위를 매긴 쿠버네티스 매니페스트를 돌려줘, 추론 비용 튜닝을 감이 아니라 측정으로 바꾼다.",
+      "fresh": "explainx",
+      "date": "2026-12-31",
+      "url": "https://explainx.ai/blog/amazon-sagemaker-hyperpod-inference-recommendations-eks-benchmark-node-eagle-3-llama-december-2026"
+    },
+    {
+      "t": "WoRV-0 — 시뮬레이션 시연만으로 기억과 추론을 갖춘 로봇 제어",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "실제 로봇 데이터 없이 시뮬레이션 시연에서 학습해 기억과 추론을 쓰는 네이티브 로봇 제어 모델로, 12월 31일 허깅페이스 일일 논문 1위(추천 65)였다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-31",
+      "url": "https://huggingface.co/papers/2612.47164"
+    },
+    {
+      "t": "엔비디아 씬애니씽 — 영상 1개를 편집 가능한 블렌더 장면으로 복원",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 54,
+      "d": "에이전트가 블렌더 프로그램을 직접 작성해 영상을 라벨이 붙은 3D 메시 장면으로 되돌리는 연구로, 결과물을 사람이 그대로 열어 편집할 수 있다.",
+      "fresh": "explainx",
+      "date": "2026-12-31",
+      "url": "https://explainx.ai/blog/nvidia-sceneanything-agentic-blender-scene-from-single-video-december-2026"
+    },
+    {
+      "t": "Think Long, Read Once — 추론 모델은 여전히 입력 길이만큼 비용을 낸다",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 50,
+      "d": "생각을 길게 하도록 훈련된 추론 모델도 입력 토큰이 길어지면 성능과 비용에서 손해를 본다는 측정으로, 긴 컨텍스트를 그냥 밀어넣는 설계를 재검토하게 한다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-31",
+      "url": "https://huggingface.co/papers/2612.46915"
+    },
+    {
+      "t": "인도 IT, 신규 채용은 줄고 AI 직무만 늘었다",
+      "c": "경제",
+      "ci": "🤖",
+      "s": 50,
+      "d": "인도 대형 IT 기업들의 순증 인력이 둔화되는 가운데 AI 관련 직무 채용만 뛰어, 외주 인력 규모로 매출을 가늠하던 공식이 깨지고 있다.",
+      "fresh": "explainx",
+      "date": "2026-12-31",
+      "url": "https://asanify.com/blog/news/india-tech-hiring-slowdown-december-31-2026"
+    },
+    {
+      "t": "VisionCoder — 세상을 실행 가능한 코드로 재구성해 물리 이해를 강화",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 48,
+      "d": "장면을 실행 가능한 코드로 다시 쓰게 해서 모델의 물리 법칙 이해를 강화하는 강화학습 기법으로, 시뮬레이터 없이 검증 신호를 만든다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-31",
+      "url": "https://huggingface.co/papers/2612.48731"
+    },
+    {
+      "t": "[12월 30일] 2026년 국내 AI 결산 — 판은 깔렸다, 이제는 성과를 낼 때",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 46,
+      "d": "AI 관련법 제정, 반도체 수출 증가와 GPU 확보, 피지컬 AI·AX 실증까지 올해 깔아 둔 판을 정리하며 2027년은 성과 증명의 해라고 짚었다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-31",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218990"
+    },
+    {
+      "t": "메타 '스템 피션' — MIT 라이선스 음원 분리 모델 공개",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 51,
+      "d": "노래를 보컬·드럼·베이스 등으로 쪼개는 오픈소스 음원 분리 모델로, 상용 도구를 쓰지 않고 로컬에서 편집 소재를 만들 수 있다.",
+      "fresh": "explainx",
+      "date": "2026-12-31",
+      "url": "https://explainx.ai/blog/meta-stem-fission-open-source-music-stem-separation-mit-license-beats-logic-pro-demucs-december-2026"
+    },
+    {
+      "t": "디자인X — 템플릿 3만 6,306종으로 평면 이미지를 편집 가능한 슬라이드로",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 52,
+      "d": "이미지 한 장을 분해 모델과 대형 템플릿 라이브러리로 되살려 수정 가능한 발표 자료로 바꾸는 에이전트 스킬이다.",
+      "fresh": "explainx",
+      "date": "2026-12-31",
+      "url": "https://explainx.ai/blog/designx-aixio-agent-skill-36306-design-templates-editable-pptx-decomposition-github-december-2026"
+    },
+    {
+      "t": "선화 중간 프레임 생성 — 움직임 대응 관계를 학습해 사이 그림을 채운다",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 47,
+      "d": "두 장의 선화 사이를 채우는 애니메이션 중간 작업을 움직임 대응 학습으로 처리해, 수작업 인비트윈 공정을 줄이는 연구다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2026-12-31",
+      "url": "https://huggingface.co/papers/2612.47616"
+    },
+    {
+      "t": "트래비스 캘러닉, 'AI 권리장전' 제안",
+      "c": "사회",
+      "ci": "🤖",
+      "s": 44,
+      "d": "거절 기준 공개, 정직한 답변, 동일 가격, 프라이버시 보호를 이용자 권리로 못박자는 제안으로, 구속력은 없고 주요 연구소의 수용 여부가 관건이다.",
+      "fresh": "explainx",
+      "date": "2026-12-31",
+      "url": "https://explainx.ai/blog/travis-kalanick-ai-bill-of-rights-user-rights-major-labs-x-post-december-2026"
+    },
+    {
+      "t": "[AI리더의 서가] 2026년 12월 AI 베스트셀러 10선 — \"묻는 AI에서 일 맡기는 AI로\"",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 42,
+      "d": "프롬프트 한 줄 잘 쓰는 기술보다 AI가 참고할 맥락과 작업 절차를 설계하는 책이 상위권을 차지했다는 영풍문고 12월 집계다.",
+      "fresh": "AI타임스",
+      "date": "2026-12-31",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219028"
     }
   ],
   "learn": [
@@ -52698,18 +52754,6 @@
       "url": "https://github.com/infiniflow/ragflow"
     },
     {
-      "t": "crawl4ai — 웹페이지를 AI가 읽기 좋은 형태로 긁어오는 크롤러",
-      "vendor": "기타",
-      "type": "데이터·RAG",
-      "ci": "🤖",
-      "s": 58,
-      "d": "웹사이트 내용을 광고·메뉴 없이 깔끔한 마크다운으로 뽑아 AI에게 바로 먹일 수 있게 해준다.",
-      "content": "웹페이지를 열어 본문만 추려내고 마크다운으로 바꿔주는 도구다. AI에게 '이 사이트 내용을 읽고 정리해줘'를 시키려면 먼저 페이지를 글자로 바꿔야 하는데, 그 앞단을 맡는다. 자바스크립트로 그려지는 요즘 사이트도 실제 브라우저를 띄워 처리하고, 여러 페이지를 한꺼번에 돌릴 수 있다. 다만 파이썬 코드를 직접 쓰는 라이브러리라 설치와 실행에 명령어가 필요하고, 크롤링이 금지된 사이트를 긁지 않도록 이용약관을 먼저 확인해야 한다. 난이도: 개발자용. 라이선스: Apache-2.0. GitHub 별 89462개, 최근 갱신 2026-12-25 (2026-12-26 확인).",
-      "fresh": "GitHub",
-      "date": "2026-12-26",
-      "url": "https://github.com/unclecode/crawl4ai"
-    },
-    {
       "t": "openai-realtime-agents — 말로 주고받는 음성 에이전트를 어떻게 짜는지 보여 주는 공식 예제",
       "vendor": "OpenAI",
       "type": "에이전트 프레임워크",
@@ -53056,6 +53100,18 @@
       "fresh": "GitHub",
       "date": "2026-12-30",
       "url": "https://github.com/lablup/backend.ai"
+    },
+    {
+      "t": "GPT-code-video-skills — 참고 영상을 뜯어 코드로 다시 만드는 영상 스킬 모음",
+      "vendor": "기타",
+      "type": "Skill",
+      "ci": "🤖",
+      "s": 64,
+      "d": "마음에 든 영상을 분석해 프롬프트나 코드로 되살려주는 AI 에이전트용 영상 제작 스킬 묶음이다.",
+      "content": "참고할 영상을 넣으면 어떤 장면 구성과 효과로 만들어졌는지 뜯어보고, 그걸 다시 만들 프롬프트나 코드를 써 주는 스킬 모음입니다. 클로드 코드, Codex, 제미나이, 뮤즈, 큐원 등 여러 에이전트에서 같은 방식으로 쓸 수 있고 한국어를 포함한 6개 언어를 지원합니다. 영상을 직접 만들기보다 '왜 저 영상이 저렇게 보이는지'를 설명받고 싶을 때 유용합니다. 다만 영상 처리를 위해 ffmpeg 같은 도구를 컴퓨터에 따로 깔아야 하고, 설명이 중국어 위주라 처음 설치할 때 손이 조금 갑니다. 난이도: 중급. 라이선스: MIT. GitHub 별 2,009개, 최근 갱신 2026-12-28 (2026-12-31 확인).",
+      "fresh": "GitHub",
+      "date": "2026-12-31",
+      "url": "https://github.com/zhenbai123/GPT-code-video-skills"
     }
   ]
 }
