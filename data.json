@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 19:04",
+  "generated_at": "2026-12-31 20:24",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -23102,6 +23102,17 @@
       "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=402936; https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=720153; https://www.chickstockfi.com/news/wire/filing-kr-20261202800686; https://www.hankyung.com/article/2026082154401"
     },
     {
+      "id": "koreatech-zns-zno-no2-05ppb-drone-sensor",
+      "t": "한국기술교육대 공동연구팀, 광활성 ZnS/ZnO 가스센서로 NO₂ 반응성 120배·검출한계 0.5ppb",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 56,
+      "d": "한국기술교육대 심영석 교수팀이 이화여대·한양대·성균관대와 함께 산화아연에 황화아연을 입힌 광활성 가스센서를 만들어 12월 28일 네이처 커뮤니케이션스에 발표했다. 기존 평면형 대비 NO₂ 반응성 약 120배, 소비전력 12.73mW로 드론 탑재 원격 대기측정이 가능해졌다.",
+      "fresh": "volatile",
+      "date": "2026-12-31",
+      "url": "https://m.news.nate.com/view/20261231n12790"
+    },
+    {
       "id": "koreazinc-onsan-smelter-no1-electrical-room-fire",
       "t": "고려아연 온산제련소 1공장 전기실 화재 — 12월 14일 오후 4시 26분 발생, 47분 만에 완진·인명피해 없음",
       "c": "사회",
@@ -43540,6 +43551,17 @@
       "url": "https://www.indexbox.io/blog/wto-goods-trade-barometer-signals-resilient-global-trade-through-q4-2026/"
     },
     {
+      "id": "wyoming-cyber-emergency-fourth-state-dec28",
+      "t": "와이오밍 사이버공격 비상사태 선포 — 12월 들어 네 번째 주, 주방위군 동원",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 77,
+      "d": "와이오밍 주지사 마크 고든이 12월 28일 사이버공격 비상사태를 선포하고 주방위군 활용을 승인했다. 12월 8·9·20일과 성탄절 네 차례 공격으로 주 재정시스템이 중단되고 개인정보가 유출됐으며, AI 보조 공격으로 비상사태를 선포한 주는 12월에만 네 번째다.",
+      "fresh": "volatile",
+      "date": "2026-12-31",
+      "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/"
+    },
+    {
       "id": "xai-36t-looped-training-start-dec24",
       "t": "xAI 3.6조 파라미터 루프드 모델 12월 24일 학습 개시 — 완료까지 약 20일",
       "c": "기술",
@@ -44438,7 +44460,7 @@
       "t": "에이전트 도구의 '패치됨'이 아티팩트와 어긋났다 — UI-TARS는 소스 7월 패치·npm 미배포로 반년, 다음 병목이 CVE 존재 여부가 아니라 '설치 경로의 버전 확인'으로 옮겨갈 전망",
       "d": "바이트댄스 UI-TARS Desktop의 CVSS 10.0 취약점이 소스에서만 고쳐지고 npm 배포판은 반년간 취약했으며 저장소마저 읽기 전용으로 전환된 상황이, AI Hulud 웜이 저장소 안 에이전트 설정 파일을 실행 트리거로 삼은 사건과 같은 계층에 놓이면서, 에이전트 도구의 보안 판정 기준이 커밋이 아니라 실제 설치 아티팩트로 옮겨갈 가능성을 다룬다.",
       "conf": "중간",
-      "strength": 0.6
+      "strength": 0.7
     },
     {
       "t": "같은 2주 안에 에이전트 과제 단가가 세 계층에서 동시에 내려갔다 — 예산 고정 세션 분할 43%, 추론 커널 재작성 72%, 공격 1건 30달러 — 다음 판정은 모델 성능이 아니라 하네스·세션 구조에서 날 전망",
@@ -45830,7 +45852,7 @@
       "t": "암호화폐 해킹 피해의 86%가 한 국가 행위자로 쏠렸고 그중 63억 달러가 단일 거래소 한 건이다 — 리스크 변수가 평균 피해액이 아니라 '그 행위자의 다음 표적'과 수탁 구조로 옮겨갈 전망",
       "d": "국정원이 북한의 2026년 암호화폐 탈취를 약 70억 달러로 추정하고 그중 63억 달러가 10월 29일 바이낸스 단일 건으로 집중됐으며 전체 해킹 피해 중 북한 비중이 2021년 15%에서 86%로 올라선 상황이, 바이낸스가 공개한 가짜 채용면접 침입 경로 및 북한의 공식 부인과 함께 놓이면서, 거래소 리스크 평가 단위가 바뀔 가능성을 다룬다.",
       "conf": "중간",
-      "strength": 0.8
+      "strength": 0.9
     },
     {
       "t": "비트맥스가 자산총액의 32.6%인 551.5 BTC를 '추가 평가손실 방지' 명목으로 팔면서 같은 날 경영권 인수와 3.4배 증자를 함께 공시했다 — 암호자산 처분이 손절이 아니라 사업 전환 자금 조달 경로로 쓰일 전망",
