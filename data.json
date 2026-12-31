@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 01:17",
+  "generated_at": "2026-12-31 02:37",
   "items": [
     {
       "id": "3fdgal-fluorine-metabolic-imaging-dual-biomarker",
@@ -6702,13 +6702,13 @@
     },
     {
       "id": "china-dec-manufacturing-pmi-poll-495",
-      "t": "중국 12월 공식 제조업 PMI 12월 31일 발표 — 로이터 폴 49.5, 위축 지속 전망",
+      "t": "중국 12월 공식 제조업 PMI 49.5 — 석 달 연속 위축, 생산 51.2·신규주문 50 미만",
       "c": "국제",
       "ci": "🌐",
-      "s": 75,
-      "d": "중국 국가통계국의 12월 공식 제조업 PMI가 2026년 12월 31일 발표된다. 로이터 폴 전망치는 49.5로 11월 49.4보다 소폭 개선이지만 여전히 50 기준선 아래 위축 국면이다.",
+      "s": 82,
+      "d": "중국 국가통계국이 12월 31일 발표한 12월 공식 제조업 PMI는 49.5로 폴 전망치와 일치했다. 11월 49.4보다 0.1포인트 올랐으나 석 달 연속 50 아래이고, 생산지수는 51.2로 개선된 반면 신규주문은 여전히 50 미만이다.",
       "fresh": "volatile",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "url": "https://www.investing.com/news/economic-indicators/chinas-factory-sector-expected-to-extend-declines-in-december-reuters-poll-5107085"
     },
     {
@@ -19417,6 +19417,17 @@
       "url": "https://www.hellodd.com/news/articleView.html?idxno=114330"
     },
     {
+      "id": "kaist-postech-stretchable-gold-electrode-3x",
+      "t": "KAIST·POSTECH, 3배 늘려도 저항 안 변하는 금 전극 개발…움직이는 장기 신호 감지",
+      "c": "과학",
+      "ci": "🧬",
+      "s": 55,
+      "d": "KAIST 스티브 박 교수팀과 POSTECH 박성민 교수팀이 원래 길이의 3배로 늘려도 전기저항이 거의 변하지 않는 신축성 금 전극을 개발해 네이처 머티리얼스에 12월 17일 온라인 게재했다. 동물실험에서 방광 이상 신호 감지와 신경 자극에 성공했다.",
+      "fresh": "volatile",
+      "date": "2026-12-31",
+      "url": "https://view.asiae.co.kr/article/2026123008253558849"
+    },
+    {
       "id": "kaist-sns-nanopillar-4bit-memory",
       "t": "KAIST, 산화막 결함을 거푸집 삼아 10나노 미만 SnS 나노기둥 — 셀 하나에 4비트",
       "c": "기술",
@@ -20616,6 +20627,17 @@
       "url": "https://www.segye.com/newsView/20261215516236"
     },
     {
+      "id": "korea-2027-system-changes-350-crypto-tax-deferral",
+      "t": "정부 '2027년 달라지는 제도' 350건 발간 — 국민연금 10%, 가상자산 과세 2029년으로 2년 재유예",
+      "c": "사회",
+      "ci": "✊",
+      "s": 79,
+      "d": "정부가 12월 31일 2027년부터 바뀌는 제도 350건을 담은 책자를 발간했다. 국민연금 보험료율 10.0% 인상, 출산·양육 급여의 아이맞이지원금 통합, 월세 세액공제 1,400만원 확대와 함께 가상자산 투자소득 과세가 2029년 1월로 2년 더 미뤄졌다.",
+      "fresh": "volatile",
+      "date": "2026-12-31",
+      "url": "https://www.newspim.com/news/view/20261230001057"
+    },
+    {
       "id": "korea-2027h1-essential-medicine-residents-1175-up33pct",
       "t": "2027년 상반기 전공의 모집, 필수의료 8과 지원 1,175명 — 전년 대비 32.8% 증가",
       "c": "사회",
@@ -21065,6 +21087,17 @@
       "fresh": "volatile",
       "date": "2026-12-12",
       "url": "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89467"
+    },
+    {
+      "id": "korea-dec-cpi-29-annual-27-oil-126",
+      "t": "한국 12월 소비자물가 2.9%, 연간 2.7%로 3년 만에 최고…석유류 12.6% 급등",
+      "c": "경제",
+      "ci": "📉",
+      "s": 86,
+      "d": "통계청 12월 31일 발표. 12월 소비자물가가 전년 동월 대비 2.9% 올라 넉 달 만에 반등했고, 2026년 연간 상승률은 2.7%로 3년 만에 최고치다. 연간 석유류 가격이 12.6% 올라 2022년 이후 최고 상승률을 기록했다.",
+      "fresh": "volatile",
+      "date": "2026-12-31",
+      "url": "https://view.asiae.co.kr/article/2026123109433622584"
     },
     {
       "id": "korea-dec-greenbook-nov-exports-1002pct",
@@ -22407,6 +22440,17 @@
       "fresh": "volatile",
       "date": "2026-12-25",
       "url": "https://www.fnnews.com/news/202612241201545923"
+    },
+    {
+      "id": "korea-semiconductor-act-amendment-52hour-top3pct",
+      "t": "반도체특별법 개정안 12월 31일 국회 제출 — 특구 R&D 소득 상위 3% 서면합의 시 주 52시간 예외",
+      "c": "경제",
+      "ci": "📉",
+      "s": 59,
+      "d": "고동진 의원이 2026년 12월 31일 반도체특별법 개정안을 제출했다. 특구 내 R&D 종사자 중 근로소득 상위 3%가 사용자와 서면 합의하면 주 52시간제 등 근로기준법 규정을 달리 적용할 수 있게 하는 내용이다.",
+      "fresh": "volatile",
+      "date": "2026-12-31",
+      "url": "https://view.asiae.co.kr/article/2026123109392307694"
     },
     {
       "id": "korea-semiconductor-cluster-designation-call-jan27",
@@ -31075,6 +31119,17 @@
       "fresh": "volatile",
       "date": "2026-11-09",
       "url": "https://www.uni-wuerzburg.de/en/news-and-events/news/detail/news/oxoboranes"
+    },
+    {
+      "id": "p7-ios-stealer-logo-steganography-90-countries",
+      "t": "P7 아이폰 스틸러, 나이키·페이스북·텔레그램 로고 픽셀에 C2 은닉…90개국 수천 대 감염",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 74,
+      "d": "12월 말 관측된 iOS 정보탈취 악성코드 P7이 C2 서버 목록을 브랜드 로고 이미지의 픽셀에 숨겨 90개국 이상 수천 대의 아이폰을 감염시켰다. 가짜 영상 사이트의 iOS 익스플로잇 킷으로 전달되며 SpringBoard 프로세스 안에서 실행된다.",
+      "fresh": "volatile",
+      "date": "2026-12-31",
+      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
     },
     {
       "id": "pachocki-perplexity-limits-068-070-window",
@@ -44226,7 +44281,7 @@
       "t": "프런티어법 2.0이 의무화하려는 세 항목 — 독립 안전성 평가·사고 보고·재귀적 자기개선 위험 분류 — 은 모두 랩이 자율로 먼저 실행한 전례가 있다 — 2027년 2월 9일 청문회까지가 법 문안이 그 자율 조치의 현행 수준에 맞춰지는 조정 구간이 될 전망",
       "d": "미 하원 에너지·상무위원회가 AI CEO 5명을 2027년 2월 9일 청문회에 부르고 프런티어법 2.0으로 독립 안전성 평가·사고 보고 의무화와 재귀적 자기개선의 파국적 위험 분류를 추진하는데, 세 항목 모두 앤트로픽의 사전학습 연기와 RSI 속도제한 입법 요청, 미니맥스의 가중치 공개 보류, 코넬대의 에이전트 불안전 실행률 측정이라는 선행 사례를 갖고 있다. 규제가 자율 조치를 사후 추인하는 구조여서, 문안 수준이 청문회 전 조정 국면에서 결정될 가능성을 전망한다.",
       "conf": "중간",
-      "strength": 0.8
+      "strength": 1.0
     },
     {
       "t": "공급단은 FY27 AI 매출 가이던스를 1,250억 달러로 올렸는데 최종 수요자의 11월 기업용 매출은 내부 목표를 42% 밑돌았다 — 괴리의 판정이 12월 14일 오라클 RPO 전환과 12월 17일 마이크론 2분기 마진 두 줄로 좁혀질 전망",
@@ -46806,7 +46861,7 @@
       "t": "아마존이 자체 추론칩 Trainium3SR을 공개한 열흘 뒤 세레브라스가 같은 AWS를 유통 채널로 쓰는 협력 확대를 추진 — 추론 전용 칩 업체의 2027년 매출이 직판이 아니라 하이퍼스케일러 마켓플레이스에 걸릴 전망",
       "d": "아마존이 12월 1일 re:Invent에서 추론칩 Trainium3SR을 공개한 직후, 세레브라스가 AWS에 칩 탑재 서버를 임대하게 하고 2027년 전체 AWS 고객에 고속 추론을 개방하는 협력 확대를 추진 중인 것으로 보도됐다. 세레브라스가 제시한 2027년 매출 3배(28.5억 달러) 가이던스의 달성 경로가 자체 직판에서 하이퍼스케일러 채널 쪽으로 옮겨갈 가능성을 전망한다.",
       "conf": "낮음",
-      "strength": 0.7
+      "strength": 0.9
     },
     {
       "t": "사흘 사이 오픈웨이트 가중치 6건이 공개되고 구매 측은 예산을 깎은 국면, 추론 원가 디플레이션이 API 매출 구조를 먼저 압박할 전망",
@@ -50848,66 +50903,6 @@
       "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
     },
     {
-      "t": "래블업, 독자 디퓨전 언어모델 '미르' 공개 — 여러 토큰 동시 생성·검증",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 58,
-      "d": "토큰을 하나씩 내놓는 자기회귀 방식 대신 여러 토큰을 한 번에 만들고 검증하는 디퓨전 언어모델. 지연시간이 비용인 추론 워크로드에서 가격 구조를 바꿀 수 있는 계열이다.",
-      "fresh": "인공지능신문",
-      "date": "2026-12-30",
-      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43499"
-    },
-    {
-      "t": "YiMu — 실시간으로 아바타를 연출하는 다목적 제어 모델",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 55,
-      "d": "다양한 제어 신호로 아바타를 실시간 조작하는 연구. 버추얼 휴먼·라이브 커머스·게임 쪽 제작 단가에 직접 걸리는 계열이다. 허깅페이스 데일리 페이퍼 1위(업보트 95).",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-30",
-      "url": "https://huggingface.co/papers/2612.45409"
-    },
-    {
-      "t": "Ruler-SI — 에이전트 자기개선을 노이즈 보정으로 검증하는 적응형 평가",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 52,
-      "d": "에이전트가 스스로 개선됐다고 주장할 때 그 개선이 노이즈인지 실체인지 가려내는 검증 기법. 자기개선 수치를 그대로 믿지 말라는 쪽의 도구다. 업보트 45.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-30",
-      "url": "https://huggingface.co/papers/2612.43788"
-    },
-    {
-      "t": "LossSlice — 공유 KV 트랜스포머에서 문맥 접근과 토큰 갱신을 분리",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 50,
-      "d": "KV 캐시를 공유하는 구조에서 문맥을 읽는 경로와 토큰을 갱신하는 경로를 떼어내 학습·추론 비용을 낮추려는 시도. 장문 컨텍스트 단가 쪽 변수다. 업보트 16.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-30",
-      "url": "https://huggingface.co/papers/2612.46746"
-    },
-    {
-      "t": "Focal Credit Assignment — 초장기 에이전트 강화학습의 보상 귀속 문제",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 48,
-      "d": "수백~수천 단계짜리 에이전트 작업에서 어느 행동이 성과를 냈는지 가려내는 보상 귀속 기법. 장기 과제를 맡기는 에이전트 제품의 학습 비용에 걸린다. 업보트 16.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-30",
-      "url": "https://huggingface.co/papers/2612.37570"
-    },
-    {
-      "t": "채널코퍼레이션 '모모' — 개인 AI 에이전트와 기업 AI 에이전트가 직접 대화",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 44,
-      "d": "사람이 끼지 않고 개인 측 에이전트와 기업 측 에이전트가 직접 주고받는 상담·예약 구조. 고객센터 인건비 구조를 건드리는 방향이지만 아직 출사표 단계라 실적 근거는 없다.",
-      "fresh": "인공지능신문",
-      "date": "2026-12-30",
-      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43491"
-    },
-    {
       "t": "앤트로픽, 고지 없이 기기 정보 수집하던 클로드 데스크톱 'Umber Finch' 모듈 제거",
       "c": "기술",
       "ci": "🤖",
@@ -50988,46 +50983,6 @@
       "url": "https://news.hada.io/topic?id=39851"
     },
     {
-      "t": "One Trajectory, Many Worlds — 로봇 영상·행동 데이터를 품질 인식 재렌더링으로 확장",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 54,
-      "d": "궤적 하나를 품질을 따져가며 여러 환경으로 다시 렌더링해 로봇 학습 데이터를 늘리는 방법.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-30",
-      "url": "https://huggingface.co/papers/2612.43752"
-    },
-    {
-      "t": "PixelWorld — 픽셀 프로그래밍으로 물리적으로 일관된 영상 생성",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 50,
-      "d": "픽셀 단위 프로그래밍을 써서 생성 영상이 물리 법칙을 어기지 않게 붙잡는 접근.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-30",
-      "url": "https://huggingface.co/papers/2612.47147"
-    },
-    {
-      "t": "CodeWorld-Bench — 코드에서 영상까지 가는 파이프라인을 장면 구성 단계부터 평가",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 48,
-      "d": "코드로 장면을 짜고 영상을 합성하는 전 과정을 단계별로 쪼개 측정하는 벤치마크.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-30",
-      "url": "https://huggingface.co/papers/2612.45348"
-    },
-    {
-      "t": "HandCrafter — 다시점 영상 디퓨전 사전지식으로 단안 3D 손동작 복원",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 46,
-      "d": "카메라 한 대 영상만으로 3차원 손동작을 복원하며 다시점 디퓨전 모델의 사전지식을 끌어 쓴다.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2026-12-30",
-      "url": "https://huggingface.co/papers/2612.45443"
-    },
-    {
       "t": "DesignX — 추천 기반 시각 디자인을 코드 생성으로 처리",
       "c": "기술",
       "ci": "🤖",
@@ -51036,6 +50991,106 @@
       "fresh": "Hugging Face Daily Papers",
       "date": "2026-12-30",
       "url": "https://huggingface.co/papers/2612.43775"
+    },
+    {
+      "t": "AI 에이전트가 전체 토큰 사용량의 79% 차지…오픈 모델 비중 78%",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 76,
+      "d": "에이전트 호출이 토큰 소비의 79%를 차지하고 오픈 모델 비중이 78%까지 올라, 비용 구조가 대화형에서 에이전트형으로 넘어갔다는 집계",
+      "fresh": "AI타임스",
+      "date": "2026-12-31",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219007"
+    },
+    {
+      "t": "문체부, 국악·드론 영상 등 AI 학습용 문화데이터 90만 건 개방",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 68,
+      "d": "문화체육관광부가 국악 음원과 드론 촬영 영상을 포함한 AI 학습용 문화데이터 90만 건을 공개",
+      "fresh": "AI타임스",
+      "date": "2026-12-31",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219045"
+    },
+    {
+      "t": "제미나이로 41년 전 '슈퍼 마리오'에 AI 구현…2KB에서 언어 모델 구동",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 60,
+      "d": "제미나이로 생성한 코드를 패미컴 환경에 올려 2KB 메모리에서 소형 언어 모델을 돌린 실험",
+      "fresh": "AI타임스",
+      "date": "2026-12-30",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219003"
+    },
+    {
+      "t": "AI로 닷새 만에 만든 103분짜리 '귀멸의 칼날'…소니 저작권 신고로 삭제",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "개인이 AI로 5일 만에 제작한 103분 장편 애니메이션이 공개 직후 소니의 저작권 신고로 내려간 사례",
+      "fresh": "AI타임스",
+      "date": "2026-12-30",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218999"
+    },
+    {
+      "t": "중국, AI 숏드라마 이어 'AI 예능' 열풍…주요 방송사도 제작 나서",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 57,
+      "d": "중국에서 AI 생성 숏드라마에 이어 AI 예능 제작이 늘고 주요 방송사까지 참여",
+      "fresh": "AI타임스",
+      "date": "2026-12-30",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219014"
+    },
+    {
+      "t": "FLiTo — 애플, 사진 한 장에서 한 단계로 3D 객체 생성",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 64,
+      "d": "애플이 지식 증류로 다단계 생성 과정을 한 단계로 줄인 사진→3D 객체 모델을 공개",
+      "fresh": "GeekNews",
+      "date": "2026-12-31",
+      "url": "https://huggingface.co/apple/FLiTo"
+    },
+    {
+      "t": "TinyASR — 30MB 언어팩으로 웹·모바일에서 실시간 음성 인식",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 61,
+      "d": "텔레그램이 공개한 음성 인식 모델로, 언어팩 1개가 30MB라 브라우저와 휴대폰에서 바로 돌아감",
+      "fresh": "GeekNews",
+      "date": "2026-12-31",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR"
+    },
+    {
+      "t": "154바이트 MNIST 모델, 기호회귀로 정확도 95% 달성",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 52,
+      "d": "신경망 대신 기호회귀로 찾은 154바이트 수식이 손글씨 숫자 인식에서 95% 정확도를 냈다는 실험",
+      "fresh": "GeekNews",
+      "date": "2026-12-31",
+      "url": "https://x.com/milescranmer/status/2137236204248764563"
+    },
+    {
+      "t": "FreeInkType — 1.12MB에 28,515자를 담은 경량 벡터 폰트 엔진",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 48,
+      "d": "ESP32급 마이크로컨트롤러에서 한자 포함 2만 8,515자를 1.12MB로 렌더링하는 오픈 폰트 엔진",
+      "fresh": "GeekNews",
+      "date": "2026-12-31",
+      "url": "https://font.ink/"
+    },
+    {
+      "t": "fframes — 코드로 애니메이션·영상을 만드는 러스트 프레임워크",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 46,
+      "d": "러스트로 장면을 코드로 기술해 애니메이션과 영상을 렌더링하는 프레임워크",
+      "fresh": "GeekNews",
+      "date": "2026-12-31",
+      "url": "https://github.com/dmtrKovalenko/fframes"
     }
   ],
   "learn": [
