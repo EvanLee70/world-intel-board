@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01 17:34",
+  "generated_at": "2027-01-01 18:51",
   "items": [
     {
       "id": "1x-neo-first-home-deliveries-no-teleoperation",
@@ -44,6 +44,17 @@
       "fresh": "volatile",
       "date": "2026-12-23",
       "url": "https://www.6kinc.com/news/press-release/6k-inc-to-go-public-through-a-business-combination-with-d-boral-acquisition-i-corp/"
+    },
+    {
+      "id": "a2a-energia-ai-assisted-breach-heir-iban",
+      "t": "이탈리아 A2A 에네르지아, 'AI 활용' 침해로 고객 DB 복제 확인 — 상속인 IBAN·사망자 정보까지",
+      "c": "경제",
+      "ci": "📉",
+      "s": 70,
+      "d": "A2A 에네르지아가 12월 23~24일 밤 공격으로 고객 데이터베이스가 복제됐고 공격에 AI 시스템이 쓰였다고 확인했다. 상속 환급 신청자는 IBAN·주소·생년월일과 사망 고객의 세금코드·사망일까지 포함됐다.",
+      "fresh": "volatile",
+      "date": "2027-01-01",
+      "url": "https://oodaloop.com/briefs/cyber/italian-utility-a2a-says-customer-data-stolen-in-ai-assisted-cyberattack/"
     },
     {
       "id": "aaif-agent-commerce-protocol-x402-138m",
@@ -209,6 +220,17 @@
       "fresh": "volatile",
       "date": "2026-12-16",
       "url": "https://www.helpnetsecurity.com/2026/12/16/acronis-backup-plugin-cpanel-vulnerabilities-exploited/"
+    },
+    {
+      "id": "adani-100bn-ai-dc-10gw-nuclear-newyear-letter",
+      "t": "아다니, 신년사에서 AI 데이터센터 1,000억 달러·원전 10GW 제시 — 2030년 3GW·2035년 5GW",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 68,
+      "d": "가우탐 아다니 회장이 1월 1일 임직원 신년 메시지에서 원전에 2조 5,000억 루피·10GW, 녹색전력 AI 데이터센터에 1,000억 달러를 투자해 2030년 3GW·2035년 5GW를 짓겠다고 밝혔다.",
+      "fresh": "volatile",
+      "date": "2027-01-01",
+      "url": "https://www.aiaffairs.com/markets/adani-ai-data-centres-nuclear-investment-2027/"
     },
     {
       "id": "adani-108bn-telangana-15gw-datacenters",
@@ -44794,6 +44816,17 @@
       "url": "https://www.africanews.com/2026/11/23/zambian-opposition-leader-mundubile-formally-indicted-on-treason-charges/"
     },
     {
+      "id": "zapier-looker-breach-four-months-zap-credentials",
+      "t": "재피어, 내부 분석툴 루커 4개월 무단 접근 확인 — Zap에 직접 입력한 자격증명 '유출 간주'",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 84,
+      "d": "재피어가 12월 31일 보안 공지로 직원 계정을 통한 내부 분석툴 루커 무단 조회(2026-03-30~07-27)를 확인하고, Zap 단계에 직접 입력된 API 키·토큰·비밀번호를 유출된 것으로 취급하라고 안내했다.",
+      "fresh": "volatile",
+      "date": "2027-01-01",
+      "url": "https://cybersecuritynews.com/zapier-data-breach/"
+    },
+    {
       "id": "zaporizhzhia-bus-drone-25-dead-kyiv-car-bomb",
       "t": "자포리자 버스 2대 드론 타격 25명 사망 — 같은 날 키이우 차량폭탄으로 시르첸코 준장 등 4명 사망, 휴전 제안 3개 구간",
       "c": "국제",
@@ -46398,6 +46431,12 @@
       "d": "토론토가 2026년 12월 8일 9월 이후 113건·클레이드 I로 엠폭스 유행을 선포한 데 이어, 독일은 2026년 누적 828명으로 4년 만에 최다를 기록하며 clade Ia 5명과 베를린의 생후 수개월 영아 감염을 보고했다. 양쪽 모두 사망자는 0명이어서, 변화가 치명률이 아니라 성접촉 네트워크를 전제로 짜인 접종·감시 대상 범위 쪽에서 먼저 나타날 가능성을 전망한다.",
       "conf": "낮음~중간",
       "strength": 0.6
+    },
+    {
+      "t": "신생 랜섬웨어가 3일 만에 병원 인력관리 SaaS·딜러 리테일 시스템으로 올라섰고, 같은 날 확인된 침해는 수치를 전부 비워 뒀다 — 다음 판정은 몸값이 아니라 1/15·1/20 시한 전후 '지목된 벤더의 고객사 공지'에서 날 전망",
+      "d": "활동 1주일 된 와스프가 2027-01-01 API Healthcare(Symplr)·Volvo Car Retail Solutions·Cabrini Health 3건을 시한 1/15로 게시해 12/28 트라이헬스 단발 사례를 벤더 계층 연쇄로 확장했고, 같은 날 미쉐린은 '정보시스템 일부 영향'만 인정하며 공장·유출·귀속을 모두 비웠다. 주장은 넘치고 확인은 수치가 비는 비대칭이 1월 전반 공시 문구를 바꿀 가능성을 전망한다.",
+      "conf": "중간",
+      "strength": 0.7
     },
     {
       "t": "같은 주에 클로드가 사내 아티팩트를 독립 앱으로 설치하게 하고 총계정원장 쓰기 권한까지 열었다 — 다음 경쟁 지점이 모델 성능이 아니라 '승인 흐름과 관할 분리'에서 날 전망",
@@ -52445,136 +52484,6 @@
       "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
     },
     {
-      "t": "클로드 앱, 대화 제목과 건강 정보를 외부 사기방지 업체로 전송",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 53,
-      "d": "명시적 동의 없이 대화 제목과 민감한 건강 관련 정보가 외부 사기방지 서비스로 넘어갔다는 보도.",
-      "fresh": "AI타임스",
-      "date": "2027-01-01",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=219082"
-    },
-    {
-      "t": "ZONOS3-Small — 감정·화자·주변음까지 다루는 소형 음성 모델",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 48,
-      "d": "여러 화자의 음성을 감정과 주변 소리까지 구분해 이해하고 생성하는 경량 오디오 모델.",
-      "fresh": "GeekNews",
-      "date": "2027-01-01",
-      "url": "https://news.hada.io/topic?id=39971"
-    },
-    {
-      "t": "Reflex-RUA — 래퍼와 정책 혼합으로 로봇 에이전트 비용을 낮춘 구조",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 48,
-      "d": "도구 래퍼를 함께 진화시키고 여러 정책을 섞어 로봇 조작 에이전트의 속도와 비용을 개선한 논문.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2027-01-01",
-      "url": "https://huggingface.co/papers/2612.47935"
-    },
-    {
-      "t": "HiBlock — 확산형 LLM의 블록 크기를 계층적으로 고르는 정책",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 46,
-      "d": "확산 방식 언어모델에서 생성 블록 크기를 계층적으로 선택해 다른 영역으로의 일반화를 높인 연구.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2027-01-01",
-      "url": "https://huggingface.co/papers/2612.47860"
-    },
-    {
-      "t": "고전 연산자의 귀환 — LLM 시대의 의료영상 분할 재평가",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 46,
-      "d": "대형 모델 위주로 가던 의료영상 분할에서 고전적 영상처리 연산자를 결합해 성능을 낸 논문.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2027-01-01",
-      "url": "https://huggingface.co/papers/2612.50249"
-    },
-    {
-      "t": "AI 에이전트가 차량 리스 조건 협상해 1,000달러 절감",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 45,
-      "d": "에이전트가 딜러와의 금융 조건 협상을 대신해 기존 방식보다 비용을 낮췄다는 사례 보도.",
-      "fresh": "AI타임스",
-      "date": "2027-01-01",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=219103"
-    },
-    {
-      "t": "CausalMix — 언어모델을 섞은 인과관계 발견 벤치마크",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 44,
-      "d": "기존 통계적 인과 탐색과 언어모델을 결합한 방식들을 같은 기준으로 비교하는 벤치마크.",
-      "fresh": "Hugging Face Daily Papers",
-      "date": "2027-01-01",
-      "url": "https://huggingface.co/papers/2612.47348"
-    },
-    {
-      "t": "Ask GN: 매주 실제로 쓰는 MCP 도구는 무엇인가",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 42,
-      "d": "개발 보조를 넘어 업무에서 실제로 반복해 쓰는 MCP 도구가 무엇인지 묻는 개발자 토론.",
-      "fresh": "GeekNews",
-      "date": "2027-01-01",
-      "url": "https://news.hada.io/topic?id=40132"
-    },
-    {
-      "t": "AI로 모니터 펌웨어를 고쳐 미출시 기능을 켠 사례",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 39,
-      "d": "코딩 도구로 기존 모니터의 펌웨어를 수정해 제조사가 막아둔 기능을 하드웨어 변경 없이 활성화한 기록.",
-      "fresh": "AI타임스",
-      "date": "2027-01-01",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=219104"
-    },
-    {
-      "t": "분석 꺼도 Codex Desktop이 Git diff 원문을 전송했다는 제보",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 56,
-      "d": "텔레메트리를 끈 상태에서도 코드 변경분 원문이 서버로 나갔다는 사용자 제보로, 사내 코드 반출 정책 점검이 필요한 사안.",
-      "fresh": "GeekNews",
-      "date": "2027-01-01",
-      "url": "https://news.hada.io/topic?id=40130"
-    },
-    {
-      "t": "AI가 과학 논문 약 750편에서 무작위 생성 의심 데이터 탐지",
-      "c": "과학",
-      "ci": "🤖",
-      "s": 52,
-      "d": "통계적 이상 징후로 조작 가능성이 있는 논문을 자동 선별한 사례로, 실수와 조작을 가르는 기준이 쟁점.",
-      "fresh": "GeekNews",
-      "date": "2027-01-01",
-      "url": "https://news.hada.io/topic?id=40128"
-    },
-    {
-      "t": "다리오 아모데이 — 우리가 이해하지 못하는 AI가 다음 AI를 만들고 있다",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 50,
-      "d": "해석 불가능한 모델이 차세대 모델 개발에 쓰이는 구조를 앤트로픽 CEO가 직접 문제로 지목.",
-      "fresh": "GeekNews",
-      "date": "2027-01-01",
-      "url": "https://news.hada.io/topic?id=40111"
-    },
-    {
-      "t": "샘 올트먼의 2027년 전망 — 한 팀이 몇 년 걸릴 일을 주말에",
-      "c": "기술",
-      "ci": "🤖",
-      "s": 48,
-      "d": "개발 속도 단축을 전면에 둔 오픈AI CEO의 연초 전망으로, 구체적 제품·수치는 없음.",
-      "fresh": "GeekNews",
-      "date": "2027-01-01",
-      "url": "https://news.hada.io/topic?id=40112"
-    },
-    {
       "t": "med-e1 — 재귀적 자기개선으로 만든 의료 에이전트 실행 기반",
       "c": "과학",
       "ci": "🤖",
@@ -52643,6 +52552,136 @@
       "fresh": "GeekNews",
       "date": "2027-01-01",
       "url": "https://news.hada.io/topic?id=40113"
+    },
+    {
+      "t": "OpenAI 모델용 아마존 베드록 관리형 에이전트 프리뷰 공개",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 62,
+      "d": "AWS가 베드록에서 OpenAI 모델을 쓰는 관리형 에이전트를 프리뷰로 열어, 에이전트 실행·도구 연결을 직접 구축하지 않고 맡길 수 있게 했다.",
+      "fresh": "GeekNews",
+      "date": "2027-01-01",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/"
+    },
+    {
+      "t": "webProgramBench — 코딩 에이전트가 화면만 보고 앱을 복원할 수 있는가",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 52,
+      "d": "실제 서비스 중인 웹앱을 블랙박스 상호작용만으로 처음부터 재구현하게 시키는 벤치마크. 에이전트의 역설계 능력을 코드 없이 평가한다.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2027-01-01",
+      "url": "https://huggingface.co/papers/2612.44359"
+    },
+    {
+      "t": "Qwen4-35B를 3비트로 1GB 줄여 전문가 790명을 더 올렸더니 오히려 느려진 이유",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 50,
+      "d": "양자화로 GPU에 MoE 전문가를 더 태웠는데 속도가 떨어진 현상을 단계별로 분해한 실측 분석. 메모리 절감이 곧 처리량이 아니라는 점을 보여준다.",
+      "fresh": "GeekNews",
+      "date": "2027-01-01",
+      "url": "https://midopa-dept.github.io/posts/qwen4-35b-3bit-xray/"
+    },
+    {
+      "t": "FLiTo — 사진 한 장에서 한 번의 생성 단계로 3D 물체를 만드는 애플 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 49,
+      "d": "애플이 허깅페이스에 공개한 단일 스텝 이미지→3D 모델. 반복 샘플링 없이 한 번에 형상을 뽑아 온디바이스 쪽 적용 여지를 넓혔다.",
+      "fresh": "GeekNews",
+      "date": "2027-01-01",
+      "url": "https://huggingface.co/apple/FLiTo"
+    },
+    {
+      "t": "2026년 개발자들은 AI의 시대를 어떻게 받아들였나 — 설문 정리",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 47,
+      "d": "한 해 동안 개발자들의 AI 도구 수용·거부 양상을 모아 정리한 글. GeekNews에서 이날 가장 많은 득표(15점)를 받았다.",
+      "fresh": "GeekNews",
+      "date": "2027-01-01",
+      "url": "https://news.hada.io/article/developers-and-ai-2026"
+    },
+    {
+      "t": "Dropout Forcing — 분 단위 길이 영상 생성을 위한 편향 없는 과거 정규화",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 45,
+      "d": "긴 영상을 만들 때 앞 프레임에 끌려가 무너지는 문제를 과거 정보 드롭아웃으로 교정해 분 단위 일관성을 확보했다는 보고.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2027-01-01",
+      "url": "https://huggingface.co/papers/2612.49296"
+    },
+    {
+      "t": "스포티파이 인기 AI 가수 청취자 반년 새 42% 감소",
+      "c": "사회",
+      "ci": "🤖",
+      "s": 44,
+      "d": "AI로 만든 인기 가수 계정의 청취자가 6개월 만에 42% 줄었고, 플랫폼들도 잇달아 제재를 걸고 있다는 집계.",
+      "fresh": "AI타임스",
+      "date": "2027-01-01",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219091"
+    },
+    {
+      "t": "It Takes Two — 로봇 실패 장면을 되감아 사람의 개입에서 배우기",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 43,
+      "d": "로봇이 실패한 순간을 재생하며 사람이 선제적·사후적으로 개입한 패턴을 학습 신호로 쓰는 방식.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2027-01-01",
+      "url": "https://huggingface.co/papers/2612.51119"
+    },
+    {
+      "t": "Comfy Tatami — 표면 사진 한 장을 조명에 반응하는 3D 재질로 바꾸는 ComfyUI 모델",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 42,
+      "d": "사진 한 장에서 빛에 따라 달라지는 재질(머티리얼)을 추정해 3D 파이프라인에 바로 넣을 수 있게 한 공개 모델.",
+      "fresh": "GeekNews",
+      "date": "2027-01-01",
+      "url": "https://huggingface.co/Comfy-Org/Comfy-Tatami"
+    },
+    {
+      "t": "'성당과 시장' 29년 만의 두 번째 전쟁 — AI 시대의 오픈소스론",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 41,
+      "d": "오픈소스 고전 '성당과 시장'의 구도를 AI 모델·가중치 공개 논쟁에 다시 대입한 에세이.",
+      "fresh": "GeekNews",
+      "date": "2027-01-01",
+      "url": "https://leejaehun.com/cathedral-and-bazaar-second-war/"
+    },
+    {
+      "t": "\"거의 모든 인간이 영구적으로 고용 불가능해질 것\" 주장 영상",
+      "c": "사회",
+      "ci": "🤖",
+      "s": 38,
+      "d": "AI 자동화가 고용을 일시적 실업이 아니라 영구적 고용불가 상태로 밀어낸다는 주장을 펴는 영상. 근거보다 전망에 무게가 실려 있다.",
+      "fresh": "GeekNews",
+      "date": "2027-01-01",
+      "url": "https://www.youtube.com/watch?v=OPZCQk8jF-I"
+    },
+    {
+      "t": "Compiling Omni-Modality — 모든 모달리티를 하나의 프로그램 표현으로 컴파일",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 36,
+      "d": "이미지·음성·텍스트를 각각의 인코더 대신 단일 프로그램 표현으로 환원해 처리하는 프레임워크 제안.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2027-01-01",
+      "url": "https://huggingface.co/papers/2612.48314"
+    },
+    {
+      "t": "데이터셋 증류에서 사라진 일관성 찾기",
+      "c": "기술",
+      "ci": "🤖",
+      "s": 34,
+      "d": "큰 데이터셋을 작게 압축할 때 성능이 들쭉날쭉해지는 원인을 일관성 관점에서 파고든 연구.",
+      "fresh": "Hugging Face Daily Papers",
+      "date": "2027-01-01",
+      "url": "https://huggingface.co/papers/2612.43762"
     }
   ],
   "learn": [
@@ -54087,30 +54126,6 @@
       "url": "https://github.com/fastrepl/anarlog"
     },
     {
-      "t": "cinetic — 코드로 제품 소개 영상과 모션그래픽을 만드는 도구",
-      "vendor": "기타",
-      "type": "에이전트 프레임워크",
-      "ci": "🤖",
-      "s": 62,
-      "d": "AI 에이전트가 코드를 써서 홍보 영상과 움직이는 그래픽을 만들어 준다.",
-      "content": "영상 편집 프로그램 대신 코드로 홍보 영상과 움직이는 그래픽을 만들어 주는 도구입니다. AI 에이전트에게 '이런 영상을 만들어 달라'고 시키면 코드를 써서 영상을 뽑아내는 방식이라, 같은 형식의 영상을 숫자나 문구만 바꿔 여러 번 만들 때 품이 크게 줄어듭니다. 직접 코드를 읽을 필요는 없지만 설치와 실행은 명령어로 해야 하고, 결과물을 손보려면 결국 코드를 건드리게 됩니다. 영상 품질은 전문 편집 도구에 못 미치니 사내 공유나 초안용으로 보는 편이 맞습니다. 난이도: 중급. 라이선스: MIT. GitHub 별 15180개, 최근 갱신 2026-12-26 (2026-12-28 확인).",
-      "fresh": "GitHub",
-      "date": "2026-12-28",
-      "url": "https://github.com/Leonxlnx/cinetic"
-    },
-    {
-      "t": "smol-course — 작은 모델을 직접 다듬어 보는 허깅페이스 공식 강의",
-      "vendor": "기타",
-      "type": "학습자료",
-      "ci": "🤖",
-      "s": 64,
-      "d": "작은 오픈 모델을 내 용도에 맞게 조정하는 과정을 단계별 실습으로 배우는 허깅페이스 공식 교재다.",
-      "content": "허깅페이스가 직접 운영하는 무료 강의로, 큰 모델 대신 작은 오픈 모델을 골라 지시 따르기·선호 학습 같은 조정 과정을 차례로 따라가 본다. 각 장이 설명과 실습 노트북으로 나뉘어 있어 구글 코랩에서 무료 GPU로 바로 돌려볼 수 있고, 내려받을 모델이 작아 개인 장비에서도 끝까지 간다. 'AI를 직접 내 데이터로 손봐서 쓴다'는 것이 실제로 어떤 작업인지 감을 잡고 싶을 때 쓸모가 있다. 다만 파이썬 노트북을 읽고 실행하는 과정이 전제라 코드를 전혀 보지 않을 생각이면 맞지 않고, 내용이 모델 조정에 집중돼 있어 서비스로 배포하는 부분은 다루지 않는다. 난이도: 개발자용. 라이선스: Apache-2.0. GitHub 별 6852개, 최근 갱신 2026-11-17 (2026-12-29 확인).",
-      "fresh": "GitHub",
-      "date": "2026-12-29",
-      "url": "https://github.com/huggingface/smol-course"
-    },
-    {
       "t": "dify — 화면에서 블록을 이어 AI 챗봇과 업무 자동화를 만드는 도구",
       "vendor": "기타",
       "type": "에이전트 프레임워크",
@@ -54445,6 +54460,30 @@
       "fresh": "GitHub",
       "date": "2027-01-01",
       "url": "https://github.com/coleam00/Archon"
+    },
+    {
+      "t": "Skyvern — AI가 브라우저를 직접 조작해 반복 업무를 처리",
+      "vendor": "기타",
+      "type": "에이전트 프레임워크",
+      "ci": "🤖",
+      "s": 62,
+      "d": "화면을 보고 클릭·입력을 판단해 웹 업무를 자동화하는 오픈소스 에이전트.",
+      "content": "사람이 매번 같은 사이트에 들어가 양식을 채우고 자료를 내려받는 일을, 화면을 보고 판단하는 AI에게 맡기는 도구입니다. 셀렉터(화면 요소 주소)를 일일이 지정하는 기존 자동화와 달리 화면이 바뀌어도 따라가므로, 공공 포털이나 거래처 사이트처럼 개편이 잦은 곳에 잘 맞습니다. 쓰려면 도커와 모델 API 키가 필요하고, 로그인 정보를 다루게 되므로 계정 권한을 업무 최소한으로 낮춰 두는 편이 안전합니다. 라이선스가 AGPL-3.0이라 이 코드를 고쳐 외부에 서비스로 제공하면 수정본도 공개해야 하니, 사내 업무용으로 쓰는 선까지가 부담이 없습니다. 난이도: 중급. 라이선스: AGPL-3.0. GitHub 별 23801개, 최근 갱신 2027-01-01 (2027-01-01 확인).",
+      "fresh": "GitHub",
+      "date": "2027-01-01",
+      "url": "https://github.com/Skyvern-AI/skyvern"
+    },
+    {
+      "t": "Langfuse — AI 앱이 무엇을 주고받았는지 기록하고 채점",
+      "vendor": "기타",
+      "type": "평가",
+      "ci": "🤖",
+      "s": 52,
+      "d": "프롬프트·응답·비용을 남기고 품질을 점수로 매기는 오픈소스 관측·평가 도구.",
+      "content": "AI 기능을 붙인 서비스가 실제로 어떤 질문을 받고 무엇을 답했는지, 토큰을 얼마나 썼고 어디서 느려졌는지를 한 화면에 쌓아 보여 줍니다. 답변 품질을 사람이나 다른 모델로 채점해 기록하는 기능이 있어 '모델을 바꿨더니 나아졌는가'를 느낌이 아니라 수치로 비교할 수 있습니다. 직접 설치하려면 도커와 데이터베이스가 필요해 혼자 쓰기엔 무겁고, 팀에 개발자가 있을 때 값어치가 납니다. 저장소 전체가 같은 라이선스는 아니어서 ee/ 폴더는 별도 상업 조건이고 그 바깥만 MIT이니, 고쳐 쓸 계획이면 어느 폴더를 건드리는지 먼저 확인해야 합니다. 난이도: 개발자용. 라이선스: MIT(ee/ 폴더 제외). GitHub 별 39281개, 최근 갱신 2027-01-01 (2027-01-01 확인).",
+      "fresh": "GitHub",
+      "date": "2027-01-01",
+      "url": "https://github.com/langfuse/langfuse"
     }
   ]
 }
